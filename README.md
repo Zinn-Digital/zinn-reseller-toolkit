@@ -14,7 +14,7 @@ It is free, and it updates itself from WordPress.org like any directory plugin.
 
 | | |
 |---|---|
-| Version | `1.7.30` |
+| Version | `1.7.31` |
 | Requires WordPress | 6.6 or later |
 | Tested up to | WordPress **7.1** |
 | Requires PHP | 8.2 or later |
@@ -74,7 +74,7 @@ All of them are free to download from https://zinndigital.com/wordpress-plugins.
 
 ## Languages
 
-This plugin ships **complete translations for 57 languages** — every label, notice, error and setting it adds to your admin, not a subset. The catalogues are bundled, so they work as soon as you set your site language; there is no separate language pack to install.
+This plugin ships **complete translations for 58 languages** — every label, notice, error and setting it adds to your admin, not a subset. The catalogues are bundled, so they work as soon as you set your site language; there is no separate language pack to install.
 
 5 of them are right-to-left (ar, fa_IR, he_IL, ps, ur) and every screen this plugin adds was rendered in a real WordPress install in each of those languages and checked.
 

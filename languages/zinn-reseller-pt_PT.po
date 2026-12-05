@@ -1,0 +1,1001 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: zinn-reseller\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: pt_PT\n"
+"Plural-Forms: nplurals=3; plural=(((((((0 == 0)) && ((((n == 0)) == 0))) && (((n % 1000000) == 0))) && ((0 == 0))) || ((((0 >= 0 && 0 <= 5)) == 0))) ? 1 : (((n == 1)) && ((0 == 0))) ? 0 : 2);\n"
+"X-Domain: zinn-reseller\n"
+"X-Generator: scripts/wp-i18n-translate.py\n"
+
+#. Plugin Name of the plugin
+#: zinn-reseller.php
+msgid "Zinn® Reseller Toolkit"
+msgstr "Zinn® Reseller Toolkit"
+
+#. Plugin URI of the plugin
+#: zinn-reseller.php
+msgid "https://zinndigital.com/wordpress-plugins/zinn-reseller"
+msgstr "https://zinndigital.com/wordpress-plugins/zinn-reseller"
+
+#. Description of the plugin
+#: zinn-reseller.php
+msgid "Sell Zinn Digital® hosting from your own WordPress site — WordPress, WooCommerce, agency, reseller, cloud and VPS hosting. Search and offer domains from your reseller account, sign your clients straight into their hosting panel, and provision hosting automatically when a WooCommerce order is paid."
+msgstr "Venda alojamento da Zinn Digital® a partir do seu próprio site WordPress — alojamento WordPress, WooCommerce, para agências, revenda, na nuvem e VPS. Pesquise e disponibilize domínios a partir da sua conta de revendedor, inicie a sessão dos seus clientes diretamente no respetivo painel de alojamento e aprovisione o alojamento automaticamente quando uma encomenda do WooCommerce for paga."
+
+#. Author of the plugin
+#: zinn-reseller.php
+msgid "Neil Lock — CEO, Zinn Digital® Ltd"
+msgstr "Neil Lock — CEO, Zinn Digital® Ltd"
+
+#. Author URI of the plugin
+#: zinn-reseller.php
+msgid "https://zinndigital.com"
+msgstr "https://zinndigital.com"
+
+#. translators: %d: HTTP status code returned by the hosting API.
+#: includes/class-client.php:163
+#, php-format
+msgid "The hosting platform answered with status %d."
+msgstr "A plataforma de alojamento respondeu com o estado %d."
+
+#: includes/class-domain-search.php:76
+msgid "Find your domain name"
+msgstr "Encontre o seu nome de domínio"
+
+#: includes/class-domain-search.php:77
+msgid "Search"
+msgstr "Pesquisar"
+
+#: includes/class-domain-search.php:177
+msgid "No extensions were checked for that name."
+msgstr "Nenhuma extensão foi verificada para esse nome."
+
+#: includes/class-domain-search.php:216
+msgid "Domain search is unavailable on this site at the moment."
+msgstr "A pesquisa de domínios está indisponível neste site de momento."
+
+#: includes/class-domain-search.php:217
+msgid "We could not reach the domain registry just now. Please try again in a moment."
+msgstr "Não foi possível estabelecer ligação com a entidade de registo de domínios neste momento. Por favor, tente novamente dentro de momentos."
+
+#: includes/class-domain-search.php:227
+msgid "The API key is missing or no longer valid. Check it under Zinn Digital® → Reseller Toolkit."
+msgstr "A chave da API está em falta ou já não é válida. Verifique-a em Zinn Digital® → Ferramentas de Revendedor."
+
+#: includes/class-domain-search.php:229
+msgid "This API key does not carry the sites.view permission, which the domain search needs. Add it to the key in your reseller panel, or clear the key here to fall back to the public search."
+msgstr "Esta chave de API não tem a permissão sites.view, que é necessária para a pesquisa de domínios. Adicione-a à chave no seu painel de revendedor ou limpe a chave aqui para voltar à pesquisa pública."
+
+#: includes/class-domain-search.php:234
+msgid "Only administrators see this:"
+msgstr "Apenas os administradores veem isto:"
+
+#: includes/class-domain-search.php:283
+msgid "We could not check this one — try again"
+msgstr "Não foi possível verificar este — tente novamente"
+
+#: includes/class-domain-search.php:287
+msgid "Already registered"
+msgstr "Já registado"
+
+#: includes/class-domain-search.php:325
+msgid "Available — ask us for a price"
+msgstr "Disponível — peça-nos um orçamento"
+
+#. translators: 1: price, 2: ISO currency code.
+#: includes/class-domain-search.php:330
+#, php-format
+msgid "Available — %1$s %2$s for the first year"
+msgstr "Disponível — %1$s %2$s durante o primeiro ano"
+
+#: includes/class-domain-search.php:353
+msgid "Register it"
+msgstr "Registe-o"
+
+#: includes/class-panel-link.php:67
+msgid "Manage my hosting"
+msgstr "Gerir o meu alojamento"
+
+#: includes/class-panel-link.php:91
+msgid "Please sign in first."
+msgstr "Por favor, inicie sessão primeiro."
+
+#: includes/class-panel-link.php:98
+msgid "This account is not linked to a hosting service yet."
+msgstr "Esta conta ainda não está associada a um serviço de alojamento."
+
+#: includes/class-panel-link.php:108
+msgid "The hosting platform did not return a sign-in link."
+msgstr "A plataforma de alojamento não devolveu uma ligação de início de sessão."
+
+#: includes/class-settings.php:123
+#: includes/mcp/class-abilities.php:59
+msgid "Reseller Toolkit"
+msgstr "Kit de Ferramentas de Revendedor"
+
+#: includes/class-settings.php:129
+msgid "Account"
+msgstr "Conta"
+
+#: includes/class-settings.php:133
+msgid "Features"
+msgstr "Funcionalidades"
+
+#: includes/class-settings.php:137
+msgid "Styling"
+msgstr "Estilo"
+
+#: includes/class-settings.php:141
+#: includes/class-settings.php:159
+#: includes/mcp-kit/class-server.php:334
+msgid "AI agents (MCP)"
+msgstr "Agentes de IA (MCP)"
+
+#: includes/class-settings.php:160
+#: includes/mcp-kit/class-server.php:343
+msgid "Allow AI agents (MCP)"
+msgstr "Permitir agentes de IA (MCP)"
+
+#: includes/class-settings.php:161
+#: includes/mcp-kit/class-server.php:345
+msgid "Off: the tools below and their REST routes are not registered at all."
+msgstr "Desativado: as ferramentas abaixo e as suas rotas REST não estão de todo registadas."
+
+#: includes/class-settings.php:180
+msgid "Your Zinn Digital® reseller account"
+msgstr "A sua conta de revendedor Zinn Digital®"
+
+#: includes/class-settings.php:181
+msgid "Create a reseller API key in your Zinn® dashboard under Developer → API keys, and paste it here."
+msgstr "Crie uma chave de API de revendedor no seu painel da Zinn® em Programador → Chaves de API e cole-a aqui."
+
+#: includes/class-settings.php:187
+msgid "Reseller API key"
+msgstr "Chave de API de revendedor"
+
+#: includes/class-settings.php:188
+msgid "Held on this site only, and never included in an export or a diagnostics report."
+msgstr "Mantido apenas neste site e nunca incluído numa exportação ou num relatório de diagnóstico."
+
+#: includes/class-settings.php:194
+msgid "Plan to provision"
+msgstr "Plano a aprovisionar"
+
+#: includes/class-settings.php:195
+msgid "The plan code new customers are put on. Leave blank to be asked each time."
+msgstr "O código de plano atribuído a novos clientes. Deixe em branco para lhe ser perguntado de cada vez."
+
+#: includes/class-settings.php:201
+msgid "API address"
+msgstr "Endereço da API"
+
+#: includes/class-settings.php:202
+msgid "Leave this alone unless Zinn® support has asked you to change it."
+msgstr "Não altere isto, a menos que o suporte da Zinn® lhe tenha pedido para o fazer."
+
+#: includes/class-settings.php:208
+msgid "Control-panel address"
+msgstr "Endereço do painel de controlo"
+
+#: includes/class-settings.php:209
+msgid "Where the “My hosting” link sends your customers."
+msgstr "Para onde a ligação «O meu alojamento» encaminha os seus clientes."
+
+#: includes/class-settings.php:225
+msgid "Domain search"
+msgstr "Pesquisa de domínios"
+
+#: includes/class-settings.php:226
+msgid "Provide the [zinn_domain_search] shortcode"
+msgstr "Fornecer o shortcode [zinn_domain_search]"
+
+#: includes/class-settings.php:227
+msgid "Put the shortcode on any page to let visitors check a domain and buy it through you."
+msgstr "Coloque o shortcode em qualquer página para permitir que os visitantes verifiquem um domínio e o comprem através de si."
+
+#: includes/class-settings.php:233
+msgid "Panel link"
+msgstr "Ligação do painel"
+
+#: includes/class-settings.php:234
+msgid "Show a “My hosting” link to signed-in customers"
+msgstr "Mostrar uma hiperligação «O meu alojamento» a clientes com sessão iniciada"
+
+#: includes/class-settings.php:240
+msgid "WooCommerce provisioning"
+msgstr "Aprovisionamento do WooCommerce"
+
+#: includes/class-settings.php:241
+msgid "Provision hosting automatically when a WooCommerce order completes"
+msgstr "Aprovisione o alojamento automaticamente quando uma encomenda do WooCommerce for concluída"
+
+#: includes/class-settings.php:242
+msgid "Only takes effect on orders containing a product you have mapped to a Zinn® plan."
+msgstr "Apenas tem efeito em encomendas que contenham um produto que tenha mapeado para um plano Zinn®."
+
+#: includes/class-settings.php:258
+msgid "Domain search appearance"
+msgstr "Apresentação da pesquisa de domínio"
+
+#: includes/class-settings.php:259
+msgid "This widget renders inside your own theme. Pick a preset, or set your own colours — either way nothing is added to your pages that a visitor can see as ours."
+msgstr "Este widget é apresentado dentro do seu próprio tema. Escolha uma predefinição ou defina as suas próprias cores — de qualquer forma, nada é adicionado às suas páginas que um visitante possa identificar como nosso."
+
+#: includes/class-settings.php:267
+msgid "Every class the widget uses is listed in the plugin’s readme, so a developer can override anything a preset does not cover."
+msgstr "Todas as classes que o widget utiliza estão listadas no ficheiro readme do plugin, para que um programador possa substituir tudo o que uma predefinição não abranja."
+
+#: includes/class-settings.php:284
+msgid "Follow my theme"
+msgstr "Seguir o meu tema"
+
+#: includes/class-settings.php:300
+msgid "Soft"
+msgstr "Suave"
+
+#: includes/class-settings.php:316
+msgid "High contrast"
+msgstr "Alto contraste"
+
+#: includes/class-settings.php:332
+msgid "Compact"
+msgstr "Compacto"
+
+#: includes/class-settings.php:351
+msgid "Buy-link colour"
+msgstr "Cor da ligação de compra"
+
+#: includes/class-settings.php:355
+msgid "“Available” colour"
+msgstr "Cor de «Disponível»"
+
+#: includes/class-settings.php:359
+msgid "“Could not check” colour"
+msgstr "Cor de «Não foi possível verificar»"
+
+#: includes/class-settings.php:363
+msgid "Error colour"
+msgstr "Cor de erro"
+
+#: includes/class-settings.php:367
+msgid "Corner rounding"
+msgstr "Arredondamento de cantos"
+
+#: includes/class-settings.php:371
+msgid "Space inside each row"
+msgstr "Espaço dentro de cada linha"
+
+#: includes/class-settings.php:375
+msgid "Text size"
+msgstr "Tamanho do texto"
+
+#: includes/class-settings.php:379
+msgid "Domain-name weight"
+msgstr "Peso do nome de domínio"
+
+#: includes/class-settings.php:400
+msgid "No reseller API key yet."
+msgstr "Ainda sem chave de API de revendedor."
+
+#: includes/class-settings.php:401
+msgid "Domain search already works without one, at the public prices. The panel link and WooCommerce provisioning need a key: create one in your Zinn® dashboard under Developer → API keys."
+msgstr "A pesquisa de domínios já funciona sem uma chave, aos preços públicos. A ligação ao painel e o aprovisionamento do WooCommerce precisam de uma chave: crie uma no seu painel da Zinn® em Programador → Chaves de API."
+
+#: includes/class-settings.php:403
+msgid "Open my Zinn® dashboard"
+msgstr "Abrir o meu painel Zinn®"
+
+#: includes/class-settings.php:421
+msgid "A key is set, but nothing is switched on."
+msgstr "Foi definida uma chave, mas nada está ativado."
+
+#: includes/class-settings.php:422
+msgid "None of the three features is enabled, so this plugin is doing nothing on your site. Turn on what you need under Features."
+msgstr "Nenhuma das três funcionalidades está ativada, pelo que este plugin não está a fazer nada no seu site. Ative o que precisa em Funcionalidades."
+
+#: includes/class-settings.php:424
+msgid "Open Features"
+msgstr "Abrir funcionalidades"
+
+#. translators: %d: how many toolkit features are switched on.
+#: includes/class-settings.php:434
+#, php-format
+msgid "Ready — %d feature switched on."
+msgid_plural "Ready — %d features switched on."
+msgstr[0] "Pronto — %d funcionalidade ativada."
+msgstr[1] "Pronto — %d funcionalidades ativadas."
+msgstr[2] "Pronto — %d funcionalidades ativadas."
+
+#: includes/class-settings.php:439
+msgid "Selling from"
+msgstr "A vender a partir de"
+
+#: includes/class-settings.php:473
+msgid "Settings"
+msgstr "Definições"
+
+#: includes/class-settings.php:533
+msgid "No API key yet, so nothing is connected."
+msgstr "Ainda não tem uma chave de API, pelo que nada está ligado."
+
+#. translators: %s: error message returned by the hosting API.
+#: includes/class-settings.php:541
+#, php-format
+msgid "Not connected: %s"
+msgstr "Não ligado: %s"
+
+#. translators: %s: the reseller programme status, e.g. "active".
+#: includes/class-settings.php:551
+#, php-format
+msgid "Connected. Your reseller programme is %s."
+msgstr "Ligado. O seu programa de revendedor é %s."
+
+#: includes/class-woocommerce-provisioning.php:121
+msgid "No Zinn® API key is configured, so nothing was provisioned."
+msgstr "Nenhuma chave de API Zinn® está configurada, pelo que nada foi aprovisionado."
+
+#: includes/class-woocommerce-provisioning.php:138
+msgid "This order did not include a domain name, so there was nothing to provision."
+msgstr "Esta encomenda não incluiu um nome de domínio, pelo que não houve nada a aprovisionar."
+
+#. translators: 1: domain name, 2: hosting service id.
+#: includes/class-woocommerce-provisioning.php:166
+#, php-format
+msgid "Zinn® hosting provisioned for %1$s (service %2$s)."
+msgstr "Alojamento Zinn® aprovisionado para %1$s (serviço %2$s)."
+
+#. translators: %s: the package (plan code) set on the product.
+#: includes/class-woocommerce-provisioning.php:224
+#, php-format
+msgid "The hosting platform did not put the client on package \"%s\", so no site was created."
+msgstr "A plataforma de alojamento não colocou o cliente no pacote \"%s\", pelo que nenhum site foi criado."
+
+#: includes/class-woocommerce-provisioning.php:239
+msgid "The hosting platform did not return a site."
+msgstr "A plataforma de alojamento não devolveu nenhum site."
+
+#: includes/class-woocommerce-provisioning.php:290
+msgid "This hosting product has no Zinn® package, so nothing was provisioned and no client account was created. Choose a package in the product's Inventory tab, then set the order back to Processing."
+msgstr "Este produto de alojamento não tem nenhum pacote Zinn®, pelo que nada foi aprovisionado e nenhuma conta de cliente foi criada. Escolha um pacote no separador Inventário do produto e, em seguida, volte a definir a encomenda como A processar."
+
+#: includes/class-woocommerce-provisioning.php:342
+msgid "The hosting platform did not return a client account."
+msgstr "A plataforma de alojamento não devolveu uma conta de cliente."
+
+#. translators: %s: the reason provisioning failed.
+#: includes/class-woocommerce-provisioning.php:447
+#, php-format
+msgid "Zinn® hosting was NOT provisioned: %s"
+msgstr "O alojamento Zinn® NÃO foi aprovisionado: %s"
+
+#: includes/class-woocommerce-provisioning.php:463
+msgid "Zinn® product line"
+msgstr "Linha de produtos Zinn®"
+
+#: includes/class-woocommerce-provisioning.php:464
+msgid "The Zinn® product line to provision when this product is bought. Leave blank to use the default from the plugin settings."
+msgstr "A linha de produtos Zinn® a aprovisionar quando este produto for comprado. Deixe em branco para utilizar a predefinição das definições do plugin."
+
+#: includes/class-woocommerce-provisioning.php:476
+msgid "Zinn® stack"
+msgstr "Stack Zinn®"
+
+#: includes/class-woocommerce-provisioning.php:477
+msgid "What the site is built on. WordPress unless you choose otherwise."
+msgstr "Em que o site foi criado. WordPress, a menos que escolha o contrário."
+
+#: includes/class-woocommerce-provisioning.php:484
+msgid "Required for hosting: the package your client is put on. It sets their allowances and the line on your wholesale statement. An order for a product with no package is not provisioned."
+msgstr "Obrigatório para alojamento: o pacote atribuído ao seu cliente. Define os limites do cliente e a linha no seu extrato de revenda. Uma encomenda de um produto sem pacote não é aprovisionada."
+
+#: includes/class-woocommerce-provisioning.php:491
+msgid "Zinn® package (plan code)"
+msgstr "Pacote Zinn® (código do plano)"
+
+#: includes/class-woocommerce-provisioning.php:500
+msgid "Zinn® package"
+msgstr "Pacote Zinn®"
+
+#: includes/class-woocommerce-provisioning.php:503
+msgid "Choose a package"
+msgstr "Escolha um pacote"
+
+#: includes/class-woocommerce-provisioning.php:511
+msgid "Zinn® billing interval"
+msgstr "Intervalo de faturação Zinn®"
+
+#: includes/class-woocommerce-provisioning.php:512
+msgid "How often the client's line appears on your wholesale statement."
+msgstr "A frequência com que a linha do cliente aparece no seu extrato de revenda."
+
+#: includes/class-woocommerce-provisioning.php:515
+msgid "Monthly"
+msgstr "Mensal"
+
+#: includes/class-woocommerce-provisioning.php:516
+msgid "Annual"
+msgstr "Anual"
+
+#: includes/class-woocommerce-provisioning.php:581
+msgid "Zinn® hosting"
+msgstr "Alojamento Zinn®"
+
+#: includes/class-woocommerce-provisioning.php:605
+msgid "Service id"
+msgstr "ID do serviço"
+
+#: includes/class-woocommerce-provisioning.php:612
+msgid "Nothing provisioned for this order."
+msgstr "Nada aprovisionado para esta encomenda."
+
+#: includes/class-zinn-reseller-admin-fields.php:580
+msgid "Stored. Type a new value to replace it."
+msgstr "Guardado. Digite um novo valor para o substituir."
+
+#: includes/class-zinn-reseller-admin-fields.php:640
+msgid "Filter this list…"
+msgstr "Filtrar esta lista…"
+
+#: includes/class-zinn-reseller-admin-fields.php:641
+msgid "Filter this list"
+msgstr "Filtrar esta lista"
+
+#: includes/class-zinn-reseller-admin-fields.php:657
+msgid "Nothing matches that filter."
+msgstr "Nada corresponde a esse filtro."
+
+#: includes/class-zinn-reseller-admin-fields.php:688
+msgid "Add a row"
+msgstr "Adicionar uma linha"
+
+#: includes/class-zinn-reseller-admin-fields.php:725
+msgid "Remove this row"
+msgstr "Remover esta linha"
+
+#: includes/class-zinn-reseller-admin-fields.php:725
+msgid "Remove"
+msgstr "Remover"
+
+#: includes/class-zinn-reseller-admin-ui.php:297
+#: includes/class-zinn-reseller-admin-ui.php:298
+#: includes/class-zinn-reseller-admin-ui.php:439
+msgid "Zinn Digital®"
+msgstr "Zinn Digital®"
+
+#: includes/class-zinn-reseller-admin-ui.php:311
+msgid "Zinn Digital® — overview"
+msgstr "Zinn Digital® — visão geral"
+
+#: includes/class-zinn-reseller-admin-ui.php:312
+msgid "Overview"
+msgstr "Visão geral"
+
+#: includes/class-zinn-reseller-admin-ui.php:400
+msgid "Copied"
+msgstr "Copiado"
+
+#: includes/class-zinn-reseller-admin-ui.php:440
+msgid "Every Zinn® plugin on this site, and whether it is working."
+msgstr "Todos os plugins Zinn® neste site e se estão a funcionar."
+
+#: includes/class-zinn-reseller-admin-ui.php:455
+msgid "No connection is needed for this plugin."
+msgstr "Não é necessária qualquer ligação para este plugin."
+
+#: includes/class-zinn-reseller-admin-ui.php:460
+msgid "Open settings"
+msgstr "Abrir definições"
+
+#: includes/class-zinn-reseller-admin-ui.php:788
+#: includes/class-zinn-reseller-admin-ui.php:1426
+msgid "You do not have permission to change these settings."
+msgstr "Não tem permissão para alterar estas definições."
+
+#: includes/class-zinn-reseller-admin-ui.php:817
+msgid "Settings sections"
+msgstr "Secções de definições"
+
+#: includes/class-zinn-reseller-admin-ui.php:889
+msgid "Support"
+msgstr "Suporte"
+
+#: includes/class-zinn-reseller-admin-ui.php:955
+msgid "Save changes"
+msgstr "Guardar alterações"
+
+#: includes/class-zinn-reseller-admin-ui.php:984
+msgid "Tools"
+msgstr "Ferramentas"
+
+#: includes/class-zinn-reseller-admin-ui.php:999
+msgid "Export settings"
+msgstr "Exportar definições"
+
+#: includes/class-zinn-reseller-admin-ui.php:1002
+msgid "Reset to defaults"
+msgstr "Repor predefinições"
+
+#: includes/class-zinn-reseller-admin-ui.php:1003
+msgid "This puts every setting on this plugin back to its default. Continue?"
+msgstr "Isto repõe todas as definições deste plugin para os valores predefinidos. Continuar?"
+
+#: includes/class-zinn-reseller-admin-ui.php:1010
+msgid "Diagnostics for support"
+msgstr "Diagnósticos para suporte"
+
+#: includes/class-zinn-reseller-admin-ui.php:1019
+msgid "Import a settings file"
+msgstr "Importar um ficheiro de definições"
+
+#: includes/class-zinn-reseller-admin-ui.php:1021
+msgid "Import"
+msgstr "Importar"
+
+#: includes/class-zinn-reseller-admin-ui.php:1023
+msgid "Exported files never contain passwords, tokens or API keys — you will need to enter those again on the new site."
+msgstr "Os ficheiros exportados nunca contêm palavras-passe, códigos de autenticação ou chaves de API — terá de introduzi-los novamente no novo site."
+
+#: includes/class-zinn-reseller-admin-ui.php:1076
+msgid "Settings saved."
+msgstr "Definições guardadas."
+
+#: includes/class-zinn-reseller-admin-ui.php:1238
+msgid "Every setting on this plugin is back to its default."
+msgstr "Todas as definições deste plugin foram repostas para os valores predefinidos."
+
+#: includes/class-zinn-reseller-admin-ui.php:1281
+msgid "Done."
+msgstr "Concluído."
+
+#: includes/class-zinn-reseller-admin-ui.php:1285
+msgid "That action is not available."
+msgstr "Essa ação não está disponível."
+
+#: includes/class-zinn-reseller-admin-ui.php:1352
+msgid "That file could not be read. Choose a settings file exported from a Zinn® plugin."
+msgstr "Não foi possível ler esse ficheiro. Escolha um ficheiro de definições exportado de um plugin Zinn®."
+
+#: includes/class-zinn-reseller-admin-ui.php:1360
+msgid "That file is too large to be a settings export."
+msgstr "Esse ficheiro é demasiado grande para ser uma exportação de definições."
+
+#: includes/class-zinn-reseller-admin-ui.php:1373
+msgid "That file is not a Zinn® settings export."
+msgstr "Esse ficheiro não é uma exportação de definições do Zinn®."
+
+#. translators: %s: the plugin slug the file was exported from.
+#: includes/class-zinn-reseller-admin-ui.php:1381
+#, php-format
+msgid "That file was exported from a different plugin (%s), so importing it here would store settings this plugin does not understand."
+msgstr "Esse ficheiro foi exportado a partir de um plugin diferente (%s), pelo que importá-lo aqui guardaria definições que este plugin não reconhece."
+
+#. translators: %d: how many settings were imported.
+#: includes/class-zinn-reseller-admin-ui.php:1411
+#, php-format
+msgid "%d setting imported. Passwords and API keys are never in an export, so enter those again."
+msgid_plural "%d settings imported. Passwords and API keys are never in an export, so enter those again."
+msgstr[0] "%d definição importada. As palavras-passe e as chaves de API nunca são incluídas numa exportação, pelo que deve inseri-las novamente."
+msgstr[1] "%d definições importadas. As palavras-passe e as chaves de API nunca são incluídas numa exportação, pelo que deve inseri-las novamente."
+msgstr[2] "%d definições importadas. As palavras-passe e as chaves de API nunca são incluídas numa exportação, pelo que deve introduzi-las novamente."
+
+#: includes/class-zinn-reseller-connection.php:58
+msgid "Connected"
+msgstr "Ligado"
+
+#: includes/class-zinn-reseller-connection.php:60
+msgid "Connecting…"
+msgstr "A ligar…"
+
+#: includes/class-zinn-reseller-connection.php:62
+msgid "Connected, but something needs attention"
+msgstr "Ligado, mas algo requer atenção"
+
+#: includes/class-zinn-reseller-connection.php:64
+msgid "Not connected"
+msgstr "Não ligado"
+
+#: includes/class-zinn-reseller-connection.php:66
+msgid "Running on your own account"
+msgstr "A ser executado na sua própria conta"
+
+#: includes/class-zinn-reseller-connection.php:68
+msgid "We could not check this"
+msgstr "Não foi possível verificar isto"
+
+#: includes/class-zinn-reseller-connection.php:93
+msgid "This plugin did not say why. Send a diagnostics report and we will look."
+msgstr "Este plugin não indicou o motivo. Envie um relatório de diagnóstico e nós iremos analisar."
+
+#: includes/class-zinn-reseller-connection.php:161
+msgid "Connection status"
+msgstr "Estado da ligação"
+
+#. translators: %s: a human-readable interval such as "5 minutes".
+#: includes/class-zinn-reseller-connection.php:189
+#, php-format
+msgid "Last checked %s ago."
+msgstr "Última verificação há %s."
+
+#: includes/class-zinn-reseller-connection.php:251
+msgid "(opens in a new tab)"
+msgstr "(abre num novo separador)"
+
+#: includes/class-zinn-reseller-diagnostics.php:199
+msgid "Send this to Zinn® support"
+msgstr "Envie isto para o suporte da Zinn®"
+
+#: includes/class-zinn-reseller-diagnostics.php:201
+msgid "This is exactly what will be sent — nothing else, and nothing hidden. Your passwords, tokens and API keys are not in it."
+msgstr "Isto é exatamente o que será enviado — nada mais, nem nada oculto. As suas palavras-passe, tokens e chaves de API não estão incluídos."
+
+#: includes/class-zinn-reseller-diagnostics.php:204
+msgid "The diagnostics report that will be sent"
+msgstr "O relatório de diagnóstico que será enviado"
+
+#: includes/class-zinn-reseller-diagnostics.php:207
+msgid "Copy to clipboard"
+msgstr "Copiar para a área de transferência"
+
+#: includes/class-zinn-reseller-diagnostics.php:214
+msgid "Send this report to Zinn® support"
+msgstr "Enviar este relatório para o suporte da Zinn®"
+
+#: includes/class-zinn-reseller-diagnostics.php:216
+msgid "We open a support ticket for you and reply by email. If you would rather not send it, copy it above and paste it into a ticket yourself."
+msgstr "Abrimos um pedido de suporte para si e respondemos por email. Se preferir não o enviar, copie-o acima e cole-o você mesmo num pedido de suporte."
+
+#. translators: %s: the transport error reported by WordPress.
+#: includes/class-zinn-reseller-diagnostics.php:270
+#, php-format
+msgid "We could not reach Zinn Digital® from this server (%s). Copy the report above and open a ticket instead — nothing about your settings is wrong."
+msgstr "Não foi possível comunicar com o Zinn Digital® a partir deste servidor (%s). Em alternativa, copie o relatório acima e abra um pedido de suporte — as suas definições não têm qualquer problema."
+
+#: includes/class-zinn-reseller-diagnostics.php:284
+msgid "Sent. Zinn® support has your report and will reply by email."
+msgstr "Enviado. O suporte da Zinn® recebeu o seu relatório e responderá por e-mail."
+
+#. translators: %s: the support reference for the report just sent.
+#: includes/class-zinn-reseller-diagnostics.php:287
+#, php-format
+msgid "Sent. Zinn® support has your report — reference %s — and will reply by email."
+msgstr "Enviado. O suporte da Zinn® recebeu o seu relatório — referência %s — e responderá por email."
+
+#: includes/class-zinn-reseller-diagnostics.php:296
+msgid "You have sent several reports in a short time. Wait a few minutes and try again — the earlier ones did arrive."
+msgstr "Enviou vários relatórios num curto espaço de tempo. Aguarde alguns minutos e tente novamente — os anteriores foram recebidos."
+
+#: includes/class-zinn-reseller-diagnostics.php:303
+msgid "Zinn Digital® could not accept the report just now — that is our end, not yours. Try again shortly, or copy the report above into a ticket."
+msgstr "O Zinn Digital® não conseguiu aceitar o relatório neste momento — o problema é do nosso lado, não do seu. Tente novamente em breve ou copie o relatório acima para um pedido de suporte."
+
+#. translators: %d: the HTTP status code the server returned.
+#: includes/class-zinn-reseller-diagnostics.php:311
+#, php-format
+msgid "The report was refused (HTTP %d). Copy it above and open a ticket, quoting that number."
+msgstr "O relatório foi recusado (HTTP %d). Copie-o acima e abra um pedido de suporte, indicando esse número."
+
+#. translators: %s: the Zinn Digital trade mark, which is not translated.
+#: includes/class-zinn-reseller-promo.php:363
+#: includes/class-zinn-reseller-promo.php:421
+#, php-format
+msgid "%s — guides and services"
+msgstr "%s — guias e serviços"
+
+#: includes/class-zinn-reseller-promo.php:378
+msgid "User guides"
+msgstr "Guias do utilizador"
+
+#. translators: %s: this plugin's name, e.g. "Zinn® Cache".
+#: includes/class-zinn-reseller-promo.php:428
+#, php-format
+msgid "Read the %s user guide"
+msgstr "Leia o guia do utilizador do %s"
+
+#: includes/class-zinn-reseller-promo.php:436
+msgid "Hide this"
+msgstr "Ocultar isto"
+
+#: includes/class-zinn-reseller-promo.php:550
+msgid "Zinn® Pro Membership: every Pro plugin, one licence"
+msgstr "Adesão Zinn® Pro: todos os plugins Pro, uma licença"
+
+#. translators: %s: the lowest yearly price with its currency sign, e.g. "$149".
+#: includes/class-zinn-reseller-promo.php:553
+#, php-format
+msgid "The Pro versions of Page Builder Sandwich, Tranzly, Zinn® SEO, Zinn® Cache and Zinn® Backups, and every Pro plugin we release next, from %s a year. A second membership adds Zinn® Chat Pro."
+msgstr "As versões Pro do Page Builder Sandwich, Tranzly, Zinn® SEO, Zinn® Cache e Zinn® Backups, e todos os plugins Pro que lançarmos a seguir, a partir de %s por ano. Uma segunda adesão adiciona o Zinn® Chat Pro."
+
+#: includes/class-zinn-reseller-promo.php:562
+msgid "Zinn® hosting for WordPress"
+msgstr "Alojamento Zinn® para WordPress"
+
+#: includes/class-zinn-reseller-promo.php:563
+msgid "LiteSpeed, daily backups, free migration and a control panel built for people who run more than one site."
+msgstr "LiteSpeed, cópias de segurança diárias, migração gratuita e um painel de controlo concebido para quem gere mais do que um site."
+
+#: includes/class-zinn-reseller-promo.php:569
+msgid "The Zinn® marketplace"
+msgstr "O marketplace da Zinn®"
+
+#: includes/class-zinn-reseller-promo.php:570
+msgid "Buy and sell established sites, domains and link placements, with the money held safely until both sides are happy."
+msgstr "Compre e venda sites estabelecidos, domínios e colocações de hiperligações, com o dinheiro guardado em segurança até que ambas as partes estejam satisfeitas."
+
+#: includes/class-zinn-reseller-promo.php:617
+msgid "Zinn Hub® — hire people who do this for a living"
+msgstr "Zinn Hub® — contrate profissionais que fazem disto o seu ganha-pão"
+
+#: includes/class-zinn-reseller-promo.php:618
+msgid "Our global freelance marketplace: browse over 10,000 ready-made services from writers, designers, developers and SEOs, or post a project and let them bid."
+msgstr "O nosso mercado global de freelancers: explore mais de 10 000 serviços prontos a utilizar de redatores, designers, programadores e especialistas em SEO, ou publique um projeto e receba propostas."
+
+#: includes/class-zinn-reseller-style-presets.php:118
+msgid "Style preset"
+msgstr "Predefinição de estilo"
+
+#: includes/class-zinn-reseller-style-presets.php:119
+msgid "A starting point. Anything below overrides it."
+msgstr "Um ponto de partida. Qualquer coisa abaixo substitui-o."
+
+#: includes/class-zinn-reseller-style-presets.php:126
+msgid "Use my own colours and sizes"
+msgstr "Utilizar as minhas próprias cores e tamanhos"
+
+#: includes/class-zinn-reseller-style-presets.php:127
+msgid "Leave this off and the preset is used exactly as it is."
+msgstr "Deixe esta opção desativada e a predefinição será utilizada exatamente como está."
+
+#: includes/class-zinn-reseller-updater.php:253
+msgid "See the Zinn Digital® release notes."
+msgstr "Consulte as notas de lançamento do Zinn Digital®."
+
+#: includes/class-zinn-reseller-updater.php:302
+msgid "The Zinn® update service did not issue a download link for this update. Check that this site can reach the Zinn® platform, then try again."
+msgstr "O serviço de atualização Zinn® não forneceu uma ligação de descarregamento para esta atualização. Verifique se este site consegue comunicar com a plataforma Zinn® e, em seguida, tente novamente."
+
+#. translators: %s: the download error reported by WordPress.
+#: includes/class-zinn-reseller-updater.php:316
+#, php-format
+msgid "The update could not be downloaded from the Zinn® update service (%s). Try again in a few minutes."
+msgstr "Não foi possível transferir a atualização a partir do serviço de atualizações Zinn® (%s). Tente novamente dentro de alguns minutos."
+
+#: includes/class-zinn-reseller-updater.php:330
+msgid "The downloaded update failed its integrity check and was not installed."
+msgstr "A atualização descarregada falhou a verificação de integridade e não foi instalada."
+
+#: includes/mcp-kit/class-ability.php:94
+msgid "The action could not be completed. Try again, and if it keeps failing, contact the site administrator."
+msgstr "Não foi possível concluir a ação. Tente novamente e, se o problema persistir, contacte o administrador do site."
+
+#: includes/mcp-kit/class-oauth.php:727
+#: includes/mcp-kit/class-oauth.php:738
+msgid "Connect an AI app"
+msgstr "Ligar uma aplicação de IA"
+
+#: includes/mcp-kit/class-oauth.php:740
+#: includes/mcp-kit/class-oauth.php:746
+#: includes/mcp-kit/class-oauth.php:787
+msgid "This connection request has expired. Go back to the app and start connecting again."
+msgstr "Este pedido de ligação expirou. Volte à aplicação e tente ligar novamente."
+
+#. translators: 1: the AI app's name, 2: the plugin's MCP server name, 3: the WordPress user's display name.
+#: includes/mcp-kit/class-oauth.php:754
+#, php-format
+msgid "%1$s is asking to use %2$s on this site as %3$s. It can do only what your WordPress account is allowed to do, and you can disconnect it at any time from the AI agents (MCP) settings."
+msgstr "%1$s está a pedir para utilizar %2$s neste site como %3$s. Apenas pode fazer o que a sua conta do WordPress tem permissão para fazer, e pode desligá-lo a qualquer momento a partir das definições dos agentes de IA (MCP)."
+
+#. translators: 1: the AI app's name, 2: a domain name.
+#: includes/mcp-kit/class-oauth.php:757
+#, php-format
+msgid "%1$s identified itself from %2$s."
+msgstr "%1$s identificou-se a partir de %2$s."
+
+#. translators: 1: the AI app's name, 2: a domain name.
+#: includes/mcp-kit/class-oauth.php:760
+#, php-format
+msgid "%1$s registered itself automatically. Only continue if you started this from %2$s."
+msgstr "%1$s registou-se automaticamente. Apenas continue se tiver iniciado isto a partir de %2$s."
+
+#: includes/mcp-kit/class-oauth.php:764
+msgid "Your account cannot use these tools on this site. Ask an administrator."
+msgstr "A sua conta não pode utilizar estas ferramentas neste site. Peça a um administrador."
+
+#. translators: %s: a domain name.
+#: includes/mcp-kit/class-oauth.php:767
+#, php-format
+msgid "After you answer you will go back to %s."
+msgstr "Depois de responder, irá voltar a %s."
+
+#. translators: %s: the AI app's name.
+#: includes/mcp-kit/class-oauth.php:772
+#, php-format
+msgid "Allow %s"
+msgstr "Permitir %s"
+
+#: includes/mcp-kit/class-oauth.php:773
+msgid "Do not allow"
+msgstr "Não permitir"
+
+#: includes/mcp-kit/class-oauth.php:1194
+msgid "Claude and ChatGPT: sign in instead"
+msgstr "Claude e ChatGPT: em alternativa, inicie sessão"
+
+#: includes/mcp-kit/class-oauth.php:1195
+msgid "Add the connection address as a custom connector in Claude, or as a custom MCP server in ChatGPT. They open this site so you can approve them; no password to copy."
+msgstr "Adicione o endereço de ligação como um conetor personalizado no Claude, ou como um servidor MCP personalizado no ChatGPT. Estes abrem este site para que possa aprová-los; nenhuma palavra-passe para copiar."
+
+#: includes/mcp-kit/class-oauth.php:1197
+msgid "AI apps connected to your account:"
+msgstr "Aplicações de IA associadas à sua conta:"
+
+#: includes/mcp-kit/class-oauth.php:1206
+msgid "Disconnect"
+msgstr "Desligar"
+
+#: includes/mcp-kit/class-oauth.php:1212
+msgid "Other AI apps: an application password"
+msgstr "Outras aplicações de IA: uma senha de aplicação"
+
+#: includes/mcp-kit/class-rest-bridge.php:351
+msgid "A required value is missing or has the wrong form. Check the ability's input schema."
+msgstr "Falta um valor obrigatório ou este tem o formato incorreto. Verifique o esquema de entrada da capacidade."
+
+#: includes/mcp-kit/class-rest-bridge.php:384
+msgid "The site refused the request."
+msgstr "O site recusou o pedido."
+
+#: includes/mcp-kit/class-server.php:131
+msgid "Unknown tool."
+msgstr "Ferramenta desconhecida."
+
+#: includes/mcp-kit/class-server.php:335
+msgid "Let AI assistants such as Claude, Cursor or VS Code work on this site for you through MCP (Model Context Protocol). They sign in as a WordPress user (Claude and ChatGPT by approving them here, others with an application password) and can do only what that user is allowed to do."
+msgstr "Permita que assistentes de IA como o Claude, o Cursor ou o VS Code trabalhem neste site por si através do MCP (Model Context Protocol). Estes iniciam sessão como um utilizador do WordPress (o Claude e o ChatGPT através de aprovação aqui, outros com uma senha de aplicação) e só podem fazer o que esse utilizador tiver autorização para fazer."
+
+#: includes/mcp-kit/class-server.php:337
+msgid "AI agents need WordPress 6.9 or later. Update WordPress to use them."
+msgstr "Os agentes de IA necessitam do WordPress 6.9 ou superior. Atualize o WordPress para utilizá-los."
+
+#: includes/mcp-kit/class-server.php:350
+msgid "Connection address (MCP endpoint)"
+msgstr "Endereço de ligação (endpoint MCP)"
+
+#: includes/mcp-kit/class-server.php:356
+msgid "Create an application password for your user"
+msgstr "Crie uma senha de aplicação para o seu utilizador"
+
+#: includes/mcp-kit/class-server.php:357
+msgid "Add this to your AI app’s MCP settings, with your username and that password:"
+msgstr "Adicione isto às definições de MCP da sua aplicação de IA, com o seu nome de utilizador e essa palavra-passe:"
+
+#: includes/mcp-kit/class-server.php:359
+msgid "VS Code: put the same entry under \"servers\" in .vscode/mcp.json, not under \"mcpServers\"."
+msgstr "VS Code: coloque a mesma entrada sob \"servers\" em .vscode/mcp.json, não sob \"mcpServers\"."
+
+#. translators: %d: how many tools an AI agent can use.
+#: includes/mcp-kit/class-server.php:363
+#, php-format
+msgid "Tools an AI agent can use here (%d):"
+msgstr "Ferramentas que um agente de IA pode utilizar aqui (%d):"
+
+#: includes/mcp-kit/class-server.php:374
+msgid "User guide: AI agents and MCP"
+msgstr "Guia do utilizador: agentes de IA e MCP"
+
+#: includes/mcp-kit/class-server.php:377
+msgid "Developer docs: abilities, REST and MCP"
+msgstr "Documentação para programadores: capacidades, REST e MCP"
+
+#: includes/mcp/class-abilities.php:54
+msgid "Manage your hosting clients, their plans and their sites on Zinn Digital® from this site."
+msgstr "Gerencie os seus clientes de alojamento, os respetivos planos e sites no Zinn Digital® a partir deste site."
+
+#: includes/mcp/class-abilities.php:60
+msgid "Your clients, their plans and their sites, through your Zinn Digital® reseller account."
+msgstr "Os seus clientes, os respetivos planos e sites, através da sua conta de revendedor Zinn Digital®."
+
+#: includes/mcp/class-abilities.php:108
+msgid "Read your reseller account"
+msgstr "Consulte a sua conta de revendedor"
+
+#: includes/mcp/class-abilities.php:109
+msgid "Returns your reseller account in one read: brand, plans, clients and services counts, and what is set up."
+msgstr "Devolve a sua conta de revendedor numa única leitura: marca, planos, contagens de clientes e serviços, e o que está configurado."
+
+#: includes/mcp/class-abilities.php:115
+msgid "List your clients"
+msgstr "Liste os seus clientes"
+
+#: includes/mcp/class-abilities.php:116
+msgid "Lists your client accounts, a page at a time (cursor, limit)."
+msgstr "Lista as suas contas de cliente, uma página de cada vez (cursor, limite)."
+
+#: includes/mcp/class-abilities.php:122
+msgid "Create a client"
+msgstr "Criar um cliente"
+
+#: includes/mcp/class-abilities.php:123
+msgid "Creates a client account under yours (name; default_currency, a three-letter code). Put them on a plan before their first site."
+msgstr "Cria uma conta de cliente associada à sua (name; default_currency, um código de três letras). Associe-o a um plano antes do seu primeiro site."
+
+#: includes/mcp/class-abilities.php:142
+msgid "Read a client's plan"
+msgstr "Ler o plano de um cliente"
+
+#: includes/mcp/class-abilities.php:143
+msgid "Returns which plan a client is on and what it costs you (client_id)."
+msgstr "Devolve o plano em que um cliente se encontra e o respetivo custo para si (client_id)."
+
+#: includes/mcp/class-abilities.php:149
+msgid "Put a client on a plan"
+msgstr "Associar um cliente a um plano"
+
+#: includes/mcp/class-abilities.php:150
+msgid "Puts a client on one of your plans (client_id, plan_code; interval: month or year). Do this before their first site."
+msgstr "Associa um cliente a um dos seus planos (client_id, plan_code; intervalo: mês ou ano). Faça isto antes do seu primeiro site."
+
+#: includes/mcp/class-abilities.php:172
+msgid "List the plans you can sell"
+msgstr "Liste os planos que pode vender"
+
+#: includes/mcp/class-abilities.php:173
+msgid "Lists the hosting plans and their prices (product_line and currency narrow it)."
+msgstr "Lista os planos de alojamento e os respetivos preços (product_line e currency limitam o resultado)."
+
+#: includes/mcp/class-abilities.php:187
+msgid "List your clients' sites"
+msgstr "Liste os sites dos seus clientes"
+
+#: includes/mcp/class-abilities.php:188
+msgid "Lists everything you have provisioned for your clients (client_id and status narrow it), a page at a time."
+msgstr "Lista tudo o que aprovisionou para os seus clientes (o client_id e o status limitam os resultados), uma página de cada vez."
+
+#: includes/mcp/class-abilities.php:199
+msgid "Create a site for a client"
+msgstr "Criar um site para um cliente"
+
+#: includes/mcp/class-abilities.php:200
+msgid "Creates a hosted site for one of your clients (client_id, product_line, primary_domain; stack_type, default wordpress). The client must be on a plan first (set-client-plan): the site is recorded against that plan and billed to your account at it, as from your shop."
+msgstr "Cria um site alojado para um dos seus clientes (client_id, product_line, primary_domain; stack_type, predefinição wordpress). O cliente deve estar primeiro num plano (set-client-plan): o site é registado nesse plano e faturado à sua conta através dele, como a partir da sua loja."
+
+#: includes/mcp/class-abilities.php:224
+msgid "Suspend a client's site"
+msgstr "Suspender o site de um cliente"
+
+#: includes/mcp/class-abilities.php:225
+msgid "Puts a client's site on a non-payment hold (site_id; reason: your own note, never shown to the client). The site stops serving until it is unsuspended."
+msgstr "Coloca o site de um cliente em suspensão por falta de pagamento (site_id; motivo: a sua própria nota, nunca mostrada ao cliente). O site deixa de estar ativo até que a suspensão seja anulada."
+
+#: includes/mcp/class-abilities.php:243
+msgid "Unsuspend a client's site"
+msgstr "Reativar o site de um cliente"
+
+#: includes/mcp/class-abilities.php:244
+msgid "Lifts a non-payment hold, so the site serves again (site_id)."
+msgstr "Remove a suspensão por falta de pagamento, para que o site volte a funcionar (site_id)."
+
+#: includes/mcp/class-abilities.php:253
+msgid "Read the Reseller Toolkit settings"
+msgstr "Ler as definições do Reseller Toolkit"
+
+#: includes/mcp/class-abilities.php:254
+msgid "Returns this plugin's settings (the API address, the plan new orders use, which features are on). The API key is never returned, only whether one is saved."
+msgstr "Devolve as definições deste plugin (o endereço da API, o plano utilizado pelas novas encomendas, quais as funcionalidades ativas). A chave da API nunca é devolvida, apenas se existe alguma guardada."
+
+#: includes/mcp/class-abilities.php:260
+msgid "Change the Reseller Toolkit settings"
+msgstr "Alterar as definições do Reseller Toolkit"
+
+#: includes/mcp/class-abilities.php:261
+msgid "Changes the settings you send (plan_code, enable_domain_search, enable_panel_link, enable_woocommerce) and keeps the rest. The API key and address are changed on the screen only."
+msgstr "Altera as definições que enviar (plan_code, enable_domain_search, enable_panel_link, enable_woocommerce) e mantém as restantes. A chave da API e o endereço são alterados apenas no ecrã."
+
+#: includes/mcp/class-abilities.php:310
+msgid "Add your Zinn Digital® reseller API key on the Reseller Toolkit screen first."
+msgstr "Adicione primeiro a sua chave de API de revendedor Zinn Digital® no ecrã Kit de Ferramentas de Revendedor."
+
+#: includes/mcp/class-abilities.php:479
+msgid "This client is not on a plan yet. Put them on one with set-client-plan, then create the site."
+msgstr "Este cliente ainda não tem um plano associado. Atribua-lhe um através de set-client-plan e, em seguida, crie o site."
