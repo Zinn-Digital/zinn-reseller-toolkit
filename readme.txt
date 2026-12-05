@@ -7,7 +7,7 @@ Tags: hosting, reseller, domains, woocommerce, api
 Requires at least: 6.6
 Tested up to: 7.1
 Requires PHP: 8.2
-Stable tag: 1.7.31
+Stable tag: 1.7.32
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -142,7 +142,7 @@ Privacy policy: https://zinndigital.com/legal/privacy
 
 == Translations ==
 
-**Every string this plugin adds to your admin is translated into 57 languages** — labels, notices,
+**Every string this plugin adds to your admin is translated into 58 languages** — labels, notices,
 errors and settings, not a subset. The catalogues are bundled in the plugin, so they work as soon
 as you set your site language; there is no separate language pack to install.
 
@@ -207,6 +207,9 @@ Yes. Settings are per site, and uninstalling clears them on every site in the ne
 3. A WooCommerce order: the Zinn® hosting panel shows what provisioning did, or why it did not.
 
 == Changelog ==
+
+= 1.7.32 =
+* The readme states 58 bundled languages (pt_PT, ANS-259; W012).
 
 = 1.7.31 =
 * European Portuguese (pt_PT) translation (ANS-259).
