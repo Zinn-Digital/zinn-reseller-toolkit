@@ -7,7 +7,7 @@ Tags: hosting, reseller, domains, woocommerce, api
 Requires at least: 6.6
 Tested up to: 7.1
 Requires PHP: 8.2
-Stable tag: 1.7.32
+Stable tag: 1.7.33
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -86,7 +86,7 @@ The complete source is public at https://github.com/Zinn-Digital/zinn-reseller-t
 == Installation ==
 
 1. Install and activate the plugin.
-2. In your Zinn® dashboard, go to **Developer → API keys** and create a key. Give it only the permissions you need: `sites.create`, `org.read`, `reseller.view` and `reseller.provision` for WooCommerce provisioning (the package list and putting the client on a package), `reseller.view` and `reseller.provision` for the panel link.
+2. In your Zinn® dashboard, go to **Developer → API keys** and create a key. Give it only the permissions you need: `sites.create`, `sites.view`, `org.create`, `reseller.view` and `reseller.provision` for WooCommerce provisioning (the package list and putting the client on a package), `reseller.view` and `reseller.provision` for the panel link.
 3. In WordPress, go to **Zinn Digital® → Reseller Toolkit**, paste the key on the **Account** tab, and save.
 4. The status panel at the top of that screen tells you whether a key is set and which features are switched on.
 5. Switch on the modules you want on the **Features** tab.
@@ -207,6 +207,9 @@ Yes. Settings are per site, and uninstalling clears them on every site in the ne
 3. A WooCommerce order: the Zinn® hosting panel shows what provisioning did, or why it did not.
 
 == Changelog ==
+
+= 1.7.33 =
+* The key-permission list in the readme is derived from the plugin's own calls: org.create replaces org.read and sites.view is added, so the first order no longer answers 403.
 
 = 1.7.32 =
 * The readme states 58 bundled languages (pt_PT, ANS-259; W012).

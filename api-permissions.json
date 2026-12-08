@@ -1,0 +1,12 @@
+{
+  "$comment": "P7-203: the ONE list of what the Reseller Toolkit asks of its API key for the WooCommerce provisioning path: every platform call in includes/ outside mcp/ and the permissions the engine's view enforces on it. engine/engine/api/tests/test_p7203_toolkit_key_permissions.py checks it against every call site, against the views (resolved at test time, never typed), the readme and the guide on /wordpress-plugins and /integrations. Add a call here in the same change that adds it to the code.",
+  "calls": [
+    {"method": "POST", "path": "/v1/orgs", "needs": ["org.create"]},
+    {"method": "POST", "path": "/v1/reseller/clients/{}/plan", "needs": ["reseller.provision"]},
+    {"method": "POST", "path": "/v1/sites", "needs": ["sites.create"]},
+    {"method": "GET", "path": "/v1/reseller/prices", "needs": ["reseller.view"]},
+    {"method": "GET", "path": "/v1/reseller/program", "needs": ["reseller.view"]},
+    {"method": "POST", "path": "/v1/reseller/services/{}/sso", "needs": ["reseller.provision"]},
+    {"method": "POST", "path": "/v1/domains/search", "needs": ["sites.view"]}
+  ]
+}
