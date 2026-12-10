@@ -70,10 +70,38 @@ final class Server {
 		// dotorg-omit:end
 		add_action( 'wp_abilities_api_categories_init', array( self::class, 'register_category' ) );
 		add_action( 'wp_abilities_api_init', $config['abilities'] );
+		add_filter( 'rest_pre_dispatch', array( self::class, 'delete_body_input' ), 10, 3 );
 		add_action( 'mcp_adapter_init', array( self::class, 'create' ) );
 		add_filter( 'mcp_adapter_tool_call_result', array( self::class, 'object_result' ) );
 		add_filter( 'mcp_adapter_tools_list', array( self::class, 'directory_tools' ) );
 		add_filter( 'mcp_adapter_pre_tool_call', array( self::class, 'directory_call' ), 10, 2 );
+	}
+
+	/**
+	 * A destructive ability runs as `DELETE …/run`, and WordPress reads a DELETE's input from the
+	 * QUERY STRING only: a JSON body was dropped and the call still answered 200 with nothing
+	 * done. Move the body into the input, so an AI client that sends one gets what it asked for.
+	 * The query string wins when both are present.
+	 *
+	 * @param mixed  $result  The pre-dispatch result (passed through).
+	 * @param mixed  $server  The REST server (unused).
+	 * @param object $request The REST request.
+	 * @return mixed `$result`, unchanged.
+	 */
+	public static function delete_body_input( $result, $server, $request ) {
+		unset( $server );
+		if ( ! is_object( $request ) || 'DELETE' !== $request->get_method() || 1 !== preg_match( '#^/wp-abilities/v1/.+/run$#', (string) $request->get_route() ) ) {
+			return $result;
+		}
+		$query = (array) $request->get_query_params();
+		$body  = $request->get_json_params();
+		if ( isset( $query['input'] ) || ! is_array( $body ) || array() === $body ) {
+			return $result;
+		}
+		// `{"input": {...}}` (the shape the run endpoint documents) or the bare input object.
+		$query['input'] = isset( $body['input'] ) && is_array( $body['input'] ) ? $body['input'] : $body;
+		$request->set_query_params( $query );
+		return $result;
 	}
 
 	/**
