@@ -81,6 +81,16 @@
             "type": "string",
             "minLength": 3,
             "maxLength": 253
+          },
+          "stack_type": {
+            "type": "string",
+            "enum": [
+              "wordpress",
+              "woocommerce",
+              "php",
+              "static",
+              "node"
+            ]
           }
         },
         "additionalProperties": false,
