@@ -5,7 +5,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: vi\n"
-"Plural-Forms: nplurals=1; plural=0;\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
 "X-Domain: zinn-reseller\n"
 "X-Generator: scripts/wp-i18n-translate.py\n"
 
@@ -35,7 +35,7 @@ msgid "https://zinndigital.com"
 msgstr "https://zinndigital.com"
 
 #. translators: %d: HTTP status code returned by the hosting API.
-#: includes/class-client.php:163
+#: includes/class-client.php:179
 #, php-format
 msgid "The hosting platform answered with status %d."
 msgstr "Nền tảng lưu trữ đã phản hồi với trạng thái %d."
@@ -94,19 +94,165 @@ msgstr "Khả dụng — %1$s %2$s cho năm đầu tiên"
 msgid "Register it"
 msgstr "Đăng ký ngay"
 
-#: includes/class-panel-link.php:67
-msgid "Manage my hosting"
-msgstr "Quản lý dịch vụ lưu trữ của tôi"
+#: includes/class-my-hosting.php:120
+msgid "My hosting"
+msgstr "Lưu trữ web của tôi"
 
-#: includes/class-panel-link.php:91
+#: includes/class-my-hosting.php:133
+msgid "Pending"
+msgstr "Đang chờ xử lý"
+
+#: includes/class-my-hosting.php:134
+msgid "Being set up"
+msgstr "Đang được thiết lập"
+
+#: includes/class-my-hosting.php:135
+msgid "Active"
+msgstr "Đang hoạt động"
+
+#: includes/class-my-hosting.php:136
+msgid "Restricted"
+msgstr "Bị hạn chế"
+
+#: includes/class-my-hosting.php:137
+msgid "Suspended"
+msgstr "Đã tạm ngưng"
+
+#: includes/class-my-hosting.php:138
+msgid "Offline for a security review"
+msgstr "Ngoại tuyến để kiểm tra bảo mật"
+
+#: includes/class-my-hosting.php:139
+msgid "Set-up failed, please contact us"
+msgstr "Thiết lập không thành công, vui lòng liên hệ với chúng tôi"
+
+#: includes/class-my-hosting.php:140
+msgid "Being deleted"
+msgstr "Đang xóa"
+
+#: includes/class-my-hosting.php:141
+msgid "Deleted"
+msgstr "Đã xóa"
+
+#: includes/class-my-hosting.php:153
+msgid "Unknown"
+msgstr "Không xác định"
+
+#: includes/class-my-hosting.php:175
+msgid "Details are not available right now"
+msgstr "Chi tiết hiện không khả dụng"
+
+#: includes/class-my-hosting.php:214
+msgid "We have sent a confirmation link to your email address. Open it to add those services to your account."
+msgstr "Chúng tôi đã gửi một liên kết xác nhận đến địa chỉ email của bạn. Hãy mở nó để thêm các dịch vụ đó vào tài khoản của bạn."
+
+#: includes/class-my-hosting.php:215
+msgid "The hosting services are now in your account."
+msgstr "Các dịch vụ lưu trữ web hiện đã có trong tài khoản của bạn."
+
+#: includes/class-my-hosting.php:216
+msgid "That confirmation link has expired or was already used. Please ask for a new one."
+msgstr "Liên kết xác nhận đó đã hết hạn hoặc đã được sử dụng. Vui lòng yêu cầu liên kết mới."
+
+#: includes/class-my-hosting.php:217
+msgid "We could not send the confirmation email. Please try again later."
+msgstr "Chúng tôi không thể gửi email xác nhận. Vui lòng thử lại sau."
+
+#: includes/class-my-hosting.php:232
+msgid "Add the hosting you bought as a guest to this account?"
+msgstr "Thêm lưu trữ web bạn đã mua với tư cách khách vào tài khoản này?"
+
+#: includes/class-my-hosting.php:238
+msgid "Confirm"
+msgstr "Xác nhận"
+
+#. translators: %d: number of hosting orders placed as a guest.
+#: includes/class-my-hosting.php:249
+#, php-format
+msgid "You placed %d hosting order as a guest with this email address. Add it to your account?"
+msgid_plural "You placed %d hosting orders as a guest with this email address. Add them to your account?"
+msgstr[0] "Bạn đã đặt %d đơn hàng lưu trữ web với tư cách khách bằng địa chỉ email này. Thêm vào tài khoản của bạn?"
+msgstr[1] "Bạn đã đặt %d đơn hàng lưu trữ web với tư cách khách bằng địa chỉ email này. Thêm chúng vào tài khoản của bạn?"
+
+#: includes/class-my-hosting.php:262
+msgid "Send me a confirmation link"
+msgstr "Gửi cho tôi liên kết xác nhận"
+
+#: includes/class-my-hosting.php:285
+msgid "You have no hosting services yet."
+msgstr "Bạn chưa có dịch vụ lưu trữ web nào."
+
+#: includes/class-my-hosting.php:288
+msgid "Website"
+msgstr "Trang web"
+
+#: includes/class-my-hosting.php:289
+msgid "Status"
+msgstr "Trạng thái"
+
+#: includes/class-my-hosting.php:290
+msgid "Plan"
+msgstr "Gói dịch vụ"
+
+#: includes/class-my-hosting.php:291
+msgid "Disk used"
+msgstr "Dung lượng đĩa đã dùng"
+
+#: includes/class-my-hosting.php:292
+msgid "Bandwidth used"
+msgstr "Băng thông đã dùng"
+
+#: includes/class-my-hosting.php:293
+msgid "Panel"
+msgstr "Bảng"
+
+#: includes/class-my-hosting.php:308
+msgid "Sign in"
+msgstr "Đăng nhập"
+
+#: includes/class-my-hosting.php:423
+#: includes/class-my-hosting.php:467
+#: includes/class-panel-link.php:101
 msgid "Please sign in first."
 msgstr "Vui lòng đăng nhập trước."
 
-#: includes/class-panel-link.php:98
+#. translators: %s: the shop's name.
+#: includes/class-my-hosting.php:449
+#, php-format
+msgid "Confirm: add your hosting to your %s account"
+msgstr "Xác nhận: thêm lưu trữ web của bạn vào tài khoản %s của bạn"
+
+#. translators: 1: number of orders, 2: confirmation link.
+#: includes/class-my-hosting.php:452
+#, php-format
+msgid ""
+"You asked to add %1$d hosting order(s) you placed as a guest to your account.\n"
+"\n"
+"To confirm, open this link within one hour, sign in if asked, and press Confirm:\n"
+"%2$s\n"
+"\n"
+"If you did not ask for this, ignore this email and nothing changes."
+msgstr ""
+"Bạn đã yêu cầu thêm %1$d đơn hàng lưu trữ web mà bạn đã đặt với tư cách khách vào tài khoản của mình.\n"
+"\n"
+"Để xác nhận, hãy mở liên kết này trong vòng một giờ, đăng nhập nếu được yêu cầu và nhấn Xác nhận:\n"
+"%2$s\n"
+"\n"
+"Nếu bạn không yêu cầu điều này, hãy bỏ qua email này và sẽ không có gì thay đổi."
+
+#: includes/class-my-hosting.php:488
+msgid "The customer confirmed by email that this guest order is theirs; it is now in their account."
+msgstr "Khách hàng đã xác nhận qua email rằng đơn hàng của khách này là của họ; hiện đơn hàng đã có trong tài khoản của họ."
+
+#: includes/class-panel-link.php:76
+msgid "Manage my hosting"
+msgstr "Quản lý dịch vụ lưu trữ của tôi"
+
+#: includes/class-panel-link.php:111
 msgid "This account is not linked to a hosting service yet."
 msgstr "Tài khoản này chưa được liên kết với dịch vụ lưu trữ nào."
 
-#: includes/class-panel-link.php:108
+#: includes/class-panel-link.php:121
 msgid "The hosting platform did not return a sign-in link."
 msgstr "Nền tảng lưu trữ đã không trả về liên kết đăng nhập."
 
@@ -129,17 +275,17 @@ msgstr "Định kiểu"
 
 #: includes/class-settings.php:141
 #: includes/class-settings.php:159
-#: includes/mcp-kit/class-server.php:322
+#: includes/mcp-kit/class-server.php:362
 msgid "AI agents (MCP)"
 msgstr "Tác nhân AI (MCP)"
 
 #: includes/class-settings.php:160
-#: includes/mcp-kit/class-server.php:331
+#: includes/mcp-kit/class-server.php:371
 msgid "Allow AI agents (MCP)"
 msgstr "Cho phép tác tử AI (MCP)"
 
 #: includes/class-settings.php:161
-#: includes/mcp-kit/class-server.php:333
+#: includes/mcp-kit/class-server.php:373
 msgid "Off: the tools below and their REST routes are not registered at all."
 msgstr "Tắt: các công cụ bên dưới và các tuyến REST của chúng hoàn toàn không được đăng ký."
 
@@ -304,7 +450,8 @@ msgstr "Mở tính năng"
 #, php-format
 msgid "Ready — %d feature switched on."
 msgid_plural "Ready — %d features switched on."
-msgstr[0] "Sẵn sàng — đã bật %d tính năng."
+msgstr[0] "Sẵn sàng — %d tính năng đã được bật."
+msgstr[1] "Sẵn sàng — %d tính năng đã được bật."
 
 #: includes/class-settings.php:439
 msgid "Selling from"
@@ -330,101 +477,141 @@ msgstr "Chưa kết nối: %s"
 msgid "Connected. Your reseller programme is %s."
 msgstr "Đã kết nối. Chương trình đại lý của bạn là %s."
 
-#: includes/class-woocommerce-provisioning.php:121
+#: includes/class-woocommerce-lifecycle.php:121
+msgid "Hosting suspended on Zinn®."
+msgstr "Dịch vụ lưu trữ web bị tạm ngưng trên Zinn®."
+
+#: includes/class-woocommerce-lifecycle.php:130
+msgid "Not released: Zinn® holds this site (abuse, security or account hold). Only Zinn® support can release it."
+msgstr "Chưa được giải phóng: Zinn® đang giữ trang web này (lạm dụng, bảo mật hoặc tạm giữ tài khoản). Chỉ bộ phận hỗ trợ của Zinn® mới có thể giải phóng nó."
+
+#: includes/class-woocommerce-lifecycle.php:140
+msgid "Hosting unsuspended on Zinn®."
+msgstr "Đã hủy đình chỉ lưu trữ web trên Zinn®."
+
+#: includes/class-woocommerce-lifecycle.php:148
+msgid "Hosting was already deleted on Zinn®."
+msgstr "Lưu trữ web đã bị xóa trên Zinn®."
+
+#: includes/class-woocommerce-lifecycle.php:161
+msgid "Zinn® did not report this service's domain, so the deletion could not be confirmed. Nothing was changed."
+msgstr "Zinn® đã không báo cáo tên miền của dịch vụ này, vì vậy việc xóa không thể được xác nhận. Không có gì được thay đổi."
+
+#: includes/class-woocommerce-lifecycle.php:176
+msgid "Hosting deletion scheduled on Zinn®."
+msgstr "Đã lên lịch xóa lưu trữ web trên Zinn®."
+
+#. translators: %s: date and time the hosting will be deleted.
+#: includes/class-woocommerce-lifecycle.php:178
+#, php-format
+msgid "Hosting deletion scheduled on Zinn® for %s. Until then it can be cancelled from the Zinn® panel."
+msgstr "Việc xóa lưu trữ web trên Zinn® đã được lên lịch vào %s. Cho đến lúc đó, bạn có thể hủy thao tác từ bảng điều khiển Zinn®."
+
+#: includes/class-woocommerce-lifecycle.php:199
+msgid "The new product has no Zinn® package, so the plan was not changed on Zinn®."
+msgstr "Sản phẩm mới không có gói Zinn®, vì vậy gói dịch vụ đã không được thay đổi trên Zinn®."
+
+#. translators: %s: Zinn package code.
+#: includes/class-woocommerce-lifecycle.php:211
+#, php-format
+msgid "Hosting plan changed on Zinn® to %s."
+msgstr "Gói dịch vụ lưu trữ web trên Zinn® đã đổi thành %s."
+
+#: includes/class-woocommerce-provisioning.php:126
 msgid "No Zinn® API key is configured, so nothing was provisioned."
 msgstr "Chưa có khóa API Zinn® nào được định cấu hình, vì vậy không có gì được cấp phép."
 
-#: includes/class-woocommerce-provisioning.php:138
+#: includes/class-woocommerce-provisioning.php:143
 msgid "This order did not include a domain name, so there was nothing to provision."
 msgstr "Đơn hàng này không bao gồm tên miền, vì vậy không có gì để khởi tạo."
 
 #. translators: 1: domain name, 2: hosting service id.
-#: includes/class-woocommerce-provisioning.php:166
+#: includes/class-woocommerce-provisioning.php:171
 #, php-format
 msgid "Zinn® hosting provisioned for %1$s (service %2$s)."
 msgstr "Dịch vụ lưu trữ Zinn® đã được phân bổ cho %1$s (dịch vụ %2$s)."
 
 #. translators: %s: the package (plan code) set on the product.
-#: includes/class-woocommerce-provisioning.php:224
+#: includes/class-woocommerce-provisioning.php:229
 #, php-format
 msgid "The hosting platform did not put the client on package \"%s\", so no site was created."
 msgstr "Nền tảng lưu trữ đã không đưa khách hàng vào gói \"%s\", vì vậy không có trang web nào được tạo."
 
-#: includes/class-woocommerce-provisioning.php:239
+#: includes/class-woocommerce-provisioning.php:244
 msgid "The hosting platform did not return a site."
 msgstr "Nền tảng lưu trữ không trả về trang web nào."
 
-#: includes/class-woocommerce-provisioning.php:290
+#: includes/class-woocommerce-provisioning.php:295
 msgid "This hosting product has no Zinn® package, so nothing was provisioned and no client account was created. Choose a package in the product's Inventory tab, then set the order back to Processing."
 msgstr "Sản phẩm lưu trữ này không có gói Zinn®, vì vậy không có gì được cung cấp và không có tài khoản khách hàng nào được tạo. Hãy chọn một gói trong thẻ Kho hàng của sản phẩm, sau đó đặt lại đơn hàng thành Đang xử lý."
 
-#: includes/class-woocommerce-provisioning.php:342
+#: includes/class-woocommerce-provisioning.php:347
 msgid "The hosting platform did not return a client account."
 msgstr "Nền tảng lưu trữ không trả về tài khoản khách hàng."
 
 #. translators: %s: the reason provisioning failed.
-#: includes/class-woocommerce-provisioning.php:447
+#: includes/class-woocommerce-provisioning.php:452
 #, php-format
 msgid "Zinn® hosting was NOT provisioned: %s"
 msgstr "Dịch vụ lưu trữ Zinn® ĐÃ KHÔNG được cấp phát: %s"
 
-#: includes/class-woocommerce-provisioning.php:463
+#: includes/class-woocommerce-provisioning.php:468
 msgid "Zinn® product line"
 msgstr "Dòng sản phẩm Zinn®"
 
-#: includes/class-woocommerce-provisioning.php:464
+#: includes/class-woocommerce-provisioning.php:469
 msgid "The Zinn® product line to provision when this product is bought. Leave blank to use the default from the plugin settings."
 msgstr "Dòng sản phẩm Zinn® sẽ được cung cấp khi sản phẩm này được mua. Để trống để sử dụng giá trị mặc định từ cài đặt plugin."
 
-#: includes/class-woocommerce-provisioning.php:476
+#: includes/class-woocommerce-provisioning.php:481
 msgid "Zinn® stack"
 msgstr "Ngăn xếp Zinn®"
 
-#: includes/class-woocommerce-provisioning.php:477
+#: includes/class-woocommerce-provisioning.php:482
 msgid "What the site is built on. WordPress unless you choose otherwise."
 msgstr "Nền tảng xây dựng trang web. WordPress trừ khi bạn chọn khác."
 
-#: includes/class-woocommerce-provisioning.php:484
+#: includes/class-woocommerce-provisioning.php:489
 msgid "Required for hosting: the package your client is put on. It sets their allowances and the line on your wholesale statement. An order for a product with no package is not provisioned."
 msgstr "Bắt buộc đối với dịch vụ lưu trữ: gói được chỉ định cho khách hàng của bạn. Gói này thiết lập hạn mức của họ và dòng trên bảng kê bán buôn của bạn. Đơn hàng cho sản phẩm không có gói sẽ không được cấp phát."
 
-#: includes/class-woocommerce-provisioning.php:491
+#: includes/class-woocommerce-provisioning.php:496
 msgid "Zinn® package (plan code)"
 msgstr "Gói Zinn® (mã gói)"
 
-#: includes/class-woocommerce-provisioning.php:500
+#: includes/class-woocommerce-provisioning.php:505
 msgid "Zinn® package"
 msgstr "Gói Zinn®"
 
-#: includes/class-woocommerce-provisioning.php:503
+#: includes/class-woocommerce-provisioning.php:508
 msgid "Choose a package"
 msgstr "Chọn gói"
 
-#: includes/class-woocommerce-provisioning.php:511
+#: includes/class-woocommerce-provisioning.php:516
 msgid "Zinn® billing interval"
 msgstr "Khoảng thời gian thanh toán Zinn®"
 
-#: includes/class-woocommerce-provisioning.php:512
+#: includes/class-woocommerce-provisioning.php:517
 msgid "How often the client's line appears on your wholesale statement."
 msgstr "Tần suất dòng của khách hàng xuất hiện trên bảng kê bán buôn của bạn."
 
-#: includes/class-woocommerce-provisioning.php:515
+#: includes/class-woocommerce-provisioning.php:520
 msgid "Monthly"
 msgstr "Hàng tháng"
 
-#: includes/class-woocommerce-provisioning.php:516
+#: includes/class-woocommerce-provisioning.php:521
 msgid "Annual"
 msgstr "Hàng năm"
 
-#: includes/class-woocommerce-provisioning.php:581
+#: includes/class-woocommerce-provisioning.php:586
 msgid "Zinn® hosting"
 msgstr "Lưu trữ Zinn®"
 
-#: includes/class-woocommerce-provisioning.php:605
+#: includes/class-woocommerce-provisioning.php:610
 msgid "Service id"
 msgstr "ID dịch vụ"
 
-#: includes/class-woocommerce-provisioning.php:612
+#: includes/class-woocommerce-provisioning.php:617
 msgid "Nothing provisioned for this order."
 msgstr "Không có gì được cấp phát cho đơn hàng này."
 
@@ -574,7 +761,8 @@ msgstr "Tệp đó đã được xuất từ một plugin khác (%s), vì vậy 
 #, php-format
 msgid "%d setting imported. Passwords and API keys are never in an export, so enter those again."
 msgid_plural "%d settings imported. Passwords and API keys are never in an export, so enter those again."
-msgstr[0] "Đã nhập %d cài đặt. Mật khẩu và khóa API không bao giờ có trong tệp xuất, vì vậy vui lòng nhập lại."
+msgstr[0] "%d cài đặt đã được nhập. Mật khẩu và khóa API không bao giờ có trong tệp xuất, vì vậy hãy nhập lại chúng."
+msgstr[1] "Đã nhập %d cài đặt. Mật khẩu và khóa API không bao giờ có trong tệp xuất, vì vậy hãy nhập lại chúng."
 
 #: includes/class-zinn-reseller-connection.php:58
 msgid "Connected"
@@ -765,54 +953,74 @@ msgstr "Bản cập nhật đã tải xuống không vượt qua được bướ
 msgid "The action could not be completed. Try again, and if it keeps failing, contact the site administrator."
 msgstr "Không thể hoàn thành tác vụ. Hãy thử lại, và nếu vẫn thất bại, hãy liên hệ với quản trị viên trang web."
 
-#: includes/mcp-kit/class-oauth.php:726
-#: includes/mcp-kit/class-oauth.php:737
+#: includes/mcp-kit/class-oauth.php:727
+#: includes/mcp-kit/class-oauth.php:738
 msgid "Connect an AI app"
 msgstr "Kết nối ứng dụng AI"
 
-#: includes/mcp-kit/class-oauth.php:739
-#: includes/mcp-kit/class-oauth.php:745
-#: includes/mcp-kit/class-oauth.php:786
+#: includes/mcp-kit/class-oauth.php:740
+#: includes/mcp-kit/class-oauth.php:746
+#: includes/mcp-kit/class-oauth.php:787
 msgid "This connection request has expired. Go back to the app and start connecting again."
 msgstr "Yêu cầu kết nối này đã hết hạn. Hãy quay lại ứng dụng và bắt đầu kết nối lại."
 
 #. translators: 1: the AI app's name, 2: the plugin's MCP server name, 3: the WordPress user's display name.
-#: includes/mcp-kit/class-oauth.php:753
+#: includes/mcp-kit/class-oauth.php:754
 #, php-format
 msgid "%1$s is asking to use %2$s on this site as %3$s. It can do only what your WordPress account is allowed to do, and you can disconnect it at any time from the AI agents (MCP) settings."
 msgstr "%1$s đang yêu cầu sử dụng %2$s trên trang web này dưới dạng %3$s. Nó chỉ có thể thực hiện những gì tài khoản WordPress của bạn được phép làm và bạn có thể ngắt kết nối nó bất cứ lúc nào từ cài đặt tác nhân AI (MCP)."
 
 #. translators: 1: the AI app's name, 2: a domain name.
-#: includes/mcp-kit/class-oauth.php:756
+#: includes/mcp-kit/class-oauth.php:757
 #, php-format
 msgid "%1$s identified itself from %2$s."
 msgstr "%1$s đã tự nhận diện từ %2$s."
 
 #. translators: 1: the AI app's name, 2: a domain name.
-#: includes/mcp-kit/class-oauth.php:759
+#: includes/mcp-kit/class-oauth.php:760
 #, php-format
 msgid "%1$s registered itself automatically. Only continue if you started this from %2$s."
 msgstr "%1$s đã tự động đăng ký. Chỉ tiếp tục nếu bạn đã bắt đầu thao tác này từ %2$s."
 
-#: includes/mcp-kit/class-oauth.php:763
+#: includes/mcp-kit/class-oauth.php:764
 msgid "Your account cannot use these tools on this site. Ask an administrator."
 msgstr "Tài khoản của bạn không thể sử dụng các công cụ này trên trang này. Hãy hỏi quản trị viên."
 
 #. translators: %s: a domain name.
-#: includes/mcp-kit/class-oauth.php:766
+#: includes/mcp-kit/class-oauth.php:767
 #, php-format
 msgid "After you answer you will go back to %s."
 msgstr "Sau khi trả lời, bạn sẽ quay lại %s."
 
 #. translators: %s: the AI app's name.
-#: includes/mcp-kit/class-oauth.php:771
+#: includes/mcp-kit/class-oauth.php:772
 #, php-format
 msgid "Allow %s"
 msgstr "Cho phép %s"
 
-#: includes/mcp-kit/class-oauth.php:772
+#: includes/mcp-kit/class-oauth.php:773
 msgid "Do not allow"
 msgstr "Không cho phép"
+
+#: includes/mcp-kit/class-oauth.php:1194
+msgid "Claude and ChatGPT: sign in instead"
+msgstr "Claude và ChatGPT: thay vào đó hãy đăng nhập"
+
+#: includes/mcp-kit/class-oauth.php:1195
+msgid "Add the connection address as a custom connector in Claude, or as a custom MCP server in ChatGPT. They open this site so you can approve them; no password to copy."
+msgstr "Thêm địa chỉ kết nối dưới dạng trình kết nối tùy chỉnh trong Claude hoặc máy chủ MCP tùy chỉnh trong ChatGPT. Chúng sẽ mở trang web này để bạn có thể phê duyệt; không cần sao chép mật khẩu."
+
+#: includes/mcp-kit/class-oauth.php:1197
+msgid "AI apps connected to your account:"
+msgstr "Các ứng dụng AI được kết nối với tài khoản của bạn:"
+
+#: includes/mcp-kit/class-oauth.php:1206
+msgid "Disconnect"
+msgstr "Ngắt kết nối"
+
+#: includes/mcp-kit/class-oauth.php:1212
+msgid "Other AI apps: an application password"
+msgstr "Các ứng dụng AI khác: mật khẩu ứng dụng"
 
 #: includes/mcp-kit/class-rest-bridge.php:351
 msgid "A required value is missing or has the wrong form. Check the ability's input schema."
@@ -822,65 +1030,45 @@ msgstr "Một giá trị bắt buộc bị thiếu hoặc có định dạng sai
 msgid "The site refused the request."
 msgstr "Trang web đã từ chối yêu cầu."
 
-#: includes/mcp-kit/class-server.php:124
+#: includes/mcp-kit/class-server.php:159
 msgid "Unknown tool."
 msgstr "Công cụ không xác định."
 
-#: includes/mcp-kit/class-server.php:323
+#: includes/mcp-kit/class-server.php:363
 msgid "Let AI assistants such as Claude, Cursor or VS Code work on this site for you through MCP (Model Context Protocol). They sign in as a WordPress user (Claude and ChatGPT by approving them here, others with an application password) and can do only what that user is allowed to do."
 msgstr "Cho phép các trợ lý AI như Claude, Cursor hoặc VS Code làm việc trên trang web này cho bạn thông qua MCP (Model Context Protocol). Chúng đăng nhập với tư cách là người dùng WordPress (Claude và ChatGPT bằng cách phê duyệt chúng tại đây, những trợ lý khác bằng mật khẩu ứng dụng) và chỉ có thể thực hiện những gì người dùng đó được phép làm."
 
-#: includes/mcp-kit/class-server.php:325
+#: includes/mcp-kit/class-server.php:365
 msgid "AI agents need WordPress 6.9 or later. Update WordPress to use them."
 msgstr "Các tác nhân AI yêu cầu WordPress 6.9 trở lên. Hãy cập nhật WordPress để sử dụng chúng."
 
-#: includes/mcp-kit/class-server.php:338
+#: includes/mcp-kit/class-server.php:378
 msgid "Connection address (MCP endpoint)"
 msgstr "Địa chỉ kết nối (điểm cuối MCP)"
 
-#: includes/mcp-kit/class-server.php:342
-msgid "Claude and ChatGPT: sign in instead"
-msgstr "Claude và ChatGPT: thay vào đó hãy đăng nhập"
-
-#: includes/mcp-kit/class-server.php:343
-msgid "Add the connection address as a custom connector in Claude, or as a custom MCP server in ChatGPT. They open this site so you can approve them; no password to copy."
-msgstr "Thêm địa chỉ kết nối dưới dạng trình kết nối tùy chỉnh trong Claude hoặc máy chủ MCP tùy chỉnh trong ChatGPT. Chúng sẽ mở trang web này để bạn có thể phê duyệt; không cần sao chép mật khẩu."
-
-#: includes/mcp-kit/class-server.php:345
-msgid "AI apps connected to your account:"
-msgstr "Các ứng dụng AI được kết nối với tài khoản của bạn:"
-
-#: includes/mcp-kit/class-server.php:354
-msgid "Disconnect"
-msgstr "Ngắt kết nối"
-
-#: includes/mcp-kit/class-server.php:360
-msgid "Other AI apps: an application password"
-msgstr "Các ứng dụng AI khác: mật khẩu ứng dụng"
-
-#: includes/mcp-kit/class-server.php:362
+#: includes/mcp-kit/class-server.php:384
 msgid "Create an application password for your user"
 msgstr "Tạo mật khẩu ứng dụng cho người dùng của bạn"
 
-#: includes/mcp-kit/class-server.php:363
+#: includes/mcp-kit/class-server.php:385
 msgid "Add this to your AI app’s MCP settings, with your username and that password:"
 msgstr "Thêm nội dung này vào cài đặt MCP của ứng dụng AI với tên người dùng và mật khẩu đó:"
 
-#: includes/mcp-kit/class-server.php:365
+#: includes/mcp-kit/class-server.php:387
 msgid "VS Code: put the same entry under \"servers\" in .vscode/mcp.json, not under \"mcpServers\"."
 msgstr "VS Code: đặt cùng mục nhập dưới \"servers\" trong .vscode/mcp.json, không phải dưới \"mcpServers\"."
 
 #. translators: %d: how many tools an AI agent can use.
-#: includes/mcp-kit/class-server.php:369
+#: includes/mcp-kit/class-server.php:391
 #, php-format
 msgid "Tools an AI agent can use here (%d):"
 msgstr "Các công cụ mà một tác nhân AI có thể sử dụng ở đây (%d):"
 
-#: includes/mcp-kit/class-server.php:380
+#: includes/mcp-kit/class-server.php:402
 msgid "User guide: AI agents and MCP"
 msgstr "Hướng dẫn sử dụng: Đại lý AI và MCP"
 
-#: includes/mcp-kit/class-server.php:383
+#: includes/mcp-kit/class-server.php:405
 msgid "Developer docs: abilities, REST and MCP"
 msgstr "Tài liệu cho nhà phát triển: khả năng, REST và MCP"
 

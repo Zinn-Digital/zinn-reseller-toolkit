@@ -35,7 +35,7 @@ msgid "https://zinndigital.com"
 msgstr "https://zinndigital.com"
 
 #. translators: %d: HTTP status code returned by the hosting API.
-#: includes/class-client.php:163
+#: includes/class-client.php:179
 #, php-format
 msgid "The hosting platform answered with status %d."
 msgstr "Barındırma platformu %d durumuyla yanıt verdi."
@@ -94,19 +94,165 @@ msgstr "Kullanılabilir — ilk yıl için %1$s %2$s"
 msgid "Register it"
 msgstr "Kaydedin"
 
-#: includes/class-panel-link.php:67
-msgid "Manage my hosting"
-msgstr "Barındırmamı yönet"
+#: includes/class-my-hosting.php:120
+msgid "My hosting"
+msgstr "Barındırmam"
 
-#: includes/class-panel-link.php:91
+#: includes/class-my-hosting.php:133
+msgid "Pending"
+msgstr "Beklemede"
+
+#: includes/class-my-hosting.php:134
+msgid "Being set up"
+msgstr "Kuruluyor"
+
+#: includes/class-my-hosting.php:135
+msgid "Active"
+msgstr "Etkin"
+
+#: includes/class-my-hosting.php:136
+msgid "Restricted"
+msgstr "Kısıtlı"
+
+#: includes/class-my-hosting.php:137
+msgid "Suspended"
+msgstr "Askıya alındı"
+
+#: includes/class-my-hosting.php:138
+msgid "Offline for a security review"
+msgstr "Güvenlik incelemesi için çevrimdışı"
+
+#: includes/class-my-hosting.php:139
+msgid "Set-up failed, please contact us"
+msgstr "Kurulum başarısız oldu, lütfen bizimle iletişime geçin"
+
+#: includes/class-my-hosting.php:140
+msgid "Being deleted"
+msgstr "Siliniyor"
+
+#: includes/class-my-hosting.php:141
+msgid "Deleted"
+msgstr "Silindi"
+
+#: includes/class-my-hosting.php:153
+msgid "Unknown"
+msgstr "Bilinmiyor"
+
+#: includes/class-my-hosting.php:175
+msgid "Details are not available right now"
+msgstr "Ayrıntılar şu anda mevcut değil"
+
+#: includes/class-my-hosting.php:214
+msgid "We have sent a confirmation link to your email address. Open it to add those services to your account."
+msgstr "E-posta adresinize bir onay bağlantısı gönderdik. Bu hizmetleri hesabınıza eklemek için bağlantıyı açın."
+
+#: includes/class-my-hosting.php:215
+msgid "The hosting services are now in your account."
+msgstr "Barındırma hizmetleri artık hesabınızda."
+
+#: includes/class-my-hosting.php:216
+msgid "That confirmation link has expired or was already used. Please ask for a new one."
+msgstr "Bu onay bağlantısının süresi dolmuş veya bağlantı zaten kullanılmış. Lütfen yenisini isteyin."
+
+#: includes/class-my-hosting.php:217
+msgid "We could not send the confirmation email. Please try again later."
+msgstr "Onay e-postasını gönderemedik. Lütfen daha sonra tekrar deneyin."
+
+#: includes/class-my-hosting.php:232
+msgid "Add the hosting you bought as a guest to this account?"
+msgstr "Misafir olarak satın aldığınız barındırmayı bu hesaba eklemek ister misiniz?"
+
+#: includes/class-my-hosting.php:238
+msgid "Confirm"
+msgstr "Onayla"
+
+#. translators: %d: number of hosting orders placed as a guest.
+#: includes/class-my-hosting.php:249
+#, php-format
+msgid "You placed %d hosting order as a guest with this email address. Add it to your account?"
+msgid_plural "You placed %d hosting orders as a guest with this email address. Add them to your account?"
+msgstr[0] "Bu e-posta adresiyle konuk olarak %d barındırma siparişi verdiniz. Hesabınıza eklensin mi?"
+msgstr[1] "Bu e-posta adresiyle konuk olarak %d barındırma siparişi verdiniz. Bunları hesabınıza eklemek ister misiniz?"
+
+#: includes/class-my-hosting.php:262
+msgid "Send me a confirmation link"
+msgstr "Bana bir onay bağlantısı gönderin"
+
+#: includes/class-my-hosting.php:285
+msgid "You have no hosting services yet."
+msgstr "Henüz bir barındırma hizmetiniz yok."
+
+#: includes/class-my-hosting.php:288
+msgid "Website"
+msgstr "Web Sitesi"
+
+#: includes/class-my-hosting.php:289
+msgid "Status"
+msgstr "Durum"
+
+#: includes/class-my-hosting.php:290
+msgid "Plan"
+msgstr "Plan"
+
+#: includes/class-my-hosting.php:291
+msgid "Disk used"
+msgstr "Kullanılan disk alanı"
+
+#: includes/class-my-hosting.php:292
+msgid "Bandwidth used"
+msgstr "Kullanılan bant genişliği"
+
+#: includes/class-my-hosting.php:293
+msgid "Panel"
+msgstr "Panel"
+
+#: includes/class-my-hosting.php:308
+msgid "Sign in"
+msgstr "Giriş yapın"
+
+#: includes/class-my-hosting.php:423
+#: includes/class-my-hosting.php:467
+#: includes/class-panel-link.php:101
 msgid "Please sign in first."
 msgstr "Lütfen önce giriş yapın."
 
-#: includes/class-panel-link.php:98
+#. translators: %s: the shop's name.
+#: includes/class-my-hosting.php:449
+#, php-format
+msgid "Confirm: add your hosting to your %s account"
+msgstr "Onaylayın: barındırmanızı %s hesabınıza ekleyin"
+
+#. translators: 1: number of orders, 2: confirmation link.
+#: includes/class-my-hosting.php:452
+#, php-format
+msgid ""
+"You asked to add %1$d hosting order(s) you placed as a guest to your account.\n"
+"\n"
+"To confirm, open this link within one hour, sign in if asked, and press Confirm:\n"
+"%2$s\n"
+"\n"
+"If you did not ask for this, ignore this email and nothing changes."
+msgstr ""
+"Ziyaretçi olarak verdiğiniz %1$d barındırma siparişini hesap bilgilerinize eklemeyi talep ettiniz.\n"
+"\n"
+"Onaylamak için, bir saat içinde bu bağlantı ögesini açın, istenirse oturum açın ve Onayla düğmesine basın:\n"
+"%2$s\n"
+"\n"
+"Bunu siz talep etmediyseniz bu e-posta iletisini dikkate almayın; hiçbir şey değişmeyecektir."
+
+#: includes/class-my-hosting.php:488
+msgid "The customer confirmed by email that this guest order is theirs; it is now in their account."
+msgstr "Müşteri bu misafir siparişinin kendisine ait olduğunu e-posta ile onayladı; sipariş artık hesabında bulunmaktadır."
+
+#: includes/class-panel-link.php:76
+msgid "Manage my hosting"
+msgstr "Barındırmamı yönet"
+
+#: includes/class-panel-link.php:111
 msgid "This account is not linked to a hosting service yet."
 msgstr "Bu hesap henüz bir barındırma hizmetine bağlı değil."
 
-#: includes/class-panel-link.php:108
+#: includes/class-panel-link.php:121
 msgid "The hosting platform did not return a sign-in link."
 msgstr "Barındırma platformu bir giriş bağlantısı döndürmedi."
 
@@ -129,17 +275,17 @@ msgstr "Biçimlendirme"
 
 #: includes/class-settings.php:141
 #: includes/class-settings.php:159
-#: includes/mcp-kit/class-server.php:322
+#: includes/mcp-kit/class-server.php:362
 msgid "AI agents (MCP)"
 msgstr "Yapay zekâ aracıları (MCP)"
 
 #: includes/class-settings.php:160
-#: includes/mcp-kit/class-server.php:331
+#: includes/mcp-kit/class-server.php:371
 msgid "Allow AI agents (MCP)"
 msgstr "YZ aracılarına (MCP) izin verin"
 
 #: includes/class-settings.php:161
-#: includes/mcp-kit/class-server.php:333
+#: includes/mcp-kit/class-server.php:373
 msgid "Off: the tools below and their REST routes are not registered at all."
 msgstr "Kapalı: Aşağıdaki araçlar ve REST rotaları hiç kaydedilmemiş."
 
@@ -331,101 +477,141 @@ msgstr "Bağlı değil: %s"
 msgid "Connected. Your reseller programme is %s."
 msgstr "Bağlandı. Bayi programınız: %s."
 
-#: includes/class-woocommerce-provisioning.php:121
+#: includes/class-woocommerce-lifecycle.php:121
+msgid "Hosting suspended on Zinn®."
+msgstr "Zinn® üzerinde barındırma askıya alındı."
+
+#: includes/class-woocommerce-lifecycle.php:130
+msgid "Not released: Zinn® holds this site (abuse, security or account hold). Only Zinn® support can release it."
+msgstr "Serbest bırakılmadı: Zinn® bu siteyi askıya aldı (kötüye kullanım, güvenlik veya hesap askıya alma). Yalnızca Zinn® desteği bunu serbest bırakabilir."
+
+#: includes/class-woocommerce-lifecycle.php:140
+msgid "Hosting unsuspended on Zinn®."
+msgstr "Zinn® üzerinde barındırma askısı kaldırıldı."
+
+#: includes/class-woocommerce-lifecycle.php:148
+msgid "Hosting was already deleted on Zinn®."
+msgstr "Barındırma Zinn® üzerinde zaten silinmişti."
+
+#: includes/class-woocommerce-lifecycle.php:161
+msgid "Zinn® did not report this service's domain, so the deletion could not be confirmed. Nothing was changed."
+msgstr "Zinn® bu hizmetin alan Adını bildirmedi, bu nedenle silme işlemi onaylanamadı. Hiçbir şey değiştirilmedi."
+
+#: includes/class-woocommerce-lifecycle.php:176
+msgid "Hosting deletion scheduled on Zinn®."
+msgstr "Zinn® üzerinde barındırma silme işlemi planlandı."
+
+#. translators: %s: date and time the hosting will be deleted.
+#: includes/class-woocommerce-lifecycle.php:178
+#, php-format
+msgid "Hosting deletion scheduled on Zinn® for %s. Until then it can be cancelled from the Zinn® panel."
+msgstr "Zinn® üzerindeki barındırma silme işlemi %s için planlandı. O zamana kadar Zinn® panelinden iptal edilebilir."
+
+#: includes/class-woocommerce-lifecycle.php:199
+msgid "The new product has no Zinn® package, so the plan was not changed on Zinn®."
+msgstr "Yeni ürünün bir Zinn® paketi yok, bu nedenle plan Zinn® üzerinde değiştirilmedi."
+
+#. translators: %s: Zinn package code.
+#: includes/class-woocommerce-lifecycle.php:211
+#, php-format
+msgid "Hosting plan changed on Zinn® to %s."
+msgstr "Zinn® üzerindeki barındırma planı %s olarak değiştirildi."
+
+#: includes/class-woocommerce-provisioning.php:126
 msgid "No Zinn® API key is configured, so nothing was provisioned."
 msgstr "Hiçbir Zinn® API anahtarı yapılandırılmadı, bu nedenle hiçbir şey sağlanmadı."
 
-#: includes/class-woocommerce-provisioning.php:138
+#: includes/class-woocommerce-provisioning.php:143
 msgid "This order did not include a domain name, so there was nothing to provision."
 msgstr "Bu sipariş bir alan adı içermiyordu, bu nedenle sağlanacak bir şey yoktu."
 
 #. translators: 1: domain name, 2: hosting service id.
-#: includes/class-woocommerce-provisioning.php:166
+#: includes/class-woocommerce-provisioning.php:171
 #, php-format
 msgid "Zinn® hosting provisioned for %1$s (service %2$s)."
 msgstr "%1$s için Zinn® barındırma hizmeti hazırlandı (hizmet %2$s)."
 
 #. translators: %s: the package (plan code) set on the product.
-#: includes/class-woocommerce-provisioning.php:224
+#: includes/class-woocommerce-provisioning.php:229
 #, php-format
 msgid "The hosting platform did not put the client on package \"%s\", so no site was created."
 msgstr "Barındırma platformu istemciyi \"%s\" paketine yerleştirmedi, bu nedenle herhangi bir site oluşturulmadı."
 
-#: includes/class-woocommerce-provisioning.php:239
+#: includes/class-woocommerce-provisioning.php:244
 msgid "The hosting platform did not return a site."
 msgstr "Barındırma platformu bir site döndürmedi."
 
-#: includes/class-woocommerce-provisioning.php:290
+#: includes/class-woocommerce-provisioning.php:295
 msgid "This hosting product has no Zinn® package, so nothing was provisioned and no client account was created. Choose a package in the product's Inventory tab, then set the order back to Processing."
 msgstr "Bu barındırma ürününde bir Zinn® paketi bulunmuyor, bu nedenle hiçbir şey sağlanmadı ve müşteri hesabı oluşturulmadı. Ürünün Stok sekmesinden bir paket seçin, ardından siparişi tekrar İşleniyor olarak ayarlayın."
 
-#: includes/class-woocommerce-provisioning.php:342
+#: includes/class-woocommerce-provisioning.php:347
 msgid "The hosting platform did not return a client account."
 msgstr "Barındırma platformu bir müşteri hesabı döndürmedi."
 
 #. translators: %s: the reason provisioning failed.
-#: includes/class-woocommerce-provisioning.php:447
+#: includes/class-woocommerce-provisioning.php:452
 #, php-format
 msgid "Zinn® hosting was NOT provisioned: %s"
 msgstr "Zinn® barındırması SAĞLANMADI: %s"
 
-#: includes/class-woocommerce-provisioning.php:463
+#: includes/class-woocommerce-provisioning.php:468
 msgid "Zinn® product line"
 msgstr "Zinn® ürün serisi"
 
-#: includes/class-woocommerce-provisioning.php:464
+#: includes/class-woocommerce-provisioning.php:469
 msgid "The Zinn® product line to provision when this product is bought. Leave blank to use the default from the plugin settings."
 msgstr "Bu ürün satın alındığında sağlanacak Zinn® ürün grubu. Eklenti ayarlarındaki varsayılanı kullanmak için boş bırakın."
 
-#: includes/class-woocommerce-provisioning.php:476
+#: includes/class-woocommerce-provisioning.php:481
 msgid "Zinn® stack"
 msgstr "Zinn® yığını"
 
-#: includes/class-woocommerce-provisioning.php:477
+#: includes/class-woocommerce-provisioning.php:482
 msgid "What the site is built on. WordPress unless you choose otherwise."
 msgstr "Sitenin üzerine kurulduğu sistem. Başka bir tercih yapmadığınız sürece WordPress."
 
-#: includes/class-woocommerce-provisioning.php:484
+#: includes/class-woocommerce-provisioning.php:489
 msgid "Required for hosting: the package your client is put on. It sets their allowances and the line on your wholesale statement. An order for a product with no package is not provisioned."
 msgstr "Barındırma için gereklidir: müşterinizin yerleştirildiği paket. Müşterinizin kullanım limitlerini ve toptan satış ekstrenizdeki satırı belirler. Paketi olmayan bir ürün siparişi sağlanmaz."
 
-#: includes/class-woocommerce-provisioning.php:491
+#: includes/class-woocommerce-provisioning.php:496
 msgid "Zinn® package (plan code)"
 msgstr "Zinn® paketi (plan kodu)"
 
-#: includes/class-woocommerce-provisioning.php:500
+#: includes/class-woocommerce-provisioning.php:505
 msgid "Zinn® package"
 msgstr "Zinn® paketi"
 
-#: includes/class-woocommerce-provisioning.php:503
+#: includes/class-woocommerce-provisioning.php:508
 msgid "Choose a package"
 msgstr "Bir paket seçin"
 
-#: includes/class-woocommerce-provisioning.php:511
+#: includes/class-woocommerce-provisioning.php:516
 msgid "Zinn® billing interval"
 msgstr "Zinn® faturalandırma aralığı"
 
-#: includes/class-woocommerce-provisioning.php:512
+#: includes/class-woocommerce-provisioning.php:517
 msgid "How often the client's line appears on your wholesale statement."
 msgstr "Müşteri satırının toptan satış ekstrenizde ne sıklıkla görüneceği."
 
-#: includes/class-woocommerce-provisioning.php:515
+#: includes/class-woocommerce-provisioning.php:520
 msgid "Monthly"
 msgstr "Aylık"
 
-#: includes/class-woocommerce-provisioning.php:516
+#: includes/class-woocommerce-provisioning.php:521
 msgid "Annual"
 msgstr "Yıllık"
 
-#: includes/class-woocommerce-provisioning.php:581
+#: includes/class-woocommerce-provisioning.php:586
 msgid "Zinn® hosting"
 msgstr "Zinn® barındırma"
 
-#: includes/class-woocommerce-provisioning.php:605
+#: includes/class-woocommerce-provisioning.php:610
 msgid "Service id"
 msgstr "Hizmet kimliği"
 
-#: includes/class-woocommerce-provisioning.php:612
+#: includes/class-woocommerce-provisioning.php:617
 msgid "Nothing provisioned for this order."
 msgstr "Bu sipariş için hiçbir şey sağlanmadı."
 
@@ -767,54 +953,74 @@ msgstr "İndirilen güncelleme bütünlük denetiminden geçemedi ve yüklenmedi
 msgid "The action could not be completed. Try again, and if it keeps failing, contact the site administrator."
 msgstr "İşlem tamamlanamadı. Lütfen tekrar deneyin; sorun devam ederse site yöneticisiyle iletişime geçin."
 
-#: includes/mcp-kit/class-oauth.php:726
-#: includes/mcp-kit/class-oauth.php:737
+#: includes/mcp-kit/class-oauth.php:727
+#: includes/mcp-kit/class-oauth.php:738
 msgid "Connect an AI app"
 msgstr "Bir yapay zekâ uygulaması bağlayın"
 
-#: includes/mcp-kit/class-oauth.php:739
-#: includes/mcp-kit/class-oauth.php:745
-#: includes/mcp-kit/class-oauth.php:786
+#: includes/mcp-kit/class-oauth.php:740
+#: includes/mcp-kit/class-oauth.php:746
+#: includes/mcp-kit/class-oauth.php:787
 msgid "This connection request has expired. Go back to the app and start connecting again."
 msgstr "Bu bağlantı isteğinin süresi doldu. Uygulamaya geri dönün ve yeniden bağlanmaya başlayın."
 
 #. translators: 1: the AI app's name, 2: the plugin's MCP server name, 3: the WordPress user's display name.
-#: includes/mcp-kit/class-oauth.php:753
+#: includes/mcp-kit/class-oauth.php:754
 #, php-format
 msgid "%1$s is asking to use %2$s on this site as %3$s. It can do only what your WordPress account is allowed to do, and you can disconnect it at any time from the AI agents (MCP) settings."
 msgstr "%1$s, bu sitede %2$s uygulamasını %3$s olarak kullanmak istiyor. Yalnızca WordPress hesabınızın yapmaya yetkili olduğu işlemleri yapabilir ve dilediğiniz zaman AI aracıları (MCP) ayarlarından bağlantısını kesebilirsiniz."
 
 #. translators: 1: the AI app's name, 2: a domain name.
-#: includes/mcp-kit/class-oauth.php:756
+#: includes/mcp-kit/class-oauth.php:757
 #, php-format
 msgid "%1$s identified itself from %2$s."
 msgstr "%1$s kendisini %2$s konumundan tanımladı."
 
 #. translators: 1: the AI app's name, 2: a domain name.
-#: includes/mcp-kit/class-oauth.php:759
+#: includes/mcp-kit/class-oauth.php:760
 #, php-format
 msgid "%1$s registered itself automatically. Only continue if you started this from %2$s."
 msgstr "%1$s kendini otomatik olarak kaydetti. Yalnızca bu işlemi %2$s üzerinden başlattıysanız devam edin."
 
-#: includes/mcp-kit/class-oauth.php:763
+#: includes/mcp-kit/class-oauth.php:764
 msgid "Your account cannot use these tools on this site. Ask an administrator."
 msgstr "Hesabınız bu sitede bu araçları kullanamaz. Bir yöneticiye sorun."
 
 #. translators: %s: a domain name.
-#: includes/mcp-kit/class-oauth.php:766
+#: includes/mcp-kit/class-oauth.php:767
 #, php-format
 msgid "After you answer you will go back to %s."
 msgstr "Cevap verdikten sonra %s sayfasına geri döneceksiniz."
 
 #. translators: %s: the AI app's name.
-#: includes/mcp-kit/class-oauth.php:771
+#: includes/mcp-kit/class-oauth.php:772
 #, php-format
 msgid "Allow %s"
 msgstr "%s öğesine izin ver"
 
-#: includes/mcp-kit/class-oauth.php:772
+#: includes/mcp-kit/class-oauth.php:773
 msgid "Do not allow"
 msgstr "İzin vermeyin"
+
+#: includes/mcp-kit/class-oauth.php:1194
+msgid "Claude and ChatGPT: sign in instead"
+msgstr "Claude ve ChatGPT: bunun yerine oturum açın"
+
+#: includes/mcp-kit/class-oauth.php:1195
+msgid "Add the connection address as a custom connector in Claude, or as a custom MCP server in ChatGPT. They open this site so you can approve them; no password to copy."
+msgstr "Bağlantı adresini Claude içinde özel bir bağlayıcı olarak veya ChatGPT içinde özel bir MCP sunucusu olarak ekleyin. Onaylayabilmeniz için bu siteyi açarlar; kopyalanacak bir parola yoktur."
+
+#: includes/mcp-kit/class-oauth.php:1197
+msgid "AI apps connected to your account:"
+msgstr "Hesabınıza bağlı yapay zeka uygulamaları:"
+
+#: includes/mcp-kit/class-oauth.php:1206
+msgid "Disconnect"
+msgstr "Bağlantıyı Kes"
+
+#: includes/mcp-kit/class-oauth.php:1212
+msgid "Other AI apps: an application password"
+msgstr "Diğer YZ uygulamaları: bir uygulama parolası"
 
 #: includes/mcp-kit/class-rest-bridge.php:351
 msgid "A required value is missing or has the wrong form. Check the ability's input schema."
@@ -824,65 +1030,45 @@ msgstr "Gerekli bir değer eksik veya yanlış biçimde. Yeteneğin giriş şema
 msgid "The site refused the request."
 msgstr "Site isteği reddetti."
 
-#: includes/mcp-kit/class-server.php:124
+#: includes/mcp-kit/class-server.php:159
 msgid "Unknown tool."
 msgstr "Bilinmeyen araç."
 
-#: includes/mcp-kit/class-server.php:323
+#: includes/mcp-kit/class-server.php:363
 msgid "Let AI assistants such as Claude, Cursor or VS Code work on this site for you through MCP (Model Context Protocol). They sign in as a WordPress user (Claude and ChatGPT by approving them here, others with an application password) and can do only what that user is allowed to do."
 msgstr "Claude, Cursor veya VS Code gibi yapay zekâ asistanlarının MCP (Model Context Protocol) aracılığıyla bu sitede sizin için çalışmasına izin verin. Bir WordPress kullanıcısı olarak oturum açarlar (Claude ve ChatGPT buradan onaylanarak, diğerleri bir uygulama parolasıyla) ve yalnızca o kullanıcının yapmaya yetkili olduğu işlemleri gerçekleştirebilirler."
 
-#: includes/mcp-kit/class-server.php:325
+#: includes/mcp-kit/class-server.php:365
 msgid "AI agents need WordPress 6.9 or later. Update WordPress to use them."
 msgstr "Yapay zekâ aracıları WordPress 6.9 veya sonraki bir sürümü gerektirir. Bunları kullanmak için WordPress'i güncelleyin."
 
-#: includes/mcp-kit/class-server.php:338
+#: includes/mcp-kit/class-server.php:378
 msgid "Connection address (MCP endpoint)"
 msgstr "Bağlantı adresi (MCP uç noktası)"
 
-#: includes/mcp-kit/class-server.php:342
-msgid "Claude and ChatGPT: sign in instead"
-msgstr "Claude ve ChatGPT: bunun yerine oturum açın"
-
-#: includes/mcp-kit/class-server.php:343
-msgid "Add the connection address as a custom connector in Claude, or as a custom MCP server in ChatGPT. They open this site so you can approve them; no password to copy."
-msgstr "Bağlantı adresini Claude içinde özel bir bağlayıcı olarak veya ChatGPT içinde özel bir MCP sunucusu olarak ekleyin. Onaylayabilmeniz için bu siteyi açarlar; kopyalanacak bir parola yoktur."
-
-#: includes/mcp-kit/class-server.php:345
-msgid "AI apps connected to your account:"
-msgstr "Hesabınıza bağlı yapay zeka uygulamaları:"
-
-#: includes/mcp-kit/class-server.php:354
-msgid "Disconnect"
-msgstr "Bağlantıyı Kes"
-
-#: includes/mcp-kit/class-server.php:360
-msgid "Other AI apps: an application password"
-msgstr "Diğer YZ uygulamaları: bir uygulama parolası"
-
-#: includes/mcp-kit/class-server.php:362
+#: includes/mcp-kit/class-server.php:384
 msgid "Create an application password for your user"
 msgstr "Kullanıcınız için bir uygulama parolası oluşturun"
 
-#: includes/mcp-kit/class-server.php:363
+#: includes/mcp-kit/class-server.php:385
 msgid "Add this to your AI app’s MCP settings, with your username and that password:"
 msgstr "Bunu kullanıcı adınız ve bu parolanızla birlikte AI uygulamanızın MCP ayarlarına ekleyin:"
 
-#: includes/mcp-kit/class-server.php:365
+#: includes/mcp-kit/class-server.php:387
 msgid "VS Code: put the same entry under \"servers\" in .vscode/mcp.json, not under \"mcpServers\"."
 msgstr "VS Code: aynı girdiyi .vscode/mcp.json içinde \"mcpServers\" altına değil, \"servers\" altına koyun."
 
 #. translators: %d: how many tools an AI agent can use.
-#: includes/mcp-kit/class-server.php:369
+#: includes/mcp-kit/class-server.php:391
 #, php-format
 msgid "Tools an AI agent can use here (%d):"
 msgstr "Bir yapay zekâ aracısının burada kullanabileceği araçlar (%d):"
 
-#: includes/mcp-kit/class-server.php:380
+#: includes/mcp-kit/class-server.php:402
 msgid "User guide: AI agents and MCP"
 msgstr "Kullanıcı kılavuzu: Yapay zeka aracıları ve MCP"
 
-#: includes/mcp-kit/class-server.php:383
+#: includes/mcp-kit/class-server.php:405
 msgid "Developer docs: abilities, REST and MCP"
 msgstr "Geliştirici belgeleri: yetenekler, REST ve MCP"
 

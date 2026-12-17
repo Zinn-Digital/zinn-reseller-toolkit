@@ -35,7 +35,7 @@ msgid "https://zinndigital.com"
 msgstr "https://zinndigital.com"
 
 #. translators: %d: HTTP status code returned by the hosting API.
-#: includes/class-client.php:163
+#: includes/class-client.php:179
 #, php-format
 msgid "The hosting platform answered with status %d."
 msgstr "Platforma za hosting odgovorila je sa statusom %d."
@@ -94,19 +94,166 @@ msgstr "Dostupno — %1$s %2$s za prvu godinu"
 msgid "Register it"
 msgstr "Registrirajte ga"
 
-#: includes/class-panel-link.php:67
-msgid "Manage my hosting"
-msgstr "Upravljajte mojim hostingom"
+#: includes/class-my-hosting.php:120
+msgid "My hosting"
+msgstr "Moj hosting"
 
-#: includes/class-panel-link.php:91
+#: includes/class-my-hosting.php:133
+msgid "Pending"
+msgstr "Na čekanju"
+
+#: includes/class-my-hosting.php:134
+msgid "Being set up"
+msgstr "Postavlja se"
+
+#: includes/class-my-hosting.php:135
+msgid "Active"
+msgstr "Aktivno"
+
+#: includes/class-my-hosting.php:136
+msgid "Restricted"
+msgstr "Ograničeno"
+
+#: includes/class-my-hosting.php:137
+msgid "Suspended"
+msgstr "Suspendirano"
+
+#: includes/class-my-hosting.php:138
+msgid "Offline for a security review"
+msgstr "Izvan mreže radi sigurnosne provjere"
+
+#: includes/class-my-hosting.php:139
+msgid "Set-up failed, please contact us"
+msgstr "Postavljanje nije uspjelo, obratite nam se"
+
+#: includes/class-my-hosting.php:140
+msgid "Being deleted"
+msgstr "Briše se"
+
+#: includes/class-my-hosting.php:141
+msgid "Deleted"
+msgstr "Izbrisano"
+
+#: includes/class-my-hosting.php:153
+msgid "Unknown"
+msgstr "Nepoznato"
+
+#: includes/class-my-hosting.php:175
+msgid "Details are not available right now"
+msgstr "Pojedinosti trenutno nisu dostupne"
+
+#: includes/class-my-hosting.php:214
+msgid "We have sent a confirmation link to your email address. Open it to add those services to your account."
+msgstr "Poslali smo poveznicu za potvrdu na vašu adresu e-pošte. Otvorite je kako biste dodali te usluge na svoj račun."
+
+#: includes/class-my-hosting.php:215
+msgid "The hosting services are now in your account."
+msgstr "Hosting usluge sada su na vašem računu."
+
+#: includes/class-my-hosting.php:216
+msgid "That confirmation link has expired or was already used. Please ask for a new one."
+msgstr "Ta poveznica za potvrdu je istekla ili je već iskorištena. Zatražite novu."
+
+#: includes/class-my-hosting.php:217
+msgid "We could not send the confirmation email. Please try again later."
+msgstr "Nismo mogli poslati e-poštu s potvrdom. Molimo pokušajte ponovno kasnije."
+
+#: includes/class-my-hosting.php:232
+msgid "Add the hosting you bought as a guest to this account?"
+msgstr "Želite li dodati hosting koji ste kupili kao gost ovom računu?"
+
+#: includes/class-my-hosting.php:238
+msgid "Confirm"
+msgstr "Potvrdite"
+
+#. translators: %d: number of hosting orders placed as a guest.
+#: includes/class-my-hosting.php:249
+#, php-format
+msgid "You placed %d hosting order as a guest with this email address. Add it to your account?"
+msgid_plural "You placed %d hosting orders as a guest with this email address. Add them to your account?"
+msgstr[0] "Kao gost predali ste %d narudžbu za hosting s ovom adresom e-pošte. Želite li je dodati na svoj račun?"
+msgstr[1] "Kao gost ste s ovom adresom e-pošte izvršili %d narudžbe za hosting. Želite li ih dodati na svoj račun?"
+msgstr[2] "Napravili ste %d narudžbi za hosting kao gost s ovom adresom e-pošte. Želite li ih dodati na svoj račun?"
+
+#: includes/class-my-hosting.php:262
+msgid "Send me a confirmation link"
+msgstr "Pošaljite mi poveznicu za potvrdu"
+
+#: includes/class-my-hosting.php:285
+msgid "You have no hosting services yet."
+msgstr "Još nemate hosting usluge."
+
+#: includes/class-my-hosting.php:288
+msgid "Website"
+msgstr "Web-stranica"
+
+#: includes/class-my-hosting.php:289
+msgid "Status"
+msgstr "Status"
+
+#: includes/class-my-hosting.php:290
+msgid "Plan"
+msgstr "Paket"
+
+#: includes/class-my-hosting.php:291
+msgid "Disk used"
+msgstr "Iskorišteni prostor na disku"
+
+#: includes/class-my-hosting.php:292
+msgid "Bandwidth used"
+msgstr "Iskorišteni promet"
+
+#: includes/class-my-hosting.php:293
+msgid "Panel"
+msgstr "Ploča"
+
+#: includes/class-my-hosting.php:308
+msgid "Sign in"
+msgstr "Prijavite se"
+
+#: includes/class-my-hosting.php:423
+#: includes/class-my-hosting.php:467
+#: includes/class-panel-link.php:101
 msgid "Please sign in first."
 msgstr "Molimo prvo se prijavite."
 
-#: includes/class-panel-link.php:98
+#. translators: %s: the shop's name.
+#: includes/class-my-hosting.php:449
+#, php-format
+msgid "Confirm: add your hosting to your %s account"
+msgstr "Potvrdite: dodajte svoj hosting na svoj %s račun"
+
+#. translators: 1: number of orders, 2: confirmation link.
+#: includes/class-my-hosting.php:452
+#, php-format
+msgid ""
+"You asked to add %1$d hosting order(s) you placed as a guest to your account.\n"
+"\n"
+"To confirm, open this link within one hour, sign in if asked, and press Confirm:\n"
+"%2$s\n"
+"\n"
+"If you did not ask for this, ignore this email and nothing changes."
+msgstr ""
+"Zatražili ste dodavanje %1$d narudžbe(a) za hosting koje ste izvršili kao gost na svoj račun.\n"
+"\n"
+"Za potvrdu, otvorite ovu poveznicu u roku od jednog sata, prijavite se ako se to od vas zatraži i pritisnite Potvrdi:\n"
+"%2$s\n"
+"\n"
+"Ako to niste zatražili, zanemarite ovu e-poštu i ništa se neće promijeniti."
+
+#: includes/class-my-hosting.php:488
+msgid "The customer confirmed by email that this guest order is theirs; it is now in their account."
+msgstr "Korisnik je e-poštom potvrdio da je ova narudžba gosta njegova; sada se nalazi na njegovom računu."
+
+#: includes/class-panel-link.php:76
+msgid "Manage my hosting"
+msgstr "Upravljajte mojim hostingom"
+
+#: includes/class-panel-link.php:111
 msgid "This account is not linked to a hosting service yet."
 msgstr "Ovaj račun još nije povezan s uslugom hostinga."
 
-#: includes/class-panel-link.php:108
+#: includes/class-panel-link.php:121
 msgid "The hosting platform did not return a sign-in link."
 msgstr "Platforma za smještaj web-stranica nije vratila poveznicu za prijavu."
 
@@ -129,17 +276,17 @@ msgstr "Stiliziranje"
 
 #: includes/class-settings.php:141
 #: includes/class-settings.php:159
-#: includes/mcp-kit/class-server.php:322
+#: includes/mcp-kit/class-server.php:362
 msgid "AI agents (MCP)"
 msgstr "AI agenti (MCP)"
 
 #: includes/class-settings.php:160
-#: includes/mcp-kit/class-server.php:331
+#: includes/mcp-kit/class-server.php:371
 msgid "Allow AI agents (MCP)"
 msgstr "Dozvoli AI agente (MCP)"
 
 #: includes/class-settings.php:161
-#: includes/mcp-kit/class-server.php:333
+#: includes/mcp-kit/class-server.php:373
 msgid "Off: the tools below and their REST routes are not registered at all."
 msgstr "Isključeno: alati u nastavku i njihove REST rute uopće nisu registrirani."
 
@@ -332,101 +479,141 @@ msgstr "Nije povezano: %s"
 msgid "Connected. Your reseller programme is %s."
 msgstr "Povezano. Vaš partnerski program za preprodavače je %s."
 
-#: includes/class-woocommerce-provisioning.php:121
+#: includes/class-woocommerce-lifecycle.php:121
+msgid "Hosting suspended on Zinn®."
+msgstr "Hosting je suspendiran na Zinn®."
+
+#: includes/class-woocommerce-lifecycle.php:130
+msgid "Not released: Zinn® holds this site (abuse, security or account hold). Only Zinn® support can release it."
+msgstr "Nije oslobođeno: Zinn® zadržava ovo web-mjesto (zlouporaba, sigurnost ili zadržavanje računa). Samo podrška za Zinn® može ga osloboditi."
+
+#: includes/class-woocommerce-lifecycle.php:140
+msgid "Hosting unsuspended on Zinn®."
+msgstr "Obustava hostinga na usluzi Zinn® je poništena."
+
+#: includes/class-woocommerce-lifecycle.php:148
+msgid "Hosting was already deleted on Zinn®."
+msgstr "Hosting je već izbrisan na Zinn®."
+
+#: includes/class-woocommerce-lifecycle.php:161
+msgid "Zinn® did not report this service's domain, so the deletion could not be confirmed. Nothing was changed."
+msgstr "Zinn® nije prijavio domenu ove usluge, pa se brisanje nije moglo potvrditi. Ništa nije promijenjeno."
+
+#: includes/class-woocommerce-lifecycle.php:176
+msgid "Hosting deletion scheduled on Zinn®."
+msgstr "Brisanje hostinga zakazano je na Zinn®."
+
+#. translators: %s: date and time the hosting will be deleted.
+#: includes/class-woocommerce-lifecycle.php:178
+#, php-format
+msgid "Hosting deletion scheduled on Zinn® for %s. Until then it can be cancelled from the Zinn® panel."
+msgstr "Brisanje hostinga na Zinn® zakazano je za %s. Do tada se može otkazati s ploče Zinn®."
+
+#: includes/class-woocommerce-lifecycle.php:199
+msgid "The new product has no Zinn® package, so the plan was not changed on Zinn®."
+msgstr "Novi proizvod nema Zinn® paket, pa paket nije promijenjen na Zinn®."
+
+#. translators: %s: Zinn package code.
+#: includes/class-woocommerce-lifecycle.php:211
+#, php-format
+msgid "Hosting plan changed on Zinn® to %s."
+msgstr "Hosting paket na Zinn® promijenjen je na %s."
+
+#: includes/class-woocommerce-provisioning.php:126
 msgid "No Zinn® API key is configured, so nothing was provisioned."
 msgstr "Nije konfiguriran nijedan Zinn® API ključ, pa ništa nije pripremljeno."
 
-#: includes/class-woocommerce-provisioning.php:138
+#: includes/class-woocommerce-provisioning.php:143
 msgid "This order did not include a domain name, so there was nothing to provision."
 msgstr "Ova narudžba nije uključivala naziv domene, stoga nije bilo ničega za konfiguriranje."
 
 #. translators: 1: domain name, 2: hosting service id.
-#: includes/class-woocommerce-provisioning.php:166
+#: includes/class-woocommerce-provisioning.php:171
 #, php-format
 msgid "Zinn® hosting provisioned for %1$s (service %2$s)."
 msgstr "Zinn® hosting omogućen za %1$s (usluga %2$s)."
 
 #. translators: %s: the package (plan code) set on the product.
-#: includes/class-woocommerce-provisioning.php:224
+#: includes/class-woocommerce-provisioning.php:229
 #, php-format
 msgid "The hosting platform did not put the client on package \"%s\", so no site was created."
 msgstr "Hosting platforma nije dodijelila klijenta paketu „%s”, pa web-mjesto nije izrađeno."
 
-#: includes/class-woocommerce-provisioning.php:239
+#: includes/class-woocommerce-provisioning.php:244
 msgid "The hosting platform did not return a site."
 msgstr "Hosting platforma nije vratila web-mjesto."
 
-#: includes/class-woocommerce-provisioning.php:290
+#: includes/class-woocommerce-provisioning.php:295
 msgid "This hosting product has no Zinn® package, so nothing was provisioned and no client account was created. Choose a package in the product's Inventory tab, then set the order back to Processing."
 msgstr "Ovaj hosting proizvod nema Zinn® paket, stoga ništa nije omogućeno i nije stvoren klijentski račun. Odaberite paket na kartici Zaliha proizvoda, a zatim vratite narudžbu na U obradi."
 
-#: includes/class-woocommerce-provisioning.php:342
+#: includes/class-woocommerce-provisioning.php:347
 msgid "The hosting platform did not return a client account."
 msgstr "Hosting platforma nije vratila korisnički račun."
 
 #. translators: %s: the reason provisioning failed.
-#: includes/class-woocommerce-provisioning.php:447
+#: includes/class-woocommerce-provisioning.php:452
 #, php-format
 msgid "Zinn® hosting was NOT provisioned: %s"
 msgstr "Zinn® hosting NIJE dodijeljen: %s"
 
-#: includes/class-woocommerce-provisioning.php:463
+#: includes/class-woocommerce-provisioning.php:468
 msgid "Zinn® product line"
 msgstr "Linija proizvoda Zinn®"
 
-#: includes/class-woocommerce-provisioning.php:464
+#: includes/class-woocommerce-provisioning.php:469
 msgid "The Zinn® product line to provision when this product is bought. Leave blank to use the default from the plugin settings."
 msgstr "Linija proizvoda Zinn® koju treba isporučiti kada se ovaj proizvod kupi. Ostavite prazno kako biste upotrijebili zadano iz postavki priključka."
 
-#: includes/class-woocommerce-provisioning.php:476
+#: includes/class-woocommerce-provisioning.php:481
 msgid "Zinn® stack"
 msgstr "Zinn® stog"
 
-#: includes/class-woocommerce-provisioning.php:477
+#: includes/class-woocommerce-provisioning.php:482
 msgid "What the site is built on. WordPress unless you choose otherwise."
 msgstr "Na čemu je web-mjesto izgrađeno. WordPress, osim ako ne odaberete drukčije."
 
-#: includes/class-woocommerce-provisioning.php:484
+#: includes/class-woocommerce-provisioning.php:489
 msgid "Required for hosting: the package your client is put on. It sets their allowances and the line on your wholesale statement. An order for a product with no package is not provisioned."
 msgstr "Potrebno za hosting: paket u koji je vaš klijent smješten. On određuje njihove limite i stavku na vašem veleprodajnom računu. Narudžba za proizvod bez paketa se ne isporučuje."
 
-#: includes/class-woocommerce-provisioning.php:491
+#: includes/class-woocommerce-provisioning.php:496
 msgid "Zinn® package (plan code)"
 msgstr "Paket Zinn® (kod paketa)"
 
-#: includes/class-woocommerce-provisioning.php:500
+#: includes/class-woocommerce-provisioning.php:505
 msgid "Zinn® package"
 msgstr "Paket Zinn®"
 
-#: includes/class-woocommerce-provisioning.php:503
+#: includes/class-woocommerce-provisioning.php:508
 msgid "Choose a package"
 msgstr "Odaberite paket"
 
-#: includes/class-woocommerce-provisioning.php:511
+#: includes/class-woocommerce-provisioning.php:516
 msgid "Zinn® billing interval"
 msgstr "Interval naplate za Zinn®"
 
-#: includes/class-woocommerce-provisioning.php:512
+#: includes/class-woocommerce-provisioning.php:517
 msgid "How often the client's line appears on your wholesale statement."
 msgstr "Koliko se često redak klijenta pojavljuje na vašem veleprodajnom izvatku."
 
-#: includes/class-woocommerce-provisioning.php:515
+#: includes/class-woocommerce-provisioning.php:520
 msgid "Monthly"
 msgstr "Mjesečno"
 
-#: includes/class-woocommerce-provisioning.php:516
+#: includes/class-woocommerce-provisioning.php:521
 msgid "Annual"
 msgstr "Godišnje"
 
-#: includes/class-woocommerce-provisioning.php:581
+#: includes/class-woocommerce-provisioning.php:586
 msgid "Zinn® hosting"
 msgstr "Zinn® hosting"
 
-#: includes/class-woocommerce-provisioning.php:605
+#: includes/class-woocommerce-provisioning.php:610
 msgid "Service id"
 msgstr "ID usluge"
 
-#: includes/class-woocommerce-provisioning.php:612
+#: includes/class-woocommerce-provisioning.php:617
 msgid "Nothing provisioned for this order."
 msgstr "Ništa nije dodijeljeno za ovu narudžbu."
 
@@ -769,54 +956,74 @@ msgstr "Preuzeto ažuriranje nije prošlo provjeru integriteta i nije instaliran
 msgid "The action could not be completed. Try again, and if it keeps failing, contact the site administrator."
 msgstr "Radnja se nije mogla dovršiti. Pokušajte ponovno, a ako se problem nastavi, obratite se administratoru web-mjesta."
 
-#: includes/mcp-kit/class-oauth.php:726
-#: includes/mcp-kit/class-oauth.php:737
+#: includes/mcp-kit/class-oauth.php:727
+#: includes/mcp-kit/class-oauth.php:738
 msgid "Connect an AI app"
 msgstr "Povežite AI aplikaciju"
 
-#: includes/mcp-kit/class-oauth.php:739
-#: includes/mcp-kit/class-oauth.php:745
-#: includes/mcp-kit/class-oauth.php:786
+#: includes/mcp-kit/class-oauth.php:740
+#: includes/mcp-kit/class-oauth.php:746
+#: includes/mcp-kit/class-oauth.php:787
 msgid "This connection request has expired. Go back to the app and start connecting again."
 msgstr "Ovaj zahtjev za povezivanje je istekao. Vratite se u aplikaciju i ponovno započnite povezivanje."
 
 #. translators: 1: the AI app's name, 2: the plugin's MCP server name, 3: the WordPress user's display name.
-#: includes/mcp-kit/class-oauth.php:753
+#: includes/mcp-kit/class-oauth.php:754
 #, php-format
 msgid "%1$s is asking to use %2$s on this site as %3$s. It can do only what your WordPress account is allowed to do, and you can disconnect it at any time from the AI agents (MCP) settings."
 msgstr "%1$s traži korištenje %2$s na ovom web-mjestu kao %3$s. Može raditi samo ono što vaš WordPress račun smije raditi, a možete ga prekinuti u bilo kojem trenutku u postavkama AI agenata (MCP)."
 
 #. translators: 1: the AI app's name, 2: a domain name.
-#: includes/mcp-kit/class-oauth.php:756
+#: includes/mcp-kit/class-oauth.php:757
 #, php-format
 msgid "%1$s identified itself from %2$s."
 msgstr "%1$s se identificirao s %2$s."
 
 #. translators: 1: the AI app's name, 2: a domain name.
-#: includes/mcp-kit/class-oauth.php:759
+#: includes/mcp-kit/class-oauth.php:760
 #, php-format
 msgid "%1$s registered itself automatically. Only continue if you started this from %2$s."
 msgstr "%1$s se automatski registrirao. Nastavite samo ako ste ovo pokrenuli s %2$s."
 
-#: includes/mcp-kit/class-oauth.php:763
+#: includes/mcp-kit/class-oauth.php:764
 msgid "Your account cannot use these tools on this site. Ask an administrator."
 msgstr "Vaš račun ne može koristiti ove alate na ovoj web-stranici. Obratite se administratoru."
 
 #. translators: %s: a domain name.
-#: includes/mcp-kit/class-oauth.php:766
+#: includes/mcp-kit/class-oauth.php:767
 #, php-format
 msgid "After you answer you will go back to %s."
 msgstr "Nakon što odgovorite, vratit ćete se na %s."
 
 #. translators: %s: the AI app's name.
-#: includes/mcp-kit/class-oauth.php:771
+#: includes/mcp-kit/class-oauth.php:772
 #, php-format
 msgid "Allow %s"
 msgstr "Dopusti %s"
 
-#: includes/mcp-kit/class-oauth.php:772
+#: includes/mcp-kit/class-oauth.php:773
 msgid "Do not allow"
 msgstr "Nemojte dopustiti"
+
+#: includes/mcp-kit/class-oauth.php:1194
+msgid "Claude and ChatGPT: sign in instead"
+msgstr "Claude i ChatGPT: umjesto toga se prijavite"
+
+#: includes/mcp-kit/class-oauth.php:1195
+msgid "Add the connection address as a custom connector in Claude, or as a custom MCP server in ChatGPT. They open this site so you can approve them; no password to copy."
+msgstr "Dodajte adresu veze kao prilagođeni poveznik u Claude ili kao prilagođeni MCP poslužitelj u ChatGPT. Oni otvaraju ovu web-stranicu kako biste ih mogli odobriti; nema lozinke za kopiranje."
+
+#: includes/mcp-kit/class-oauth.php:1197
+msgid "AI apps connected to your account:"
+msgstr "AI aplikacije povezane s Vašim računom:"
+
+#: includes/mcp-kit/class-oauth.php:1206
+msgid "Disconnect"
+msgstr "Prekini vezu"
+
+#: includes/mcp-kit/class-oauth.php:1212
+msgid "Other AI apps: an application password"
+msgstr "Druge AI aplikacije: lozinka aplikacije"
 
 #: includes/mcp-kit/class-rest-bridge.php:351
 msgid "A required value is missing or has the wrong form. Check the ability's input schema."
@@ -826,65 +1033,45 @@ msgstr "Potrebna vrijednost nedostaje ili je u pogrešnom obliku. Provjerite ula
 msgid "The site refused the request."
 msgstr "Web-mjesto je odbilo zahtjev."
 
-#: includes/mcp-kit/class-server.php:124
+#: includes/mcp-kit/class-server.php:159
 msgid "Unknown tool."
 msgstr "Nepoznati alat."
 
-#: includes/mcp-kit/class-server.php:323
+#: includes/mcp-kit/class-server.php:363
 msgid "Let AI assistants such as Claude, Cursor or VS Code work on this site for you through MCP (Model Context Protocol). They sign in as a WordPress user (Claude and ChatGPT by approving them here, others with an application password) and can do only what that user is allowed to do."
 msgstr "Dopustite AI asistentima kao što su Claude, Cursor ili VS Code da rade na ovom web-mjestu za vas putem MCP-a (Model Context Protocol). Prijavljuju se kao WordPress korisnik (Claude i ChatGPT odobravanjem ovdje, drugi pomoću lozinke aplikacije) i mogu raditi samo ono što je tom korisniku dopušteno."
 
-#: includes/mcp-kit/class-server.php:325
+#: includes/mcp-kit/class-server.php:365
 msgid "AI agents need WordPress 6.9 or later. Update WordPress to use them."
 msgstr "AI agenti zahtijevaju WordPress 6.9 ili noviji. Ažurirajte WordPress kako biste ih koristili."
 
-#: includes/mcp-kit/class-server.php:338
+#: includes/mcp-kit/class-server.php:378
 msgid "Connection address (MCP endpoint)"
 msgstr "Adresa za povezivanje (krajnja točka MCP-a)"
 
-#: includes/mcp-kit/class-server.php:342
-msgid "Claude and ChatGPT: sign in instead"
-msgstr "Claude i ChatGPT: umjesto toga se prijavite"
-
-#: includes/mcp-kit/class-server.php:343
-msgid "Add the connection address as a custom connector in Claude, or as a custom MCP server in ChatGPT. They open this site so you can approve them; no password to copy."
-msgstr "Dodajte adresu veze kao prilagođeni poveznik u Claude ili kao prilagođeni MCP poslužitelj u ChatGPT. Oni otvaraju ovu web-stranicu kako biste ih mogli odobriti; nema lozinke za kopiranje."
-
-#: includes/mcp-kit/class-server.php:345
-msgid "AI apps connected to your account:"
-msgstr "AI aplikacije povezane s Vašim računom:"
-
-#: includes/mcp-kit/class-server.php:354
-msgid "Disconnect"
-msgstr "Prekini vezu"
-
-#: includes/mcp-kit/class-server.php:360
-msgid "Other AI apps: an application password"
-msgstr "Druge AI aplikacije: lozinka aplikacije"
-
-#: includes/mcp-kit/class-server.php:362
+#: includes/mcp-kit/class-server.php:384
 msgid "Create an application password for your user"
 msgstr "Stvorite lozinku aplikacije za svog korisnika"
 
-#: includes/mcp-kit/class-server.php:363
+#: includes/mcp-kit/class-server.php:385
 msgid "Add this to your AI app’s MCP settings, with your username and that password:"
 msgstr "Dodajte ovo u MCP postavke svoje AI aplikacije, s vašim korisničkim imenom i tom lozinkom:"
 
-#: includes/mcp-kit/class-server.php:365
+#: includes/mcp-kit/class-server.php:387
 msgid "VS Code: put the same entry under \"servers\" in .vscode/mcp.json, not under \"mcpServers\"."
 msgstr "VS Code: stavite isti unos pod \"servers\" u .vscode/mcp.json, a ne pod \"mcpServers\"."
 
 #. translators: %d: how many tools an AI agent can use.
-#: includes/mcp-kit/class-server.php:369
+#: includes/mcp-kit/class-server.php:391
 #, php-format
 msgid "Tools an AI agent can use here (%d):"
 msgstr "Alati koje AI agent ovdje može koristiti (%d):"
 
-#: includes/mcp-kit/class-server.php:380
+#: includes/mcp-kit/class-server.php:402
 msgid "User guide: AI agents and MCP"
 msgstr "Korisnički priručnik: AI agenti i MCP"
 
-#: includes/mcp-kit/class-server.php:383
+#: includes/mcp-kit/class-server.php:405
 msgid "Developer docs: abilities, REST and MCP"
 msgstr "Dokumentacija za razvojne programere: mogućnosti, REST i MCP"
 

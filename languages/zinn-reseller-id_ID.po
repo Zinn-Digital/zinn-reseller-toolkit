@@ -35,7 +35,7 @@ msgid "https://zinndigital.com"
 msgstr "https://zinndigital.com"
 
 #. translators: %d: HTTP status code returned by the hosting API.
-#: includes/class-client.php:163
+#: includes/class-client.php:179
 #, php-format
 msgid "The hosting platform answered with status %d."
 msgstr "Platform hosting merespons dengan status %d."
@@ -94,19 +94,164 @@ msgstr "Tersedia — %1$s %2$s untuk tahun pertama"
 msgid "Register it"
 msgstr "Daftarkan"
 
-#: includes/class-panel-link.php:67
-msgid "Manage my hosting"
-msgstr "Kelola hosting saya"
+#: includes/class-my-hosting.php:120
+msgid "My hosting"
+msgstr "Hosting saya"
 
-#: includes/class-panel-link.php:91
+#: includes/class-my-hosting.php:133
+msgid "Pending"
+msgstr "Tertunda"
+
+#: includes/class-my-hosting.php:134
+msgid "Being set up"
+msgstr "Sedang disiapkan"
+
+#: includes/class-my-hosting.php:135
+msgid "Active"
+msgstr "Aktif"
+
+#: includes/class-my-hosting.php:136
+msgid "Restricted"
+msgstr "Dibatasi"
+
+#: includes/class-my-hosting.php:137
+msgid "Suspended"
+msgstr "Ditangguhkan"
+
+#: includes/class-my-hosting.php:138
+msgid "Offline for a security review"
+msgstr "Offline untuk peninjauan keamanan"
+
+#: includes/class-my-hosting.php:139
+msgid "Set-up failed, please contact us"
+msgstr "Penyiapan gagal, silakan hubungi kami"
+
+#: includes/class-my-hosting.php:140
+msgid "Being deleted"
+msgstr "Sedang dihapus"
+
+#: includes/class-my-hosting.php:141
+msgid "Deleted"
+msgstr "Dihapus"
+
+#: includes/class-my-hosting.php:153
+msgid "Unknown"
+msgstr "Tidak diketahui"
+
+#: includes/class-my-hosting.php:175
+msgid "Details are not available right now"
+msgstr "Rincian saat ini tidak tersedia"
+
+#: includes/class-my-hosting.php:214
+msgid "We have sent a confirmation link to your email address. Open it to add those services to your account."
+msgstr "Kami telah mengirimkan tautan konfirmasi ke alamat email Anda. Buka tautan tersebut untuk menambahkan layanan tersebut ke akun Anda."
+
+#: includes/class-my-hosting.php:215
+msgid "The hosting services are now in your account."
+msgstr "Layanan hosting sekarang berada di akun Anda."
+
+#: includes/class-my-hosting.php:216
+msgid "That confirmation link has expired or was already used. Please ask for a new one."
+msgstr "Tautan konfirmasi tersebut telah kedaluwarsa atau sudah digunakan. Silakan minta tautan baru."
+
+#: includes/class-my-hosting.php:217
+msgid "We could not send the confirmation email. Please try again later."
+msgstr "Kami tidak dapat mengirimkan email konfirmasi. Silakan coba lagi nanti."
+
+#: includes/class-my-hosting.php:232
+msgid "Add the hosting you bought as a guest to this account?"
+msgstr "Tambahkan hosting yang Anda beli sebagai tamu ke akun ini?"
+
+#: includes/class-my-hosting.php:238
+msgid "Confirm"
+msgstr "Konfirmasi"
+
+#. translators: %d: number of hosting orders placed as a guest.
+#: includes/class-my-hosting.php:249
+#, php-format
+msgid "You placed %d hosting order as a guest with this email address. Add it to your account?"
+msgid_plural "You placed %d hosting orders as a guest with this email address. Add them to your account?"
+msgstr[0] "Anda telah membuat %d pesanan hosting sebagai tamu dengan alamat email ini. Tambahkan ke akun Anda?"
+
+#: includes/class-my-hosting.php:262
+msgid "Send me a confirmation link"
+msgstr "Kirimkan saya tautan konfirmasi"
+
+#: includes/class-my-hosting.php:285
+msgid "You have no hosting services yet."
+msgstr "Anda belum memiliki layanan hosting."
+
+#: includes/class-my-hosting.php:288
+msgid "Website"
+msgstr "Situs Web"
+
+#: includes/class-my-hosting.php:289
+msgid "Status"
+msgstr "Status"
+
+#: includes/class-my-hosting.php:290
+msgid "Plan"
+msgstr "Paket"
+
+#: includes/class-my-hosting.php:291
+msgid "Disk used"
+msgstr "Disk yang digunakan"
+
+#: includes/class-my-hosting.php:292
+msgid "Bandwidth used"
+msgstr "Bandwidth terpakai"
+
+#: includes/class-my-hosting.php:293
+msgid "Panel"
+msgstr "Panel"
+
+#: includes/class-my-hosting.php:308
+msgid "Sign in"
+msgstr "Masuk"
+
+#: includes/class-my-hosting.php:423
+#: includes/class-my-hosting.php:467
+#: includes/class-panel-link.php:101
 msgid "Please sign in first."
 msgstr "Silakan masuk terlebih dahulu."
 
-#: includes/class-panel-link.php:98
+#. translators: %s: the shop's name.
+#: includes/class-my-hosting.php:449
+#, php-format
+msgid "Confirm: add your hosting to your %s account"
+msgstr "Konfirmasi: tambahkan hosting Anda ke akun %s Anda"
+
+#. translators: 1: number of orders, 2: confirmation link.
+#: includes/class-my-hosting.php:452
+#, php-format
+msgid ""
+"You asked to add %1$d hosting order(s) you placed as a guest to your account.\n"
+"\n"
+"To confirm, open this link within one hour, sign in if asked, and press Confirm:\n"
+"%2$s\n"
+"\n"
+"If you did not ask for this, ignore this email and nothing changes."
+msgstr ""
+"Anda telah meminta untuk menambahkan %1$d pesanan hosting yang Anda buat sebagai tamu ke akun Anda.\n"
+"\n"
+"Untuk mengonfirmasi, buka tautan ini dalam waktu satu jam, masuk jika diminta, dan tekan Konfirmasi:\n"
+"%2$s\n"
+"\n"
+"Jika Anda tidak memintanya, abaikan email ini dan tidak ada yang akan berubah."
+
+#: includes/class-my-hosting.php:488
+msgid "The customer confirmed by email that this guest order is theirs; it is now in their account."
+msgstr "Pelanggan telah mengonfirmasi melalui email bahwa pesanan tamu ini adalah miliknya; sekarang sudah ada di akun mereka."
+
+#: includes/class-panel-link.php:76
+msgid "Manage my hosting"
+msgstr "Kelola hosting saya"
+
+#: includes/class-panel-link.php:111
 msgid "This account is not linked to a hosting service yet."
 msgstr "Akun ini belum ditautkan ke layanan hosting."
 
-#: includes/class-panel-link.php:108
+#: includes/class-panel-link.php:121
 msgid "The hosting platform did not return a sign-in link."
 msgstr "Platform hosting tidak mengembalikan tautan masuk."
 
@@ -129,17 +274,17 @@ msgstr "Penataan Gaya"
 
 #: includes/class-settings.php:141
 #: includes/class-settings.php:159
-#: includes/mcp-kit/class-server.php:322
+#: includes/mcp-kit/class-server.php:362
 msgid "AI agents (MCP)"
 msgstr "Agen AI (MCP)"
 
 #: includes/class-settings.php:160
-#: includes/mcp-kit/class-server.php:331
+#: includes/mcp-kit/class-server.php:371
 msgid "Allow AI agents (MCP)"
 msgstr "Izinkan agen AI (MCP)"
 
 #: includes/class-settings.php:161
-#: includes/mcp-kit/class-server.php:333
+#: includes/mcp-kit/class-server.php:373
 msgid "Off: the tools below and their REST routes are not registered at all."
 msgstr "Nonaktif: alat di bawah ini dan rute REST-nya sama sekali tidak terdaftar."
 
@@ -330,101 +475,141 @@ msgstr "Tidak terhubung: %s"
 msgid "Connected. Your reseller programme is %s."
 msgstr "Terhubung. Program reseller Anda adalah %s."
 
-#: includes/class-woocommerce-provisioning.php:121
+#: includes/class-woocommerce-lifecycle.php:121
+msgid "Hosting suspended on Zinn®."
+msgstr "Hosting ditangguhkan di Zinn®."
+
+#: includes/class-woocommerce-lifecycle.php:130
+msgid "Not released: Zinn® holds this site (abuse, security or account hold). Only Zinn® support can release it."
+msgstr "Tidak dirilis: Zinn® menahan situs ini (penyalahgunaan, keamanan, atau penahanan akun). Hanya dukungan Zinn® yang dapat merilisnya."
+
+#: includes/class-woocommerce-lifecycle.php:140
+msgid "Hosting unsuspended on Zinn®."
+msgstr "Penangguhan hosting dibatalkan di Zinn®."
+
+#: includes/class-woocommerce-lifecycle.php:148
+msgid "Hosting was already deleted on Zinn®."
+msgstr "Hosting sudah dihapus di Zinn®."
+
+#: includes/class-woocommerce-lifecycle.php:161
+msgid "Zinn® did not report this service's domain, so the deletion could not be confirmed. Nothing was changed."
+msgstr "Zinn® tidak melaporkan domain layanan ini, sehingga penghapusan tidak dapat dikonfirmasi. Tidak ada yang diubah."
+
+#: includes/class-woocommerce-lifecycle.php:176
+msgid "Hosting deletion scheduled on Zinn®."
+msgstr "Penghapusan hosting dijadwalkan di Zinn®."
+
+#. translators: %s: date and time the hosting will be deleted.
+#: includes/class-woocommerce-lifecycle.php:178
+#, php-format
+msgid "Hosting deletion scheduled on Zinn® for %s. Until then it can be cancelled from the Zinn® panel."
+msgstr "Penghapusan hosting dijadwalkan di Zinn® untuk %s. Hingga saat itu, proses ini dapat dibatalkan dari panel Zinn®."
+
+#: includes/class-woocommerce-lifecycle.php:199
+msgid "The new product has no Zinn® package, so the plan was not changed on Zinn®."
+msgstr "Produk baru tidak memiliki paket Zinn®, sehingga paket tidak diubah di Zinn®."
+
+#. translators: %s: Zinn package code.
+#: includes/class-woocommerce-lifecycle.php:211
+#, php-format
+msgid "Hosting plan changed on Zinn® to %s."
+msgstr "Paket hosting di Zinn® diubah menjadi %s."
+
+#: includes/class-woocommerce-provisioning.php:126
 msgid "No Zinn® API key is configured, so nothing was provisioned."
 msgstr "Tidak ada kunci API Zinn® yang dikonfigurasi, sehingga tidak ada yang disediakan."
 
-#: includes/class-woocommerce-provisioning.php:138
+#: includes/class-woocommerce-provisioning.php:143
 msgid "This order did not include a domain name, so there was nothing to provision."
 msgstr "Pesanan ini tidak menyertakan nama domain, sehingga tidak ada yang perlu disediakan."
 
 #. translators: 1: domain name, 2: hosting service id.
-#: includes/class-woocommerce-provisioning.php:166
+#: includes/class-woocommerce-provisioning.php:171
 #, php-format
 msgid "Zinn® hosting provisioned for %1$s (service %2$s)."
 msgstr "Hosting Zinn® telah disediakan untuk %1$s (layanan %2$s)."
 
 #. translators: %s: the package (plan code) set on the product.
-#: includes/class-woocommerce-provisioning.php:224
+#: includes/class-woocommerce-provisioning.php:229
 #, php-format
 msgid "The hosting platform did not put the client on package \"%s\", so no site was created."
 msgstr "Platform hosting tidak menempatkan klien pada paket \"%s\", sehingga tidak ada situs yang dibuat."
 
-#: includes/class-woocommerce-provisioning.php:239
+#: includes/class-woocommerce-provisioning.php:244
 msgid "The hosting platform did not return a site."
 msgstr "Platform hosting tidak mengembalikan situs."
 
-#: includes/class-woocommerce-provisioning.php:290
+#: includes/class-woocommerce-provisioning.php:295
 msgid "This hosting product has no Zinn® package, so nothing was provisioned and no client account was created. Choose a package in the product's Inventory tab, then set the order back to Processing."
 msgstr "Produk hosting ini tidak memiliki paket Zinn®, sehingga tidak ada yang disiapkan dan tidak ada akun klien yang dibuat. Pilih paket di tab Inventaris produk, lalu kembalikan pesanan ke Sedang Diproses."
 
-#: includes/class-woocommerce-provisioning.php:342
+#: includes/class-woocommerce-provisioning.php:347
 msgid "The hosting platform did not return a client account."
 msgstr "Platform hosting tidak mengembalikan akun klien."
 
 #. translators: %s: the reason provisioning failed.
-#: includes/class-woocommerce-provisioning.php:447
+#: includes/class-woocommerce-provisioning.php:452
 #, php-format
 msgid "Zinn® hosting was NOT provisioned: %s"
 msgstr "Hosting Zinn® TIDAK disediakan: %s"
 
-#: includes/class-woocommerce-provisioning.php:463
+#: includes/class-woocommerce-provisioning.php:468
 msgid "Zinn® product line"
 msgstr "Lini produk Zinn®"
 
-#: includes/class-woocommerce-provisioning.php:464
+#: includes/class-woocommerce-provisioning.php:469
 msgid "The Zinn® product line to provision when this product is bought. Leave blank to use the default from the plugin settings."
 msgstr "Lini produk Zinn® yang akan disediakan saat produk ini dibeli. Biarkan kosong untuk menggunakan nilai bawaan dari pengaturan plugin."
 
-#: includes/class-woocommerce-provisioning.php:476
+#: includes/class-woocommerce-provisioning.php:481
 msgid "Zinn® stack"
 msgstr "Tumpukan Zinn®"
 
-#: includes/class-woocommerce-provisioning.php:477
+#: includes/class-woocommerce-provisioning.php:482
 msgid "What the site is built on. WordPress unless you choose otherwise."
 msgstr "Platform dasar situs ini. WordPress, kecuali Anda memilih yang lain."
 
-#: includes/class-woocommerce-provisioning.php:484
+#: includes/class-woocommerce-provisioning.php:489
 msgid "Required for hosting: the package your client is put on. It sets their allowances and the line on your wholesale statement. An order for a product with no package is not provisioned."
 msgstr "Diperlukan untuk hosting: paket tempat klien Anda ditempatkan. Ini menetapkan batas kuota mereka dan baris pada laporan grosir Anda. Pesanan untuk produk tanpa paket tidak akan diproses."
 
-#: includes/class-woocommerce-provisioning.php:491
+#: includes/class-woocommerce-provisioning.php:496
 msgid "Zinn® package (plan code)"
 msgstr "Paket Zinn® (kode paket)"
 
-#: includes/class-woocommerce-provisioning.php:500
+#: includes/class-woocommerce-provisioning.php:505
 msgid "Zinn® package"
 msgstr "Paket Zinn®"
 
-#: includes/class-woocommerce-provisioning.php:503
+#: includes/class-woocommerce-provisioning.php:508
 msgid "Choose a package"
 msgstr "Pilih paket"
 
-#: includes/class-woocommerce-provisioning.php:511
+#: includes/class-woocommerce-provisioning.php:516
 msgid "Zinn® billing interval"
 msgstr "Interval penagihan Zinn®"
 
-#: includes/class-woocommerce-provisioning.php:512
+#: includes/class-woocommerce-provisioning.php:517
 msgid "How often the client's line appears on your wholesale statement."
 msgstr "Seberapa sering baris klien muncul di laporan grosir Anda."
 
-#: includes/class-woocommerce-provisioning.php:515
+#: includes/class-woocommerce-provisioning.php:520
 msgid "Monthly"
 msgstr "Bulanan"
 
-#: includes/class-woocommerce-provisioning.php:516
+#: includes/class-woocommerce-provisioning.php:521
 msgid "Annual"
 msgstr "Tahunan"
 
-#: includes/class-woocommerce-provisioning.php:581
+#: includes/class-woocommerce-provisioning.php:586
 msgid "Zinn® hosting"
 msgstr "Hosting Zinn®"
 
-#: includes/class-woocommerce-provisioning.php:605
+#: includes/class-woocommerce-provisioning.php:610
 msgid "Service id"
 msgstr "ID Layanan"
 
-#: includes/class-woocommerce-provisioning.php:612
+#: includes/class-woocommerce-provisioning.php:617
 msgid "Nothing provisioned for this order."
 msgstr "Tidak ada yang disediakan untuk pesanan ini."
 
@@ -765,54 +950,74 @@ msgstr "Pembaruan yang diunduh gagal dalam pemeriksaan integritas dan tidak dipa
 msgid "The action could not be completed. Try again, and if it keeps failing, contact the site administrator."
 msgstr "Tindakan tidak dapat diselesaikan. Silakan coba lagi, dan jika masih gagal, hubungi administrator situs."
 
-#: includes/mcp-kit/class-oauth.php:726
-#: includes/mcp-kit/class-oauth.php:737
+#: includes/mcp-kit/class-oauth.php:727
+#: includes/mcp-kit/class-oauth.php:738
 msgid "Connect an AI app"
 msgstr "Hubungkan aplikasi AI"
 
-#: includes/mcp-kit/class-oauth.php:739
-#: includes/mcp-kit/class-oauth.php:745
-#: includes/mcp-kit/class-oauth.php:786
+#: includes/mcp-kit/class-oauth.php:740
+#: includes/mcp-kit/class-oauth.php:746
+#: includes/mcp-kit/class-oauth.php:787
 msgid "This connection request has expired. Go back to the app and start connecting again."
 msgstr "Permintaan koneksi ini telah kedaluwarsa. Silakan kembali ke aplikasi dan mulai menghubungkan lagi."
 
 #. translators: 1: the AI app's name, 2: the plugin's MCP server name, 3: the WordPress user's display name.
-#: includes/mcp-kit/class-oauth.php:753
+#: includes/mcp-kit/class-oauth.php:754
 #, php-format
 msgid "%1$s is asking to use %2$s on this site as %3$s. It can do only what your WordPress account is allowed to do, and you can disconnect it at any time from the AI agents (MCP) settings."
 msgstr "%1$s meminta izin untuk menggunakan %2$s di situs ini sebagai %3$s. Aplikasi ini hanya dapat melakukan hal-hal yang diizinkan untuk akun WordPress Anda, dan Anda dapat memutuskannya kapan saja dari pengaturan agen AI (MCP)."
 
 #. translators: 1: the AI app's name, 2: a domain name.
-#: includes/mcp-kit/class-oauth.php:756
+#: includes/mcp-kit/class-oauth.php:757
 #, php-format
 msgid "%1$s identified itself from %2$s."
 msgstr "%1$s mengidentifikasi dirinya dari %2$s."
 
 #. translators: 1: the AI app's name, 2: a domain name.
-#: includes/mcp-kit/class-oauth.php:759
+#: includes/mcp-kit/class-oauth.php:760
 #, php-format
 msgid "%1$s registered itself automatically. Only continue if you started this from %2$s."
 msgstr "%1$s mendaftarkan dirinya secara otomatis. Lanjutkan hanya jika Anda memulainya dari %2$s."
 
-#: includes/mcp-kit/class-oauth.php:763
+#: includes/mcp-kit/class-oauth.php:764
 msgid "Your account cannot use these tools on this site. Ask an administrator."
 msgstr "Akun Anda tidak dapat menggunakan alat-alat ini di situs ini. Hubungi administrator."
 
 #. translators: %s: a domain name.
-#: includes/mcp-kit/class-oauth.php:766
+#: includes/mcp-kit/class-oauth.php:767
 #, php-format
 msgid "After you answer you will go back to %s."
 msgstr "Setelah Anda menjawab, Anda akan kembali ke %s."
 
 #. translators: %s: the AI app's name.
-#: includes/mcp-kit/class-oauth.php:771
+#: includes/mcp-kit/class-oauth.php:772
 #, php-format
 msgid "Allow %s"
 msgstr "Izinkan %s"
 
-#: includes/mcp-kit/class-oauth.php:772
+#: includes/mcp-kit/class-oauth.php:773
 msgid "Do not allow"
 msgstr "Jangan izinkan"
+
+#: includes/mcp-kit/class-oauth.php:1194
+msgid "Claude and ChatGPT: sign in instead"
+msgstr "Claude dan ChatGPT: masuk sebagai gantinya"
+
+#: includes/mcp-kit/class-oauth.php:1195
+msgid "Add the connection address as a custom connector in Claude, or as a custom MCP server in ChatGPT. They open this site so you can approve them; no password to copy."
+msgstr "Tambahkan alamat koneksi sebagai konektor kustom di Claude, atau sebagai server MCP kustom di ChatGPT. Keduanya akan membuka situs ini agar Anda dapat menyetujuinya; tidak ada kata sandi yang perlu disalin."
+
+#: includes/mcp-kit/class-oauth.php:1197
+msgid "AI apps connected to your account:"
+msgstr "Aplikasi AI yang terhubung ke akun Anda:"
+
+#: includes/mcp-kit/class-oauth.php:1206
+msgid "Disconnect"
+msgstr "Putuskan sambungan"
+
+#: includes/mcp-kit/class-oauth.php:1212
+msgid "Other AI apps: an application password"
+msgstr "Aplikasi AI lainnya: kata sandi aplikasi"
 
 #: includes/mcp-kit/class-rest-bridge.php:351
 msgid "A required value is missing or has the wrong form. Check the ability's input schema."
@@ -822,65 +1027,45 @@ msgstr "Nilai yang diperlukan tidak ada atau memiliki format yang salah. Periksa
 msgid "The site refused the request."
 msgstr "Situs menolak permintaan tersebut."
 
-#: includes/mcp-kit/class-server.php:124
+#: includes/mcp-kit/class-server.php:159
 msgid "Unknown tool."
 msgstr "Alat tidak dikenal."
 
-#: includes/mcp-kit/class-server.php:323
+#: includes/mcp-kit/class-server.php:363
 msgid "Let AI assistants such as Claude, Cursor or VS Code work on this site for you through MCP (Model Context Protocol). They sign in as a WordPress user (Claude and ChatGPT by approving them here, others with an application password) and can do only what that user is allowed to do."
 msgstr "Izinkan asisten AI seperti Claude, Cursor, atau VS Code bekerja di situs ini untuk Anda melalui MCP (Model Context Protocol). Mereka masuk sebagai pengguna WordPress (Claude dan ChatGPT dengan menyetujuinya di sini, yang lain dengan kata sandi aplikasi) dan hanya dapat melakukan apa yang diizinkan untuk pengguna tersebut."
 
-#: includes/mcp-kit/class-server.php:325
+#: includes/mcp-kit/class-server.php:365
 msgid "AI agents need WordPress 6.9 or later. Update WordPress to use them."
 msgstr "Agen AI memerlukan WordPress 6.9 atau lebih baru. Perbarui WordPress untuk menggunakannya."
 
-#: includes/mcp-kit/class-server.php:338
+#: includes/mcp-kit/class-server.php:378
 msgid "Connection address (MCP endpoint)"
 msgstr "Alamat koneksi (titik akhir MCP)"
 
-#: includes/mcp-kit/class-server.php:342
-msgid "Claude and ChatGPT: sign in instead"
-msgstr "Claude dan ChatGPT: masuk sebagai gantinya"
-
-#: includes/mcp-kit/class-server.php:343
-msgid "Add the connection address as a custom connector in Claude, or as a custom MCP server in ChatGPT. They open this site so you can approve them; no password to copy."
-msgstr "Tambahkan alamat koneksi sebagai konektor kustom di Claude, atau sebagai server MCP kustom di ChatGPT. Keduanya akan membuka situs ini agar Anda dapat menyetujuinya; tidak ada kata sandi yang perlu disalin."
-
-#: includes/mcp-kit/class-server.php:345
-msgid "AI apps connected to your account:"
-msgstr "Aplikasi AI yang terhubung ke akun Anda:"
-
-#: includes/mcp-kit/class-server.php:354
-msgid "Disconnect"
-msgstr "Putuskan sambungan"
-
-#: includes/mcp-kit/class-server.php:360
-msgid "Other AI apps: an application password"
-msgstr "Aplikasi AI lainnya: kata sandi aplikasi"
-
-#: includes/mcp-kit/class-server.php:362
+#: includes/mcp-kit/class-server.php:384
 msgid "Create an application password for your user"
 msgstr "Buat kata sandi aplikasi untuk pengguna Anda"
 
-#: includes/mcp-kit/class-server.php:363
+#: includes/mcp-kit/class-server.php:385
 msgid "Add this to your AI app’s MCP settings, with your username and that password:"
 msgstr "Tambahkan ini ke pengaturan MCP aplikasi AI Anda, dengan nama pengguna dan kata sandi tersebut:"
 
-#: includes/mcp-kit/class-server.php:365
+#: includes/mcp-kit/class-server.php:387
 msgid "VS Code: put the same entry under \"servers\" in .vscode/mcp.json, not under \"mcpServers\"."
 msgstr "VS Code: masukkan entri yang sama di bawah \"servers\" pada .vscode/mcp.json, bukan di bawah \"mcpServers\"."
 
 #. translators: %d: how many tools an AI agent can use.
-#: includes/mcp-kit/class-server.php:369
+#: includes/mcp-kit/class-server.php:391
 #, php-format
 msgid "Tools an AI agent can use here (%d):"
 msgstr "Alat yang dapat digunakan agen AI di sini (%d):"
 
-#: includes/mcp-kit/class-server.php:380
+#: includes/mcp-kit/class-server.php:402
 msgid "User guide: AI agents and MCP"
 msgstr "Panduan pengguna: Agen AI dan MCP"
 
-#: includes/mcp-kit/class-server.php:383
+#: includes/mcp-kit/class-server.php:405
 msgid "Developer docs: abilities, REST and MCP"
 msgstr "Dokumentasi pengembang: kemampuan, REST, dan MCP"
 

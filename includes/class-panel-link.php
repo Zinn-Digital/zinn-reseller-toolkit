@@ -32,6 +32,15 @@ class Panel_Link {
 	public const SERVICE_META = '_zinn_reseller_service_id';
 
 	/**
+	 * User meta key holding EVERY service id linked to the user (P7-213).
+	 *
+	 * `SERVICE_META` held one id, so a client with a second site could only ever reach the
+	 * last one provisioned. The list is the record now; `SERVICE_META` is still read, so a
+	 * link an admin set by hand before 1.7.38 keeps working.
+	 */
+	public const SERVICES_META = '_zinn_reseller_service_ids';
+
+	/**
 	 * Register the shortcode and the redirect endpoint.
 	 *
 	 * @return void
@@ -59,8 +68,8 @@ class Panel_Link {
 		if ( ! is_user_logged_in() ) {
 			return '';
 		}
-		$service = self::service_id_for( get_current_user_id() );
-		if ( '' === $service ) {
+		$services = self::services_for( get_current_user_id() );
+		if ( array() === $services ) {
 			return '';
 		}
 		$atts = shortcode_atts(
@@ -68,10 +77,11 @@ class Panel_Link {
 			is_array( $atts ) ? $atts : array(),
 			'zinn_panel_link'
 		);
-		$url  = wp_nonce_url(
-			admin_url( 'admin-post.php?action=zdrt_panel' ),
-			'zinn_reseller_panel'
-		);
+		// A client with several services is sent to the list of them in My Account, where
+		// each one has its own sign-in link; one service signs straight in, as before.
+		$url = ( count( $services ) > 1 && function_exists( 'wc_get_account_endpoint_url' ) )
+			? wc_get_account_endpoint_url( My_Hosting::ENDPOINT )
+			: self::sign_in_url( $services[0] );
 		return sprintf(
 			'<a class="zdrt-panel-link" href="%1$s" rel="nofollow noopener">%2$s</a>',
 			esc_url( $url ),
@@ -92,7 +102,10 @@ class Panel_Link {
 		}
 		check_admin_referer( 'zinn_reseller_panel' );
 
-		$service = self::service_id_for( get_current_user_id() );
+		$services = self::services_for( get_current_user_id() );
+		// phpcs:ignore WordPress.Security.NonceVerification.Recommended -- checked just above.
+		$asked   = isset( $_GET['service'] ) ? sanitize_text_field( wp_unslash( (string) $_GET['service'] ) ) : '';
+		$service = self::pick( $services, $asked );
 		if ( '' === $service ) {
 			wp_die(
 				esc_html__( 'This account is not linked to a hosting service yet.', 'zinn-reseller' ),
@@ -126,7 +139,63 @@ class Panel_Link {
 	 * @return string
 	 */
 	public static function service_id_for( int $user_id ): string {
-		return (string) get_user_meta( $user_id, self::SERVICE_META, true );
+		$services = self::services_for( $user_id );
+		return array() === $services ? '' : $services[0];
+	}
+
+	/**
+	 * Every Zinn® service id linked to a WordPress user, oldest first, no duplicates.
+	 *
+	 * @param int $user_id WordPress user id.
+	 * @return array<int,string>
+	 */
+	public static function services_for( int $user_id ): array {
+		$list   = get_user_meta( $user_id, self::SERVICES_META, true );
+		$list   = is_array( $list ) ? $list : array();
+		$single = (string) get_user_meta( $user_id, self::SERVICE_META, true );
+		if ( '' !== $single ) {
+			array_unshift( $list, $single );
+		}
+		$out = array();
+		foreach ( $list as $id ) {
+			$id = (string) $id;
+			if ( '' !== $id && ! in_array( $id, $out, true ) ) {
+				$out[] = $id;
+			}
+		}
+		return $out;
+	}
+
+	/**
+	 * The service a sign-in click is for.
+	 *
+	 * ⛔⛔ Only ever one of the user's OWN services. The id arrives in the query string, so
+	 * anything not on the user's list is refused (an empty answer, a 404); otherwise any
+	 * signed-in customer could be signed into any site whose id they could read or guess.
+	 * No id asked for means the first service, which is the pre-1.7.38 behaviour.
+	 *
+	 * @param array<int,string> $services The user's services.
+	 * @param string            $asked    The id the link named, or ''.
+	 * @return string
+	 */
+	public static function pick( array $services, string $asked ): string {
+		if ( '' === $asked ) {
+			return $services[0] ?? '';
+		}
+		return in_array( $asked, $services, true ) ? $asked : '';
+	}
+
+	/**
+	 * The nonce-protected link that signs the current user into one service when clicked.
+	 *
+	 * @param string $service_id Zinn® site id (one of the user's own).
+	 * @return string
+	 */
+	public static function sign_in_url( string $service_id ): string {
+		return wp_nonce_url(
+			admin_url( 'admin-post.php?action=zdrt_panel&service=' . rawurlencode( $service_id ) ),
+			'zinn_reseller_panel'
+		);
 	}
 
 	/**
@@ -137,6 +206,16 @@ class Panel_Link {
 	 * @return void
 	 */
 	public static function link( int $user_id, string $service_id ): void {
-		update_user_meta( $user_id, self::SERVICE_META, $service_id );
+		if ( '' === $service_id ) {
+			return;
+		}
+		$services = self::services_for( $user_id );
+		if ( ! in_array( $service_id, $services, true ) ) {
+			$services[] = $service_id;
+		}
+		update_user_meta( $user_id, self::SERVICES_META, $services );
+		if ( '' === (string) get_user_meta( $user_id, self::SERVICE_META, true ) ) {
+			update_user_meta( $user_id, self::SERVICE_META, $service_id );
+		}
 	}
 }

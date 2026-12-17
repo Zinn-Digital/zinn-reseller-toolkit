@@ -35,7 +35,7 @@ msgid "https://zinndigital.com"
 msgstr "https://zinndigital.com"
 
 #. translators: %d: HTTP status code returned by the hosting API.
-#: includes/class-client.php:163
+#: includes/class-client.php:179
 #, php-format
 msgid "The hosting platform answered with status %d."
 msgstr "Jukwaa la upangishaji lilijibu kwa hali ya %d."
@@ -94,19 +94,165 @@ msgstr "Inapatikana — %1$s %2$s kwa mwaka wa kwanza"
 msgid "Register it"
 msgstr "Isajili"
 
-#: includes/class-panel-link.php:67
-msgid "Manage my hosting"
-msgstr "Dhibiti upangishaji wangu"
+#: includes/class-my-hosting.php:120
+msgid "My hosting"
+msgstr "Upangishaji wangu"
 
-#: includes/class-panel-link.php:91
+#: includes/class-my-hosting.php:133
+msgid "Pending"
+msgstr "Inasubiri"
+
+#: includes/class-my-hosting.php:134
+msgid "Being set up"
+msgstr "Inasanidiwa"
+
+#: includes/class-my-hosting.php:135
+msgid "Active"
+msgstr "Amilifu"
+
+#: includes/class-my-hosting.php:136
+msgid "Restricted"
+msgstr "Imezuiliwa"
+
+#: includes/class-my-hosting.php:137
+msgid "Suspended"
+msgstr "Imesitishwa"
+
+#: includes/class-my-hosting.php:138
+msgid "Offline for a security review"
+msgstr "Haikopi mtandaoni kwa ukaguzi wa usalama"
+
+#: includes/class-my-hosting.php:139
+msgid "Set-up failed, please contact us"
+msgstr "Usanidi umeshindwa, tafadhali wasiliana nasi"
+
+#: includes/class-my-hosting.php:140
+msgid "Being deleted"
+msgstr "Inafutwa"
+
+#: includes/class-my-hosting.php:141
+msgid "Deleted"
+msgstr "Imeondolewa"
+
+#: includes/class-my-hosting.php:153
+msgid "Unknown"
+msgstr "Haijulikani"
+
+#: includes/class-my-hosting.php:175
+msgid "Details are not available right now"
+msgstr "Maelezo hayapatikani sasa hivi"
+
+#: includes/class-my-hosting.php:214
+msgid "We have sent a confirmation link to your email address. Open it to add those services to your account."
+msgstr "Tumetuma kiungo cha uthibitisho kwa anwani yako ya barua pepe. Kifungue ili kuongeza huduma hizo kwenye akaunti yako."
+
+#: includes/class-my-hosting.php:215
+msgid "The hosting services are now in your account."
+msgstr "Huduma za upangishaji sasa zimo kwenye akaunti yako."
+
+#: includes/class-my-hosting.php:216
+msgid "That confirmation link has expired or was already used. Please ask for a new one."
+msgstr "Kiungo hicho cha uthibitishaji kimekwisha muda wake au kimeshatumika. Tafadhali omba kipya."
+
+#: includes/class-my-hosting.php:217
+msgid "We could not send the confirmation email. Please try again later."
+msgstr "Hatuwezi kutuma barua pepe ya uthibitisho. Tafadhali jaribu tena baadaye."
+
+#: includes/class-my-hosting.php:232
+msgid "Add the hosting you bought as a guest to this account?"
+msgstr "Ongeza upangishaji ulionunua kama mgeni kwenye akaunti hii?"
+
+#: includes/class-my-hosting.php:238
+msgid "Confirm"
+msgstr "Thibitisha"
+
+#. translators: %d: number of hosting orders placed as a guest.
+#: includes/class-my-hosting.php:249
+#, php-format
+msgid "You placed %d hosting order as a guest with this email address. Add it to your account?"
+msgid_plural "You placed %d hosting orders as a guest with this email address. Add them to your account?"
+msgstr[0] "Uliweka oda %d ya upangishaji kama mgeni ukitumia anwani hii ya barua pepe. Je, ungependa kuiongeza kwenye akaunti yako?"
+msgstr[1] "Uliweka maagizo %d ya upangishaji kama mgeni ukitumia anwani hii ya barua pepe. Je, ungependa kuyaongeza kwenye akaunti yako?"
+
+#: includes/class-my-hosting.php:262
+msgid "Send me a confirmation link"
+msgstr "Nitumie kiungo cha uthibitisho"
+
+#: includes/class-my-hosting.php:285
+msgid "You have no hosting services yet."
+msgstr "Bado huna huduma zozote za upangishaji."
+
+#: includes/class-my-hosting.php:288
+msgid "Website"
+msgstr "Tovuti"
+
+#: includes/class-my-hosting.php:289
+msgid "Status"
+msgstr "Hali"
+
+#: includes/class-my-hosting.php:290
+msgid "Plan"
+msgstr "Mpango"
+
+#: includes/class-my-hosting.php:291
+msgid "Disk used"
+msgstr "Diski iliyotumika"
+
+#: includes/class-my-hosting.php:292
+msgid "Bandwidth used"
+msgstr "Kipimo data kilichotumika"
+
+#: includes/class-my-hosting.php:293
+msgid "Panel"
+msgstr "Paneli"
+
+#: includes/class-my-hosting.php:308
+msgid "Sign in"
+msgstr "Ingia"
+
+#: includes/class-my-hosting.php:423
+#: includes/class-my-hosting.php:467
+#: includes/class-panel-link.php:101
 msgid "Please sign in first."
 msgstr "Tafadhali ingia kwanza."
 
-#: includes/class-panel-link.php:98
+#. translators: %s: the shop's name.
+#: includes/class-my-hosting.php:449
+#, php-format
+msgid "Confirm: add your hosting to your %s account"
+msgstr "Thibitisha: ongeza upangishaji wako kwenye akaunti yako ya %s"
+
+#. translators: 1: number of orders, 2: confirmation link.
+#: includes/class-my-hosting.php:452
+#, php-format
+msgid ""
+"You asked to add %1$d hosting order(s) you placed as a guest to your account.\n"
+"\n"
+"To confirm, open this link within one hour, sign in if asked, and press Confirm:\n"
+"%2$s\n"
+"\n"
+"If you did not ask for this, ignore this email and nothing changes."
+msgstr ""
+"Uliomba kuongeza maagizo %1$d ya upangishaji uliyoweka kama mgeni kwenye akaunti yako.\n"
+"\n"
+"Ili kuthibitisha, fungua kiungo hiki ndani ya saa moja, ingia ukiombwa, na ubonyeze Thibitisha:\n"
+"%2$s\n"
+"\n"
+"Ikiwa hukuomba hili, puuza barua pepe hii na hakuna kitakachobadilika."
+
+#: includes/class-my-hosting.php:488
+msgid "The customer confirmed by email that this guest order is theirs; it is now in their account."
+msgstr "Mteja alithibitisha kwa barua pepe kwamba agizo hili la mgeni ni lake; sasa liko kwenye akaunti yake."
+
+#: includes/class-panel-link.php:76
+msgid "Manage my hosting"
+msgstr "Dhibiti upangishaji wangu"
+
+#: includes/class-panel-link.php:111
 msgid "This account is not linked to a hosting service yet."
 msgstr "Akaunti hii bado haijaunganishwa na huduma ya upangishaji."
 
-#: includes/class-panel-link.php:108
+#: includes/class-panel-link.php:121
 msgid "The hosting platform did not return a sign-in link."
 msgstr "Jukwaa la upangishaji halikurudisha kiungo cha kuingia."
 
@@ -129,17 +275,17 @@ msgstr "Mtindo"
 
 #: includes/class-settings.php:141
 #: includes/class-settings.php:159
-#: includes/mcp-kit/class-server.php:322
+#: includes/mcp-kit/class-server.php:362
 msgid "AI agents (MCP)"
 msgstr "Mawakala wa AI (MCP)"
 
 #: includes/class-settings.php:160
-#: includes/mcp-kit/class-server.php:331
+#: includes/mcp-kit/class-server.php:371
 msgid "Allow AI agents (MCP)"
 msgstr "Ruhusu mawakala wa AI (MCP)"
 
 #: includes/class-settings.php:161
-#: includes/mcp-kit/class-server.php:333
+#: includes/mcp-kit/class-server.php:373
 msgid "Off: the tools below and their REST routes are not registered at all."
 msgstr "Imezimwa: zana zilizo hapa chini na njia zao za REST hazijasajiliwa kabisa."
 
@@ -331,101 +477,141 @@ msgstr "Haijaunganishwa: %s"
 msgid "Connected. Your reseller programme is %s."
 msgstr "Imeunganishwa. Mpango wako wa muuzaji ni %s."
 
-#: includes/class-woocommerce-provisioning.php:121
+#: includes/class-woocommerce-lifecycle.php:121
+msgid "Hosting suspended on Zinn®."
+msgstr "Upangishaji umesitishwa kwenye Zinn®."
+
+#: includes/class-woocommerce-lifecycle.php:130
+msgid "Not released: Zinn® holds this site (abuse, security or account hold). Only Zinn® support can release it."
+msgstr "Haijatolewa: Zinn® inashikilia tovuti hii (matumizi mabaya, usalama au kuzuiliwa kwa akaunti). Usaidizi wa Zinn® pekee ndio unaoweza kuitoa."
+
+#: includes/class-woocommerce-lifecycle.php:140
+msgid "Hosting unsuspended on Zinn®."
+msgstr "Kusimamishwa kwa upangishaji kumeondolewa kwenye Zinn®."
+
+#: includes/class-woocommerce-lifecycle.php:148
+msgid "Hosting was already deleted on Zinn®."
+msgstr "Upangishaji ulikuwa tayari umefutwa kwenye Zinn®."
+
+#: includes/class-woocommerce-lifecycle.php:161
+msgid "Zinn® did not report this service's domain, so the deletion could not be confirmed. Nothing was changed."
+msgstr "Zinn® haikuripoti kikoa cha huduma hii, kwa hivyo ufutaji haungeweza kuthibitishwa. Hakuna kilichobadilishwa."
+
+#: includes/class-woocommerce-lifecycle.php:176
+msgid "Hosting deletion scheduled on Zinn®."
+msgstr "Ufutaji wa upangishaji umeratibiwa kwenye Zinn®."
+
+#. translators: %s: date and time the hosting will be deleted.
+#: includes/class-woocommerce-lifecycle.php:178
+#, php-format
+msgid "Hosting deletion scheduled on Zinn® for %s. Until then it can be cancelled from the Zinn® panel."
+msgstr "Ufutaji wa upangishaji umeratibiwa kwenye Zinn® tarehe %s. Hadi wakati huo unaweza kughairiwa kutoka kwa paneli ya Zinn®."
+
+#: includes/class-woocommerce-lifecycle.php:199
+msgid "The new product has no Zinn® package, so the plan was not changed on Zinn®."
+msgstr "Bidhaa mpya haina kifurushi cha Zinn®, kwa hivyo mpango haukubadilishwa kwenye Zinn®."
+
+#. translators: %s: Zinn package code.
+#: includes/class-woocommerce-lifecycle.php:211
+#, php-format
+msgid "Hosting plan changed on Zinn® to %s."
+msgstr "Mpango wa upangishaji kwenye Zinn® umebadilishwa kuwa %s."
+
+#: includes/class-woocommerce-provisioning.php:126
 msgid "No Zinn® API key is configured, so nothing was provisioned."
 msgstr "Hakuna ufunguo wa API wa Zinn® uliosanidiwa, kwa hivyo hakuna kilichoandaliwa."
 
-#: includes/class-woocommerce-provisioning.php:138
+#: includes/class-woocommerce-provisioning.php:143
 msgid "This order did not include a domain name, so there was nothing to provision."
 msgstr "Agizo hili halikujumuisha jina la kikoa, kwa hivyo hapakuwa na chochote cha kuandaa."
 
 #. translators: 1: domain name, 2: hosting service id.
-#: includes/class-woocommerce-provisioning.php:166
+#: includes/class-woocommerce-provisioning.php:171
 #, php-format
 msgid "Zinn® hosting provisioned for %1$s (service %2$s)."
 msgstr "Upangishaji wa Zinn® umetolewa kwa ajili ya %1$s (huduma %2$s)."
 
 #. translators: %s: the package (plan code) set on the product.
-#: includes/class-woocommerce-provisioning.php:224
+#: includes/class-woocommerce-provisioning.php:229
 #, php-format
 msgid "The hosting platform did not put the client on package \"%s\", so no site was created."
 msgstr "Jukwaa la upangishaji halikumweka mteja kwenye kifurushi \"%s\", kwa hivyo hakuna tovuti iliyoundwa."
 
-#: includes/class-woocommerce-provisioning.php:239
+#: includes/class-woocommerce-provisioning.php:244
 msgid "The hosting platform did not return a site."
 msgstr "Jukwaa la upangishaji halikurudisha tovuti."
 
-#: includes/class-woocommerce-provisioning.php:290
+#: includes/class-woocommerce-provisioning.php:295
 msgid "This hosting product has no Zinn® package, so nothing was provisioned and no client account was created. Choose a package in the product's Inventory tab, then set the order back to Processing."
 msgstr "Bidhaa hii ya upangishaji haina kifurushi cha Zinn®, kwa hivyo hakuna kilichoandaliwa na hakuna akaunti ya mteja iliyoundwa. Chagua kifurushi katika kichupo cha Bidhaa cha Orodha, kisha uweke agizo tena liwe Linachakatwa."
 
-#: includes/class-woocommerce-provisioning.php:342
+#: includes/class-woocommerce-provisioning.php:347
 msgid "The hosting platform did not return a client account."
 msgstr "Jukwaa la upangishaji halikurudisha akaunti ya mteja."
 
 #. translators: %s: the reason provisioning failed.
-#: includes/class-woocommerce-provisioning.php:447
+#: includes/class-woocommerce-provisioning.php:452
 #, php-format
 msgid "Zinn® hosting was NOT provisioned: %s"
 msgstr "Upangishaji wa Zinn® HAUJATAYARISHWA: %s"
 
-#: includes/class-woocommerce-provisioning.php:463
+#: includes/class-woocommerce-provisioning.php:468
 msgid "Zinn® product line"
 msgstr "Mfululizo wa bidhaa za Zinn®"
 
-#: includes/class-woocommerce-provisioning.php:464
+#: includes/class-woocommerce-provisioning.php:469
 msgid "The Zinn® product line to provision when this product is bought. Leave blank to use the default from the plugin settings."
 msgstr "Msururu wa bidhaa za Zinn® utakaotolewa bidhaa hii itakaponunuliwa. Acha wazi ili kutumia chaguomsingi kutoka kwa mipangilio ya programu-jalizi."
 
-#: includes/class-woocommerce-provisioning.php:476
+#: includes/class-woocommerce-provisioning.php:481
 msgid "Zinn® stack"
 msgstr "Rafu ya Zinn®"
 
-#: includes/class-woocommerce-provisioning.php:477
+#: includes/class-woocommerce-provisioning.php:482
 msgid "What the site is built on. WordPress unless you choose otherwise."
 msgstr "Kile tovuti ilivyojengwa juu yake. WordPress isipokuwa ukichagua vinginevyo."
 
-#: includes/class-woocommerce-provisioning.php:484
+#: includes/class-woocommerce-provisioning.php:489
 msgid "Required for hosting: the package your client is put on. It sets their allowances and the line on your wholesale statement. An order for a product with no package is not provisioned."
 msgstr "Inahitajika kwa upangishaji: kifurushi ambacho mteja wako anawekwa. Huweka posho zao na mstari kwenye taarifa yako ya jumla. Agizo la bidhaa isiyo na kifurushi halitekelezwi."
 
-#: includes/class-woocommerce-provisioning.php:491
+#: includes/class-woocommerce-provisioning.php:496
 msgid "Zinn® package (plan code)"
 msgstr "Kifurushi cha Zinn® (msimbo wa mpango)"
 
-#: includes/class-woocommerce-provisioning.php:500
+#: includes/class-woocommerce-provisioning.php:505
 msgid "Zinn® package"
 msgstr "Kifurushi cha Zinn®"
 
-#: includes/class-woocommerce-provisioning.php:503
+#: includes/class-woocommerce-provisioning.php:508
 msgid "Choose a package"
 msgstr "Chagua kifurushi"
 
-#: includes/class-woocommerce-provisioning.php:511
+#: includes/class-woocommerce-provisioning.php:516
 msgid "Zinn® billing interval"
 msgstr "Muda wa kutoa bili wa Zinn®"
 
-#: includes/class-woocommerce-provisioning.php:512
+#: includes/class-woocommerce-provisioning.php:517
 msgid "How often the client's line appears on your wholesale statement."
 msgstr "Ni mara ngapi mstari wa mteja huonekana kwenye taarifa yako ya jumla."
 
-#: includes/class-woocommerce-provisioning.php:515
+#: includes/class-woocommerce-provisioning.php:520
 msgid "Monthly"
 msgstr "Kila mwezi"
 
-#: includes/class-woocommerce-provisioning.php:516
+#: includes/class-woocommerce-provisioning.php:521
 msgid "Annual"
 msgstr "Kila mwaka"
 
-#: includes/class-woocommerce-provisioning.php:581
+#: includes/class-woocommerce-provisioning.php:586
 msgid "Zinn® hosting"
 msgstr "Ukaribishaji wa Zinn®"
 
-#: includes/class-woocommerce-provisioning.php:605
+#: includes/class-woocommerce-provisioning.php:610
 msgid "Service id"
 msgstr "Kitambulisho cha huduma"
 
-#: includes/class-woocommerce-provisioning.php:612
+#: includes/class-woocommerce-provisioning.php:617
 msgid "Nothing provisioned for this order."
 msgstr "Hakuna kilichoandaliwa kwa agizo hili."
 
@@ -767,54 +953,74 @@ msgstr "Sasisho lililopakuliwa limeshindwa kukaguliwa uadilifu wake na halijasak
 msgid "The action could not be completed. Try again, and if it keeps failing, contact the site administrator."
 msgstr "Kitendo hakikuweza kukamilika. Jaribu tena, na kikiendelea kushindwa, wasiliana na msimamizi wa tovuti."
 
-#: includes/mcp-kit/class-oauth.php:726
-#: includes/mcp-kit/class-oauth.php:737
+#: includes/mcp-kit/class-oauth.php:727
+#: includes/mcp-kit/class-oauth.php:738
 msgid "Connect an AI app"
 msgstr "Unganisha programu ya AI"
 
-#: includes/mcp-kit/class-oauth.php:739
-#: includes/mcp-kit/class-oauth.php:745
-#: includes/mcp-kit/class-oauth.php:786
+#: includes/mcp-kit/class-oauth.php:740
+#: includes/mcp-kit/class-oauth.php:746
+#: includes/mcp-kit/class-oauth.php:787
 msgid "This connection request has expired. Go back to the app and start connecting again."
 msgstr "Ombi hili la muunganisho limekwisha muda wake. Rudi kwenye programu na uanze kuunganisha tena."
 
 #. translators: 1: the AI app's name, 2: the plugin's MCP server name, 3: the WordPress user's display name.
-#: includes/mcp-kit/class-oauth.php:753
+#: includes/mcp-kit/class-oauth.php:754
 #, php-format
 msgid "%1$s is asking to use %2$s on this site as %3$s. It can do only what your WordPress account is allowed to do, and you can disconnect it at any time from the AI agents (MCP) settings."
 msgstr "%1$s inaomba kutumia %2$s kwenye tovuti hii kama %3$s. Inaweza kufanya kile tu ambacho akaunti yako ya WordPress inaruhusiwa kufanya, na unaweza kuiondoa wakati wowote kutoka kwenye mipangilio ya mawakala wa AI (MCP)."
 
 #. translators: 1: the AI app's name, 2: a domain name.
-#: includes/mcp-kit/class-oauth.php:756
+#: includes/mcp-kit/class-oauth.php:757
 #, php-format
 msgid "%1$s identified itself from %2$s."
 msgstr "%1$s imejitambulisha kutoka %2$s."
 
 #. translators: 1: the AI app's name, 2: a domain name.
-#: includes/mcp-kit/class-oauth.php:759
+#: includes/mcp-kit/class-oauth.php:760
 #, php-format
 msgid "%1$s registered itself automatically. Only continue if you started this from %2$s."
 msgstr "%1$s imejisajili yenyewe kiotomatiki. Endelea tu ikiwa ulianzisha hii kutoka %2$s."
 
-#: includes/mcp-kit/class-oauth.php:763
+#: includes/mcp-kit/class-oauth.php:764
 msgid "Your account cannot use these tools on this site. Ask an administrator."
 msgstr "Akaunti yako haiwezi kutumia zana hizi kwenye tovuti hii. Uliza msimamizi."
 
 #. translators: %s: a domain name.
-#: includes/mcp-kit/class-oauth.php:766
+#: includes/mcp-kit/class-oauth.php:767
 #, php-format
 msgid "After you answer you will go back to %s."
 msgstr "Baada ya kujibu utarudi kwenye %s."
 
 #. translators: %s: the AI app's name.
-#: includes/mcp-kit/class-oauth.php:771
+#: includes/mcp-kit/class-oauth.php:772
 #, php-format
 msgid "Allow %s"
 msgstr "Ruhusu %s"
 
-#: includes/mcp-kit/class-oauth.php:772
+#: includes/mcp-kit/class-oauth.php:773
 msgid "Do not allow"
 msgstr "Usiruhusu"
+
+#: includes/mcp-kit/class-oauth.php:1194
+msgid "Claude and ChatGPT: sign in instead"
+msgstr "Claude na ChatGPT: ingia badala yake"
+
+#: includes/mcp-kit/class-oauth.php:1195
+msgid "Add the connection address as a custom connector in Claude, or as a custom MCP server in ChatGPT. They open this site so you can approve them; no password to copy."
+msgstr "Ongeza anwani ya muunganisho kama kiunganishi maalum katika Claude, au kama seva maalum ya MCP katika ChatGPT. Zinafungua tovuti hii ili uweze kuziidhinisha; hakuna nenosiri la kunakili."
+
+#: includes/mcp-kit/class-oauth.php:1197
+msgid "AI apps connected to your account:"
+msgstr "Programu za AI zilizounganishwa kwenye akaunti yako:"
+
+#: includes/mcp-kit/class-oauth.php:1206
+msgid "Disconnect"
+msgstr "Tenganisha"
+
+#: includes/mcp-kit/class-oauth.php:1212
+msgid "Other AI apps: an application password"
+msgstr "Programu nyingine za AI: nenosiri la programu"
 
 #: includes/mcp-kit/class-rest-bridge.php:351
 msgid "A required value is missing or has the wrong form. Check the ability's input schema."
@@ -824,65 +1030,45 @@ msgstr "Thamani inayohitajika haipo au ina muundo usio sahihi. Angalia muundo wa
 msgid "The site refused the request."
 msgstr "Tovuti imekataa ombi hilo."
 
-#: includes/mcp-kit/class-server.php:124
+#: includes/mcp-kit/class-server.php:159
 msgid "Unknown tool."
 msgstr "Zana isiyojulikana."
 
-#: includes/mcp-kit/class-server.php:323
+#: includes/mcp-kit/class-server.php:363
 msgid "Let AI assistants such as Claude, Cursor or VS Code work on this site for you through MCP (Model Context Protocol). They sign in as a WordPress user (Claude and ChatGPT by approving them here, others with an application password) and can do only what that user is allowed to do."
 msgstr "Ruhusu wasaidizi wa AI kama vile Claude, Cursor au VS Code wakufanyie kazi kwenye tovuti hii kupitia MCP (Model Context Protocol). Wanaingia kama mtumiaji wa WordPress (Claude na ChatGPT kwa kuwaidhinisha hapa, wengine kwa nenosiri la programu) na wanaweza kufanya kile tu ambacho mtumiaji huyo anaruhusiwa kufanya."
 
-#: includes/mcp-kit/class-server.php:325
+#: includes/mcp-kit/class-server.php:365
 msgid "AI agents need WordPress 6.9 or later. Update WordPress to use them."
 msgstr "Wakala wa AI wanahitaji WordPress 6.9 au toleo jipya zaidi. Sasisha WordPress ili kuwatumia."
 
-#: includes/mcp-kit/class-server.php:338
+#: includes/mcp-kit/class-server.php:378
 msgid "Connection address (MCP endpoint)"
 msgstr "Anwani ya muunganisho (kikomo cha MCP)"
 
-#: includes/mcp-kit/class-server.php:342
-msgid "Claude and ChatGPT: sign in instead"
-msgstr "Claude na ChatGPT: ingia badala yake"
-
-#: includes/mcp-kit/class-server.php:343
-msgid "Add the connection address as a custom connector in Claude, or as a custom MCP server in ChatGPT. They open this site so you can approve them; no password to copy."
-msgstr "Ongeza anwani ya muunganisho kama kiunganishi maalum katika Claude, au kama seva maalum ya MCP katika ChatGPT. Zinafungua tovuti hii ili uweze kuziidhinisha; hakuna nenosiri la kunakili."
-
-#: includes/mcp-kit/class-server.php:345
-msgid "AI apps connected to your account:"
-msgstr "Programu za AI zilizounganishwa kwenye akaunti yako:"
-
-#: includes/mcp-kit/class-server.php:354
-msgid "Disconnect"
-msgstr "Tenganisha"
-
-#: includes/mcp-kit/class-server.php:360
-msgid "Other AI apps: an application password"
-msgstr "Programu nyingine za AI: nenosiri la programu"
-
-#: includes/mcp-kit/class-server.php:362
+#: includes/mcp-kit/class-server.php:384
 msgid "Create an application password for your user"
 msgstr "Unda nenosiri la programu kwa ajili ya mtumiaji wako"
 
-#: includes/mcp-kit/class-server.php:363
+#: includes/mcp-kit/class-server.php:385
 msgid "Add this to your AI app’s MCP settings, with your username and that password:"
 msgstr "Ongeza hii kwenye mipangilio ya MCP ya programu yako ya AI, pamoja na jina lako la mtumiaji na nenosiri hilo:"
 
-#: includes/mcp-kit/class-server.php:365
+#: includes/mcp-kit/class-server.php:387
 msgid "VS Code: put the same entry under \"servers\" in .vscode/mcp.json, not under \"mcpServers\"."
 msgstr "VS Code: weka ingizo sawa chini ya \"servers\" katika .vscode/mcp.json, si chini ya \"mcpServers\"."
 
 #. translators: %d: how many tools an AI agent can use.
-#: includes/mcp-kit/class-server.php:369
+#: includes/mcp-kit/class-server.php:391
 #, php-format
 msgid "Tools an AI agent can use here (%d):"
 msgstr "Zana ambazo wakala wa AI anaweza kutumia hapa (%d):"
 
-#: includes/mcp-kit/class-server.php:380
+#: includes/mcp-kit/class-server.php:402
 msgid "User guide: AI agents and MCP"
 msgstr "Mwongozo wa mtumiaji: Mawakala wa AI na MCP"
 
-#: includes/mcp-kit/class-server.php:383
+#: includes/mcp-kit/class-server.php:405
 msgid "Developer docs: abilities, REST and MCP"
 msgstr "Nyaraka za wasanidi programu: uwezo, REST na MCP"
 

@@ -35,7 +35,7 @@ msgid "https://zinndigital.com"
 msgstr "https://zinndigital.com"
 
 #. translators: %d: HTTP status code returned by the hosting API.
-#: includes/class-client.php:163
+#: includes/class-client.php:179
 #, php-format
 msgid "The hosting platform answered with status %d."
 msgstr "托管平台返回了状态 %d。"
@@ -94,19 +94,164 @@ msgstr "可用 — 首年 %1$s %2$s"
 msgid "Register it"
 msgstr "注册它"
 
-#: includes/class-panel-link.php:67
-msgid "Manage my hosting"
-msgstr "管理我的主机"
+#: includes/class-my-hosting.php:120
+msgid "My hosting"
+msgstr "我的主机托管"
 
-#: includes/class-panel-link.php:91
+#: includes/class-my-hosting.php:133
+msgid "Pending"
+msgstr "待处理"
+
+#: includes/class-my-hosting.php:134
+msgid "Being set up"
+msgstr "正在设置"
+
+#: includes/class-my-hosting.php:135
+msgid "Active"
+msgstr "有效"
+
+#: includes/class-my-hosting.php:136
+msgid "Restricted"
+msgstr "受限"
+
+#: includes/class-my-hosting.php:137
+msgid "Suspended"
+msgstr "已暂停"
+
+#: includes/class-my-hosting.php:138
+msgid "Offline for a security review"
+msgstr "因安全审查而离线"
+
+#: includes/class-my-hosting.php:139
+msgid "Set-up failed, please contact us"
+msgstr "设置失败，请联系我们"
+
+#: includes/class-my-hosting.php:140
+msgid "Being deleted"
+msgstr "正在删除"
+
+#: includes/class-my-hosting.php:141
+msgid "Deleted"
+msgstr "已删除"
+
+#: includes/class-my-hosting.php:153
+msgid "Unknown"
+msgstr "未知"
+
+#: includes/class-my-hosting.php:175
+msgid "Details are not available right now"
+msgstr "详情目前不可用"
+
+#: includes/class-my-hosting.php:214
+msgid "We have sent a confirmation link to your email address. Open it to add those services to your account."
+msgstr "我们已向您的电子邮件地址发送了确认链接。打开它以将这些服务添加到您的账户。"
+
+#: includes/class-my-hosting.php:215
+msgid "The hosting services are now in your account."
+msgstr "主机托管服务现已进入您的账户。"
+
+#: includes/class-my-hosting.php:216
+msgid "That confirmation link has expired or was already used. Please ask for a new one."
+msgstr "该确认链接已过期或已被使用。请申请新链接。"
+
+#: includes/class-my-hosting.php:217
+msgid "We could not send the confirmation email. Please try again later."
+msgstr "我们无法发送确认电子邮件。请稍后重试。"
+
+#: includes/class-my-hosting.php:232
+msgid "Add the hosting you bought as a guest to this account?"
+msgstr "将您以访客身份购买的主机托管添加到此账户？"
+
+#: includes/class-my-hosting.php:238
+msgid "Confirm"
+msgstr "确认"
+
+#. translators: %d: number of hosting orders placed as a guest.
+#: includes/class-my-hosting.php:249
+#, php-format
+msgid "You placed %d hosting order as a guest with this email address. Add it to your account?"
+msgid_plural "You placed %d hosting orders as a guest with this email address. Add them to your account?"
+msgstr[0] "您已使用此电子邮件地址作为访客提交了 %d 笔主机托管订单。是否将其添加到您的账户中？"
+
+#: includes/class-my-hosting.php:262
+msgid "Send me a confirmation link"
+msgstr "向我发送确认链接"
+
+#: includes/class-my-hosting.php:285
+msgid "You have no hosting services yet."
+msgstr "您目前没有任何主机托管服务。"
+
+#: includes/class-my-hosting.php:288
+msgid "Website"
+msgstr "网站"
+
+#: includes/class-my-hosting.php:289
+msgid "Status"
+msgstr "状态"
+
+#: includes/class-my-hosting.php:290
+msgid "Plan"
+msgstr "方案"
+
+#: includes/class-my-hosting.php:291
+msgid "Disk used"
+msgstr "已用磁盘空间"
+
+#: includes/class-my-hosting.php:292
+msgid "Bandwidth used"
+msgstr "已用带宽"
+
+#: includes/class-my-hosting.php:293
+msgid "Panel"
+msgstr "面板"
+
+#: includes/class-my-hosting.php:308
+msgid "Sign in"
+msgstr "登录"
+
+#: includes/class-my-hosting.php:423
+#: includes/class-my-hosting.php:467
+#: includes/class-panel-link.php:101
 msgid "Please sign in first."
 msgstr "请先登录。"
 
-#: includes/class-panel-link.php:98
+#. translators: %s: the shop's name.
+#: includes/class-my-hosting.php:449
+#, php-format
+msgid "Confirm: add your hosting to your %s account"
+msgstr "确认：将您的主机托管添加到您的 %s 账户"
+
+#. translators: 1: number of orders, 2: confirmation link.
+#: includes/class-my-hosting.php:452
+#, php-format
+msgid ""
+"You asked to add %1$d hosting order(s) you placed as a guest to your account.\n"
+"\n"
+"To confirm, open this link within one hour, sign in if asked, and press Confirm:\n"
+"%2$s\n"
+"\n"
+"If you did not ask for this, ignore this email and nothing changes."
+msgstr ""
+"您已请求将以访客身份下的 %1$d 个主机托管订单添加到您的账户。\n"
+"\n"
+"如需确认，请在一小时内打开此链接，按提示登录，然后按确认：\n"
+"%2$s\n"
+"\n"
+"如果您没有提出此请求，请忽略此电子邮件，一切都不会改变。"
+
+#: includes/class-my-hosting.php:488
+msgid "The customer confirmed by email that this guest order is theirs; it is now in their account."
+msgstr "客户已通过电子邮件确认此访客订单属于他们；该订单现已进入他们的账户。"
+
+#: includes/class-panel-link.php:76
+msgid "Manage my hosting"
+msgstr "管理我的主机"
+
+#: includes/class-panel-link.php:111
 msgid "This account is not linked to a hosting service yet."
 msgstr "此账户尚未关联到托管服务。"
 
-#: includes/class-panel-link.php:108
+#: includes/class-panel-link.php:121
 msgid "The hosting platform did not return a sign-in link."
 msgstr "托管平台未返回登录链接。"
 
@@ -129,17 +274,17 @@ msgstr "样式"
 
 #: includes/class-settings.php:141
 #: includes/class-settings.php:159
-#: includes/mcp-kit/class-server.php:322
+#: includes/mcp-kit/class-server.php:362
 msgid "AI agents (MCP)"
 msgstr "AI 智能体 (MCP)"
 
 #: includes/class-settings.php:160
-#: includes/mcp-kit/class-server.php:331
+#: includes/mcp-kit/class-server.php:371
 msgid "Allow AI agents (MCP)"
 msgstr "允许 AI 代理 (MCP)"
 
 #: includes/class-settings.php:161
-#: includes/mcp-kit/class-server.php:333
+#: includes/mcp-kit/class-server.php:373
 msgid "Off: the tools below and their REST routes are not registered at all."
 msgstr "关闭：以下工具及其 REST 路由完全未注册。"
 
@@ -330,101 +475,141 @@ msgstr "未连接：%s"
 msgid "Connected. Your reseller programme is %s."
 msgstr "已连接。您的分销商计划是 %s。"
 
-#: includes/class-woocommerce-provisioning.php:121
+#: includes/class-woocommerce-lifecycle.php:121
+msgid "Hosting suspended on Zinn®."
+msgstr "Zinn® 上的主机托管已被暂停。"
+
+#: includes/class-woocommerce-lifecycle.php:130
+msgid "Not released: Zinn® holds this site (abuse, security or account hold). Only Zinn® support can release it."
+msgstr "未释放：Zinn® 保留此站点（滥用、安全或账户冻结）。只有 Zinn® 支持才能释放它。"
+
+#: includes/class-woocommerce-lifecycle.php:140
+msgid "Hosting unsuspended on Zinn®."
+msgstr "已在 Zinn® 上取消主机托管暂停。"
+
+#: includes/class-woocommerce-lifecycle.php:148
+msgid "Hosting was already deleted on Zinn®."
+msgstr "主机托管已在 Zinn® 上删除。"
+
+#: includes/class-woocommerce-lifecycle.php:161
+msgid "Zinn® did not report this service's domain, so the deletion could not be confirmed. Nothing was changed."
+msgstr "Zinn® 未报告此服务的域名，因此无法确认删除。未作任何更改。"
+
+#: includes/class-woocommerce-lifecycle.php:176
+msgid "Hosting deletion scheduled on Zinn®."
+msgstr "已在 Zinn® 上计划主机托管删除。"
+
+#. translators: %s: date and time the hosting will be deleted.
+#: includes/class-woocommerce-lifecycle.php:178
+#, php-format
+msgid "Hosting deletion scheduled on Zinn® for %s. Until then it can be cancelled from the Zinn® panel."
+msgstr "在 Zinn® 上删除主机托管已安排在 %s。在此之前，您可以从 Zinn® 面板取消该操作。"
+
+#: includes/class-woocommerce-lifecycle.php:199
+msgid "The new product has no Zinn® package, so the plan was not changed on Zinn®."
+msgstr "新产品没有 Zinn® 软件包，因此 Zinn® 上的方案未作更改。"
+
+#. translators: %s: Zinn package code.
+#: includes/class-woocommerce-lifecycle.php:211
+#, php-format
+msgid "Hosting plan changed on Zinn® to %s."
+msgstr "Zinn® 上的主机托管方案已更改为 %s。"
+
+#: includes/class-woocommerce-provisioning.php:126
 msgid "No Zinn® API key is configured, so nothing was provisioned."
 msgstr "未配置 Zinn® API 密钥，因此未配置任何资源。"
 
-#: includes/class-woocommerce-provisioning.php:138
+#: includes/class-woocommerce-provisioning.php:143
 msgid "This order did not include a domain name, so there was nothing to provision."
 msgstr "此訂單未包含網域名稱，因此沒有需要佈建的項目。"
 
 #. translators: 1: domain name, 2: hosting service id.
-#: includes/class-woocommerce-provisioning.php:166
+#: includes/class-woocommerce-provisioning.php:171
 #, php-format
 msgid "Zinn® hosting provisioned for %1$s (service %2$s)."
 msgstr "已为 %1$s 配置 Zinn® 主机服务（服务 %2$s）。"
 
 #. translators: %s: the package (plan code) set on the product.
-#: includes/class-woocommerce-provisioning.php:224
+#: includes/class-woocommerce-provisioning.php:229
 #, php-format
 msgid "The hosting platform did not put the client on package \"%s\", so no site was created."
 msgstr "托管平台未将客户放入“%s”套餐，因此未创建任何站点。"
 
-#: includes/class-woocommerce-provisioning.php:239
+#: includes/class-woocommerce-provisioning.php:244
 msgid "The hosting platform did not return a site."
 msgstr "托管平台未返回站点。"
 
-#: includes/class-woocommerce-provisioning.php:290
+#: includes/class-woocommerce-provisioning.php:295
 msgid "This hosting product has no Zinn® package, so nothing was provisioned and no client account was created. Choose a package in the product's Inventory tab, then set the order back to Processing."
 msgstr "该主机产品没有 Zinn® 方案，因此未配置任何内容，也未创建客户账户。请在产品的“库存”选项卡中选择一个方案，然后将订单状态重新设置为“处理中”。"
 
-#: includes/class-woocommerce-provisioning.php:342
+#: includes/class-woocommerce-provisioning.php:347
 msgid "The hosting platform did not return a client account."
 msgstr "托管平台未返回客户账户。"
 
 #. translators: %s: the reason provisioning failed.
-#: includes/class-woocommerce-provisioning.php:447
+#: includes/class-woocommerce-provisioning.php:452
 #, php-format
 msgid "Zinn® hosting was NOT provisioned: %s"
 msgstr "Zinn® 托管未成功配置：%s"
 
-#: includes/class-woocommerce-provisioning.php:463
+#: includes/class-woocommerce-provisioning.php:468
 msgid "Zinn® product line"
 msgstr "Zinn® 产品系列"
 
-#: includes/class-woocommerce-provisioning.php:464
+#: includes/class-woocommerce-provisioning.php:469
 msgid "The Zinn® product line to provision when this product is bought. Leave blank to use the default from the plugin settings."
 msgstr "购买此产品时要置备的 Zinn® 产品线。留空以使用插件设置中的默认值。"
 
-#: includes/class-woocommerce-provisioning.php:476
+#: includes/class-woocommerce-provisioning.php:481
 msgid "Zinn® stack"
 msgstr "Zinn® 技术栈"
 
-#: includes/class-woocommerce-provisioning.php:477
+#: includes/class-woocommerce-provisioning.php:482
 msgid "What the site is built on. WordPress unless you choose otherwise."
 msgstr "网站构建所基于的平台。除非您另行选择，否则为 WordPress。"
 
-#: includes/class-woocommerce-provisioning.php:484
+#: includes/class-woocommerce-provisioning.php:489
 msgid "Required for hosting: the package your client is put on. It sets their allowances and the line on your wholesale statement. An order for a product with no package is not provisioned."
 msgstr "托管所需：您的客户所分配的套餐。它设置了他们的配额以及您批发对账单上的明细。未指定套餐的产品订单将无法开通。"
 
-#: includes/class-woocommerce-provisioning.php:491
+#: includes/class-woocommerce-provisioning.php:496
 msgid "Zinn® package (plan code)"
 msgstr "Zinn® 套餐（方案代码）"
 
-#: includes/class-woocommerce-provisioning.php:500
+#: includes/class-woocommerce-provisioning.php:505
 msgid "Zinn® package"
 msgstr "Zinn® 套餐"
 
-#: includes/class-woocommerce-provisioning.php:503
+#: includes/class-woocommerce-provisioning.php:508
 msgid "Choose a package"
 msgstr "选择套餐"
 
-#: includes/class-woocommerce-provisioning.php:511
+#: includes/class-woocommerce-provisioning.php:516
 msgid "Zinn® billing interval"
 msgstr "Zinn® 结算周期"
 
-#: includes/class-woocommerce-provisioning.php:512
+#: includes/class-woocommerce-provisioning.php:517
 msgid "How often the client's line appears on your wholesale statement."
 msgstr "客户行在您的批发对账单上出现的频率。"
 
-#: includes/class-woocommerce-provisioning.php:515
+#: includes/class-woocommerce-provisioning.php:520
 msgid "Monthly"
 msgstr "按月"
 
-#: includes/class-woocommerce-provisioning.php:516
+#: includes/class-woocommerce-provisioning.php:521
 msgid "Annual"
 msgstr "按年"
 
-#: includes/class-woocommerce-provisioning.php:581
+#: includes/class-woocommerce-provisioning.php:586
 msgid "Zinn® hosting"
 msgstr "Zinn® 托管"
 
-#: includes/class-woocommerce-provisioning.php:605
+#: includes/class-woocommerce-provisioning.php:610
 msgid "Service id"
 msgstr "服务 ID"
 
-#: includes/class-woocommerce-provisioning.php:612
+#: includes/class-woocommerce-provisioning.php:617
 msgid "Nothing provisioned for this order."
 msgstr "未为此订单配置任何内容。"
 
@@ -765,54 +950,74 @@ msgstr "已下载的更新未能通过完整性检查，未被安装。"
 msgid "The action could not be completed. Try again, and if it keeps failing, contact the site administrator."
 msgstr "无法完成该操作。请重试，如果仍然失败，请联系网站管理员。"
 
-#: includes/mcp-kit/class-oauth.php:726
-#: includes/mcp-kit/class-oauth.php:737
+#: includes/mcp-kit/class-oauth.php:727
+#: includes/mcp-kit/class-oauth.php:738
 msgid "Connect an AI app"
 msgstr "连接 AI 应用程序"
 
-#: includes/mcp-kit/class-oauth.php:739
-#: includes/mcp-kit/class-oauth.php:745
-#: includes/mcp-kit/class-oauth.php:786
+#: includes/mcp-kit/class-oauth.php:740
+#: includes/mcp-kit/class-oauth.php:746
+#: includes/mcp-kit/class-oauth.php:787
 msgid "This connection request has expired. Go back to the app and start connecting again."
 msgstr "此连接请求已过期。请返回该应用程序并重新开始连接。"
 
 #. translators: 1: the AI app's name, 2: the plugin's MCP server name, 3: the WordPress user's display name.
-#: includes/mcp-kit/class-oauth.php:753
+#: includes/mcp-kit/class-oauth.php:754
 #, php-format
 msgid "%1$s is asking to use %2$s on this site as %3$s. It can do only what your WordPress account is allowed to do, and you can disconnect it at any time from the AI agents (MCP) settings."
 msgstr "%1$s 正在申请作为 %3$s 在本网站上使用 %2$s。它只能执行您的 WordPress 账户有权执行的操作，并且您可以随时在 AI 代理 (MCP) 设置中将其断开连接。"
 
 #. translators: 1: the AI app's name, 2: a domain name.
-#: includes/mcp-kit/class-oauth.php:756
+#: includes/mcp-kit/class-oauth.php:757
 #, php-format
 msgid "%1$s identified itself from %2$s."
 msgstr "%1$s 从 %2$s 识别了自身。"
 
 #. translators: 1: the AI app's name, 2: a domain name.
-#: includes/mcp-kit/class-oauth.php:759
+#: includes/mcp-kit/class-oauth.php:760
 #, php-format
 msgid "%1$s registered itself automatically. Only continue if you started this from %2$s."
 msgstr "%1$s 已自动注册。仅当您是从 %2$s 发起此操作时才继续。"
 
-#: includes/mcp-kit/class-oauth.php:763
+#: includes/mcp-kit/class-oauth.php:764
 msgid "Your account cannot use these tools on this site. Ask an administrator."
 msgstr "您的账户不能在此站点上使用这些工具。请咨询管理员。"
 
 #. translators: %s: a domain name.
-#: includes/mcp-kit/class-oauth.php:766
+#: includes/mcp-kit/class-oauth.php:767
 #, php-format
 msgid "After you answer you will go back to %s."
 msgstr "回答后，您将返回 %s。"
 
 #. translators: %s: the AI app's name.
-#: includes/mcp-kit/class-oauth.php:771
+#: includes/mcp-kit/class-oauth.php:772
 #, php-format
 msgid "Allow %s"
 msgstr "允许 %s"
 
-#: includes/mcp-kit/class-oauth.php:772
+#: includes/mcp-kit/class-oauth.php:773
 msgid "Do not allow"
 msgstr "不允许"
+
+#: includes/mcp-kit/class-oauth.php:1194
+msgid "Claude and ChatGPT: sign in instead"
+msgstr "Claude 和 ChatGPT：改为登录"
+
+#: includes/mcp-kit/class-oauth.php:1195
+msgid "Add the connection address as a custom connector in Claude, or as a custom MCP server in ChatGPT. They open this site so you can approve them; no password to copy."
+msgstr "将连接地址作为自定义连接器添加到 Claude，或作为自定义 MCP 服务器添加到 ChatGPT。它们会打开此站点以供您批准；无需复制密码。"
+
+#: includes/mcp-kit/class-oauth.php:1197
+msgid "AI apps connected to your account:"
+msgstr "已关联到您账户的 AI 应用程序："
+
+#: includes/mcp-kit/class-oauth.php:1206
+msgid "Disconnect"
+msgstr "断开连接"
+
+#: includes/mcp-kit/class-oauth.php:1212
+msgid "Other AI apps: an application password"
+msgstr "其他 AI 应用程序：应用程序密码"
 
 #: includes/mcp-kit/class-rest-bridge.php:351
 msgid "A required value is missing or has the wrong form. Check the ability's input schema."
@@ -822,65 +1027,45 @@ msgstr "缺少必填值或格式不正确。请检查该能力的输入架构（
 msgid "The site refused the request."
 msgstr "该站点拒绝了请求。"
 
-#: includes/mcp-kit/class-server.php:124
+#: includes/mcp-kit/class-server.php:159
 msgid "Unknown tool."
 msgstr "未知工具。"
 
-#: includes/mcp-kit/class-server.php:323
+#: includes/mcp-kit/class-server.php:363
 msgid "Let AI assistants such as Claude, Cursor or VS Code work on this site for you through MCP (Model Context Protocol). They sign in as a WordPress user (Claude and ChatGPT by approving them here, others with an application password) and can do only what that user is allowed to do."
 msgstr "让诸如 Claude、Cursor 或 VS Code 等 AI 助手通过 MCP（模型上下文协议）为您在此站点上工作。它们以 WordPress 用户的身份登录（Claude 和 ChatGPT 通过在此处批准登录，其他助手则使用应用程序密码登录），并且只能执行该用户获准执行的操作。"
 
-#: includes/mcp-kit/class-server.php:325
+#: includes/mcp-kit/class-server.php:365
 msgid "AI agents need WordPress 6.9 or later. Update WordPress to use them."
 msgstr "AI 代理需要 WordPress 6.9 或更高版本。请更新 WordPress 以使用它们。"
 
-#: includes/mcp-kit/class-server.php:338
+#: includes/mcp-kit/class-server.php:378
 msgid "Connection address (MCP endpoint)"
 msgstr "连接地址 (MCP 端点)"
 
-#: includes/mcp-kit/class-server.php:342
-msgid "Claude and ChatGPT: sign in instead"
-msgstr "Claude 和 ChatGPT：改为登录"
-
-#: includes/mcp-kit/class-server.php:343
-msgid "Add the connection address as a custom connector in Claude, or as a custom MCP server in ChatGPT. They open this site so you can approve them; no password to copy."
-msgstr "将连接地址作为自定义连接器添加到 Claude，或作为自定义 MCP 服务器添加到 ChatGPT。它们会打开此站点以供您批准；无需复制密码。"
-
-#: includes/mcp-kit/class-server.php:345
-msgid "AI apps connected to your account:"
-msgstr "已关联到您账户的 AI 应用程序："
-
-#: includes/mcp-kit/class-server.php:354
-msgid "Disconnect"
-msgstr "断开连接"
-
-#: includes/mcp-kit/class-server.php:360
-msgid "Other AI apps: an application password"
-msgstr "其他 AI 应用程序：应用程序密码"
-
-#: includes/mcp-kit/class-server.php:362
+#: includes/mcp-kit/class-server.php:384
 msgid "Create an application password for your user"
 msgstr "为您的用户创建应用程序密码"
 
-#: includes/mcp-kit/class-server.php:363
+#: includes/mcp-kit/class-server.php:385
 msgid "Add this to your AI app’s MCP settings, with your username and that password:"
 msgstr "请将此内容添加到您的 AI 应用程序的 MCP 设置中，并附上您的用户名和该密码："
 
-#: includes/mcp-kit/class-server.php:365
+#: includes/mcp-kit/class-server.php:387
 msgid "VS Code: put the same entry under \"servers\" in .vscode/mcp.json, not under \"mcpServers\"."
 msgstr "VS Code：请将相同的条目放在 .vscode/mcp.json 中的 \"servers\" 下，而不是放在 \"mcpServers\" 下。"
 
 #. translators: %d: how many tools an AI agent can use.
-#: includes/mcp-kit/class-server.php:369
+#: includes/mcp-kit/class-server.php:391
 #, php-format
 msgid "Tools an AI agent can use here (%d):"
 msgstr "AI 代理可以在此处使用的工具 (%d)："
 
-#: includes/mcp-kit/class-server.php:380
+#: includes/mcp-kit/class-server.php:402
 msgid "User guide: AI agents and MCP"
 msgstr "用户指南：AI 智能体与 MCP"
 
-#: includes/mcp-kit/class-server.php:383
+#: includes/mcp-kit/class-server.php:405
 msgid "Developer docs: abilities, REST and MCP"
 msgstr "开发者文档：能力、REST 和 MCP"
 

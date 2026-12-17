@@ -35,7 +35,7 @@ msgid "https://zinndigital.com"
 msgstr "https://zinndigital.com"
 
 #. translators: %d: HTTP status code returned by the hosting API.
-#: includes/class-client.php:163
+#: includes/class-client.php:179
 #, php-format
 msgid "The hosting platform answered with status %d."
 msgstr "የማስተናገጃ መድረኩ በሁኔታ %d ምላሽ ሰጥቷል።"
@@ -94,19 +94,165 @@ msgstr "ይገኛል — %1$s %2$s ለመጀመሪያው ዓመት"
 msgid "Register it"
 msgstr "ይመዝግቡት"
 
-#: includes/class-panel-link.php:67
-msgid "Manage my hosting"
-msgstr "የእኔን ሆስቲንግ ያስተዳድሩ"
+#: includes/class-my-hosting.php:120
+msgid "My hosting"
+msgstr "የእኔ ሆስቲንግ"
 
-#: includes/class-panel-link.php:91
+#: includes/class-my-hosting.php:133
+msgid "Pending"
+msgstr "በመጠባበቅ ላይ"
+
+#: includes/class-my-hosting.php:134
+msgid "Being set up"
+msgstr "በማሰናዳት ላይ"
+
+#: includes/class-my-hosting.php:135
+msgid "Active"
+msgstr "ገባሪ"
+
+#: includes/class-my-hosting.php:136
+msgid "Restricted"
+msgstr "የተገደበ"
+
+#: includes/class-my-hosting.php:137
+msgid "Suspended"
+msgstr "የታገደ"
+
+#: includes/class-my-hosting.php:138
+msgid "Offline for a security review"
+msgstr "ለደህንነት ግምገማ ከመስመር ውጭ ነው"
+
+#: includes/class-my-hosting.php:139
+msgid "Set-up failed, please contact us"
+msgstr "ማዋቀር አልተሳካም፣ እባክዎ ያነጋግሩን"
+
+#: includes/class-my-hosting.php:140
+msgid "Being deleted"
+msgstr "በመሰረዝ ላይ"
+
+#: includes/class-my-hosting.php:141
+msgid "Deleted"
+msgstr "ተሰርዟል"
+
+#: includes/class-my-hosting.php:153
+msgid "Unknown"
+msgstr "ያልታወቀ"
+
+#: includes/class-my-hosting.php:175
+msgid "Details are not available right now"
+msgstr "ዝርዝሮች በአሁኑ ጊዜ አይገኙም"
+
+#: includes/class-my-hosting.php:214
+msgid "We have sent a confirmation link to your email address. Open it to add those services to your account."
+msgstr "የማረጋገጫ አገናኝ ወደ እርስዎ የኢሜይል አድራሻ ልከናል:: እነዚያን አገልግሎቶች ወደ እርስዎ መለያ ለማከል ይክፈቱት::"
+
+#: includes/class-my-hosting.php:215
+msgid "The hosting services are now in your account."
+msgstr "የሆስቲንግ አገልግሎቶች አሁን በእርስዎ መለያ ውስጥ ናቸው።"
+
+#: includes/class-my-hosting.php:216
+msgid "That confirmation link has expired or was already used. Please ask for a new one."
+msgstr "ያ የማረጋገጫ አገናኝ ጊዜው አልፎበታል ወይም አስቀድሞ ጥቅም ላይ ውሏል። እባክዎ አዲስ ይጠይቁ።"
+
+#: includes/class-my-hosting.php:217
+msgid "We could not send the confirmation email. Please try again later."
+msgstr "የማረጋገጫ ኢሜይሉን መላክ አልተቻለም። እባክዎ ትንሽ ቆይተው እንደገና ይሞክሩ።"
+
+#: includes/class-my-hosting.php:232
+msgid "Add the hosting you bought as a guest to this account?"
+msgstr "እንደ እንግዳ የገዙትን ሆስቲንግ ወደዚህ መለያ ያክሉት?"
+
+#: includes/class-my-hosting.php:238
+msgid "Confirm"
+msgstr "ያረጋግጡ"
+
+#. translators: %d: number of hosting orders placed as a guest.
+#: includes/class-my-hosting.php:249
+#, php-format
+msgid "You placed %d hosting order as a guest with this email address. Add it to your account?"
+msgid_plural "You placed %d hosting orders as a guest with this email address. Add them to your account?"
+msgstr[0] "በዚህ ኢሜይል አድራሻ እንደ እንግዳ %d የሆስቲንግ ትዕዛዝ አስቀምጠዋል። ወደ መለያዎ ይታከል?"
+msgstr[1] "በዚህ የኢሜይል አድራሻ እንደ እንግዳ %d የሆስቲንግ ትዕዛዞችን አስቀምጠዋል። ወደ መለያዎ ይጨመሩ?"
+
+#: includes/class-my-hosting.php:262
+msgid "Send me a confirmation link"
+msgstr "የማረጋገጫ አገናኝ ይላኩልኝ"
+
+#: includes/class-my-hosting.php:285
+msgid "You have no hosting services yet."
+msgstr "እስካሁን ምንም የሆስቲንግ አገልግሎቶች የሉዎትም።"
+
+#: includes/class-my-hosting.php:288
+msgid "Website"
+msgstr "ድህረ ገጽ"
+
+#: includes/class-my-hosting.php:289
+msgid "Status"
+msgstr "ሁኔታ"
+
+#: includes/class-my-hosting.php:290
+msgid "Plan"
+msgstr "ዕቅድ"
+
+#: includes/class-my-hosting.php:291
+msgid "Disk used"
+msgstr "ጥቅም ላይ የዋለ ዲስክ"
+
+#: includes/class-my-hosting.php:292
+msgid "Bandwidth used"
+msgstr "ጥቅም ላይ የዋለ የመተላለፊያ ይዘት"
+
+#: includes/class-my-hosting.php:293
+msgid "Panel"
+msgstr "ፓነል"
+
+#: includes/class-my-hosting.php:308
+msgid "Sign in"
+msgstr "ይግቡ"
+
+#: includes/class-my-hosting.php:423
+#: includes/class-my-hosting.php:467
+#: includes/class-panel-link.php:101
 msgid "Please sign in first."
 msgstr "እባክዎ መጀመሪያ ይግቡ።"
 
-#: includes/class-panel-link.php:98
+#. translators: %s: the shop's name.
+#: includes/class-my-hosting.php:449
+#, php-format
+msgid "Confirm: add your hosting to your %s account"
+msgstr "ያረጋግጡ፡ ሆስቲንግዎን ወደ እርስዎ %s መለያ ያክሉ"
+
+#. translators: 1: number of orders, 2: confirmation link.
+#: includes/class-my-hosting.php:452
+#, php-format
+msgid ""
+"You asked to add %1$d hosting order(s) you placed as a guest to your account.\n"
+"\n"
+"To confirm, open this link within one hour, sign in if asked, and press Confirm:\n"
+"%2$s\n"
+"\n"
+"If you did not ask for this, ignore this email and nothing changes."
+msgstr ""
+"እንደ እንግዳ ያስቀመጡትን %1$d የሆስቲንግ ትዕዛዝ(ዞች) ወደ መለያዎ እንዲጨመር ጠይቀዋል።\n"
+"\n"
+"ለማረጋገጥ፣ ይህን አገናኝ በአንድ ሰዓት ውስጥ ይክፈቱ፣ ከተጠየቁ ይግቡ፣ እና አረጋግጥ የሚለውን ይጫኑ፦\n"
+"%2$s\n"
+"\n"
+"ይህን ካልጠየቁ፣ ይህን ኢሜይል ችላ ይበሉ እና ምንም የሚቀየር ነገር የለም።"
+
+#: includes/class-my-hosting.php:488
+msgid "The customer confirmed by email that this guest order is theirs; it is now in their account."
+msgstr "ደንበኛው ይህ የእንግዳ ትዕዛዝ የእሳቸው መሆኑን በኢሜይል አረጋግጠዋል፤ አሁን በመለያቸው ውስጥ ይገኛል።"
+
+#: includes/class-panel-link.php:76
+msgid "Manage my hosting"
+msgstr "የእኔን ሆስቲንግ ያስተዳድሩ"
+
+#: includes/class-panel-link.php:111
 msgid "This account is not linked to a hosting service yet."
 msgstr "ይህ መለያ እስካሁን ከማስተናገጃ አገልግሎት ጋር አልተገናኘም።"
 
-#: includes/class-panel-link.php:108
+#: includes/class-panel-link.php:121
 msgid "The hosting platform did not return a sign-in link."
 msgstr "የማስተናገጃ መድረኩ የመግቢያ አገናኝ አልመለሰም።"
 
@@ -129,17 +275,17 @@ msgstr "ቅጥ አወጣጥ"
 
 #: includes/class-settings.php:141
 #: includes/class-settings.php:159
-#: includes/mcp-kit/class-server.php:322
+#: includes/mcp-kit/class-server.php:362
 msgid "AI agents (MCP)"
 msgstr "የAI ወኪሎች (MCP)"
 
 #: includes/class-settings.php:160
-#: includes/mcp-kit/class-server.php:331
+#: includes/mcp-kit/class-server.php:371
 msgid "Allow AI agents (MCP)"
 msgstr "የ AI ወኪሎችን ፍቀድ (MCP)"
 
 #: includes/class-settings.php:161
-#: includes/mcp-kit/class-server.php:333
+#: includes/mcp-kit/class-server.php:373
 msgid "Off: the tools below and their REST routes are not registered at all."
 msgstr "አጥፋ፦ ከዚህ በታች ያሉ መሣሪያዎች እና የእነሱ REST መስመሮች በጭራሽ አልተመዘገቡም።"
 
@@ -331,101 +477,141 @@ msgstr "አልተገናኘም፦ %s"
 msgid "Connected. Your reseller programme is %s."
 msgstr "ተገናኝቷል። የእርስዎ የዳግም ሻጭ ፕሮግራም %s ነው።"
 
-#: includes/class-woocommerce-provisioning.php:121
+#: includes/class-woocommerce-lifecycle.php:121
+msgid "Hosting suspended on Zinn®."
+msgstr "ሆስቲንግ በZinn® ላይ ታግዷል።"
+
+#: includes/class-woocommerce-lifecycle.php:130
+msgid "Not released: Zinn® holds this site (abuse, security or account hold). Only Zinn® support can release it."
+msgstr "አልተለቀቀም፦ Zinn® ይህንን ድህረ ገጽ ይዞታል (አላግባብ መጠቀም፣ ደህንነት ወይም የመለያ እገዳ)። Zinn® ድጋፍ ብቻ ሊለቀው ይችላል።"
+
+#: includes/class-woocommerce-lifecycle.php:140
+msgid "Hosting unsuspended on Zinn®."
+msgstr "ሆስቲንግ በZinn® ላይ ከእገዳ ወጥቷል።"
+
+#: includes/class-woocommerce-lifecycle.php:148
+msgid "Hosting was already deleted on Zinn®."
+msgstr "ሆስቲንግ በ Zinn® ላይ አስቀድሞ ተሰርዟል።"
+
+#: includes/class-woocommerce-lifecycle.php:161
+msgid "Zinn® did not report this service's domain, so the deletion could not be confirmed. Nothing was changed."
+msgstr "Zinn® የዚህን አገልግሎት ዶሜን አላሳወቀም፣ ስለዚህ ስረዛውን ማረጋገጥ አልተቻለም። ምንም ነገር አልተለወጠም።"
+
+#: includes/class-woocommerce-lifecycle.php:176
+msgid "Hosting deletion scheduled on Zinn®."
+msgstr "የሆስቲንግ ስረዛ በZinn® ላይ ተይዟል።"
+
+#. translators: %s: date and time the hosting will be deleted.
+#: includes/class-woocommerce-lifecycle.php:178
+#, php-format
+msgid "Hosting deletion scheduled on Zinn® for %s. Until then it can be cancelled from the Zinn® panel."
+msgstr "የሆስቲንግ ስረዛ በZinn® ላይ ለ%s ተይዟል። እስከዚያ ድረስ ከZinn® ፓነል መሰረዝ ይቻላል።"
+
+#: includes/class-woocommerce-lifecycle.php:199
+msgid "The new product has no Zinn® package, so the plan was not changed on Zinn®."
+msgstr "አዲሱ ምርት ምንም የ Zinn® ጥቅል የለውም፣ ስለዚህ ዕቅድ በ Zinn® ላይ አልተለወጠም።"
+
+#. translators: %s: Zinn package code.
+#: includes/class-woocommerce-lifecycle.php:211
+#, php-format
+msgid "Hosting plan changed on Zinn® to %s."
+msgstr "በZinn® ላይ የሆስቲንግ ዕቅድ ወደ %s ተቀይሯል።"
+
+#: includes/class-woocommerce-provisioning.php:126
 msgid "No Zinn® API key is configured, so nothing was provisioned."
 msgstr "ምንም የ Zinn® API ቁልፍ አልተዋቀረም፣ ስለዚህ ምንም አልተዘጋጀም።"
 
-#: includes/class-woocommerce-provisioning.php:138
+#: includes/class-woocommerce-provisioning.php:143
 msgid "This order did not include a domain name, so there was nothing to provision."
 msgstr "ይህ ትዕዛዝ የጎራ ስም ስላላካተተ የሚዘጋጅ ምንም ነገር አልነበረም።"
 
 #. translators: 1: domain name, 2: hosting service id.
-#: includes/class-woocommerce-provisioning.php:166
+#: includes/class-woocommerce-provisioning.php:171
 #, php-format
 msgid "Zinn® hosting provisioned for %1$s (service %2$s)."
 msgstr "የZinn® ሆስቲንግ ለ%1$s ተዘጋጅቷል (አገልግሎት %2$s)።"
 
 #. translators: %s: the package (plan code) set on the product.
-#: includes/class-woocommerce-provisioning.php:224
+#: includes/class-woocommerce-provisioning.php:229
 #, php-format
 msgid "The hosting platform did not put the client on package \"%s\", so no site was created."
 msgstr "የማስተናገጃ መድረኩ ደንበኛውን በ \"%s\" ጥቅል ላይ አላስቀመጠም፣ ስለዚህ ምንም ጣቢያ አልተፈጠረም።"
 
-#: includes/class-woocommerce-provisioning.php:239
+#: includes/class-woocommerce-provisioning.php:244
 msgid "The hosting platform did not return a site."
 msgstr "የማስተናገጃ መድረኩ ጣቢያ አልመለሰም።"
 
-#: includes/class-woocommerce-provisioning.php:290
+#: includes/class-woocommerce-provisioning.php:295
 msgid "This hosting product has no Zinn® package, so nothing was provisioned and no client account was created. Choose a package in the product's Inventory tab, then set the order back to Processing."
 msgstr "ይህ የማስተናገጃ ምርት ምንም የZinn® ጥቅል የለውም፣ ስለዚህ ምንም አልተዘጋጀም እና ምንም የደንበኛ መለያ አልተፈጠረም። በምርቱ የክምችት ትር ውስጥ ጥቅል ይምረጡ፣ ከዚያ ትዕዛዙን እንደገና ወደ በማስኬድ ላይ ይመልሱት።"
 
-#: includes/class-woocommerce-provisioning.php:342
+#: includes/class-woocommerce-provisioning.php:347
 msgid "The hosting platform did not return a client account."
 msgstr "የማስተናገጃ መድረኩ የደንበኛ መለያ አልመለሰም።"
 
 #. translators: %s: the reason provisioning failed.
-#: includes/class-woocommerce-provisioning.php:447
+#: includes/class-woocommerce-provisioning.php:452
 #, php-format
 msgid "Zinn® hosting was NOT provisioned: %s"
 msgstr "የZinn® ሆስቲንግ አልተዘጋጀም፦ %s"
 
-#: includes/class-woocommerce-provisioning.php:463
+#: includes/class-woocommerce-provisioning.php:468
 msgid "Zinn® product line"
 msgstr "የZinn® ምርት መስመር"
 
-#: includes/class-woocommerce-provisioning.php:464
+#: includes/class-woocommerce-provisioning.php:469
 msgid "The Zinn® product line to provision when this product is bought. Leave blank to use the default from the plugin settings."
 msgstr "ይህ ምርት ሲገዛ የሚዘጋጀው የZinn® ምርት መስመር። ከፕለጊኑ ቅንብሮች ነባሪውን ለመጠቀም ባዶ ይተዉት።"
 
-#: includes/class-woocommerce-provisioning.php:476
+#: includes/class-woocommerce-provisioning.php:481
 msgid "Zinn® stack"
 msgstr "የZinn® ቁልል"
 
-#: includes/class-woocommerce-provisioning.php:477
+#: includes/class-woocommerce-provisioning.php:482
 msgid "What the site is built on. WordPress unless you choose otherwise."
 msgstr "ድህረ ገጹ የተገነባበት። እርስዎ ሌላ ካልመረጡ በስተቀር WordPress።"
 
-#: includes/class-woocommerce-provisioning.php:484
+#: includes/class-woocommerce-provisioning.php:489
 msgid "Required for hosting: the package your client is put on. It sets their allowances and the line on your wholesale statement. An order for a product with no package is not provisioned."
 msgstr "ለማስተናገጃ የሚያስፈልግ፡ ደንበኛዎ የሚመደብበት ጥቅል ነው። አበላቸውን እና በጅምላ መግለጫዎ ላይ ያለውን መስመር ይወስናል። ጥቅል ለሌለው ምርት የተሰጠ ትዕዛዝ አይከናወንም።"
 
-#: includes/class-woocommerce-provisioning.php:491
+#: includes/class-woocommerce-provisioning.php:496
 msgid "Zinn® package (plan code)"
 msgstr "Zinn® ጥቅል (የእቅድ ኮድ)"
 
-#: includes/class-woocommerce-provisioning.php:500
+#: includes/class-woocommerce-provisioning.php:505
 msgid "Zinn® package"
 msgstr "የZinn® ጥቅል"
 
-#: includes/class-woocommerce-provisioning.php:503
+#: includes/class-woocommerce-provisioning.php:508
 msgid "Choose a package"
 msgstr "ጥቅል ይምረጡ"
 
-#: includes/class-woocommerce-provisioning.php:511
+#: includes/class-woocommerce-provisioning.php:516
 msgid "Zinn® billing interval"
 msgstr "የZinn® የክፍያ ክፍተት"
 
-#: includes/class-woocommerce-provisioning.php:512
+#: includes/class-woocommerce-provisioning.php:517
 msgid "How often the client's line appears on your wholesale statement."
 msgstr "የደንበኛው መስመር በእርስዎ የጅምላ ሽያጭ መግለጫ ላይ ምን ያህል ጊዜ እንደሚታይ።"
 
-#: includes/class-woocommerce-provisioning.php:515
+#: includes/class-woocommerce-provisioning.php:520
 msgid "Monthly"
 msgstr "ወርሃዊ"
 
-#: includes/class-woocommerce-provisioning.php:516
+#: includes/class-woocommerce-provisioning.php:521
 msgid "Annual"
 msgstr "ዓመታዊ"
 
-#: includes/class-woocommerce-provisioning.php:581
+#: includes/class-woocommerce-provisioning.php:586
 msgid "Zinn® hosting"
 msgstr "የZinn® ሆስቲንግ"
 
-#: includes/class-woocommerce-provisioning.php:605
+#: includes/class-woocommerce-provisioning.php:610
 msgid "Service id"
 msgstr "የአገልግሎት መለያ"
 
-#: includes/class-woocommerce-provisioning.php:612
+#: includes/class-woocommerce-provisioning.php:617
 msgid "Nothing provisioned for this order."
 msgstr "ለዚህ ትዕዛዝ የተዘጋጀ ምንም ነገር የለም።"
 
@@ -767,54 +953,74 @@ msgstr "የወረደው ዝማኔ የደህንነት ትክክለኛነት ማ�
 msgid "The action could not be completed. Try again, and if it keeps failing, contact the site administrator."
 msgstr "ድርጊቱን ማጠናቀቅ አልተቻለም። እንደገና ይሞክሩ፣ እና አሁንም ካልተሳካ የጣቢያውን አስተዳዳሪ ያነጋግሩ።"
 
-#: includes/mcp-kit/class-oauth.php:726
-#: includes/mcp-kit/class-oauth.php:737
+#: includes/mcp-kit/class-oauth.php:727
+#: includes/mcp-kit/class-oauth.php:738
 msgid "Connect an AI app"
 msgstr "የ AI መተግበሪያ ያገናኙ"
 
-#: includes/mcp-kit/class-oauth.php:739
-#: includes/mcp-kit/class-oauth.php:745
-#: includes/mcp-kit/class-oauth.php:786
+#: includes/mcp-kit/class-oauth.php:740
+#: includes/mcp-kit/class-oauth.php:746
+#: includes/mcp-kit/class-oauth.php:787
 msgid "This connection request has expired. Go back to the app and start connecting again."
 msgstr "ይህ የግንኙነት ጥያቄ ጊዜው አልፎበታል። ወደ መተግበሪያው ይመለሱና እንደገና ማገናኘት ይጀምሩ።"
 
 #. translators: 1: the AI app's name, 2: the plugin's MCP server name, 3: the WordPress user's display name.
-#: includes/mcp-kit/class-oauth.php:753
+#: includes/mcp-kit/class-oauth.php:754
 #, php-format
 msgid "%1$s is asking to use %2$s on this site as %3$s. It can do only what your WordPress account is allowed to do, and you can disconnect it at any time from the AI agents (MCP) settings."
 msgstr "%1$s በዚህ ጣቢያ ላይ %2$sን እንደ %3$s ለመጠቀም እየጠየቀ ነው። የእርስዎ የWordPress መለያ እንዲያደርግ የተፈቀደለትን ብቻ ማድረግ ይችላል፣ እና በማንኛውም ጊዜ ከAI ወኪሎች (MCP) ቅንብሮች ማቋረጥ ይችላሉ።"
 
 #. translators: 1: the AI app's name, 2: a domain name.
-#: includes/mcp-kit/class-oauth.php:756
+#: includes/mcp-kit/class-oauth.php:757
 #, php-format
 msgid "%1$s identified itself from %2$s."
 msgstr "%1$s ራሱን ከ%2$s ለይቷል።"
 
 #. translators: 1: the AI app's name, 2: a domain name.
-#: includes/mcp-kit/class-oauth.php:759
+#: includes/mcp-kit/class-oauth.php:760
 #, php-format
 msgid "%1$s registered itself automatically. Only continue if you started this from %2$s."
 msgstr "%1$s ራሱን በራሱ በራስ-ሰር አስመዝግቧል። ይህን ከ%2$s ከጀመሩት ብቻ ይቀጥሉ።"
 
-#: includes/mcp-kit/class-oauth.php:763
+#: includes/mcp-kit/class-oauth.php:764
 msgid "Your account cannot use these tools on this site. Ask an administrator."
 msgstr "የእርስዎ መለያ በዚህ ጣቢያ ላይ እነዚህን መሣሪያዎች መጠቀም አይችልም። አስተዳዳሪን ይጠይቁ።"
 
 #. translators: %s: a domain name.
-#: includes/mcp-kit/class-oauth.php:766
+#: includes/mcp-kit/class-oauth.php:767
 #, php-format
 msgid "After you answer you will go back to %s."
 msgstr "ከመለሱ በኋላ ወደ %s ይመለሳሉ።"
 
 #. translators: %s: the AI app's name.
-#: includes/mcp-kit/class-oauth.php:771
+#: includes/mcp-kit/class-oauth.php:772
 #, php-format
 msgid "Allow %s"
 msgstr "%s ፍቀድ"
 
-#: includes/mcp-kit/class-oauth.php:772
+#: includes/mcp-kit/class-oauth.php:773
 msgid "Do not allow"
 msgstr "አይፍቀዱ"
+
+#: includes/mcp-kit/class-oauth.php:1194
+msgid "Claude and ChatGPT: sign in instead"
+msgstr "Claude እና ChatGPT፦ ይልቁንስ ይግቡ"
+
+#: includes/mcp-kit/class-oauth.php:1195
+msgid "Add the connection address as a custom connector in Claude, or as a custom MCP server in ChatGPT. They open this site so you can approve them; no password to copy."
+msgstr "የግንኙነት አድራሻውን በClaude ውስጥ እንደ ብጁ አገናኝ፣ ወይም በChatGPT ውስጥ እንደ ብጁ የMCP አገልጋይ ያክሉት። እርስዎ እንዲያጸድቋቸው ይህንን ጣቢያ ይከፍታሉ፤ የሚገለበጥ የይለፍ ቃል የለም።"
+
+#: includes/mcp-kit/class-oauth.php:1197
+msgid "AI apps connected to your account:"
+msgstr "ከእርስዎ መለያ ጋር የተገናኙ የAI መተግበሪያዎች፦"
+
+#: includes/mcp-kit/class-oauth.php:1206
+msgid "Disconnect"
+msgstr "አቋርጥ"
+
+#: includes/mcp-kit/class-oauth.php:1212
+msgid "Other AI apps: an application password"
+msgstr "ሌሎች የAI መተግበሪያዎች፦ የመተግበሪያ የይለፍ ቃል"
 
 #: includes/mcp-kit/class-rest-bridge.php:351
 msgid "A required value is missing or has the wrong form. Check the ability's input schema."
@@ -824,65 +1030,45 @@ msgstr "አስፈላጊ እሴት ጠፍቷል ወይም የተሳሳተ ቅር�
 msgid "The site refused the request."
 msgstr "ድህረ ገጹ ጥያቄውን አልተቀበለውም።"
 
-#: includes/mcp-kit/class-server.php:124
+#: includes/mcp-kit/class-server.php:159
 msgid "Unknown tool."
 msgstr "ያልታወቀ መሣሪያ።"
 
-#: includes/mcp-kit/class-server.php:323
+#: includes/mcp-kit/class-server.php:363
 msgid "Let AI assistants such as Claude, Cursor or VS Code work on this site for you through MCP (Model Context Protocol). They sign in as a WordPress user (Claude and ChatGPT by approving them here, others with an application password) and can do only what that user is allowed to do."
 msgstr "እንደ Claude፣ Cursor ወይም VS Code ያሉ የAI ረዳቶች በMCP (Model Context Protocol) በኩል በዚህ ጣቢያ ላይ ለእርስዎ እንዲሰሩ ይፍቀዱላቸው። እነሱ እንደ WordPress ተጠቃሚ ሆነው ይገባሉ (Claude እና ChatGPT እዚህ በማጽደቅ፣ ሌሎች ደግሞ በመተግበሪያ የይለፍ ቃል አማካኝነት) እና ያ ተጠቃሚ እንዲያደርግ የተፈቀደለትን ብቻ ማድረግ ይችላሉ።"
 
-#: includes/mcp-kit/class-server.php:325
+#: includes/mcp-kit/class-server.php:365
 msgid "AI agents need WordPress 6.9 or later. Update WordPress to use them."
 msgstr "የAI ወኪሎች WordPress 6.9 ወይም ከዚያ በኋላ ያስፈልጋቸዋል። እነሱን ለመጠቀም እባክዎ WordPressን ያዘምኑ።"
 
-#: includes/mcp-kit/class-server.php:338
+#: includes/mcp-kit/class-server.php:378
 msgid "Connection address (MCP endpoint)"
 msgstr "የግንኙነት አድራሻ (MCP የመጨረሻ ነጥብ)"
 
-#: includes/mcp-kit/class-server.php:342
-msgid "Claude and ChatGPT: sign in instead"
-msgstr "Claude እና ChatGPT፦ ይልቁንስ ይግቡ"
-
-#: includes/mcp-kit/class-server.php:343
-msgid "Add the connection address as a custom connector in Claude, or as a custom MCP server in ChatGPT. They open this site so you can approve them; no password to copy."
-msgstr "የግንኙነት አድራሻውን በClaude ውስጥ እንደ ብጁ አገናኝ፣ ወይም በChatGPT ውስጥ እንደ ብጁ የMCP አገልጋይ ያክሉት። እርስዎ እንዲያጸድቋቸው ይህንን ጣቢያ ይከፍታሉ፤ የሚገለበጥ የይለፍ ቃል የለም።"
-
-#: includes/mcp-kit/class-server.php:345
-msgid "AI apps connected to your account:"
-msgstr "ከእርስዎ መለያ ጋር የተገናኙ የAI መተግበሪያዎች፦"
-
-#: includes/mcp-kit/class-server.php:354
-msgid "Disconnect"
-msgstr "አቋርጥ"
-
-#: includes/mcp-kit/class-server.php:360
-msgid "Other AI apps: an application password"
-msgstr "ሌሎች የAI መተግበሪያዎች፦ የመተግበሪያ የይለፍ ቃል"
-
-#: includes/mcp-kit/class-server.php:362
+#: includes/mcp-kit/class-server.php:384
 msgid "Create an application password for your user"
 msgstr "ለተጠቃሚዎ የመተግበሪያ የይለፍ ቃል ይፍጠሩ"
 
-#: includes/mcp-kit/class-server.php:363
+#: includes/mcp-kit/class-server.php:385
 msgid "Add this to your AI app’s MCP settings, with your username and that password:"
 msgstr "ይህን የተጠቃሚ ስምዎን እና ያንን የይለፍ ቃል በመጠቀም ወደ እርስዎ የAI መተግበሪያ MCP ቅንብሮች ያክሉ፦"
 
-#: includes/mcp-kit/class-server.php:365
+#: includes/mcp-kit/class-server.php:387
 msgid "VS Code: put the same entry under \"servers\" in .vscode/mcp.json, not under \"mcpServers\"."
 msgstr "VS Code፦ ተመሳሳዩን ግቤት በ.vscode/mcp.json ውስጥ በ\"servers\" ስር ያስቀምጡ፣ በ\"mcpServers\" ስር አይደለም።"
 
 #. translators: %d: how many tools an AI agent can use.
-#: includes/mcp-kit/class-server.php:369
+#: includes/mcp-kit/class-server.php:391
 #, php-format
 msgid "Tools an AI agent can use here (%d):"
 msgstr "የ AI ወኪል እዚህ ሊጠቀምባቸው የሚችላቸው መሣሪያዎች (%d)፦"
 
-#: includes/mcp-kit/class-server.php:380
+#: includes/mcp-kit/class-server.php:402
 msgid "User guide: AI agents and MCP"
 msgstr "የተጠቃሚ መመሪያ፦ የ-AI ወኪሎች እና MCP"
 
-#: includes/mcp-kit/class-server.php:383
+#: includes/mcp-kit/class-server.php:405
 msgid "Developer docs: abilities, REST and MCP"
 msgstr "የገንቢ ሰነዶች፦ ችሎታዎች፣ REST እና MCP"
 

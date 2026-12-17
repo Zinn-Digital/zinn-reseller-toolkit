@@ -35,7 +35,7 @@ msgid "https://zinndigital.com"
 msgstr "https://zinndigital.com"
 
 #. translators: %d: HTTP status code returned by the hosting API.
-#: includes/class-client.php:163
+#: includes/class-client.php:179
 #, php-format
 msgid "The hosting platform answered with status %d."
 msgstr "ஹோஸ்டிங் தளம் %d எனும் நிலையுடன் பதிலளித்தது."
@@ -94,19 +94,165 @@ msgstr "கிடைக்கிறது — முதல் ஆண்டிற
 msgid "Register it"
 msgstr "இதைப் பதிவுசெய்யுங்கள்"
 
-#: includes/class-panel-link.php:67
-msgid "Manage my hosting"
-msgstr "எனது ஹோஸ்டிங்கை நிர்வகிக்கவும்"
+#: includes/class-my-hosting.php:120
+msgid "My hosting"
+msgstr "எனது ஹோஸ்டிங்"
 
-#: includes/class-panel-link.php:91
+#: includes/class-my-hosting.php:133
+msgid "Pending"
+msgstr "நிலுவையிலுள்ளது"
+
+#: includes/class-my-hosting.php:134
+msgid "Being set up"
+msgstr "அமைக்கப்படுகிறது"
+
+#: includes/class-my-hosting.php:135
+msgid "Active"
+msgstr "செயலில் உள்ளது"
+
+#: includes/class-my-hosting.php:136
+msgid "Restricted"
+msgstr "கட்டுப்படுத்தப்பட்டது"
+
+#: includes/class-my-hosting.php:137
+msgid "Suspended"
+msgstr "இடைநிறுத்தப்பட்டது"
+
+#: includes/class-my-hosting.php:138
+msgid "Offline for a security review"
+msgstr "பாதுகாப்பு மறுஆய்வுக்காக ஆஃப்லைனில் உள்ளது"
+
+#: includes/class-my-hosting.php:139
+msgid "Set-up failed, please contact us"
+msgstr "அமைத்தல் தோல்வியடைந்தது, தயவுசெய்து எங்களை தொடர்பு கொள்ளவும்"
+
+#: includes/class-my-hosting.php:140
+msgid "Being deleted"
+msgstr "நீக்கப்படுகிறது"
+
+#: includes/class-my-hosting.php:141
+msgid "Deleted"
+msgstr "நீக்கப்பட்டது"
+
+#: includes/class-my-hosting.php:153
+msgid "Unknown"
+msgstr "தெரியாதது"
+
+#: includes/class-my-hosting.php:175
+msgid "Details are not available right now"
+msgstr "விவரங்கள் தற்போது கிடைக்கவில்லை"
+
+#: includes/class-my-hosting.php:214
+msgid "We have sent a confirmation link to your email address. Open it to add those services to your account."
+msgstr "உங்கள் மின்னஞ்சல் முகவரிக்கு உறுதிப்படுத்தல் இணைப்பை அனுப்பியுள்ளோம். அந்த சேவைகளை உங்கள் கணக்கில் சேர்க்க அதைத் திறக்கவும்."
+
+#: includes/class-my-hosting.php:215
+msgid "The hosting services are now in your account."
+msgstr "ஹோஸ்டிங் சேவைகள் இப்போது உங்கள் கணக்கில் உள்ளன."
+
+#: includes/class-my-hosting.php:216
+msgid "That confirmation link has expired or was already used. Please ask for a new one."
+msgstr "அந்த உறுதிப்படுத்தல் இணைப்பின் காலாவதியானது அல்லது ஏற்கனவே பயன்படுத்தப்பட்டுவிட்டது. தயவுசெய்து புதிய ஒன்றைக் கோரவும்."
+
+#: includes/class-my-hosting.php:217
+msgid "We could not send the confirmation email. Please try again later."
+msgstr "உறுதிப்படுத்தல் மின்னஞ்சலை எங்களால் அனுப்ப முடியவில்லை. சிறிது நேரம் கழித்து மீண்டும் முயற்சிக்கவும்."
+
+#: includes/class-my-hosting.php:232
+msgid "Add the hosting you bought as a guest to this account?"
+msgstr "விருந்தினராக நீங்கள் வாங்கிய ஹோஸ்டிங்கை இந்தக் கணக்கில் சேர்க்கவா?"
+
+#: includes/class-my-hosting.php:238
+msgid "Confirm"
+msgstr "உறுதிப்படுத்துக"
+
+#. translators: %d: number of hosting orders placed as a guest.
+#: includes/class-my-hosting.php:249
+#, php-format
+msgid "You placed %d hosting order as a guest with this email address. Add it to your account?"
+msgid_plural "You placed %d hosting orders as a guest with this email address. Add them to your account?"
+msgstr[0] "இந்த மின்னஞ்சல் முகவரியைக் கொண்டு விருந்தினராக %d ஹோஸ்டிங் ஆர்டரைச் செய்துள்ளீர்கள். அதை உங்கள் கணக்கில் சேர்க்கவா?"
+msgstr[1] "இந்த மின்னஞ்சல் முகவரியைக் கொண்டு விருந்தினராக %d ஹோஸ்டிங் ஆர்டர்களைச் செய்துள்ளீர்கள். அவற்றை உங்கள் கணக்கில் சேர்க்கவா?"
+
+#: includes/class-my-hosting.php:262
+msgid "Send me a confirmation link"
+msgstr "எனக்கு உறுதிப்படுத்தல் இணைப்பை அனுப்பவும்"
+
+#: includes/class-my-hosting.php:285
+msgid "You have no hosting services yet."
+msgstr "உங்களிடம் இதுவரை எந்த ஹோஸ்டிங் சேவைகளும் இல்லை."
+
+#: includes/class-my-hosting.php:288
+msgid "Website"
+msgstr "இணையதளம்"
+
+#: includes/class-my-hosting.php:289
+msgid "Status"
+msgstr "நிலை"
+
+#: includes/class-my-hosting.php:290
+msgid "Plan"
+msgstr "திட்டம்"
+
+#: includes/class-my-hosting.php:291
+msgid "Disk used"
+msgstr "பயன்படுத்தப்பட்ட வட்டு"
+
+#: includes/class-my-hosting.php:292
+msgid "Bandwidth used"
+msgstr "பயன்படுத்தப்பட்ட அலைவரிசை"
+
+#: includes/class-my-hosting.php:293
+msgid "Panel"
+msgstr "பேனல்"
+
+#: includes/class-my-hosting.php:308
+msgid "Sign in"
+msgstr "உள்நுழையவும்"
+
+#: includes/class-my-hosting.php:423
+#: includes/class-my-hosting.php:467
+#: includes/class-panel-link.php:101
 msgid "Please sign in first."
 msgstr "முதலில் உள்நுழையவும்."
 
-#: includes/class-panel-link.php:98
+#. translators: %s: the shop's name.
+#: includes/class-my-hosting.php:449
+#, php-format
+msgid "Confirm: add your hosting to your %s account"
+msgstr "உறுதிப்படுத்தவும்: உங்கள் ஹோஸ்டிங்கை உங்கள் %s கணக்கில் சேர்க்கவும்"
+
+#. translators: 1: number of orders, 2: confirmation link.
+#: includes/class-my-hosting.php:452
+#, php-format
+msgid ""
+"You asked to add %1$d hosting order(s) you placed as a guest to your account.\n"
+"\n"
+"To confirm, open this link within one hour, sign in if asked, and press Confirm:\n"
+"%2$s\n"
+"\n"
+"If you did not ask for this, ignore this email and nothing changes."
+msgstr ""
+"விருந்தினராக நீங்கள் செய்த %1$d ஹோஸ்டிங் ஆர்டர்(களை) உங்கள் கணக்கு-இல் சேர்க்கக் கோரியுள்ளீர்கள்.\n"
+"\n"
+"உறுதிப்படுத்த, ஒரு மணி நேரத்திற்குள் இந்த இணைக்கவும்-ஐத் திறந்து, கேட்கப்பட்டால் உள்நுழைந்து, உறுதிப்படுத்து என்பதை அழுத்தவும்:\n"
+"%2$s\n"
+"\n"
+"இதை நீங்கள் கோரவில்லை என்றால், இந்த மின்னஞ்சல்-ஐப் புறக்கணிக்கவும், எதுவும் மாறாது."
+
+#: includes/class-my-hosting.php:488
+msgid "The customer confirmed by email that this guest order is theirs; it is now in their account."
+msgstr "இந்த விருந்தினர் ஆர்டர் தங்களுடையது என்பதை வாடிக்கையாளர் மின்னஞ்சல் மூலம் உறுதிப்படுத்தியுள்ளார்; இது இப்போது அவர்களின் கணக்கில் உள்ளது."
+
+#: includes/class-panel-link.php:76
+msgid "Manage my hosting"
+msgstr "எனது ஹோஸ்டிங்கை நிர்வகிக்கவும்"
+
+#: includes/class-panel-link.php:111
 msgid "This account is not linked to a hosting service yet."
 msgstr "இந்தக் கணக்கு இன்னும் எந்த ஹோஸ்டிங் சேவையுடனும் இணைக்கப்படவில்லை."
 
-#: includes/class-panel-link.php:108
+#: includes/class-panel-link.php:121
 msgid "The hosting platform did not return a sign-in link."
 msgstr "ஹோஸ்டிங் தளம் உள்நுழைவு இணைப்பை வழங்கவில்லை."
 
@@ -129,17 +275,17 @@ msgstr "பாணி அமைத்தல்"
 
 #: includes/class-settings.php:141
 #: includes/class-settings.php:159
-#: includes/mcp-kit/class-server.php:322
+#: includes/mcp-kit/class-server.php:362
 msgid "AI agents (MCP)"
 msgstr "AI ஏஜென்ட்டுகள் (MCP)"
 
 #: includes/class-settings.php:160
-#: includes/mcp-kit/class-server.php:331
+#: includes/mcp-kit/class-server.php:371
 msgid "Allow AI agents (MCP)"
 msgstr "AI முகவர்களை (MCP) அனுமதிக்கவும்"
 
 #: includes/class-settings.php:161
-#: includes/mcp-kit/class-server.php:333
+#: includes/mcp-kit/class-server.php:373
 msgid "Off: the tools below and their REST routes are not registered at all."
 msgstr "முடக்கு: கீழே உள்ள கருவிகளும் அவற்றின் REST வழிகளும் பதிவு செய்யப்படவில்லை."
 
@@ -331,101 +477,141 @@ msgstr "இணைக்கப்படவில்லை: %s"
 msgid "Connected. Your reseller programme is %s."
 msgstr "இணைக்கப்பட்டது. உங்கள் மறுவிற்பனையாளர் திட்டம் %s."
 
-#: includes/class-woocommerce-provisioning.php:121
+#: includes/class-woocommerce-lifecycle.php:121
+msgid "Hosting suspended on Zinn®."
+msgstr "Zinn® இல் ஹோஸ்டிங் இடைநிறுத்தப்பட்டது."
+
+#: includes/class-woocommerce-lifecycle.php:130
+msgid "Not released: Zinn® holds this site (abuse, security or account hold). Only Zinn® support can release it."
+msgstr "வெளியிடப்படவில்லை: Zinn® இந்தத் தளத்தை நிறுத்தி வைத்துள்ளது (தவறான பயன்பாடு, பாதுகாப்பு அல்லது கணக்கு நிறுத்திவைப்பு). Zinn® ஆதரவு மட்டுமே இதை வெளியிட முடியும்."
+
+#: includes/class-woocommerce-lifecycle.php:140
+msgid "Hosting unsuspended on Zinn®."
+msgstr "Zinn® இல் ஹோஸ்டிங் இடைநிறுத்தம் நீக்கப்பட்டது."
+
+#: includes/class-woocommerce-lifecycle.php:148
+msgid "Hosting was already deleted on Zinn®."
+msgstr "Zinn® இல் ஹோஸ்டிங் ஏற்கனவே நீக்கப்பட்டுவிட்டது."
+
+#: includes/class-woocommerce-lifecycle.php:161
+msgid "Zinn® did not report this service's domain, so the deletion could not be confirmed. Nothing was changed."
+msgstr "Zinn® இந்த சேவையின் டொமைனைத் தெரிவிக்கவில்லை, எனவே நீக்குதலை உறுதிப்படுத்த முடியவில்லை. எதுவும் மாற்றப்படவில்லை."
+
+#: includes/class-woocommerce-lifecycle.php:176
+msgid "Hosting deletion scheduled on Zinn®."
+msgstr "Zinn® இல் ஹோஸ்டிங் நீக்கம் திட்டமிடப்பட்டுள்ளது."
+
+#. translators: %s: date and time the hosting will be deleted.
+#: includes/class-woocommerce-lifecycle.php:178
+#, php-format
+msgid "Hosting deletion scheduled on Zinn® for %s. Until then it can be cancelled from the Zinn® panel."
+msgstr "Zinn® இல் ஹோஸ்டிங் நீக்கம் %s அன்று திட்டமிடப்பட்டுள்ளது. அதுவரை Zinn® பேனலில் இருந்து இதை ரத்து செய்யலாம்."
+
+#: includes/class-woocommerce-lifecycle.php:199
+msgid "The new product has no Zinn® package, so the plan was not changed on Zinn®."
+msgstr "புதிய தயாரிப்பில் Zinn® தொகுப்பு எதுவும் இல்லை, எனவே Zinn® இல் திட்டம் மாற்றப்படவில்லை."
+
+#. translators: %s: Zinn package code.
+#: includes/class-woocommerce-lifecycle.php:211
+#, php-format
+msgid "Hosting plan changed on Zinn® to %s."
+msgstr "Zinn® இல் ஹோஸ்டிங் திட்டம் %s ஆக மாற்றப்பட்டது."
+
+#: includes/class-woocommerce-provisioning.php:126
 msgid "No Zinn® API key is configured, so nothing was provisioned."
 msgstr "Zinn® API விசை எதுவும் உள்ளமைக்கப்படவில்லை, எனவே எதுவும் வழங்கப்படவில்லை."
 
-#: includes/class-woocommerce-provisioning.php:138
+#: includes/class-woocommerce-provisioning.php:143
 msgid "This order did not include a domain name, so there was nothing to provision."
 msgstr "இந்த ஆர்டரில் டொமைன் பெயர் எதுவும் சேர்க்கப்படவில்லை, எனவே வழங்குவதற்கு எதுவும் இல்லை."
 
 #. translators: 1: domain name, 2: hosting service id.
-#: includes/class-woocommerce-provisioning.php:166
+#: includes/class-woocommerce-provisioning.php:171
 #, php-format
 msgid "Zinn® hosting provisioned for %1$s (service %2$s)."
 msgstr "%1$s க்கான Zinn® ஹோஸ்டிங் வழங்கப்பட்டது (சேவை %2$s)."
 
 #. translators: %s: the package (plan code) set on the product.
-#: includes/class-woocommerce-provisioning.php:224
+#: includes/class-woocommerce-provisioning.php:229
 #, php-format
 msgid "The hosting platform did not put the client on package \"%s\", so no site was created."
 msgstr "ஹோஸ்டிங் தளம் கிளையண்ட்டை \"%s\" தொகுப்பில் சேர்க்கவில்லை, எனவே எந்த தளமும் உருவாக்கப்படவில்லை."
 
-#: includes/class-woocommerce-provisioning.php:239
+#: includes/class-woocommerce-provisioning.php:244
 msgid "The hosting platform did not return a site."
 msgstr "ஹோஸ்டிங் தளம் எந்த தளத்தையும் வழங்கவில்லை."
 
-#: includes/class-woocommerce-provisioning.php:290
+#: includes/class-woocommerce-provisioning.php:295
 msgid "This hosting product has no Zinn® package, so nothing was provisioned and no client account was created. Choose a package in the product's Inventory tab, then set the order back to Processing."
 msgstr "இந்த ஹோஸ்டிங் தயாரிப்பில் Zinn® தொகுப்பு எதுவும் இல்லை, எனவே எதுவும் வழங்கப்படவில்லை மற்றும் கிளையன்ட் கணக்கு எதுவும் உருவாக்கப்படவில்லை. தயாரிப்பின் இருப்புத் தாவலில் ஒரு தொகுப்பைத் தேர்வுசெய்து, பின்னர் ஆர்டரை மீண்டும் செயலாக்கத்தில் என அமைக்கவும்."
 
-#: includes/class-woocommerce-provisioning.php:342
+#: includes/class-woocommerce-provisioning.php:347
 msgid "The hosting platform did not return a client account."
 msgstr "ஹோஸ்டிங் தளம் வாடிக்கையாளர் கணக்கை வழங்கவில்லை."
 
 #. translators: %s: the reason provisioning failed.
-#: includes/class-woocommerce-provisioning.php:447
+#: includes/class-woocommerce-provisioning.php:452
 #, php-format
 msgid "Zinn® hosting was NOT provisioned: %s"
 msgstr "Zinn® ஹோஸ்டிங் வழங்கப்படவில்லை: %s"
 
-#: includes/class-woocommerce-provisioning.php:463
+#: includes/class-woocommerce-provisioning.php:468
 msgid "Zinn® product line"
 msgstr "Zinn® தயாரிப்பு வரிசை"
 
-#: includes/class-woocommerce-provisioning.php:464
+#: includes/class-woocommerce-provisioning.php:469
 msgid "The Zinn® product line to provision when this product is bought. Leave blank to use the default from the plugin settings."
 msgstr "இந்தத் தயாரிப்பு வாங்கப்படும்போது வழங்க வேண்டிய Zinn® தயாரிப்பு வரிசை. செருகுநிரல் அமைப்புகளில் இருந்து இயல்புநிலையைப் பயன்படுத்த காலியாக விடவும்."
 
-#: includes/class-woocommerce-provisioning.php:476
+#: includes/class-woocommerce-provisioning.php:481
 msgid "Zinn® stack"
 msgstr "Zinn® ஸ்டாக்"
 
-#: includes/class-woocommerce-provisioning.php:477
+#: includes/class-woocommerce-provisioning.php:482
 msgid "What the site is built on. WordPress unless you choose otherwise."
 msgstr "தளம் எதன் மீது கட்டமைக்கப்பட்டுள்ளது. நீங்கள் வேறுவிதமாக தேர்வு செய்யாவிட்டால் WordPress."
 
-#: includes/class-woocommerce-provisioning.php:484
+#: includes/class-woocommerce-provisioning.php:489
 msgid "Required for hosting: the package your client is put on. It sets their allowances and the line on your wholesale statement. An order for a product with no package is not provisioned."
 msgstr "ஹோஸ்டிங்கிற்குத் தேவை: உங்கள் வாடிக்கையாளர் சேர்க்கப்படும் தொகுப்பு. இது அவர்களின் ஒதுக்கீடுகளையும் உங்கள் மொத்த விற்பனை அறிக்கையிலுள்ள வரியையும் அமைக்கிறது. தொகுப்பு இல்லாத தயாரிப்புக்கான ஆர்டர் செயல்படுத்தப்படாது."
 
-#: includes/class-woocommerce-provisioning.php:491
+#: includes/class-woocommerce-provisioning.php:496
 msgid "Zinn® package (plan code)"
 msgstr "Zinn® தொகுப்பு (திட்டக் குறியீடு)"
 
-#: includes/class-woocommerce-provisioning.php:500
+#: includes/class-woocommerce-provisioning.php:505
 msgid "Zinn® package"
 msgstr "Zinn® தொகுப்பு"
 
-#: includes/class-woocommerce-provisioning.php:503
+#: includes/class-woocommerce-provisioning.php:508
 msgid "Choose a package"
 msgstr "ஒரு தொகுப்பைத் தேர்ந்தெடுக்கவும்"
 
-#: includes/class-woocommerce-provisioning.php:511
+#: includes/class-woocommerce-provisioning.php:516
 msgid "Zinn® billing interval"
 msgstr "Zinn® பில்லிங் இடைவெளி"
 
-#: includes/class-woocommerce-provisioning.php:512
+#: includes/class-woocommerce-provisioning.php:517
 msgid "How often the client's line appears on your wholesale statement."
 msgstr "உங்கள் மொத்த விற்பனை அறிக்கையில் வாடிக்கையாளரின் வரி எவ்வளவு அடிக்கடி தோன்றும்."
 
-#: includes/class-woocommerce-provisioning.php:515
+#: includes/class-woocommerce-provisioning.php:520
 msgid "Monthly"
 msgstr "மாதந்தோறும்"
 
-#: includes/class-woocommerce-provisioning.php:516
+#: includes/class-woocommerce-provisioning.php:521
 msgid "Annual"
 msgstr "ஆண்டுதோறும்"
 
-#: includes/class-woocommerce-provisioning.php:581
+#: includes/class-woocommerce-provisioning.php:586
 msgid "Zinn® hosting"
 msgstr "Zinn® ஹோஸ்டிங்"
 
-#: includes/class-woocommerce-provisioning.php:605
+#: includes/class-woocommerce-provisioning.php:610
 msgid "Service id"
 msgstr "சேவை ஐடி"
 
-#: includes/class-woocommerce-provisioning.php:612
+#: includes/class-woocommerce-provisioning.php:617
 msgid "Nothing provisioned for this order."
 msgstr "இந்த ஆர்டருக்கு எதுவும் ஒதுக்கப்படவில்லை."
 
@@ -767,54 +953,74 @@ msgstr "பதிவிறக்கப்பட்ட புதுப்பி�
 msgid "The action could not be completed. Try again, and if it keeps failing, contact the site administrator."
 msgstr "செயலை முடிக்க முடியவில்லை. மீண்டும் முயற்சிக்கவும், தொடர்ந்து தோல்வியுற்றால் தள நிர்வாகியைத் தொடர்பு கொள்ளவும்."
 
-#: includes/mcp-kit/class-oauth.php:726
-#: includes/mcp-kit/class-oauth.php:737
+#: includes/mcp-kit/class-oauth.php:727
+#: includes/mcp-kit/class-oauth.php:738
 msgid "Connect an AI app"
 msgstr "AI செயலியை இணைக்கவும்"
 
-#: includes/mcp-kit/class-oauth.php:739
-#: includes/mcp-kit/class-oauth.php:745
-#: includes/mcp-kit/class-oauth.php:786
+#: includes/mcp-kit/class-oauth.php:740
+#: includes/mcp-kit/class-oauth.php:746
+#: includes/mcp-kit/class-oauth.php:787
 msgid "This connection request has expired. Go back to the app and start connecting again."
 msgstr "இந்த இணைப்புக் கோரிக்கையின் காலாவதி முடிந்துவிட்டது. பயன்பாட்டிற்குத் திரும்பிச் சென்று மீண்டும் இணைக்கத் தொடங்குங்கள்."
 
 #. translators: 1: the AI app's name, 2: the plugin's MCP server name, 3: the WordPress user's display name.
-#: includes/mcp-kit/class-oauth.php:753
+#: includes/mcp-kit/class-oauth.php:754
 #, php-format
 msgid "%1$s is asking to use %2$s on this site as %3$s. It can do only what your WordPress account is allowed to do, and you can disconnect it at any time from the AI agents (MCP) settings."
 msgstr "%1$s இந்த தளத்தில் %2$s ஐ %3$s ஆகப் பயன்படுத்தக் கேட்கிறது. உங்கள் WordPress கணக்கிற்கு என்ன அனுமதி உள்ளதோ அதை மட்டுமே இது செய்ய முடியும், மேலும் AI முகவர்கள் (MCP) அமைப்புகளில் இருந்து எப்போது வேண்டுமானாலும் இதை நீங்கள் துண்டிக்கலாம்."
 
 #. translators: 1: the AI app's name, 2: a domain name.
-#: includes/mcp-kit/class-oauth.php:756
+#: includes/mcp-kit/class-oauth.php:757
 #, php-format
 msgid "%1$s identified itself from %2$s."
 msgstr "%1$s தன்னையே %2$s இலிருந்து அடையாளம் கண்டுள்ளது."
 
 #. translators: 1: the AI app's name, 2: a domain name.
-#: includes/mcp-kit/class-oauth.php:759
+#: includes/mcp-kit/class-oauth.php:760
 #, php-format
 msgid "%1$s registered itself automatically. Only continue if you started this from %2$s."
 msgstr "%1$s தானாகவே பதிவுசெய்யப்பட்டது. இதை %2$s இலிருந்து தொடங்கியிருந்தால் மட்டுமே தொடரவும்."
 
-#: includes/mcp-kit/class-oauth.php:763
+#: includes/mcp-kit/class-oauth.php:764
 msgid "Your account cannot use these tools on this site. Ask an administrator."
 msgstr "உங்கள் கணக்கு இந்த தளத்தில் இந்தக் கருவிகளைப் பயன்படுத்த முடியாது. நிர்வாகியிடம் கேளுங்கள்."
 
 #. translators: %s: a domain name.
-#: includes/mcp-kit/class-oauth.php:766
+#: includes/mcp-kit/class-oauth.php:767
 #, php-format
 msgid "After you answer you will go back to %s."
 msgstr "நீங்கள் பதிலளித்த பிறகு %s-க்குத் திரும்புவீர்கள்."
 
 #. translators: %s: the AI app's name.
-#: includes/mcp-kit/class-oauth.php:771
+#: includes/mcp-kit/class-oauth.php:772
 #, php-format
 msgid "Allow %s"
 msgstr "%s-ஐ அனுமதி"
 
-#: includes/mcp-kit/class-oauth.php:772
+#: includes/mcp-kit/class-oauth.php:773
 msgid "Do not allow"
 msgstr "அனுமதிக்க வேண்டாம்"
+
+#: includes/mcp-kit/class-oauth.php:1194
+msgid "Claude and ChatGPT: sign in instead"
+msgstr "Claude மற்றும் ChatGPT: பதிலாக உள்நுழையவும்"
+
+#: includes/mcp-kit/class-oauth.php:1195
+msgid "Add the connection address as a custom connector in Claude, or as a custom MCP server in ChatGPT. They open this site so you can approve them; no password to copy."
+msgstr "இணைப்பு முகவரியை Claude-ல் தனிப்பயன் இணைப்பியாக அல்லது ChatGPT-ல் தனிப்பயன் MCP சேவையகமாகச் சேர்க்கவும். நீங்கள் அவற்றை அங்கீகரிக்க அவை இந்தத் தளத்தைத் திறக்கும்; நகலெடுக்க கடவுச்சொல் எதுவும் இல்லை."
+
+#: includes/mcp-kit/class-oauth.php:1197
+msgid "AI apps connected to your account:"
+msgstr "உங்கள் கணக்குடன் இணைக்கப்பட்ட AI செயலிகள்:"
+
+#: includes/mcp-kit/class-oauth.php:1206
+msgid "Disconnect"
+msgstr "இணைப்பைத் துண்டி"
+
+#: includes/mcp-kit/class-oauth.php:1212
+msgid "Other AI apps: an application password"
+msgstr "பிற AI செயலிகள்: ஒரு பயன்பாட்டு கடவுச்சொல்"
 
 #: includes/mcp-kit/class-rest-bridge.php:351
 msgid "A required value is missing or has the wrong form. Check the ability's input schema."
@@ -824,65 +1030,45 @@ msgstr "தேவையான மதிப்பு விடுபட்டு�
 msgid "The site refused the request."
 msgstr "தளம் கோரிக்கையை நிராகரித்தது."
 
-#: includes/mcp-kit/class-server.php:124
+#: includes/mcp-kit/class-server.php:159
 msgid "Unknown tool."
 msgstr "தெரியாத கருவி."
 
-#: includes/mcp-kit/class-server.php:323
+#: includes/mcp-kit/class-server.php:363
 msgid "Let AI assistants such as Claude, Cursor or VS Code work on this site for you through MCP (Model Context Protocol). They sign in as a WordPress user (Claude and ChatGPT by approving them here, others with an application password) and can do only what that user is allowed to do."
 msgstr "Claude, Cursor அல்லது VS Code போன்ற AI உதவியாளர்களை MCP (Model Context Protocol) வழியாக உங்களுக்காக இந்த தளத்தில் பணியாற்ற அனுமதியுங்கள். அவர்கள் ஒரு WordPress பயனராக உள்நுழைகிறார்கள் (Claude மற்றும் ChatGPT ஆகியவற்றை இங்கே அங்கீகரிப்பதன் மூலமும், மற்றவற்றை பயன்பாட்டு கடவுச்சொல் மூலமும்) மற்றும் அந்த பயனருக்கு அனுமதிக்கப்பட்டதை மட்டுமே அவர்களால் செய்ய முடியும்."
 
-#: includes/mcp-kit/class-server.php:325
+#: includes/mcp-kit/class-server.php:365
 msgid "AI agents need WordPress 6.9 or later. Update WordPress to use them."
 msgstr "AI முகவர்களுக்கு WordPress 6.9 அல்லது அதற்குப் பிந்தைய பதிப்பு தேவை. அவற்றைப் பயன்படுத்த WordPress-ஐப் புதுப்பிக்கவும்."
 
-#: includes/mcp-kit/class-server.php:338
+#: includes/mcp-kit/class-server.php:378
 msgid "Connection address (MCP endpoint)"
 msgstr "இணைப்பு முகவரி (MCP இறுதிப்புள்ளி)"
 
-#: includes/mcp-kit/class-server.php:342
-msgid "Claude and ChatGPT: sign in instead"
-msgstr "Claude மற்றும் ChatGPT: பதிலாக உள்நுழையவும்"
-
-#: includes/mcp-kit/class-server.php:343
-msgid "Add the connection address as a custom connector in Claude, or as a custom MCP server in ChatGPT. They open this site so you can approve them; no password to copy."
-msgstr "இணைப்பு முகவரியை Claude-ல் தனிப்பயன் இணைப்பியாக அல்லது ChatGPT-ல் தனிப்பயன் MCP சேவையகமாகச் சேர்க்கவும். நீங்கள் அவற்றை அங்கீகரிக்க அவை இந்தத் தளத்தைத் திறக்கும்; நகலெடுக்க கடவுச்சொல் எதுவும் இல்லை."
-
-#: includes/mcp-kit/class-server.php:345
-msgid "AI apps connected to your account:"
-msgstr "உங்கள் கணக்குடன் இணைக்கப்பட்ட AI செயலிகள்:"
-
-#: includes/mcp-kit/class-server.php:354
-msgid "Disconnect"
-msgstr "இணைப்பைத் துண்டி"
-
-#: includes/mcp-kit/class-server.php:360
-msgid "Other AI apps: an application password"
-msgstr "பிற AI செயலிகள்: ஒரு பயன்பாட்டு கடவுச்சொல்"
-
-#: includes/mcp-kit/class-server.php:362
+#: includes/mcp-kit/class-server.php:384
 msgid "Create an application password for your user"
 msgstr "உங்கள் பயனருக்கு ஒரு பயன்பாட்டு கடவுச்சொல்லை உருவாக்கவும்"
 
-#: includes/mcp-kit/class-server.php:363
+#: includes/mcp-kit/class-server.php:385
 msgid "Add this to your AI app’s MCP settings, with your username and that password:"
 msgstr "உங்கள் பயனர்பெயர் மற்றும் அந்த கடவுச்சொல்லுடன் இதை உங்கள் AI செயலியின் MCP அமைப்புகளில் சேர்க்கவும்:"
 
-#: includes/mcp-kit/class-server.php:365
+#: includes/mcp-kit/class-server.php:387
 msgid "VS Code: put the same entry under \"servers\" in .vscode/mcp.json, not under \"mcpServers\"."
 msgstr "VS Code: அதே உள்ளீட்டை .vscode/mcp.json-இல் \"servers\" என்பதன் கீழ் வைக்கவும், \"mcpServers\" என்பதன் கீழ் அல்ல."
 
 #. translators: %d: how many tools an AI agent can use.
-#: includes/mcp-kit/class-server.php:369
+#: includes/mcp-kit/class-server.php:391
 #, php-format
 msgid "Tools an AI agent can use here (%d):"
 msgstr "இங்கே ஒரு AI முகவர் பயன்படுத்தக்கூடிய கருவிகள் (%d):"
 
-#: includes/mcp-kit/class-server.php:380
+#: includes/mcp-kit/class-server.php:402
 msgid "User guide: AI agents and MCP"
 msgstr "பயனர் வழிகாட்டி: AI ஏஜெண்டுகள் மற்றும் MCP"
 
-#: includes/mcp-kit/class-server.php:383
+#: includes/mcp-kit/class-server.php:405
 msgid "Developer docs: abilities, REST and MCP"
 msgstr "டெவெலப்பர் ஆவணங்கள்: திறன்கள், REST மற்றும் MCP"
 

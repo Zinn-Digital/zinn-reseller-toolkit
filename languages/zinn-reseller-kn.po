@@ -35,7 +35,7 @@ msgid "https://zinndigital.com"
 msgstr "https://zinndigital.com"
 
 #. translators: %d: HTTP status code returned by the hosting API.
-#: includes/class-client.php:163
+#: includes/class-client.php:179
 #, php-format
 msgid "The hosting platform answered with status %d."
 msgstr "ಹೋಸ್ಟಿಂಗ್ ಪ್ಲಾಟ್‌ಫಾರ್ಮ್ %d ಸ್ಥಿತಿಯೊಂದಿಗೆ ಪ್ರತಿಕ್ರಿಯಿಸಿದೆ."
@@ -94,19 +94,165 @@ msgstr "ಲಭ್ಯವಿದೆ — ಮೊದಲ ವರ್ಷಕ್ಕೆ %1$s 
 msgid "Register it"
 msgstr "ಇದನ್ನು ನೋಂದಾಯಿಸಿ"
 
-#: includes/class-panel-link.php:67
-msgid "Manage my hosting"
-msgstr "ನನ್ನ ಹೋಸ್ಟಿಂಗ್ ಅನ್ನು ನಿರ್ವಹಿಸಿ"
+#: includes/class-my-hosting.php:120
+msgid "My hosting"
+msgstr "ನನ್ನ ಹೋಸ್ಟಿಂಗ್"
 
-#: includes/class-panel-link.php:91
+#: includes/class-my-hosting.php:133
+msgid "Pending"
+msgstr "ಬಾಕಿ ಇದೆ"
+
+#: includes/class-my-hosting.php:134
+msgid "Being set up"
+msgstr "ಹೊಂದಿಸಲಾಗುತ್ತಿದೆ"
+
+#: includes/class-my-hosting.php:135
+msgid "Active"
+msgstr "ಸಕ್ರಿಯ"
+
+#: includes/class-my-hosting.php:136
+msgid "Restricted"
+msgstr "ನಿರ್ಬಂಧಿಸಲಾಗಿದೆ"
+
+#: includes/class-my-hosting.php:137
+msgid "Suspended"
+msgstr "ಅಮಾನತುಗೊಳಿಸಲಾಗಿದೆ"
+
+#: includes/class-my-hosting.php:138
+msgid "Offline for a security review"
+msgstr "ಸುರಕ್ಷತಾ ಪರಿಶೀಲನೆಗಾಗಿ ಆಫ್‌ಲೈನ್‌ನಲ್ಲಿದೆ"
+
+#: includes/class-my-hosting.php:139
+msgid "Set-up failed, please contact us"
+msgstr "ಸೆಟಪ್ ವಿಫಲವಾಗಿದೆ, ದಯವಿಟ್ಟು ನಮ್ಮನ್ನು ಸಂಪರ್ಕಿಸಿ"
+
+#: includes/class-my-hosting.php:140
+msgid "Being deleted"
+msgstr "ಅಳಿಸಲಾಗುತ್ತಿದೆ"
+
+#: includes/class-my-hosting.php:141
+msgid "Deleted"
+msgstr "ಅಳಿಸಲಾಗಿದೆ"
+
+#: includes/class-my-hosting.php:153
+msgid "Unknown"
+msgstr "ಅಪರಿಚಿತ"
+
+#: includes/class-my-hosting.php:175
+msgid "Details are not available right now"
+msgstr "ವಿವರಗಳು ಸದ್ಯಕ್ಕೆ ಲಭ್ಯವಿಲ್ಲ"
+
+#: includes/class-my-hosting.php:214
+msgid "We have sent a confirmation link to your email address. Open it to add those services to your account."
+msgstr "ನಿಮ್ಮ ಇಮೇಲ್ ವಿಳಾಸಕ್ಕೆ ನಾವು ದೃಢೀಕರಣ ಲಿಂಕ್ ಅನ್ನು ಕಳುಹಿಸಿದ್ದೇವೆ. ಆ ಸೇವೆಗಳನ್ನು ನಿಮ್ಮ ಖಾತೆಗೆ ಸೇರಿಸಲು ಅದನ್ನು ತೆರೆಯಿರಿ."
+
+#: includes/class-my-hosting.php:215
+msgid "The hosting services are now in your account."
+msgstr "ಹೋಸ್ಟಿಂಗ್ ಸೇವೆಗಳು ಈಗ ನಿಮ್ಮ ಖಾತೆಯಲ್ಲಿವೆ."
+
+#: includes/class-my-hosting.php:216
+msgid "That confirmation link has expired or was already used. Please ask for a new one."
+msgstr "ಆ ದೃಢೀಕರಣ ಲಿಂಕ್‌ನ ಅವಧಿ ಮುಗಿದಿದೆ ಅಥವಾ ಈಗಾಗಲೇ ಬಳಸಲಾಗಿದೆ. ದಯವಿಟ್ಟು ಹೊಸದನ್ನು ವಿನಂತಿಸಿ."
+
+#: includes/class-my-hosting.php:217
+msgid "We could not send the confirmation email. Please try again later."
+msgstr "ದೃಢೀಕರಣ ಇಮೇಲ್ ಕಳುಹಿಸಲು ನಮಗೆ ಸಾಧ್ಯವಾಗಲಿಲ್ಲ. ದಯವಿಟ್ಟು ನಂತರ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ."
+
+#: includes/class-my-hosting.php:232
+msgid "Add the hosting you bought as a guest to this account?"
+msgstr "ಅತಿಥಿಯಾಗಿ ನೀವು ಖರೀದಿಸಿದ ಹೋಸ್ಟಿಂಗ್ ಅನ್ನು ಈ ಖಾತೆಗೆ ಸೇರಿಸಬೇಕೆ?"
+
+#: includes/class-my-hosting.php:238
+msgid "Confirm"
+msgstr "ದೃಢೀಕರಿಸಿ"
+
+#. translators: %d: number of hosting orders placed as a guest.
+#: includes/class-my-hosting.php:249
+#, php-format
+msgid "You placed %d hosting order as a guest with this email address. Add it to your account?"
+msgid_plural "You placed %d hosting orders as a guest with this email address. Add them to your account?"
+msgstr[0] "ಈ ಇಮೇಲ್ ವಿಳಾಸದೊಂದಿಗೆ ನೀವು ಅತಿಥಿಯಾಗಿ %d ಹೋಸ್ಟಿಂಗ್ ಆದೇಶವನ್ನು ನೀಡಿದ್ದೀರಿ. ಇದನ್ನು ನಿಮ್ಮ ಖಾತೆಗೆ ಸೇರಿಸಬೇಕೆ?"
+msgstr[1] "ಈ ಇಮೇಲ್ ವಿಳಾಸದೊಂದಿಗೆ ಅತಿಥಿಯಾಗಿ ನೀವು %d ಹೋಸ್ಟಿಂಗ್ ಆರ್ಡರ್‌ಗಳನ್ನು ಮಾಡಿದ್ದೀರಿ. ಅವುಗಳನ್ನು ನಿಮ್ಮ ಖಾತೆಗೆ ಸೇರಿಸಬೇಕೆ?"
+
+#: includes/class-my-hosting.php:262
+msgid "Send me a confirmation link"
+msgstr "ನನಗೆ ದೃಢೀಕರಣ ಲಿಂಕ್ ಕಳುಹಿಸಿ"
+
+#: includes/class-my-hosting.php:285
+msgid "You have no hosting services yet."
+msgstr "ನೀವು ಇನ್ನೂ ಯಾವುದೇ ಹೋಸ್ಟಿಂಗ್ ಸೇವೆಗಳನ್ನು ಹೊಂದಿಲ್ಲ."
+
+#: includes/class-my-hosting.php:288
+msgid "Website"
+msgstr "ವೆಬ್‌ಸೈಟ್"
+
+#: includes/class-my-hosting.php:289
+msgid "Status"
+msgstr "ಸ್ಥಿತಿ"
+
+#: includes/class-my-hosting.php:290
+msgid "Plan"
+msgstr "ಯೋಜನೆ"
+
+#: includes/class-my-hosting.php:291
+msgid "Disk used"
+msgstr "ಬಳಸಿದ ಡಿಸ್ಕ್"
+
+#: includes/class-my-hosting.php:292
+msgid "Bandwidth used"
+msgstr "ಬಳಸಿದ ಬ್ಯಾಂಡ್‌ವಿಡ್ತ್"
+
+#: includes/class-my-hosting.php:293
+msgid "Panel"
+msgstr "ಫಲಕ"
+
+#: includes/class-my-hosting.php:308
+msgid "Sign in"
+msgstr "ಸೈನ್ ಇನ್ ಮಾಡಿ"
+
+#: includes/class-my-hosting.php:423
+#: includes/class-my-hosting.php:467
+#: includes/class-panel-link.php:101
 msgid "Please sign in first."
 msgstr "ದಯವಿಟ್ಟು ಮೊದಲು ಸೈನ್ ಇನ್ ಮಾಡಿ."
 
-#: includes/class-panel-link.php:98
+#. translators: %s: the shop's name.
+#: includes/class-my-hosting.php:449
+#, php-format
+msgid "Confirm: add your hosting to your %s account"
+msgstr "ದೃಢೀಕರಿಸಿ: ನಿಮ್ಮ ಹೋಸ್ಟಿಂಗ್ ಅನ್ನು ನಿಮ್ಮ %s ಖಾತೆಗೆ ಸೇರಿಸಿ"
+
+#. translators: 1: number of orders, 2: confirmation link.
+#: includes/class-my-hosting.php:452
+#, php-format
+msgid ""
+"You asked to add %1$d hosting order(s) you placed as a guest to your account.\n"
+"\n"
+"To confirm, open this link within one hour, sign in if asked, and press Confirm:\n"
+"%2$s\n"
+"\n"
+"If you did not ask for this, ignore this email and nothing changes."
+msgstr ""
+"ಅತಿಥಿಯಾಗಿ ನೀವು ಸಲ್ಲಿಸಿದ %1$d ಹೋಸ್ಟಿಂಗ್ ಆರ್ಡರ್(ಗಳನ್ನು) ನಿಮ್ಮ ಖಾತೆಗೆ ಸೇರಿಸಲು ನೀವು ವಿನಂತಿಸಿದ್ದೀರಿ.\n"
+"\n"
+"ದೃಢೀಕರಿಸಲು, ಒಂದು ಗಂಟೆಯೊಳಗೆ ಈ ಲಿಂಕ್ ಅನ್ನು ತೆರೆಯಿರಿ, ಕೇಳಿದರೆ ಸೈನ್ ಇನ್ ಮಾಡಿ ಮತ್ತು ದೃಢೀಕರಿಸಿ ಒತ್ತಿರಿ:\n"
+"%2$s\n"
+"\n"
+"ನೀವು ಇದನ್ನು ವಿನಂತಿಸದಿದ್ದರೆ, ಈ ಇಮೇಲ್ ಅನ್ನು ನಿರ್ಲಕ್ಷಿಸಿ ಮತ್ತು ಏನೂ ಬದಲಾಗುವುದಿಲ್ಲ."
+
+#: includes/class-my-hosting.php:488
+msgid "The customer confirmed by email that this guest order is theirs; it is now in their account."
+msgstr "ಈ ಅತಿಥಿ ಆರ್ಡರ್ ತಮ್ಮದೇ ಎಂದು ಗ್ರಾಹಕರು ಇಮೇಲ್ ಮೂಲಕ ದೃಢಪಡಿಸಿದ್ದಾರೆ; ಇದು ಈಗ ಅವರ ಖಾತೆಯಲ್ಲಿದೆ."
+
+#: includes/class-panel-link.php:76
+msgid "Manage my hosting"
+msgstr "ನನ್ನ ಹೋಸ್ಟಿಂಗ್ ಅನ್ನು ನಿರ್ವಹಿಸಿ"
+
+#: includes/class-panel-link.php:111
 msgid "This account is not linked to a hosting service yet."
 msgstr "ಈ ಖಾತೆಯು ಇನ್ನೂ ಯಾವುದೇ ಹೋಸ್ಟಿಂಗ್ ಸೇವೆಗೆ ಲಿಂಕ್ ಆಗಿಲ್ಲ."
 
-#: includes/class-panel-link.php:108
+#: includes/class-panel-link.php:121
 msgid "The hosting platform did not return a sign-in link."
 msgstr "ಹೋಸ್ಟಿಂಗ್ ಪ್ಲಾಟ್‌ಫಾರ್ಮ್ ಸೈನ್-ಇನ್ ಲಿಂಕ್ ಅನ್ನು ಹಿಂತಿರುಗಿಸಲಿಲ್ಲ."
 
@@ -129,17 +275,17 @@ msgstr "ಶೈಲಿಗೊಳಿಸುವಿಕೆ"
 
 #: includes/class-settings.php:141
 #: includes/class-settings.php:159
-#: includes/mcp-kit/class-server.php:322
+#: includes/mcp-kit/class-server.php:362
 msgid "AI agents (MCP)"
 msgstr "AI ಏಜೆಂಟ್‌ಗಳು (MCP)"
 
 #: includes/class-settings.php:160
-#: includes/mcp-kit/class-server.php:331
+#: includes/mcp-kit/class-server.php:371
 msgid "Allow AI agents (MCP)"
 msgstr "AI ಏಜೆಂಟ್‌ಗಳನ್ನು (MCP) ಅನುಮತಿಸಿ"
 
 #: includes/class-settings.php:161
-#: includes/mcp-kit/class-server.php:333
+#: includes/mcp-kit/class-server.php:373
 msgid "Off: the tools below and their REST routes are not registered at all."
 msgstr "ನಿಷ್ಕ್ರಿಯ: ಕೆಳಗಿನ ಪರಿಕರಗಳು ಮತ್ತು ಅವುಗಳ REST ಮಾರ್ಗಗಳು ಯಾವುದೇ ರೀತಿಯಲ್ಲಿ ನೋಂದಾಯಿಸಲ್ಪಟ್ಟಿಲ್ಲ."
 
@@ -331,101 +477,141 @@ msgstr "ಸಂಪರ್ಕಗೊಂಡಿಲ್ಲ: %s"
 msgid "Connected. Your reseller programme is %s."
 msgstr "ಸಂಪರ್ಕಗೊಂಡಿದೆ. ನಿಮ್ಮ ಮರುಮಾರಾಟಗಾರರ ಪ್ರೋಗ್ರಾಂ %s ಆಗಿದೆ."
 
-#: includes/class-woocommerce-provisioning.php:121
+#: includes/class-woocommerce-lifecycle.php:121
+msgid "Hosting suspended on Zinn®."
+msgstr "Zinn® ನಲ್ಲಿ ಹೋಸ್ಟಿಂಗ್ ಅಮಾನತುಗೊಂಡಿದೆ."
+
+#: includes/class-woocommerce-lifecycle.php:130
+msgid "Not released: Zinn® holds this site (abuse, security or account hold). Only Zinn® support can release it."
+msgstr "ಬಿಡುಗಡೆ ಮಾಡಲಾಗಿಲ್ಲ: Zinn® ಈ ಸೈಟ್ ಅನ್ನು ತಡೆಹಿಡಿದಿದೆ (ದುರುಪಯೋಗ, ಸುರಕ್ಷತೆ ಅಥವಾ ಖಾತೆ ತಡೆಹಿಡಿಯುವಿಕೆ). Zinn® ಬೆಂಬಲ ಮಾತ್ರ ಇದನ್ನು ಬಿಡುಗಡೆ ಮಾಡಬಹುದು."
+
+#: includes/class-woocommerce-lifecycle.php:140
+msgid "Hosting unsuspended on Zinn®."
+msgstr "Zinn® ನಲ್ಲಿ ಹೋಸ್ಟಿಂಗ್ ಅಮಾನತು ರದ್ದುಗೊಳಿಸಲಾಗಿದೆ."
+
+#: includes/class-woocommerce-lifecycle.php:148
+msgid "Hosting was already deleted on Zinn®."
+msgstr "Zinn® ನಲ್ಲಿ ಹೋಸ್ಟಿಂಗ್ ಅನ್ನು ಈಗಾಗಲೇ ಅಳಿಸಲಾಗಿದೆ."
+
+#: includes/class-woocommerce-lifecycle.php:161
+msgid "Zinn® did not report this service's domain, so the deletion could not be confirmed. Nothing was changed."
+msgstr "Zinn® ಈ ಸೇವೆಯ ಡೊಮೇನ್ ಅನ್ನು ವರದಿ ಮಾಡಿಲ್ಲ, ಆದ್ದರಿಂದ ಅಳಿಸುವಿಕೆಯನ್ನು ದೃಢೀಕರಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ. ಏನನ್ನೂ ಬದಲಾಯಿಸಲಾಗಿಲ್ಲ."
+
+#: includes/class-woocommerce-lifecycle.php:176
+msgid "Hosting deletion scheduled on Zinn®."
+msgstr "Zinn® ನಲ್ಲಿ ಹೋಸ್ಟಿಂಗ್ ಅಳಿಸುವಿಕೆಯನ್ನು ನಿಗದಿಪಡಿಸಲಾಗಿದೆ."
+
+#. translators: %s: date and time the hosting will be deleted.
+#: includes/class-woocommerce-lifecycle.php:178
+#, php-format
+msgid "Hosting deletion scheduled on Zinn® for %s. Until then it can be cancelled from the Zinn® panel."
+msgstr "Zinn® ನಲ್ಲಿ ಹೋಸ್ಟಿಂಗ್ ಅಳಿಸುವಿಕೆಯನ್ನು %s ಗೆ ನಿಗದಿಪಡಿಸಲಾಗಿದೆ. ಅಲ್ಲಿಯವರೆಗೆ ಇದನ್ನು Zinn® ಪ್ಯಾನೆಲ್‌ನಿಂದ ರದ್ದುಗೊಳಿಸಬಹುದು."
+
+#: includes/class-woocommerce-lifecycle.php:199
+msgid "The new product has no Zinn® package, so the plan was not changed on Zinn®."
+msgstr "ಹೊಸ ಉತ್ಪನ್ನವು ಯಾವುದೇ Zinn® ಪ್ಯಾಕೇಜ್ ಹೊಂದಿಲ್ಲ, ಆದ್ದರಿಂದ Zinn® ನಲ್ಲಿ ಯೋಜನೆಯನ್ನು ಬದಲಾಯಿಸಲಾಗಿಲ್ಲ."
+
+#. translators: %s: Zinn package code.
+#: includes/class-woocommerce-lifecycle.php:211
+#, php-format
+msgid "Hosting plan changed on Zinn® to %s."
+msgstr "Zinn® ನಲ್ಲಿ ಹೋಸ್ಟಿಂಗ್ ಯೋಜನೆಯನ್ನು %s ಗೆ ಬದಲಾಯಿಸಲಾಗಿದೆ."
+
+#: includes/class-woocommerce-provisioning.php:126
 msgid "No Zinn® API key is configured, so nothing was provisioned."
 msgstr "ಯಾವುದೇ Zinn® API ಕೀಲಿಯನ್ನು ಕಾನ್ಫಿಗರ್ ಮಾಡಲಾಗಿಲ್ಲ, ಆದ್ದರಿಂದ ಏನನ್ನೂ ಒದಗಿಸಲಾಗಿಲ್ಲ."
 
-#: includes/class-woocommerce-provisioning.php:138
+#: includes/class-woocommerce-provisioning.php:143
 msgid "This order did not include a domain name, so there was nothing to provision."
 msgstr "ಈ ಆರ್ಡರ್ ಡೊಮೇನ್ ಹೆಸರನ್ನು ಒಳಗೊಂಡಿರಲಿಲ್ಲ, ಆದ್ದರಿಂದ ಒದಗಿಸಲು ಏನೂ ಇರಲಿಲ್ಲ."
 
 #. translators: 1: domain name, 2: hosting service id.
-#: includes/class-woocommerce-provisioning.php:166
+#: includes/class-woocommerce-provisioning.php:171
 #, php-format
 msgid "Zinn® hosting provisioned for %1$s (service %2$s)."
 msgstr "%1$s ಗಾಗಿ Zinn® ಹೋಸ್ಟಿಂಗ್ ಒದಗಿಸಲಾಗಿದೆ (ಸೇವೆ %2$s)."
 
 #. translators: %s: the package (plan code) set on the product.
-#: includes/class-woocommerce-provisioning.php:224
+#: includes/class-woocommerce-provisioning.php:229
 #, php-format
 msgid "The hosting platform did not put the client on package \"%s\", so no site was created."
 msgstr "ಹೋಸ್ಟಿಂಗ್ ಪ್ಲಾಟ್‌ಫಾರ್ಮ್ ಕ್ಲೈಂಟ್ ಅನ್ನು \"%s\" ಪ್ಯಾಕೇಜ್‌ನಲ್ಲಿ ಇರಿಸಿಲ್ಲ, ಆದ್ದರಿಂದ ಯಾವುದೇ ಸೈಟ್ ರಚಿಸಲಾಗಿಲ್ಲ."
 
-#: includes/class-woocommerce-provisioning.php:239
+#: includes/class-woocommerce-provisioning.php:244
 msgid "The hosting platform did not return a site."
 msgstr "ಹೋಸ್ಟಿಂಗ್ ಪ್ಲಾಟ್‌ಫಾರ್ಮ್ ಯಾವುದೇ ಸೈಟ್ ಅನ್ನು ಹಿಂತಿರುಗಿಸಲಿಲ್ಲ."
 
-#: includes/class-woocommerce-provisioning.php:290
+#: includes/class-woocommerce-provisioning.php:295
 msgid "This hosting product has no Zinn® package, so nothing was provisioned and no client account was created. Choose a package in the product's Inventory tab, then set the order back to Processing."
 msgstr "ಈ ಹೋಸ್ಟಿಂಗ್ ಉತ್ಪನ್ನವು ಯಾವುದೇ Zinn® ಪ್ಯಾಕೇಜ್ ಹೊಂದಿಲ್ಲ, ಆದ್ದರಿಂದ ಏನನ್ನೂ ಒದಗಿಸಲಾಗಿಲ್ಲ ಮತ್ತು ಯಾವುದೇ ಕ್ಲೈಂಟ್ ಖಾತೆಯನ್ನು ರಚಿಸಲಾಗಿಲ್ಲ. ಉತ್ಪನ್ನದ ಇನ್ವೆಂಟರಿ ಟ್ಯಾಬ್‌ನಲ್ಲಿ ಪ್ಯಾಕೇಜ್ ಅನ್ನು ಆಯ್ಕೆಮಾಡಿ, ನಂತರ ಆದೇಶವನ್ನು ಮತ್ತೆ ಪ್ರಕ್ರಿಯೆಯಲ್ಲಿದೆ ಗೆ ಹೊಂದಿಸಿ."
 
-#: includes/class-woocommerce-provisioning.php:342
+#: includes/class-woocommerce-provisioning.php:347
 msgid "The hosting platform did not return a client account."
 msgstr "ಹೋಸ್ಟಿಂಗ್ ಪ್ಲಾಟ್‌ಫಾರ್ಮ್ ಕ್ಲೈಂಟ್ ಖಾತೆಯನ್ನು ಹಿಂತಿರುಗಿಸಿಲ್ಲ."
 
 #. translators: %s: the reason provisioning failed.
-#: includes/class-woocommerce-provisioning.php:447
+#: includes/class-woocommerce-provisioning.php:452
 #, php-format
 msgid "Zinn® hosting was NOT provisioned: %s"
 msgstr "Zinn® ಹೋಸ್ಟಿಂಗ್ ಅನ್ನು ಒದಗಿಸಲಾಗಿಲ್ಲ: %s"
 
-#: includes/class-woocommerce-provisioning.php:463
+#: includes/class-woocommerce-provisioning.php:468
 msgid "Zinn® product line"
 msgstr "Zinn® ಉತ್ಪನ್ನ ಶ್ರೇಣಿ"
 
-#: includes/class-woocommerce-provisioning.php:464
+#: includes/class-woocommerce-provisioning.php:469
 msgid "The Zinn® product line to provision when this product is bought. Leave blank to use the default from the plugin settings."
 msgstr "ಈ ಉತ್ಪನ್ನವನ್ನು ಖರೀದಿಸಿದಾಗ ಒದಗಿಸಬೇಕಾದ Zinn® ಉತ್ಪನ್ನ ಸಾಲು. ಪ್ಲಗಿನ್ ಸೆಟ್ಟಿಂಗ್‌ಗಳಿಂದ ಪೂರ್ವನಿಯೋಜಿತವನ್ನು ಬಳಸಲು ಖಾಲಿ ಬಿಡಿ."
 
-#: includes/class-woocommerce-provisioning.php:476
+#: includes/class-woocommerce-provisioning.php:481
 msgid "Zinn® stack"
 msgstr "Zinn® ಸ್ಟ್ಯಾಕ್"
 
-#: includes/class-woocommerce-provisioning.php:477
+#: includes/class-woocommerce-provisioning.php:482
 msgid "What the site is built on. WordPress unless you choose otherwise."
 msgstr "ಸೈಟ್ ಯಾವುದರ ಮೇಲೆ ನಿರ್ಮಿತವಾಗಿದೆ. ನೀವು ಬೇರೆಯದನ್ನು ಆರಿಸದ ಹೊರತು WordPress."
 
-#: includes/class-woocommerce-provisioning.php:484
+#: includes/class-woocommerce-provisioning.php:489
 msgid "Required for hosting: the package your client is put on. It sets their allowances and the line on your wholesale statement. An order for a product with no package is not provisioned."
 msgstr "ಹೋಸ್ಟಿಂಗ್‌ಗಾಗಿ ಅಗತ್ಯವಿದೆ: ನಿಮ್ಮ ಕ್ಲೈಂಟ್ ಸೇರ್ಪಡೆಗೊಂಡಿರುವ ಪ್ಯಾಕೇಜ್. ಇದು ಅವರ ಮಿತಿಗಳನ್ನು ಮತ್ತು ನಿಮ್ಮ ಸಗಟು ಸ್ಟೇಟ್‌ಮೆಂಟ್‌ನಲ್ಲಿರುವ ಸಾಲನ್ನು ನಿಗದಿಪಡಿಸುತ್ತದೆ. ಯಾವುದೇ ಪ್ಯಾಕೇಜ್ ಇಲ್ಲದ ಉತ್ಪನ್ನದ ಆರ್ಡರ್ ಅನ್ನು ಒದಗಿಸಲಾಗುವುದಿಲ್ಲ."
 
-#: includes/class-woocommerce-provisioning.php:491
+#: includes/class-woocommerce-provisioning.php:496
 msgid "Zinn® package (plan code)"
 msgstr "Zinn® ಪ್ಯಾಕೇಜ್ (ಯೋಜನೆಯ ಕೋಡ್)"
 
-#: includes/class-woocommerce-provisioning.php:500
+#: includes/class-woocommerce-provisioning.php:505
 msgid "Zinn® package"
 msgstr "Zinn® ಪ್ಯಾಕೇಜ್"
 
-#: includes/class-woocommerce-provisioning.php:503
+#: includes/class-woocommerce-provisioning.php:508
 msgid "Choose a package"
 msgstr "ಪ್ಯಾಕೇಜ್ ಆಯ್ಕೆಮಾಡಿ"
 
-#: includes/class-woocommerce-provisioning.php:511
+#: includes/class-woocommerce-provisioning.php:516
 msgid "Zinn® billing interval"
 msgstr "Zinn® ಬಿಲ್ಲಿಂಗ್ ಮಧ್ಯಂತರ"
 
-#: includes/class-woocommerce-provisioning.php:512
+#: includes/class-woocommerce-provisioning.php:517
 msgid "How often the client's line appears on your wholesale statement."
 msgstr "ನಿಮ್ಮ ಸಗಟು ವಿವರಣೆಯಲ್ಲಿ ಕ್ಲೈಂಟ್ ಸಾಲು ಎಷ್ಟು ಬಾರಿ ಕಾಣಿಸಿಕೊಳ್ಳುತ್ತದೆ."
 
-#: includes/class-woocommerce-provisioning.php:515
+#: includes/class-woocommerce-provisioning.php:520
 msgid "Monthly"
 msgstr "ಮಾಸಿಕ"
 
-#: includes/class-woocommerce-provisioning.php:516
+#: includes/class-woocommerce-provisioning.php:521
 msgid "Annual"
 msgstr "ವಾರ್ಷಿಕ"
 
-#: includes/class-woocommerce-provisioning.php:581
+#: includes/class-woocommerce-provisioning.php:586
 msgid "Zinn® hosting"
 msgstr "Zinn® ಹೋಸ್ಟಿಂಗ್"
 
-#: includes/class-woocommerce-provisioning.php:605
+#: includes/class-woocommerce-provisioning.php:610
 msgid "Service id"
 msgstr "ಸೇವಾ ID"
 
-#: includes/class-woocommerce-provisioning.php:612
+#: includes/class-woocommerce-provisioning.php:617
 msgid "Nothing provisioned for this order."
 msgstr "ಈ ಆರ್ಡರ್‌ಗಾಗಿ ಯಾವುದನ್ನೂ ಒದಗಿಸಲಾಗಿಲ್ಲ."
 
@@ -767,54 +953,74 @@ msgstr "ಡೌನ್‌ಲೋಡ್ ಮಾಡಲಾದ ಅಪ್‌ಡೇಟ್�
 msgid "The action could not be completed. Try again, and if it keeps failing, contact the site administrator."
 msgstr "ಕ್ರಿಯೆಯನ್ನು ಪೂರ್ಣಗೊಳಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ. ದಯವಿಟ್ಟು ಮತ್ತೊಮ್ಮೆ ಪ್ರಯತ್ನಿಸಿ, ಮತ್ತು ಸಮಸ್ಯೆ ಮುಂದುವರಿದರೆ, ಸೈಟ್ ನಿರ್ವಾಹಕರನ್ನು ಸಂಪರ್ಕಿಸಿ."
 
-#: includes/mcp-kit/class-oauth.php:726
-#: includes/mcp-kit/class-oauth.php:737
+#: includes/mcp-kit/class-oauth.php:727
+#: includes/mcp-kit/class-oauth.php:738
 msgid "Connect an AI app"
 msgstr "AI ಅಪ್ಲಿಕೇಶನ್ ಸಂಪರ್ಕಿಸಿ"
 
-#: includes/mcp-kit/class-oauth.php:739
-#: includes/mcp-kit/class-oauth.php:745
-#: includes/mcp-kit/class-oauth.php:786
+#: includes/mcp-kit/class-oauth.php:740
+#: includes/mcp-kit/class-oauth.php:746
+#: includes/mcp-kit/class-oauth.php:787
 msgid "This connection request has expired. Go back to the app and start connecting again."
 msgstr "ಈ ಸಂಪರ್ಕದ ವಿನಂತಿಯ ಅವಧಿ ಮುಗಿದಿದೆ. ಅಪ್ಲಿಕೇಶನ್‌ಗೆ ಹಿಂತಿರುಗಿ ಮತ್ತು ಮತ್ತೆ ಸಂಪರ್ಕಿಸಲು ಪ್ರಾರಂಭಿಸಿ."
 
 #. translators: 1: the AI app's name, 2: the plugin's MCP server name, 3: the WordPress user's display name.
-#: includes/mcp-kit/class-oauth.php:753
+#: includes/mcp-kit/class-oauth.php:754
 #, php-format
 msgid "%1$s is asking to use %2$s on this site as %3$s. It can do only what your WordPress account is allowed to do, and you can disconnect it at any time from the AI agents (MCP) settings."
 msgstr "ಈ ಸೈಟ್‌ನಲ್ಲಿ %1$s ಯು %3$s ಆಗಿ %2$s ಅನ್ನು ಬಳಸಲು ವಿನಂತಿಸುತ್ತಿದೆ. ನಿಮ್ಮ WordPress ಖಾತೆಗೆ ಅನುಮತಿಸಲಾದ ಕೆಲಸಗಳನ್ನು ಮಾತ್ರ ಇದು ಮಾಡಬಹುದು, ಮತ್ತು ನೀವು AI ಏಜೆಂಟ್‌ಗಳ (MCP) ಸೆಟ್ಟಿಂಗ್‌ಗಳಿಂದ ಯಾವುದೇ ಸಮಯದಲ್ಲಿ ಇದನ್ನು ಸಂಪರ್ಕ ಕಡಿತಗೊಳಿಸಬಹುದು."
 
 #. translators: 1: the AI app's name, 2: a domain name.
-#: includes/mcp-kit/class-oauth.php:756
+#: includes/mcp-kit/class-oauth.php:757
 #, php-format
 msgid "%1$s identified itself from %2$s."
 msgstr "%1$s ತನ್ನನ್ನು %2$s ಇಂದ ಗುರುತಿಸಿಕೊಂಡಿದೆ."
 
 #. translators: 1: the AI app's name, 2: a domain name.
-#: includes/mcp-kit/class-oauth.php:759
+#: includes/mcp-kit/class-oauth.php:760
 #, php-format
 msgid "%1$s registered itself automatically. Only continue if you started this from %2$s."
 msgstr "%1$s ಸ್ವಯಂಚಾಲಿತವಾಗಿ ತನ್ನನ್ನು ತಾನು ನೋಂದಾಯಿಸಿಕೊಂಡಿದೆ. ನೀವು ಇದನ್ನು %2$s ನಿಂದ ಪ್ರಾರಂಭಿಸಿದ್ದರೆ ಮಾತ್ರ ಮುಂದುವರಿಯಿರಿ."
 
-#: includes/mcp-kit/class-oauth.php:763
+#: includes/mcp-kit/class-oauth.php:764
 msgid "Your account cannot use these tools on this site. Ask an administrator."
 msgstr "ನಿಮ್ಮ ಖಾತೆಯು ಈ ತಾಣದಲ್ಲಿ ಈ ಪರಿಕರಗಳನ್ನು ಬಳಸಲು ಸಾಧ್ಯವಿಲ್ಲ. ನಿರ್ವಾಹಕರನ್ನು ಕೇಳಿ."
 
 #. translators: %s: a domain name.
-#: includes/mcp-kit/class-oauth.php:766
+#: includes/mcp-kit/class-oauth.php:767
 #, php-format
 msgid "After you answer you will go back to %s."
 msgstr "ನೀವು ಉತ್ತರಿಸಿದ ನಂತರ ನೀವು %s ಗೆ ಹಿಂತಿರುಗುತ್ತೀರಿ."
 
 #. translators: %s: the AI app's name.
-#: includes/mcp-kit/class-oauth.php:771
+#: includes/mcp-kit/class-oauth.php:772
 #, php-format
 msgid "Allow %s"
 msgstr "%s ಗೆ ಅನುಮತಿಸಿ"
 
-#: includes/mcp-kit/class-oauth.php:772
+#: includes/mcp-kit/class-oauth.php:773
 msgid "Do not allow"
 msgstr "ಅನುಮತಿಸಬೇಡಿ"
+
+#: includes/mcp-kit/class-oauth.php:1194
+msgid "Claude and ChatGPT: sign in instead"
+msgstr "Claude ಮತ್ತು ChatGPT: ಬದಲಿಗೆ ಸೈನ್ ಇನ್ ಮಾಡಿ"
+
+#: includes/mcp-kit/class-oauth.php:1195
+msgid "Add the connection address as a custom connector in Claude, or as a custom MCP server in ChatGPT. They open this site so you can approve them; no password to copy."
+msgstr "ಸಂಪರ್ಕ ವಿಳಾಸವನ್ನು Claude ನಲ್ಲಿ ಕಸ್ಟಮ್ ಕನೆಕ್ಟರ್ ಆಗಿ, ಅಥವಾ ChatGPT ನಲ್ಲಿ ಕಸ್ಟಮ್ MCP ಸರ್ವರ್ ಆಗಿ ಸೇರಿಸಿ. ನೀವು ಅವುಗಳನ್ನು ಅನುಮೋದಿಸಲು ಅವು ಈ ಸೈಟ್ ಅನ್ನು ತೆರೆಯುತ್ತವೆ; ನಕಲಿಸಲು ಯಾವುದೇ ಪಾಸ್‌ವರ್ಡ್ ಇಲ್ಲ."
+
+#: includes/mcp-kit/class-oauth.php:1197
+msgid "AI apps connected to your account:"
+msgstr "ನಿಮ್ಮ ಖಾತೆಗೆ ಸಂಪರ್ಕಗೊಂಡಿರುವ AI ಅಪ್ಲಿಕೇಶನ್‌ಗಳು:"
+
+#: includes/mcp-kit/class-oauth.php:1206
+msgid "Disconnect"
+msgstr "ಸಂಪರ್ಕ ಕಡಿತಗೊಳಿಸಿ"
+
+#: includes/mcp-kit/class-oauth.php:1212
+msgid "Other AI apps: an application password"
+msgstr "ಇತರ AI ಅಪ್ಲಿಕೇಶನ್‌ಗಳು: ಅಪ್ಲಿಕೇಶನ್ ಪಾಸ್‌ವರ್ಡ್"
 
 #: includes/mcp-kit/class-rest-bridge.php:351
 msgid "A required value is missing or has the wrong form. Check the ability's input schema."
@@ -824,65 +1030,45 @@ msgstr "ಅಗತ್ಯವಿರುವ ಮೌಲ್ಯವು ಕಾಣೆಯಾ�
 msgid "The site refused the request."
 msgstr "ತಾಣವು ವಿನಂತಿಯನ್ನು ನಿರಾಕರಿಸಿದೆ."
 
-#: includes/mcp-kit/class-server.php:124
+#: includes/mcp-kit/class-server.php:159
 msgid "Unknown tool."
 msgstr "ಅಪರಿಚಿತ ಉಪಕರಣ."
 
-#: includes/mcp-kit/class-server.php:323
+#: includes/mcp-kit/class-server.php:363
 msgid "Let AI assistants such as Claude, Cursor or VS Code work on this site for you through MCP (Model Context Protocol). They sign in as a WordPress user (Claude and ChatGPT by approving them here, others with an application password) and can do only what that user is allowed to do."
 msgstr "Claude, Cursor ಅಥವಾ VS Code ನಂತಹ AI ಸಹಾಯಕರಿಗೆ MCP (Model Context Protocol) ಮೂಲಕ ನಿಮಗಾಗಿ ಈ ಸೈಟ್‌ನಲ್ಲಿ ಕೆಲಸ ಮಾಡಲು ಅನುಮತಿಸಿ. ಅವರು WordPress ಬಳಕೆದಾರರಾಗಿ ಸೈನ್ ಇನ್ ಮಾಡುತ್ತಾರೆ (Claude ಮತ್ತು ChatGPT ಅನ್ನು ಇಲ್ಲಿ ಅನುಮೋದಿಸುವ ಮೂಲಕ, ಇತರರು ಅಪ್ಲಿಕೇಶನ್ ಪಾಸ್‌ವರ್ಡ್‌ನೊಂದಿಗೆ) ಮತ್ತು ಆ ಬಳಕೆದಾರರಿಗೆ ಮಾಡಲು ಅನುಮತಿಸಲಾದ ಕೆಲಸಗಳನ್ನು ಮಾತ್ರ ಮಾಡಬಹುದು."
 
-#: includes/mcp-kit/class-server.php:325
+#: includes/mcp-kit/class-server.php:365
 msgid "AI agents need WordPress 6.9 or later. Update WordPress to use them."
 msgstr "AI ಏಜೆಂಟ್‌ಗಳಿಗೆ WordPress 6.9 ಅಥವಾ ನಂತರದ ಆವೃತ್ತಿಯ ಅಗತ್ಯವಿದೆ. ಅವುಗಳನ್ನು ಬಳಸಲು WordPress ಅನ್ನು ನವೀಕರಿಸಿ."
 
-#: includes/mcp-kit/class-server.php:338
+#: includes/mcp-kit/class-server.php:378
 msgid "Connection address (MCP endpoint)"
 msgstr "ಸಂಪರ್ಕ ವಿಳಾಸ (MCP ಅಂತಿಮ ಬಿಂದು)"
 
-#: includes/mcp-kit/class-server.php:342
-msgid "Claude and ChatGPT: sign in instead"
-msgstr "Claude ಮತ್ತು ChatGPT: ಬದಲಿಗೆ ಸೈನ್ ಇನ್ ಮಾಡಿ"
-
-#: includes/mcp-kit/class-server.php:343
-msgid "Add the connection address as a custom connector in Claude, or as a custom MCP server in ChatGPT. They open this site so you can approve them; no password to copy."
-msgstr "ಸಂಪರ್ಕ ವಿಳಾಸವನ್ನು Claude ನಲ್ಲಿ ಕಸ್ಟಮ್ ಕನೆಕ್ಟರ್ ಆಗಿ, ಅಥವಾ ChatGPT ನಲ್ಲಿ ಕಸ್ಟಮ್ MCP ಸರ್ವರ್ ಆಗಿ ಸೇರಿಸಿ. ನೀವು ಅವುಗಳನ್ನು ಅನುಮೋದಿಸಲು ಅವು ಈ ಸೈಟ್ ಅನ್ನು ತೆರೆಯುತ್ತವೆ; ನಕಲಿಸಲು ಯಾವುದೇ ಪಾಸ್‌ವರ್ಡ್ ಇಲ್ಲ."
-
-#: includes/mcp-kit/class-server.php:345
-msgid "AI apps connected to your account:"
-msgstr "ನಿಮ್ಮ ಖಾತೆಗೆ ಸಂಪರ್ಕಗೊಂಡಿರುವ AI ಅಪ್ಲಿಕೇಶನ್‌ಗಳು:"
-
-#: includes/mcp-kit/class-server.php:354
-msgid "Disconnect"
-msgstr "ಸಂಪರ್ಕ ಕಡಿತಗೊಳಿಸಿ"
-
-#: includes/mcp-kit/class-server.php:360
-msgid "Other AI apps: an application password"
-msgstr "ಇತರ AI ಅಪ್ಲಿಕೇಶನ್‌ಗಳು: ಅಪ್ಲಿಕೇಶನ್ ಪಾಸ್‌ವರ್ಡ್"
-
-#: includes/mcp-kit/class-server.php:362
+#: includes/mcp-kit/class-server.php:384
 msgid "Create an application password for your user"
 msgstr "ನಿಮ್ಮ ಬಳಕೆದಾರರಿಗಾಗಿ ಅಪ್ಲಿಕೇಶನ್ ಪಾಸ್‌ವರ್ಡ್ ರಚಿಸಿ"
 
-#: includes/mcp-kit/class-server.php:363
+#: includes/mcp-kit/class-server.php:385
 msgid "Add this to your AI app’s MCP settings, with your username and that password:"
 msgstr "ನಿಮ್ಮ ಬಳಕೆದಾರಹೆಸರು ಮತ್ತು ಆ ಪಾಸ್‌ವರ್ಡ್‌ನೊಂದಿಗೆ ಇದನ್ನು ನಿಮ್ಮ AI ಅಪ್ಲಿಕೇಶನ್‌ನ MCP ಸೆಟ್ಟಿಂಗ್‌ಗಳಿಗೆ ಸೇರಿಸಿ:"
 
-#: includes/mcp-kit/class-server.php:365
+#: includes/mcp-kit/class-server.php:387
 msgid "VS Code: put the same entry under \"servers\" in .vscode/mcp.json, not under \"mcpServers\"."
 msgstr "VS Code: ಅದೇ ನಮೂದನ್ನು .vscode/mcp.json ನಲ್ಲಿ \"servers\" ಅಡಿಯಲ್ಲಿ ಇರಿಸಿ, \"mcpServers\" ಅಡಿಯಲ್ಲಿ ಅಲ್ಲ."
 
 #. translators: %d: how many tools an AI agent can use.
-#: includes/mcp-kit/class-server.php:369
+#: includes/mcp-kit/class-server.php:391
 #, php-format
 msgid "Tools an AI agent can use here (%d):"
 msgstr "AI ಏಜೆಂಟ್ ಇಲ್ಲಿ ಬಳಸಬಹುದಾದ ಪರಿಕರಗಳು (%d):"
 
-#: includes/mcp-kit/class-server.php:380
+#: includes/mcp-kit/class-server.php:402
 msgid "User guide: AI agents and MCP"
 msgstr "ಬಳಕೆದಾರ ಮಾರ್ಗದರ್ಶಿ: AI ಏಜೆಂಟ್‌ಗಳು ಮತ್ತು MCP"
 
-#: includes/mcp-kit/class-server.php:383
+#: includes/mcp-kit/class-server.php:405
 msgid "Developer docs: abilities, REST and MCP"
 msgstr "ಡೆವಲಪರ್ ದಾಖಲೆಗಳು: ಸಾಮರ್ಥ್ಯಗಳು, REST ಮತ್ತು MCP"
 

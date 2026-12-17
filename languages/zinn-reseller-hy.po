@@ -35,7 +35,7 @@ msgid "https://zinndigital.com"
 msgstr "https://zinndigital.com"
 
 #. translators: %d: HTTP status code returned by the hosting API.
-#: includes/class-client.php:163
+#: includes/class-client.php:179
 #, php-format
 msgid "The hosting platform answered with status %d."
 msgstr "Հոսթինգի հարթակը պատասխանել է %d կարգավիճակով:"
@@ -94,19 +94,165 @@ msgstr "Հասանելի է — %1$s %2$s առաջին տարվա համար"
 msgid "Register it"
 msgstr "Գրանցեք այն"
 
-#: includes/class-panel-link.php:67
-msgid "Manage my hosting"
-msgstr "Կառավարել իմ հոսթինգը"
+#: includes/class-my-hosting.php:120
+msgid "My hosting"
+msgstr "Իմ հոսթինգը"
 
-#: includes/class-panel-link.php:91
+#: includes/class-my-hosting.php:133
+msgid "Pending"
+msgstr "Ընթացքի մեջ է"
+
+#: includes/class-my-hosting.php:134
+msgid "Being set up"
+msgstr "Կարգավորվում է"
+
+#: includes/class-my-hosting.php:135
+msgid "Active"
+msgstr "Ակտիվ"
+
+#: includes/class-my-hosting.php:136
+msgid "Restricted"
+msgstr "Սահմանափակված"
+
+#: includes/class-my-hosting.php:137
+msgid "Suspended"
+msgstr "Կասեցված"
+
+#: includes/class-my-hosting.php:138
+msgid "Offline for a security review"
+msgstr "Անցանց է անվտանգության ստուգման համար"
+
+#: includes/class-my-hosting.php:139
+msgid "Set-up failed, please contact us"
+msgstr "Կարգավորումը ձախողվեց, խնդրում ենք կապվել մեզ հետ"
+
+#: includes/class-my-hosting.php:140
+msgid "Being deleted"
+msgstr "Ջնջվում է"
+
+#: includes/class-my-hosting.php:141
+msgid "Deleted"
+msgstr "Ջնջված է"
+
+#: includes/class-my-hosting.php:153
+msgid "Unknown"
+msgstr "Անհայտ"
+
+#: includes/class-my-hosting.php:175
+msgid "Details are not available right now"
+msgstr "Մանրամասները այս պահին հասանելի չեն"
+
+#: includes/class-my-hosting.php:214
+msgid "We have sent a confirmation link to your email address. Open it to add those services to your account."
+msgstr "Մենք հաստատման հղում ենք ուղարկել ձեր էլ. փոստի հասցեին: Բացեք այն՝ այդ ծառայությունները ձեր հաշվին ավելացնելու համար:"
+
+#: includes/class-my-hosting.php:215
+msgid "The hosting services are now in your account."
+msgstr "Հոսթինգի ծառայություններն այժմ ձեր հաշվում են:"
+
+#: includes/class-my-hosting.php:216
+msgid "That confirmation link has expired or was already used. Please ask for a new one."
+msgstr "Հաստատման այդ հղման ժամկետն անցել է կամ այն արդեն օգտագործվել է: Խնդրում ենք նորը պահանջել:"
+
+#: includes/class-my-hosting.php:217
+msgid "We could not send the confirmation email. Please try again later."
+msgstr "Չհաջողվեց ուղարկել հաստատման էլ. փոստը: Խնդրում ենք փորձել մի փոքր ուշ:"
+
+#: includes/class-my-hosting.php:232
+msgid "Add the hosting you bought as a guest to this account?"
+msgstr "Ավելացնե՞լ հյուրի կարգավիճակով գնված հոսթինգն այս հաշվին:"
+
+#: includes/class-my-hosting.php:238
+msgid "Confirm"
+msgstr "Հաստատել"
+
+#. translators: %d: number of hosting orders placed as a guest.
+#: includes/class-my-hosting.php:249
+#, php-format
+msgid "You placed %d hosting order as a guest with this email address. Add it to your account?"
+msgid_plural "You placed %d hosting orders as a guest with this email address. Add them to your account?"
+msgstr[0] "Դուք որպես հյուր կատարել եք հոսթինգի %d պատվեր այս էլ. փոստի հասցեով: Ավելացնե՞լ այն Ձեր հաշվին:"
+msgstr[1] "Դուք որպես հյուր կատարել եք հոսթինգի %d պատվեր այս էլ. փոստի հասցեով: Ավելացնե՞լ դրանք Ձեր հաշվին:"
+
+#: includes/class-my-hosting.php:262
+msgid "Send me a confirmation link"
+msgstr "Ուղարկեք ինձ հաստատման հղում"
+
+#: includes/class-my-hosting.php:285
+msgid "You have no hosting services yet."
+msgstr "Դուք դեռ չունեք հոսթինգի ծառայություններ:"
+
+#: includes/class-my-hosting.php:288
+msgid "Website"
+msgstr "Կայք"
+
+#: includes/class-my-hosting.php:289
+msgid "Status"
+msgstr "Կարգավիճակ"
+
+#: includes/class-my-hosting.php:290
+msgid "Plan"
+msgstr "Սակագնային պլան"
+
+#: includes/class-my-hosting.php:291
+msgid "Disk used"
+msgstr "Օգտագործված սկավառակ"
+
+#: includes/class-my-hosting.php:292
+msgid "Bandwidth used"
+msgstr "Օգտագործված թողունակություն"
+
+#: includes/class-my-hosting.php:293
+msgid "Panel"
+msgstr "Վահանակ"
+
+#: includes/class-my-hosting.php:308
+msgid "Sign in"
+msgstr "Մուտք գործել"
+
+#: includes/class-my-hosting.php:423
+#: includes/class-my-hosting.php:467
+#: includes/class-panel-link.php:101
 msgid "Please sign in first."
 msgstr "Խնդրում ենք նախ մուտք գործել:"
 
-#: includes/class-panel-link.php:98
+#. translators: %s: the shop's name.
+#: includes/class-my-hosting.php:449
+#, php-format
+msgid "Confirm: add your hosting to your %s account"
+msgstr "Հաստատել․ ավելացրեք ձեր հոսթինգը ձեր %s հաշվին"
+
+#. translators: 1: number of orders, 2: confirmation link.
+#: includes/class-my-hosting.php:452
+#, php-format
+msgid ""
+"You asked to add %1$d hosting order(s) you placed as a guest to your account.\n"
+"\n"
+"To confirm, open this link within one hour, sign in if asked, and press Confirm:\n"
+"%2$s\n"
+"\n"
+"If you did not ask for this, ignore this email and nothing changes."
+msgstr ""
+"Դուք խնդրել եք Ձեր հաշվին ավելացնել հյուրի կարգավիճակով կատարված %1$d հոսթինգի պատվեր(ներ)ը:\n"
+"\n"
+"Հաստատելու համար բացեք այս հղումը մեկ ժամվա ընթացքում, մուտք գործեք համակարգ, եթե պահանջվում է, և սեղմեք Հաստատել:\n"
+"%2$s\n"
+"\n"
+"Եթե Դուք չեք պահանջել սա, անտեսեք այս էլ. փոստը, և ոչինչ չի փոխվի:"
+
+#: includes/class-my-hosting.php:488
+msgid "The customer confirmed by email that this guest order is theirs; it is now in their account."
+msgstr "Հաճախորդը էլ. փոստով հաստատել է, որ այս հյուրի պատվերն իրենն է. այն այժմ գտնվում է իր հաշվում:"
+
+#: includes/class-panel-link.php:76
+msgid "Manage my hosting"
+msgstr "Կառավարել իմ հոսթինգը"
+
+#: includes/class-panel-link.php:111
 msgid "This account is not linked to a hosting service yet."
 msgstr "Այս հաշիվը դեռ կապված չէ հոսթինգի ծառայության հետ:"
 
-#: includes/class-panel-link.php:108
+#: includes/class-panel-link.php:121
 msgid "The hosting platform did not return a sign-in link."
 msgstr "Հոսթինգի հարթակը մուտք գործելու հղում չի վերադարձրել։"
 
@@ -129,17 +275,17 @@ msgstr "Ոճավորում"
 
 #: includes/class-settings.php:141
 #: includes/class-settings.php:159
-#: includes/mcp-kit/class-server.php:322
+#: includes/mcp-kit/class-server.php:362
 msgid "AI agents (MCP)"
 msgstr "AI գործակալներ (MCP)"
 
 #: includes/class-settings.php:160
-#: includes/mcp-kit/class-server.php:331
+#: includes/mcp-kit/class-server.php:371
 msgid "Allow AI agents (MCP)"
 msgstr "Թույլատրել ԱԲ գործակալներին (MCP)"
 
 #: includes/class-settings.php:161
-#: includes/mcp-kit/class-server.php:333
+#: includes/mcp-kit/class-server.php:373
 msgid "Off: the tools below and their REST routes are not registered at all."
 msgstr "Անջատված է․ ստորև նշված գործիքները և դրանց REST ուղիները ընդհանրապես գրանցված չեն:"
 
@@ -331,101 +477,141 @@ msgstr "Միացված չէ՝ %s"
 msgid "Connected. Your reseller programme is %s."
 msgstr "Միացված է։ Ձեր վերավաճառողի ծրագիրն է՝ %s։"
 
-#: includes/class-woocommerce-provisioning.php:121
+#: includes/class-woocommerce-lifecycle.php:121
+msgid "Hosting suspended on Zinn®."
+msgstr "Հոսթինգը կասեցված է Zinn®-ում:"
+
+#: includes/class-woocommerce-lifecycle.php:130
+msgid "Not released: Zinn® holds this site (abuse, security or account hold). Only Zinn® support can release it."
+msgstr "Չի թողարկվել․ Zinn®-ը պահում է այս կայքը (չարաշահում, անվտանգություն կամ հաշվի կասեցում)։ Միայն Zinn®-ի աջակցությունը կարող է այն ազատել։"
+
+#: includes/class-woocommerce-lifecycle.php:140
+msgid "Hosting unsuspended on Zinn®."
+msgstr "Հոսթինգի կասեցումը հանված է Zinn®-ում:"
+
+#: includes/class-woocommerce-lifecycle.php:148
+msgid "Hosting was already deleted on Zinn®."
+msgstr "Հոսթինգն արդեն ջնջված էր Zinn®-ում:"
+
+#: includes/class-woocommerce-lifecycle.php:161
+msgid "Zinn® did not report this service's domain, so the deletion could not be confirmed. Nothing was changed."
+msgstr "Zinn®-ը չի հայտնել այս ծառայության դոմենը, ուստի ջնջումը չհաջողվեց հաստատել: Ոչինչ չի փոխվել:"
+
+#: includes/class-woocommerce-lifecycle.php:176
+msgid "Hosting deletion scheduled on Zinn®."
+msgstr "Հոսթինգի հեռացումը պլանավորված է Zinn®-ում:"
+
+#. translators: %s: date and time the hosting will be deleted.
+#: includes/class-woocommerce-lifecycle.php:178
+#, php-format
+msgid "Hosting deletion scheduled on Zinn® for %s. Until then it can be cancelled from the Zinn® panel."
+msgstr "Հոսթինգի ջնջումը Zinn®-ում նախատեսված է %s-ին։ Մինչ այդ այն կարող է չեղարկվել Zinn®-ի վահանակից։"
+
+#: includes/class-woocommerce-lifecycle.php:199
+msgid "The new product has no Zinn® package, so the plan was not changed on Zinn®."
+msgstr "Նոր ապրանքը չունի Zinn® փաթեթ, ուստի սակագնային պլանը չի փոխվել Zinn®-ում:"
+
+#. translators: %s: Zinn package code.
+#: includes/class-woocommerce-lifecycle.php:211
+#, php-format
+msgid "Hosting plan changed on Zinn® to %s."
+msgstr "Zinn®-ում հոսթինգի սակագնային պլանը փոխվել է %s-ի:"
+
+#: includes/class-woocommerce-provisioning.php:126
 msgid "No Zinn® API key is configured, so nothing was provisioned."
 msgstr "Zinn® API-ի բանալի կազմաձևված չէ, ուստի ոչինչ չի տրամադրվել:"
 
-#: includes/class-woocommerce-provisioning.php:138
+#: includes/class-woocommerce-provisioning.php:143
 msgid "This order did not include a domain name, so there was nothing to provision."
 msgstr "Այս պատվերը չի ներառել տիրույթի անուն, ուստի տրամադրելու ոչինչ չկար:"
 
 #. translators: 1: domain name, 2: hosting service id.
-#: includes/class-woocommerce-provisioning.php:166
+#: includes/class-woocommerce-provisioning.php:171
 #, php-format
 msgid "Zinn® hosting provisioned for %1$s (service %2$s)."
 msgstr "Zinn® հոսթինգը տրամադրված է %1$s-ի համար (ծառայություն %2$s):"
 
 #. translators: %s: the package (plan code) set on the product.
-#: includes/class-woocommerce-provisioning.php:224
+#: includes/class-woocommerce-provisioning.php:229
 #, php-format
 msgid "The hosting platform did not put the client on package \"%s\", so no site was created."
 msgstr "Հոսթինգի հարթակը հաճախորդին չի հատկացրել «%s» փաթեթը, ուստի կայք չի ստեղծվել:"
 
-#: includes/class-woocommerce-provisioning.php:239
+#: includes/class-woocommerce-provisioning.php:244
 msgid "The hosting platform did not return a site."
 msgstr "Հոսթինգի հարթակը կայք չի վերադարձրել։"
 
-#: includes/class-woocommerce-provisioning.php:290
+#: includes/class-woocommerce-provisioning.php:295
 msgid "This hosting product has no Zinn® package, so nothing was provisioned and no client account was created. Choose a package in the product's Inventory tab, then set the order back to Processing."
 msgstr "Հոսթինգի այս ապրանքը չունի Zinn® փաթեթ, ուստի ոչինչ չի հատկացվել և հաճախորդի հաշիվ չի ստեղծվել: Ընտրեք փաթեթ ապրանքի Պահեստ ներդիրում, ապա պատվերը նորից կարգավորեք Մշակվում է:"
 
-#: includes/class-woocommerce-provisioning.php:342
+#: includes/class-woocommerce-provisioning.php:347
 msgid "The hosting platform did not return a client account."
 msgstr "Հոսթինգ հարթակը չի վերադարձրել հաճախորդի հաշիվ:"
 
 #. translators: %s: the reason provisioning failed.
-#: includes/class-woocommerce-provisioning.php:447
+#: includes/class-woocommerce-provisioning.php:452
 #, php-format
 msgid "Zinn® hosting was NOT provisioned: %s"
 msgstr "Zinn® հոսթինգը ՉԻ տրամադրվել․ %s"
 
-#: includes/class-woocommerce-provisioning.php:463
+#: includes/class-woocommerce-provisioning.php:468
 msgid "Zinn® product line"
 msgstr "Zinn® ապրանքային գիծ"
 
-#: includes/class-woocommerce-provisioning.php:464
+#: includes/class-woocommerce-provisioning.php:469
 msgid "The Zinn® product line to provision when this product is bought. Leave blank to use the default from the plugin settings."
 msgstr "Zinn® ապրանքագիծը, որը պետք է տրամադրվի այս ապրանքը գնելիս: Թողեք դատարկ՝ փլագինի կարգավորումներից լռելյայն արժեքն օգտագործելու համար:"
 
-#: includes/class-woocommerce-provisioning.php:476
+#: includes/class-woocommerce-provisioning.php:481
 msgid "Zinn® stack"
 msgstr "Zinn® ստեկ"
 
-#: includes/class-woocommerce-provisioning.php:477
+#: includes/class-woocommerce-provisioning.php:482
 msgid "What the site is built on. WordPress unless you choose otherwise."
 msgstr "Ինչի հիման վրա է կառուցված կայքը: WordPress, եթե այլ բան չեք ընտրում:"
 
-#: includes/class-woocommerce-provisioning.php:484
+#: includes/class-woocommerce-provisioning.php:489
 msgid "Required for hosting: the package your client is put on. It sets their allowances and the line on your wholesale statement. An order for a product with no package is not provisioned."
 msgstr "Պարտադիր է հոսթինգի համար. փաթեթը, որում ընդգրկված է ձեր հաճախորդը: Այն սահմանում է նրանց սահմանաչափերը և ձեր մեծածախ քաղվածքի տողը: Առանց փաթեթի ապրանքի պատվերը չի տրամադրվում:"
 
-#: includes/class-woocommerce-provisioning.php:491
+#: includes/class-woocommerce-provisioning.php:496
 msgid "Zinn® package (plan code)"
 msgstr "Zinn® փաթեթ (պլանի կոդ)"
 
-#: includes/class-woocommerce-provisioning.php:500
+#: includes/class-woocommerce-provisioning.php:505
 msgid "Zinn® package"
 msgstr "Zinn® փաթեթ"
 
-#: includes/class-woocommerce-provisioning.php:503
+#: includes/class-woocommerce-provisioning.php:508
 msgid "Choose a package"
 msgstr "Ընտրեք փաթեթ"
 
-#: includes/class-woocommerce-provisioning.php:511
+#: includes/class-woocommerce-provisioning.php:516
 msgid "Zinn® billing interval"
 msgstr "Zinn®-ի հաշվարկային պարբերականություն"
 
-#: includes/class-woocommerce-provisioning.php:512
+#: includes/class-woocommerce-provisioning.php:517
 msgid "How often the client's line appears on your wholesale statement."
 msgstr "Որքան հաճախ է հաճախորդի տողը հայտնվում ձեր մեծածախ քաղվածքում:"
 
-#: includes/class-woocommerce-provisioning.php:515
+#: includes/class-woocommerce-provisioning.php:520
 msgid "Monthly"
 msgstr "Ամսական"
 
-#: includes/class-woocommerce-provisioning.php:516
+#: includes/class-woocommerce-provisioning.php:521
 msgid "Annual"
 msgstr "Տարեկան"
 
-#: includes/class-woocommerce-provisioning.php:581
+#: includes/class-woocommerce-provisioning.php:586
 msgid "Zinn® hosting"
 msgstr "Zinn® հոսթինգ"
 
-#: includes/class-woocommerce-provisioning.php:605
+#: includes/class-woocommerce-provisioning.php:610
 msgid "Service id"
 msgstr "Ծառայության նույնացուցիչ"
 
-#: includes/class-woocommerce-provisioning.php:612
+#: includes/class-woocommerce-provisioning.php:617
 msgid "Nothing provisioned for this order."
 msgstr "Այս պատվերի համար ոչինչ չի հատկացվել:"
 
@@ -767,54 +953,74 @@ msgstr "Ներբեռնված թարմացումը չանցավ ամբողջակ�
 msgid "The action could not be completed. Try again, and if it keeps failing, contact the site administrator."
 msgstr "Գործողությունը չհաջողվեց ավարտել: Փորձեք կրկին, իսկ եթե խնդիրը կրկնվում է, կապվեք կայքի ադմինիստրատորի հետ:"
 
-#: includes/mcp-kit/class-oauth.php:726
-#: includes/mcp-kit/class-oauth.php:737
+#: includes/mcp-kit/class-oauth.php:727
+#: includes/mcp-kit/class-oauth.php:738
 msgid "Connect an AI app"
 msgstr "Միացնել արհեստական բանականության հավելված"
 
-#: includes/mcp-kit/class-oauth.php:739
-#: includes/mcp-kit/class-oauth.php:745
-#: includes/mcp-kit/class-oauth.php:786
+#: includes/mcp-kit/class-oauth.php:740
+#: includes/mcp-kit/class-oauth.php:746
+#: includes/mcp-kit/class-oauth.php:787
 msgid "This connection request has expired. Go back to the app and start connecting again."
 msgstr "Միացման այս հարցման ժամկետը լրացել է: Վերադարձեք հավելված և կրկին սկսեք միանալ:"
 
 #. translators: 1: the AI app's name, 2: the plugin's MCP server name, 3: the WordPress user's display name.
-#: includes/mcp-kit/class-oauth.php:753
+#: includes/mcp-kit/class-oauth.php:754
 #, php-format
 msgid "%1$s is asking to use %2$s on this site as %3$s. It can do only what your WordPress account is allowed to do, and you can disconnect it at any time from the AI agents (MCP) settings."
 msgstr "%1$s-ը խնդրում է օգտագործել %2$s-ը այս կայքում որպես %3$s: Այն կարող է անել միայն այն, ինչ թույլատրված է ձեր WordPress հաշվին, և դուք կարող եք ցանկացած պահի անջատել այն AI գործակալների (MCP) կարգավորումներից:"
 
 #. translators: 1: the AI app's name, 2: a domain name.
-#: includes/mcp-kit/class-oauth.php:756
+#: includes/mcp-kit/class-oauth.php:757
 #, php-format
 msgid "%1$s identified itself from %2$s."
 msgstr "%1$s-ը նույնականացվել է %2$s-ից:"
 
 #. translators: 1: the AI app's name, 2: a domain name.
-#: includes/mcp-kit/class-oauth.php:759
+#: includes/mcp-kit/class-oauth.php:760
 #, php-format
 msgid "%1$s registered itself automatically. Only continue if you started this from %2$s."
 msgstr "%1$s-ը գրանցվել է ինքնաբերաբար: Շարունակեք միայն այն դեպքում, եթե սա սկսել եք %2$s-ից:"
 
-#: includes/mcp-kit/class-oauth.php:763
+#: includes/mcp-kit/class-oauth.php:764
 msgid "Your account cannot use these tools on this site. Ask an administrator."
 msgstr "Ձեր հաշիվը չի կարող օգտագործել այս գործիքներն այս կայքում: Դիմեք ադմինիստրատորին:"
 
 #. translators: %s: a domain name.
-#: includes/mcp-kit/class-oauth.php:766
+#: includes/mcp-kit/class-oauth.php:767
 #, php-format
 msgid "After you answer you will go back to %s."
 msgstr "Պատասխանելուց հետո դուք կվերադառնաք %s:"
 
 #. translators: %s: the AI app's name.
-#: includes/mcp-kit/class-oauth.php:771
+#: includes/mcp-kit/class-oauth.php:772
 #, php-format
 msgid "Allow %s"
 msgstr "Թույլատրել %s-ը"
 
-#: includes/mcp-kit/class-oauth.php:772
+#: includes/mcp-kit/class-oauth.php:773
 msgid "Do not allow"
 msgstr "Չթույլատրել"
+
+#: includes/mcp-kit/class-oauth.php:1194
+msgid "Claude and ChatGPT: sign in instead"
+msgstr "Claude և ChatGPT. փոխարենը մուտք գործեք"
+
+#: includes/mcp-kit/class-oauth.php:1195
+msgid "Add the connection address as a custom connector in Claude, or as a custom MCP server in ChatGPT. They open this site so you can approve them; no password to copy."
+msgstr "Ավելացրեք միացման հասցեն որպես անհատական միակցիչ Claude-ում կամ որպես անհատական MCP սերվեր ChatGPT-ում: Նրանք բացում են այս կայքը, որպեսզի կարողանաք հաստատել դրանք. պատճենելու գաղտնաբառ չկա:"
+
+#: includes/mcp-kit/class-oauth.php:1197
+msgid "AI apps connected to your account:"
+msgstr "Ձեր հաշվին միացված AI հավելվածներ․"
+
+#: includes/mcp-kit/class-oauth.php:1206
+msgid "Disconnect"
+msgstr "Անջատել"
+
+#: includes/mcp-kit/class-oauth.php:1212
+msgid "Other AI apps: an application password"
+msgstr "Այլ AI հավելվածներ․ հավելվածի գաղտնաբառ"
 
 #: includes/mcp-kit/class-rest-bridge.php:351
 msgid "A required value is missing or has the wrong form. Check the ability's input schema."
@@ -824,66 +1030,46 @@ msgstr "Պարտադիր արժեքը բացակայում է կամ ունի ս
 msgid "The site refused the request."
 msgstr "Կայքը մերժեց հարցումը:"
 
-#: includes/mcp-kit/class-server.php:124
+#: includes/mcp-kit/class-server.php:159
 msgid "Unknown tool."
 msgstr "Անհայտ գործիք:"
 
-#: includes/mcp-kit/class-server.php:323
+#: includes/mcp-kit/class-server.php:363
 msgid "Let AI assistants such as Claude, Cursor or VS Code work on this site for you through MCP (Model Context Protocol). They sign in as a WordPress user (Claude and ChatGPT by approving them here, others with an application password) and can do only what that user is allowed to do."
 msgstr "Թույլ տվեք AI օգնականներին, ինչպիսիք են Claude-ը, Cursor-ը կամ VS Code-ը, աշխատել այս կայքում ձեզ համար MCP-ի (Model Context Protocol) միջոցով: Նրանք մուտք են գործում որպես WordPress-ի օգտատեր (Claude-ը և ChatGPT-ն՝ հաստատելով նրանց այստեղ, մյուսները՝ հավելվածի գաղտնաբառով) և կարող են անել միայն այն, ինչ թույլատրված է այդ օգտատիրոջը:"
 
-#: includes/mcp-kit/class-server.php:325
+#: includes/mcp-kit/class-server.php:365
 msgid "AI agents need WordPress 6.9 or later. Update WordPress to use them."
 msgstr "AI գործակալներին անհրաժեշտ է WordPress 6.9 կամ ավելի նոր տարբերակ: Դրանք օգտագործելու համար թարմացրեք WordPress-ը:"
 
-#: includes/mcp-kit/class-server.php:338
+#: includes/mcp-kit/class-server.php:378
 msgid "Connection address (MCP endpoint)"
 msgstr "Միացման հասցե (MCP վերջնակետ)"
 
-#: includes/mcp-kit/class-server.php:342
-msgid "Claude and ChatGPT: sign in instead"
-msgstr "Claude և ChatGPT. փոխարենը մուտք գործեք"
-
-#: includes/mcp-kit/class-server.php:343
-msgid "Add the connection address as a custom connector in Claude, or as a custom MCP server in ChatGPT. They open this site so you can approve them; no password to copy."
-msgstr "Ավելացրեք միացման հասցեն որպես անհատական միակցիչ Claude-ում կամ որպես անհատական MCP սերվեր ChatGPT-ում: Նրանք բացում են այս կայքը, որպեսզի կարողանաք հաստատել դրանք. պատճենելու գաղտնաբառ չկա:"
-
-#: includes/mcp-kit/class-server.php:345
-msgid "AI apps connected to your account:"
-msgstr "Ձեր հաշվին միացված AI հավելվածներ․"
-
-#: includes/mcp-kit/class-server.php:354
-msgid "Disconnect"
-msgstr "Անջատել"
-
-#: includes/mcp-kit/class-server.php:360
-msgid "Other AI apps: an application password"
-msgstr "Այլ AI հավելվածներ․ հավելվածի գաղտնաբառ"
-
-#: includes/mcp-kit/class-server.php:362
+#: includes/mcp-kit/class-server.php:384
 msgid "Create an application password for your user"
 msgstr "Ստեղծեք հավելվածի գաղտնաբառ Ձեր օգտատիրոջ համար"
 
-#: includes/mcp-kit/class-server.php:363
+#: includes/mcp-kit/class-server.php:385
 msgid "Add this to your AI app’s MCP settings, with your username and that password:"
 msgstr "Ավելացրեք սա ձեր AI հավելվածի MCP կարգավորումներում՝ ձեր օգտանունով և այդ գաղտնաբառով․"
 
 #. zinn-i18n: human translation — the machine translator refused this string
-#: includes/mcp-kit/class-server.php:365
+#: includes/mcp-kit/class-server.php:387
 msgid "VS Code: put the same entry under \"servers\" in .vscode/mcp.json, not under \"mcpServers\"."
 msgstr "VS Code՝ նույն գրառումը տեղադրեք \"servers\"-ի տակ .vscode/mcp.json ֆայլում, ոչ թե \"mcpServers\"-ի տակ։"
 
 #. translators: %d: how many tools an AI agent can use.
-#: includes/mcp-kit/class-server.php:369
+#: includes/mcp-kit/class-server.php:391
 #, php-format
 msgid "Tools an AI agent can use here (%d):"
 msgstr "Գործիքներ, որոնք AI գործակալը կարող է օգտագործել այստեղ (%d)՝"
 
-#: includes/mcp-kit/class-server.php:380
+#: includes/mcp-kit/class-server.php:402
 msgid "User guide: AI agents and MCP"
 msgstr "Օգտատիրոջ ուղեցույց. AI գործակալներ և MCP"
 
-#: includes/mcp-kit/class-server.php:383
+#: includes/mcp-kit/class-server.php:405
 msgid "Developer docs: abilities, REST and MCP"
 msgstr "Մշակողի փաստաթղթեր. կարողություններ, REST և MCP"
 

@@ -35,7 +35,7 @@ msgid "https://zinndigital.com"
 msgstr "https://zinndigital.com"
 
 #. translators: %d: HTTP status code returned by the hosting API.
-#: includes/class-client.php:163
+#: includes/class-client.php:179
 #, php-format
 msgid "The hosting platform answered with status %d."
 msgstr "Madasha martigelintu waxay ku jawaabtay xaaladda %d."
@@ -94,19 +94,165 @@ msgstr "Waa la heli karaa — %1$s %2$s sanadka koowaad"
 msgid "Register it"
 msgstr "Diiwaangeli"
 
-#: includes/class-panel-link.php:67
-msgid "Manage my hosting"
-msgstr "Maamul martigelintayda"
+#: includes/class-my-hosting.php:120
+msgid "My hosting"
+msgstr "Martigelintayda"
 
-#: includes/class-panel-link.php:91
+#: includes/class-my-hosting.php:133
+msgid "Pending"
+msgstr "Halka lagu jiro"
+
+#: includes/class-my-hosting.php:134
+msgid "Being set up"
+msgstr "Waa la diyaarinayaa"
+
+#: includes/class-my-hosting.php:135
+msgid "Active"
+msgstr "Shaqeynaya"
+
+#: includes/class-my-hosting.php:136
+msgid "Restricted"
+msgstr "Xadidan"
+
+#: includes/class-my-hosting.php:137
+msgid "Suspended"
+msgstr "La hakiyay"
+
+#: includes/class-my-hosting.php:138
+msgid "Offline for a security review"
+msgstr "Khadka wuu ka baxsan yahay dib-u-eegis amni dartiis"
+
+#: includes/class-my-hosting.php:139
+msgid "Set-up failed, please contact us"
+msgstr "Dejintu way fashilantay, fadlan nala soo xiriir"
+
+#: includes/class-my-hosting.php:140
+msgid "Being deleted"
+msgstr "Waa la tirtirayaa"
+
+#: includes/class-my-hosting.php:141
+msgid "Deleted"
+msgstr "Waa la tirtiray"
+
+#: includes/class-my-hosting.php:153
+msgid "Unknown"
+msgstr "Lama yaqaan"
+
+#: includes/class-my-hosting.php:175
+msgid "Details are not available right now"
+msgstr "Faahfaahinta hadda lama heli karo"
+
+#: includes/class-my-hosting.php:214
+msgid "We have sent a confirmation link to your email address. Open it to add those services to your account."
+msgstr "Waxaan xiriiri xaqiijin ah u soo dirnay cinwaankaaga iimaylka. Fur si aad adeegyadaas ugu darto koontadaada."
+
+#: includes/class-my-hosting.php:215
+msgid "The hosting services are now in your account."
+msgstr "Adeegyada martigelinta ayaa hadda ku jira koontadaada."
+
+#: includes/class-my-hosting.php:216
+msgid "That confirmation link has expired or was already used. Please ask for a new one."
+msgstr "Xiriirinta xaqiijintaas way dhacday ama mar hore ayaa la isticmaalay. Fadlan codso mid cusub."
+
+#: includes/class-my-hosting.php:217
+msgid "We could not send the confirmation email. Please try again later."
+msgstr "Ma aanan diri karin iimaylka xaqiijinta. Fadlan mar kale isku day hadhow."
+
+#: includes/class-my-hosting.php:232
+msgid "Add the hosting you bought as a guest to this account?"
+msgstr "Ku dar martigelinta aad u soo iibsatay marti ahaan koontadan?"
+
+#: includes/class-my-hosting.php:238
+msgid "Confirm"
+msgstr "Xaqiiji"
+
+#. translators: %d: number of hosting orders placed as a guest.
+#: includes/class-my-hosting.php:249
+#, php-format
+msgid "You placed %d hosting order as a guest with this email address. Add it to your account?"
+msgid_plural "You placed %d hosting orders as a guest with this email address. Add them to your account?"
+msgstr[0] "Waxaad cinwaankan iimaylka ah marti ahaan ugu dirtay %d dalab martigelinta ah. Ma ku dartaa koontadaada?"
+msgstr[1] "Waxaad cinwaankan iimaylka ah marti ahaan ugu dirtay %d dalab oo martigelinta ah. Ma lagu daraa koontadaada?"
+
+#: includes/class-my-hosting.php:262
+msgid "Send me a confirmation link"
+msgstr "Ii soo dir xiriiriye xaqiijin ah"
+
+#: includes/class-my-hosting.php:285
+msgid "You have no hosting services yet."
+msgstr "Weli ma lihid wax adeegyada martigelinta ah."
+
+#: includes/class-my-hosting.php:288
+msgid "Website"
+msgstr "Websayt"
+
+#: includes/class-my-hosting.php:289
+msgid "Status"
+msgstr "Xaaladda"
+
+#: includes/class-my-hosting.php:290
+msgid "Plan"
+msgstr "Qorshe"
+
+#: includes/class-my-hosting.php:291
+msgid "Disk used"
+msgstr "Diski la isticmaalay"
+
+#: includes/class-my-hosting.php:292
+msgid "Bandwidth used"
+msgstr "Xaddiga xogta la isticmaalay"
+
+#: includes/class-my-hosting.php:293
+msgid "Panel"
+msgstr "Qeybta"
+
+#: includes/class-my-hosting.php:308
+msgid "Sign in"
+msgstr "Gal"
+
+#: includes/class-my-hosting.php:423
+#: includes/class-my-hosting.php:467
+#: includes/class-panel-link.php:101
 msgid "Please sign in first."
 msgstr "Fadlan marka hore gal."
 
-#: includes/class-panel-link.php:98
+#. translators: %s: the shop's name.
+#: includes/class-my-hosting.php:449
+#, php-format
+msgid "Confirm: add your hosting to your %s account"
+msgstr "Xaqiiji: ku dar martigelintaada koontadaada %s"
+
+#. translators: 1: number of orders, 2: confirmation link.
+#: includes/class-my-hosting.php:452
+#, php-format
+msgid ""
+"You asked to add %1$d hosting order(s) you placed as a guest to your account.\n"
+"\n"
+"To confirm, open this link within one hour, sign in if asked, and press Confirm:\n"
+"%2$s\n"
+"\n"
+"If you did not ask for this, ignore this email and nothing changes."
+msgstr ""
+"Waxaad codsatay in %1$d dalab martigelinta ah oo aad u dirtay marti ahaan lagu daro koonto taada.\n"
+"\n"
+"Si aad u xaqiijiso, fur xiriiri kan hal saac gudaheed, gal haddii lagu weydiiyo, oo taabo Xaqiiji:\n"
+"%2$s\n"
+"\n"
+"Haddii aadan tan codsan, iska indhatir iimayl kan waxbana iskama beddeli doonaan."
+
+#: includes/class-my-hosting.php:488
+msgid "The customer confirmed by email that this guest order is theirs; it is now in their account."
+msgstr "Macaamiilku wuxuu ku xaqiijiyay iimayl in dalabkan martida ahi uu isagu leeyahay; hadda waxay ku jirtaa koontadiisa."
+
+#: includes/class-panel-link.php:76
+msgid "Manage my hosting"
+msgstr "Maamul martigelintayda"
+
+#: includes/class-panel-link.php:111
 msgid "This account is not linked to a hosting service yet."
 msgstr "Koontani weli kuma xirna adeeg martigelin."
 
-#: includes/class-panel-link.php:108
+#: includes/class-panel-link.php:121
 msgid "The hosting platform did not return a sign-in link."
 msgstr "Madasha martigelintu ma aysan soo celin xiriiriye lagu galo."
 
@@ -129,17 +275,17 @@ msgstr "Habeynta muuqaalka"
 
 #: includes/class-settings.php:141
 #: includes/class-settings.php:159
-#: includes/mcp-kit/class-server.php:322
+#: includes/mcp-kit/class-server.php:362
 msgid "AI agents (MCP)"
 msgstr "Wakiilada AI (MCP)"
 
 #: includes/class-settings.php:160
-#: includes/mcp-kit/class-server.php:331
+#: includes/mcp-kit/class-server.php:371
 msgid "Allow AI agents (MCP)"
 msgstr "U oggolow wakiillada AI (MCP)"
 
 #: includes/class-settings.php:161
-#: includes/mcp-kit/class-server.php:333
+#: includes/mcp-kit/class-server.php:373
 msgid "Off: the tools below and their REST routes are not registered at all."
 msgstr "Dami: aaladaha hoose iyo waddooyinkooda REST gabi ahaanba ma diiwaangashana."
 
@@ -331,101 +477,141 @@ msgstr "Kuma xirna: %s"
 msgid "Connected. Your reseller programme is %s."
 msgstr "Waa lagu xiray. Barnaamijkaaga dib-u-iibiyaha waa %s."
 
-#: includes/class-woocommerce-provisioning.php:121
+#: includes/class-woocommerce-lifecycle.php:121
+msgid "Hosting suspended on Zinn®."
+msgstr "Martigelinta waxa laga joojiyay Zinn®."
+
+#: includes/class-woocommerce-lifecycle.php:130
+msgid "Not released: Zinn® holds this site (abuse, security or account hold). Only Zinn® support can release it."
+msgstr "Lama sii deyn: Zinn® wuxuu hayaa boggan (ku takrifal, ammaan ama haysashada koontada). Kaliya taageerada Zinn® ayaa sii deyn karta."
+
+#: includes/class-woocommerce-lifecycle.php:140
+msgid "Hosting unsuspended on Zinn®."
+msgstr "Joojintii martigelinta waa laga qaaday Zinn®."
+
+#: includes/class-woocommerce-lifecycle.php:148
+msgid "Hosting was already deleted on Zinn®."
+msgstr "Martigelinta mar hore ayaa lagu tirtiray Zinn®."
+
+#: includes/class-woocommerce-lifecycle.php:161
+msgid "Zinn® did not report this service's domain, so the deletion could not be confirmed. Nothing was changed."
+msgstr "Zinn® ma soo sheegin domain-ka adeeggan, markaa tirtirka lama xaqiijin karin. Waxba lama beddelin."
+
+#: includes/class-woocommerce-lifecycle.php:176
+msgid "Hosting deletion scheduled on Zinn®."
+msgstr "Tiritaanka martigelinta waxa loo qorsheeyay Zinn®."
+
+#. translators: %s: date and time the hosting will be deleted.
+#: includes/class-woocommerce-lifecycle.php:178
+#, php-format
+msgid "Hosting deletion scheduled on Zinn® for %s. Until then it can be cancelled from the Zinn® panel."
+msgstr "Tiritaanka martigelinta ee Zinn® waxaa loo qorsheeyay %s. Ilaa waqtigaas waxaa laga tirtiri karaa guddiga Zinn®."
+
+#: includes/class-woocommerce-lifecycle.php:199
+msgid "The new product has no Zinn® package, so the plan was not changed on Zinn®."
+msgstr "Badeecada cusub ma laha xirmo Zinn®, markaa qorshaha lagama beddelin Zinn®."
+
+#. translators: %s: Zinn package code.
+#: includes/class-woocommerce-lifecycle.php:211
+#, php-format
+msgid "Hosting plan changed on Zinn® to %s."
+msgstr "Qorshaha martigelinta ee Zinn® waxaa loo beddelay %s."
+
+#: includes/class-woocommerce-provisioning.php:126
 msgid "No Zinn® API key is configured, so nothing was provisioned."
 msgstr "Ma jiro fure Zinn® API ah oo la habeeyay, marka waxba lama diyaarin."
 
-#: includes/class-woocommerce-provisioning.php:138
+#: includes/class-woocommerce-provisioning.php:143
 msgid "This order did not include a domain name, so there was nothing to provision."
 msgstr "Dalabkan kuma jirin magac domain, markaa ma jirin wax la diyaariyo."
 
 #. translators: 1: domain name, 2: hosting service id.
-#: includes/class-woocommerce-provisioning.php:166
+#: includes/class-woocommerce-provisioning.php:171
 #, php-format
 msgid "Zinn® hosting provisioned for %1$s (service %2$s)."
 msgstr "Martigelinta Zinn® waxaa loo diyaariyay %1$s (adeegga %2$s)."
 
 #. translators: %s: the package (plan code) set on the product.
-#: includes/class-woocommerce-provisioning.php:224
+#: includes/class-woocommerce-provisioning.php:229
 #, php-format
 msgid "The hosting platform did not put the client on package \"%s\", so no site was created."
 msgstr "Madasha martigelintu ma gelin macmiilka xirmada \"%s\", sidaa darteed ma jiro goob la sameeyay."
 
-#: includes/class-woocommerce-provisioning.php:239
+#: includes/class-woocommerce-provisioning.php:244
 msgid "The hosting platform did not return a site."
 msgstr "Madal-martigelintu ma aysan soo celin degel."
 
-#: includes/class-woocommerce-provisioning.php:290
+#: includes/class-woocommerce-provisioning.php:295
 msgid "This hosting product has no Zinn® package, so nothing was provisioned and no client account was created. Choose a package in the product's Inventory tab, then set the order back to Processing."
 msgstr "Badeecadan martigelinta ma laha xirmo Zinn®, markaa waxba lama diyaarin lamana abuurin akoon macmiil. Ka dooro xirmo qaybta Alaabta badeecada, ka dibna dalabka dib ugu celi Xaaladda shaqaynta."
 
-#: includes/class-woocommerce-provisioning.php:342
+#: includes/class-woocommerce-provisioning.php:347
 msgid "The hosting platform did not return a client account."
 msgstr "Madal-martigelintu ma soo celin koonto macmiil."
 
 #. translators: %s: the reason provisioning failed.
-#: includes/class-woocommerce-provisioning.php:447
+#: includes/class-woocommerce-provisioning.php:452
 #, php-format
 msgid "Zinn® hosting was NOT provisioned: %s"
 msgstr "Martigelinta Zinn® LAMA diyaarin: %s"
 
-#: includes/class-woocommerce-provisioning.php:463
+#: includes/class-woocommerce-provisioning.php:468
 msgid "Zinn® product line"
 msgstr "Khadka alaabta Zinn®"
 
-#: includes/class-woocommerce-provisioning.php:464
+#: includes/class-woocommerce-provisioning.php:469
 msgid "The Zinn® product line to provision when this product is bought. Leave blank to use the default from the plugin settings."
 msgstr "Khadka badeecada Zinn® ee la bixinayo marka badeecadan la iibsado. Bannaan ka tag si aad u isticmaasho qiimaha caadiga ah ee habaynta fur-xiraha."
 
-#: includes/class-woocommerce-provisioning.php:476
+#: includes/class-woocommerce-provisioning.php:481
 msgid "Zinn® stack"
 msgstr "Xidhmada Zinn®"
 
-#: includes/class-woocommerce-provisioning.php:477
+#: includes/class-woocommerce-provisioning.php:482
 msgid "What the site is built on. WordPress unless you choose otherwise."
 msgstr "Waxa lagu dhisay degelka. WordPress ilaa aad doorato wax kale."
 
-#: includes/class-woocommerce-provisioning.php:484
+#: includes/class-woocommerce-provisioning.php:489
 msgid "Required for hosting: the package your client is put on. It sets their allowances and the line on your wholesale statement. An order for a product with no package is not provisioned."
 msgstr "Loo baahan yahay martigelinta: xirmada macmiilkaaga la gelinayo. Waxay go'aamisaa xaddidkooda iyo laynka ku yaal bayaankaaga jumladlaha. Dalabka badeecad aan xirmo lahayn lama bixiyo."
 
-#: includes/class-woocommerce-provisioning.php:491
+#: includes/class-woocommerce-provisioning.php:496
 msgid "Zinn® package (plan code)"
 msgstr "Xirmada Zinn® (koodhka qorshaha)"
 
-#: includes/class-woocommerce-provisioning.php:500
+#: includes/class-woocommerce-provisioning.php:505
 msgid "Zinn® package"
 msgstr "Xirmada Zinn®"
 
-#: includes/class-woocommerce-provisioning.php:503
+#: includes/class-woocommerce-provisioning.php:508
 msgid "Choose a package"
 msgstr "Dooro xirmo"
 
-#: includes/class-woocommerce-provisioning.php:511
+#: includes/class-woocommerce-provisioning.php:516
 msgid "Zinn® billing interval"
 msgstr "Muddada qaansheegta Zinn®"
 
-#: includes/class-woocommerce-provisioning.php:512
+#: includes/class-woocommerce-provisioning.php:517
 msgid "How often the client's line appears on your wholesale statement."
 msgstr "Inta jeer ee khadka macmiilku ka soo muuqdo bayaankaaga jumladlaha."
 
-#: includes/class-woocommerce-provisioning.php:515
+#: includes/class-woocommerce-provisioning.php:520
 msgid "Monthly"
 msgstr "Bille ah"
 
-#: includes/class-woocommerce-provisioning.php:516
+#: includes/class-woocommerce-provisioning.php:521
 msgid "Annual"
 msgstr "Sannadle"
 
-#: includes/class-woocommerce-provisioning.php:581
+#: includes/class-woocommerce-provisioning.php:586
 msgid "Zinn® hosting"
 msgstr "Martigelinta Zinn®"
 
-#: includes/class-woocommerce-provisioning.php:605
+#: includes/class-woocommerce-provisioning.php:610
 msgid "Service id"
 msgstr "Aqoonsiga adeegga"
 
-#: includes/class-woocommerce-provisioning.php:612
+#: includes/class-woocommerce-provisioning.php:617
 msgid "Nothing provisioned for this order."
 msgstr "Waxba looma diyaarin dalabkan."
 
@@ -767,54 +953,74 @@ msgstr "Cusboonaysiinta la soo dejiyay waxay ku guuldarraysatay hubinta sugnaans
 msgid "The action could not be completed. Try again, and if it keeps failing, contact the site administrator."
 msgstr "Falka lama dhamaystiri karin. Fadlan mar kale isku day, haddii ay weli shaqayn weydana, la xiriir maamulaha goobta."
 
-#: includes/mcp-kit/class-oauth.php:726
-#: includes/mcp-kit/class-oauth.php:737
+#: includes/mcp-kit/class-oauth.php:727
+#: includes/mcp-kit/class-oauth.php:738
 msgid "Connect an AI app"
 msgstr "Ku xidh barnaamijka AI"
 
-#: includes/mcp-kit/class-oauth.php:739
-#: includes/mcp-kit/class-oauth.php:745
-#: includes/mcp-kit/class-oauth.php:786
+#: includes/mcp-kit/class-oauth.php:740
+#: includes/mcp-kit/class-oauth.php:746
+#: includes/mcp-kit/class-oauth.php:787
 msgid "This connection request has expired. Go back to the app and start connecting again."
 msgstr "Codsigan isku-xirka wuu dhacay. Ku noqo abka oo mar kale billow isku-xirka."
 
 #. translators: 1: the AI app's name, 2: the plugin's MCP server name, 3: the WordPress user's display name.
-#: includes/mcp-kit/class-oauth.php:753
+#: includes/mcp-kit/class-oauth.php:754
 #, php-format
 msgid "%1$s is asking to use %2$s on this site as %3$s. It can do only what your WordPress account is allowed to do, and you can disconnect it at any time from the AI agents (MCP) settings."
 msgstr "%1$s waxa uu codsanayaa in uu ku isticmaalo %2$s goobtan sidii %3$s. Waxa kaliya ee uu samayn karaa waa waxa akoonkaaga WordPress loo oggol yahay inuu sameeyo, waxaanad ka jari kartaa wakhti kasta goobaha wakiilada AI (MCP)."
 
 #. translators: 1: the AI app's name, 2: a domain name.
-#: includes/mcp-kit/class-oauth.php:756
+#: includes/mcp-kit/class-oauth.php:757
 #, php-format
 msgid "%1$s identified itself from %2$s."
 msgstr "%1$s waxa uu iska aqoonsaday %2$s."
 
 #. translators: 1: the AI app's name, 2: a domain name.
-#: includes/mcp-kit/class-oauth.php:759
+#: includes/mcp-kit/class-oauth.php:760
 #, php-format
 msgid "%1$s registered itself automatically. Only continue if you started this from %2$s."
 msgstr "%1$s ayaa si toos ah isu diiwaangeliyay. Kaliya sii wad haddii aad tan ka bilowday %2$s."
 
-#: includes/mcp-kit/class-oauth.php:763
+#: includes/mcp-kit/class-oauth.php:764
 msgid "Your account cannot use these tools on this site. Ask an administrator."
 msgstr "Koontadaadu ma isticmaali karto aaladahan boggan. Weydii maamulaha."
 
 #. translators: %s: a domain name.
-#: includes/mcp-kit/class-oauth.php:766
+#: includes/mcp-kit/class-oauth.php:767
 #, php-format
 msgid "After you answer you will go back to %s."
 msgstr "Markaad jawaabto ka dib waxaad dib ugu noqon doontaa %s."
 
 #. translators: %s: the AI app's name.
-#: includes/mcp-kit/class-oauth.php:771
+#: includes/mcp-kit/class-oauth.php:772
 #, php-format
 msgid "Allow %s"
 msgstr "Oggolow %s"
 
-#: includes/mcp-kit/class-oauth.php:772
+#: includes/mcp-kit/class-oauth.php:773
 msgid "Do not allow"
 msgstr "Ha oggolaan"
+
+#: includes/mcp-kit/class-oauth.php:1194
+msgid "Claude and ChatGPT: sign in instead"
+msgstr "Claude iyo ChatGPT: taa beddelkeeda gal"
+
+#: includes/mcp-kit/class-oauth.php:1195
+msgid "Add the connection address as a custom connector in Claude, or as a custom MCP server in ChatGPT. They open this site so you can approve them; no password to copy."
+msgstr "Ku dar ciwaanka xiriirka sidii xiriiriye gaar ah Claude, ama sidii seerfarka MCP ee gaarka ah ChatGPT. Waxay furayaan boggan si aad u ansixiso; ma jiro furaha sirta ah oo la koobiyeynayo."
+
+#: includes/mcp-kit/class-oauth.php:1197
+msgid "AI apps connected to your account:"
+msgstr "Barnaamijyada AI ee ku xiran koontadaada:"
+
+#: includes/mcp-kit/class-oauth.php:1206
+msgid "Disconnect"
+msgstr "Ka jar"
+
+#: includes/mcp-kit/class-oauth.php:1212
+msgid "Other AI apps: an application password"
+msgstr "App-yada kale ee AI: furaha sirta ah ee abka"
 
 #: includes/mcp-kit/class-rest-bridge.php:351
 msgid "A required value is missing or has the wrong form. Check the ability's input schema."
@@ -824,65 +1030,45 @@ msgstr "Qiime loo baahnaa ayaa maqan ama qaab khaldan ku jira. Hubi nidaamka gel
 msgid "The site refused the request."
 msgstr "Boggu wuxuu diiday codsigii."
 
-#: includes/mcp-kit/class-server.php:124
+#: includes/mcp-kit/class-server.php:159
 msgid "Unknown tool."
 msgstr "Qalab aan la garanayn."
 
-#: includes/mcp-kit/class-server.php:323
+#: includes/mcp-kit/class-server.php:363
 msgid "Let AI assistants such as Claude, Cursor or VS Code work on this site for you through MCP (Model Context Protocol). They sign in as a WordPress user (Claude and ChatGPT by approving them here, others with an application password) and can do only what that user is allowed to do."
 msgstr "U oggolow kaaliyeyaasha AI sida Claude, Cursor ama VS Code inay boggan kaaga shaqeeyaan iyagoo adeegsanaya MCP (Model Context Protocol). Waxay ku soo galaan isticmaale WordPress ahaan (Claude iyo ChatGPT adoo halkan ku ansixinaya, kuwa kalena sirta arjiga) waxayna samayn karaan oo keliya waxa isticmaalahaas loo oggol yahay inuu sameeyo."
 
-#: includes/mcp-kit/class-server.php:325
+#: includes/mcp-kit/class-server.php:365
 msgid "AI agents need WordPress 6.9 or later. Update WordPress to use them."
 msgstr "Wakiilada AI waxay u baahan yihiin WordPress 6.9 ama ka dambeeya. Cusboonaysii WordPress si aad u isticmaasho."
 
-#: includes/mcp-kit/class-server.php:338
+#: includes/mcp-kit/class-server.php:378
 msgid "Connection address (MCP endpoint)"
 msgstr "Cinwaanka xiriirka (barta dhammaadka ee MCP)"
 
-#: includes/mcp-kit/class-server.php:342
-msgid "Claude and ChatGPT: sign in instead"
-msgstr "Claude iyo ChatGPT: taa beddelkeeda gal"
-
-#: includes/mcp-kit/class-server.php:343
-msgid "Add the connection address as a custom connector in Claude, or as a custom MCP server in ChatGPT. They open this site so you can approve them; no password to copy."
-msgstr "Ku dar ciwaanka xiriirka sidii xiriiriye gaar ah Claude, ama sidii seerfarka MCP ee gaarka ah ChatGPT. Waxay furayaan boggan si aad u ansixiso; ma jiro furaha sirta ah oo la koobiyeynayo."
-
-#: includes/mcp-kit/class-server.php:345
-msgid "AI apps connected to your account:"
-msgstr "Barnaamijyada AI ee ku xiran koontadaada:"
-
-#: includes/mcp-kit/class-server.php:354
-msgid "Disconnect"
-msgstr "Ka jar"
-
-#: includes/mcp-kit/class-server.php:360
-msgid "Other AI apps: an application password"
-msgstr "App-yada kale ee AI: furaha sirta ah ee abka"
-
-#: includes/mcp-kit/class-server.php:362
+#: includes/mcp-kit/class-server.php:384
 msgid "Create an application password for your user"
 msgstr "U samee furaha sirta ah ee abka isticmaalahaaga"
 
-#: includes/mcp-kit/class-server.php:363
+#: includes/mcp-kit/class-server.php:385
 msgid "Add this to your AI app’s MCP settings, with your username and that password:"
 msgstr "Ku dar tan habaynta MCP ee barnaamijkaaga AI, adigoo isticmaalaya magacaaga isticmaale iyo eraygaas sirta ah:"
 
-#: includes/mcp-kit/class-server.php:365
+#: includes/mcp-kit/class-server.php:387
 msgid "VS Code: put the same entry under \"servers\" in .vscode/mcp.json, not under \"mcpServers\"."
 msgstr "VS Code: geli isla gelitaanka hoosta \"servers\" ee .vscode/mcp.json, hana gelin hoosta \"mcpServers\"."
 
 #. translators: %d: how many tools an AI agent can use.
-#: includes/mcp-kit/class-server.php:369
+#: includes/mcp-kit/class-server.php:391
 #, php-format
 msgid "Tools an AI agent can use here (%d):"
 msgstr "Aaladaha wakiilka AI uu halkan ku isticmaali karo (%d):"
 
-#: includes/mcp-kit/class-server.php:380
+#: includes/mcp-kit/class-server.php:402
 msgid "User guide: AI agents and MCP"
 msgstr "Hagaha isticmaalaha: Wakiilada AI iyo MCP"
 
-#: includes/mcp-kit/class-server.php:383
+#: includes/mcp-kit/class-server.php:405
 msgid "Developer docs: abilities, REST and MCP"
 msgstr "Dukumentiyada horumariyaha: awoodaha, REST iyo MCP"
 

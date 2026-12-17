@@ -92,6 +92,22 @@ class Client {
 	}
 
 	/**
+	 * Perform a DELETE with a JSON body (P7-213: `DELETE /v1/sites/{id}` needs a typed
+	 * `confirm_domain`, and answers `422` to a bare DELETE, D17363). Never cached.
+	 *
+	 * @param string              $path API path beginning with `/v1/`.
+	 * @param array<string,mixed> $body JSON body.
+	 * @return array<string,mixed>|\WP_Error
+	 */
+	public static function delete( string $path, array $body ) {
+		$args                            = self::args();
+		$args['method']                  = 'DELETE';
+		$args['body']                    = wp_json_encode( $body );
+		$args['headers']['Content-Type'] = 'application/json';
+		return self::decode( wp_remote_request( self::url( $path ), $args ) );
+	}
+
+	/**
 	 * Whether the plugin has an API key at all.
 	 *
 	 * @return bool

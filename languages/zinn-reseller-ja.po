@@ -35,7 +35,7 @@ msgid "https://zinndigital.com"
 msgstr "https://zinndigital.com"
 
 #. translators: %d: HTTP status code returned by the hosting API.
-#: includes/class-client.php:163
+#: includes/class-client.php:179
 #, php-format
 msgid "The hosting platform answered with status %d."
 msgstr "ホスティングプラットフォームからステータス %d が返されました。"
@@ -94,19 +94,164 @@ msgstr "利用可能 — 初年度は %1$s %2$s"
 msgid "Register it"
 msgstr "登録する"
 
-#: includes/class-panel-link.php:67
-msgid "Manage my hosting"
-msgstr "ホスティングの管理"
+#: includes/class-my-hosting.php:120
+msgid "My hosting"
+msgstr "マイホスティング"
 
-#: includes/class-panel-link.php:91
+#: includes/class-my-hosting.php:133
+msgid "Pending"
+msgstr "保留中"
+
+#: includes/class-my-hosting.php:134
+msgid "Being set up"
+msgstr "設定中"
+
+#: includes/class-my-hosting.php:135
+msgid "Active"
+msgstr "有効"
+
+#: includes/class-my-hosting.php:136
+msgid "Restricted"
+msgstr "制限あり"
+
+#: includes/class-my-hosting.php:137
+msgid "Suspended"
+msgstr "停止中"
+
+#: includes/class-my-hosting.php:138
+msgid "Offline for a security review"
+msgstr "セキュリティ確認のためオフライン"
+
+#: includes/class-my-hosting.php:139
+msgid "Set-up failed, please contact us"
+msgstr "設定に失敗しました。お問い合わせください"
+
+#: includes/class-my-hosting.php:140
+msgid "Being deleted"
+msgstr "削除中"
+
+#: includes/class-my-hosting.php:141
+msgid "Deleted"
+msgstr "削除済み"
+
+#: includes/class-my-hosting.php:153
+msgid "Unknown"
+msgstr "不明"
+
+#: includes/class-my-hosting.php:175
+msgid "Details are not available right now"
+msgstr "現在詳細は利用できません"
+
+#: includes/class-my-hosting.php:214
+msgid "We have sent a confirmation link to your email address. Open it to add those services to your account."
+msgstr "確認リンクをお客様のメールアドレスに送信しました。それらのサービスをアカウントに追加するには、リンクを開いてください。"
+
+#: includes/class-my-hosting.php:215
+msgid "The hosting services are now in your account."
+msgstr "ホスティングサービスがアカウントに追加されました。"
+
+#: includes/class-my-hosting.php:216
+msgid "That confirmation link has expired or was already used. Please ask for a new one."
+msgstr "その確認用リンクは有効期限が切れているか、すでに使用されています。新しいものをリクエストしてください。"
+
+#: includes/class-my-hosting.php:217
+msgid "We could not send the confirmation email. Please try again later."
+msgstr "確認メールを送信できませんでした。後でもう一度お試しください。"
+
+#: includes/class-my-hosting.php:232
+msgid "Add the hosting you bought as a guest to this account?"
+msgstr "ゲストとして購入したホスティングをこのアカウントに追加しますか ?"
+
+#: includes/class-my-hosting.php:238
+msgid "Confirm"
+msgstr "確認"
+
+#. translators: %d: number of hosting orders placed as a guest.
+#: includes/class-my-hosting.php:249
+#, php-format
+msgid "You placed %d hosting order as a guest with this email address. Add it to your account?"
+msgid_plural "You placed %d hosting orders as a guest with this email address. Add them to your account?"
+msgstr[0] "このメールアドレスを使用してゲストとして %d 件のホスティングの注文を行いました。アカウントに追加しますか ?"
+
+#: includes/class-my-hosting.php:262
+msgid "Send me a confirmation link"
+msgstr "確認リンクを送信する"
+
+#: includes/class-my-hosting.php:285
+msgid "You have no hosting services yet."
+msgstr "ホスティングサービスはまだありません。"
+
+#: includes/class-my-hosting.php:288
+msgid "Website"
+msgstr "ウェブサイト"
+
+#: includes/class-my-hosting.php:289
+msgid "Status"
+msgstr "ステータス"
+
+#: includes/class-my-hosting.php:290
+msgid "Plan"
+msgstr "プラン"
+
+#: includes/class-my-hosting.php:291
+msgid "Disk used"
+msgstr "使用ディスク容量"
+
+#: includes/class-my-hosting.php:292
+msgid "Bandwidth used"
+msgstr "使用帯域幅"
+
+#: includes/class-my-hosting.php:293
+msgid "Panel"
+msgstr "パネル"
+
+#: includes/class-my-hosting.php:308
+msgid "Sign in"
+msgstr "ログイン"
+
+#: includes/class-my-hosting.php:423
+#: includes/class-my-hosting.php:467
+#: includes/class-panel-link.php:101
 msgid "Please sign in first."
 msgstr "最初にログインしてください。"
 
-#: includes/class-panel-link.php:98
+#. translators: %s: the shop's name.
+#: includes/class-my-hosting.php:449
+#, php-format
+msgid "Confirm: add your hosting to your %s account"
+msgstr "確認: %s アカウントにホスティングを追加してください"
+
+#. translators: 1: number of orders, 2: confirmation link.
+#: includes/class-my-hosting.php:452
+#, php-format
+msgid ""
+"You asked to add %1$d hosting order(s) you placed as a guest to your account.\n"
+"\n"
+"To confirm, open this link within one hour, sign in if asked, and press Confirm:\n"
+"%2$s\n"
+"\n"
+"If you did not ask for this, ignore this email and nothing changes."
+msgstr ""
+"ゲストとして注文した %1$d 件のホスティング注文をアカウントに追加するようリクエストされました。\n"
+"\n"
+"確認するには、1 時間以内にこのリンクを開き、指示された場合はログインして、「確認」を押してください:\n"
+"%2$s\n"
+"\n"
+"このリクエストに見覚えがない場合は、このメールを無視してください。何も変更されません。"
+
+#: includes/class-my-hosting.php:488
+msgid "The customer confirmed by email that this guest order is theirs; it is now in their account."
+msgstr "顧客はメールでこのゲスト注文が自分のものであることを確認しました。現在はその顧客のアカウントにあります。"
+
+#: includes/class-panel-link.php:76
+msgid "Manage my hosting"
+msgstr "ホスティングの管理"
+
+#: includes/class-panel-link.php:111
 msgid "This account is not linked to a hosting service yet."
 msgstr "このアカウントはまだホスティングサービスにリンクされていません。"
 
-#: includes/class-panel-link.php:108
+#: includes/class-panel-link.php:121
 msgid "The hosting platform did not return a sign-in link."
 msgstr "ホスティングプラットフォームからサインインリンクが返されませんでした。"
 
@@ -129,17 +274,17 @@ msgstr "スタイリング"
 
 #: includes/class-settings.php:141
 #: includes/class-settings.php:159
-#: includes/mcp-kit/class-server.php:322
+#: includes/mcp-kit/class-server.php:362
 msgid "AI agents (MCP)"
 msgstr "AI エージェント (MCP)"
 
 #: includes/class-settings.php:160
-#: includes/mcp-kit/class-server.php:331
+#: includes/mcp-kit/class-server.php:371
 msgid "Allow AI agents (MCP)"
 msgstr "AI エージェント (MCP) を許可"
 
 #: includes/class-settings.php:161
-#: includes/mcp-kit/class-server.php:333
+#: includes/mcp-kit/class-server.php:373
 msgid "Off: the tools below and their REST routes are not registered at all."
 msgstr "オフ: 以下のツールとその REST ルートはまったく登録されていません。"
 
@@ -331,101 +476,141 @@ msgstr "未接続: %s"
 msgid "Connected. Your reseller programme is %s."
 msgstr "接続されました。リセラープログラムは %s です。"
 
-#: includes/class-woocommerce-provisioning.php:121
+#: includes/class-woocommerce-lifecycle.php:121
+msgid "Hosting suspended on Zinn®."
+msgstr "Zinn®でホスティングが停止されました。"
+
+#: includes/class-woocommerce-lifecycle.php:130
+msgid "Not released: Zinn® holds this site (abuse, security or account hold). Only Zinn® support can release it."
+msgstr "リリースされていません: Zinn® がこのサイトを保留しています (不正利用、セキュリティ、またはアカウントの保留)。Zinn® サポートのみがこれを解除できます。"
+
+#: includes/class-woocommerce-lifecycle.php:140
+msgid "Hosting unsuspended on Zinn®."
+msgstr "Zinn®でホスティングの停止が解除されました。"
+
+#: includes/class-woocommerce-lifecycle.php:148
+msgid "Hosting was already deleted on Zinn®."
+msgstr "Zinn® でホスティングは既に削除されています。"
+
+#: includes/class-woocommerce-lifecycle.php:161
+msgid "Zinn® did not report this service's domain, so the deletion could not be confirmed. Nothing was changed."
+msgstr "Zinn® はこのサービスのドメインを報告しなかったため、削除を確認できませんでした。何も変更されませんでした。"
+
+#: includes/class-woocommerce-lifecycle.php:176
+msgid "Hosting deletion scheduled on Zinn®."
+msgstr "Zinn®でのホスティングの削除がスケジュールされました。"
+
+#. translators: %s: date and time the hosting will be deleted.
+#: includes/class-woocommerce-lifecycle.php:178
+#, php-format
+msgid "Hosting deletion scheduled on Zinn® for %s. Until then it can be cancelled from the Zinn® panel."
+msgstr "Zinn®でのホスティングの削除が%sにスケジュールされました。それまでは Zinn®パネルからキャンセルできます。"
+
+#: includes/class-woocommerce-lifecycle.php:199
+msgid "The new product has no Zinn® package, so the plan was not changed on Zinn®."
+msgstr "新しい製品には Zinn® パッケージがないため、Zinn® 上でプランは変更されませんでした。"
+
+#. translators: %s: Zinn package code.
+#: includes/class-woocommerce-lifecycle.php:211
+#, php-format
+msgid "Hosting plan changed on Zinn® to %s."
+msgstr "Zinn®のホスティングプランが%sに変更されました。"
+
+#: includes/class-woocommerce-provisioning.php:126
 msgid "No Zinn® API key is configured, so nothing was provisioned."
 msgstr "Zinn® API キーが設定されていないため、何もプロビジョニングされませんでした。"
 
-#: includes/class-woocommerce-provisioning.php:138
+#: includes/class-woocommerce-provisioning.php:143
 msgid "This order did not include a domain name, so there was nothing to provision."
 msgstr "この注文にはドメイン名が含まれていなかったため、プロビジョニングするものはありませんでした。"
 
 #. translators: 1: domain name, 2: hosting service id.
-#: includes/class-woocommerce-provisioning.php:166
+#: includes/class-woocommerce-provisioning.php:171
 #, php-format
 msgid "Zinn® hosting provisioned for %1$s (service %2$s)."
 msgstr "%1$s 用の Zinn® ホスティングがプロビジョニングされました (サービス %2$s)。"
 
 #. translators: %s: the package (plan code) set on the product.
-#: includes/class-woocommerce-provisioning.php:224
+#: includes/class-woocommerce-provisioning.php:229
 #, php-format
 msgid "The hosting platform did not put the client on package \"%s\", so no site was created."
 msgstr "ホスティングプラットフォームがクライアントをパッケージ「%s」に設定しなかったため、サイトは作成されませんでした。"
 
-#: includes/class-woocommerce-provisioning.php:239
+#: includes/class-woocommerce-provisioning.php:244
 msgid "The hosting platform did not return a site."
 msgstr "ホスティングプラットフォームからサイトが返されませんでした。"
 
-#: includes/class-woocommerce-provisioning.php:290
+#: includes/class-woocommerce-provisioning.php:295
 msgid "This hosting product has no Zinn® package, so nothing was provisioned and no client account was created. Choose a package in the product's Inventory tab, then set the order back to Processing."
 msgstr "このホスティング製品には Zinn® パッケージがないため、何もプロビジョニングされず、クライアントアカウントも作成されませんでした。製品の「在庫」タブでパッケージを選択し、注文を「処理中」に戻してください。"
 
-#: includes/class-woocommerce-provisioning.php:342
+#: includes/class-woocommerce-provisioning.php:347
 msgid "The hosting platform did not return a client account."
 msgstr "ホスティングプラットフォームからクライアントアカウントが返されませんでした。"
 
 #. translators: %s: the reason provisioning failed.
-#: includes/class-woocommerce-provisioning.php:447
+#: includes/class-woocommerce-provisioning.php:452
 #, php-format
 msgid "Zinn® hosting was NOT provisioned: %s"
 msgstr "Zinn® ホスティングはプロビジョニングされませんでした: %s"
 
-#: includes/class-woocommerce-provisioning.php:463
+#: includes/class-woocommerce-provisioning.php:468
 msgid "Zinn® product line"
 msgstr "Zinn® 製品ライン"
 
-#: includes/class-woocommerce-provisioning.php:464
+#: includes/class-woocommerce-provisioning.php:469
 msgid "The Zinn® product line to provision when this product is bought. Leave blank to use the default from the plugin settings."
 msgstr "この商品が購入された際にプロビジョニングする Zinn® 製品ライン。プラグイン設定のデフォルト値を使用する場合は空白のままにしてください。"
 
-#: includes/class-woocommerce-provisioning.php:476
+#: includes/class-woocommerce-provisioning.php:481
 msgid "Zinn® stack"
 msgstr "Zinn® スタック"
 
-#: includes/class-woocommerce-provisioning.php:477
+#: includes/class-woocommerce-provisioning.php:482
 msgid "What the site is built on. WordPress unless you choose otherwise."
 msgstr "サイトの構築基盤です。別段の指定がない限り、WordPress になります。"
 
-#: includes/class-woocommerce-provisioning.php:484
+#: includes/class-woocommerce-provisioning.php:489
 msgid "Required for hosting: the package your client is put on. It sets their allowances and the line on your wholesale statement. An order for a product with no package is not provisioned."
 msgstr "ホスティングに必要: クライアントが割り当てられているパッケージ。これにより利用枠と卸売明細書の項目が設定されます。パッケージのない製品の注文はプロビジョニングされません。"
 
-#: includes/class-woocommerce-provisioning.php:491
+#: includes/class-woocommerce-provisioning.php:496
 msgid "Zinn® package (plan code)"
 msgstr "Zinn® パッケージ (プランコード)"
 
-#: includes/class-woocommerce-provisioning.php:500
+#: includes/class-woocommerce-provisioning.php:505
 msgid "Zinn® package"
 msgstr "Zinn®パッケージ"
 
-#: includes/class-woocommerce-provisioning.php:503
+#: includes/class-woocommerce-provisioning.php:508
 msgid "Choose a package"
 msgstr "パッケージを選択"
 
-#: includes/class-woocommerce-provisioning.php:511
+#: includes/class-woocommerce-provisioning.php:516
 msgid "Zinn® billing interval"
 msgstr "Zinn® 請求間隔"
 
-#: includes/class-woocommerce-provisioning.php:512
+#: includes/class-woocommerce-provisioning.php:517
 msgid "How often the client's line appears on your wholesale statement."
 msgstr "卸売明細書にクライアントの行が表示される頻度。"
 
-#: includes/class-woocommerce-provisioning.php:515
+#: includes/class-woocommerce-provisioning.php:520
 msgid "Monthly"
 msgstr "月額"
 
-#: includes/class-woocommerce-provisioning.php:516
+#: includes/class-woocommerce-provisioning.php:521
 msgid "Annual"
 msgstr "年間"
 
-#: includes/class-woocommerce-provisioning.php:581
+#: includes/class-woocommerce-provisioning.php:586
 msgid "Zinn® hosting"
 msgstr "Zinn® ホスティング"
 
-#: includes/class-woocommerce-provisioning.php:605
+#: includes/class-woocommerce-provisioning.php:610
 msgid "Service id"
 msgstr "サービス ID"
 
-#: includes/class-woocommerce-provisioning.php:612
+#: includes/class-woocommerce-provisioning.php:617
 msgid "Nothing provisioned for this order."
 msgstr "この注文に対してプロビジョニングされたものはありません。"
 
@@ -766,54 +951,74 @@ msgstr "ダウンロードした更新プログラムの整合性チェックに
 msgid "The action could not be completed. Try again, and if it keeps failing, contact the site administrator."
 msgstr "処理を完了できませんでした。もう一度お試しください。問題が解決しない場合は、サイト管理者にお問い合わせください。"
 
-#: includes/mcp-kit/class-oauth.php:726
-#: includes/mcp-kit/class-oauth.php:737
+#: includes/mcp-kit/class-oauth.php:727
+#: includes/mcp-kit/class-oauth.php:738
 msgid "Connect an AI app"
 msgstr "AI アプリを接続"
 
-#: includes/mcp-kit/class-oauth.php:739
-#: includes/mcp-kit/class-oauth.php:745
-#: includes/mcp-kit/class-oauth.php:786
+#: includes/mcp-kit/class-oauth.php:740
+#: includes/mcp-kit/class-oauth.php:746
+#: includes/mcp-kit/class-oauth.php:787
 msgid "This connection request has expired. Go back to the app and start connecting again."
 msgstr "この接続リクエストは期限切れになりました。アプリに戻り、再度接続を開始してください。"
 
 #. translators: 1: the AI app's name, 2: the plugin's MCP server name, 3: the WordPress user's display name.
-#: includes/mcp-kit/class-oauth.php:753
+#: includes/mcp-kit/class-oauth.php:754
 #, php-format
 msgid "%1$s is asking to use %2$s on this site as %3$s. It can do only what your WordPress account is allowed to do, and you can disconnect it at any time from the AI agents (MCP) settings."
 msgstr "%1$s がこのサイトで %3$s として %2$s を使用することを要求しています。お使いの WordPress アカウントで許可されている操作のみを実行でき、AI エージェント (MCP) の設定からいつでも接続を解除できます。"
 
 #. translators: 1: the AI app's name, 2: a domain name.
-#: includes/mcp-kit/class-oauth.php:756
+#: includes/mcp-kit/class-oauth.php:757
 #, php-format
 msgid "%1$s identified itself from %2$s."
 msgstr "%1$s は %2$s から自身を識別しました。"
 
 #. translators: 1: the AI app's name, 2: a domain name.
-#: includes/mcp-kit/class-oauth.php:759
+#: includes/mcp-kit/class-oauth.php:760
 #, php-format
 msgid "%1$s registered itself automatically. Only continue if you started this from %2$s."
 msgstr "%1$s が自動的に登録されました。%2$s からこの操作を開始した場合のみ続行してください。"
 
-#: includes/mcp-kit/class-oauth.php:763
+#: includes/mcp-kit/class-oauth.php:764
 msgid "Your account cannot use these tools on this site. Ask an administrator."
 msgstr "お使いのアカウントはこのサイトでこれらのツールを使用できません。管理者にお問い合わせください。"
 
 #. translators: %s: a domain name.
-#: includes/mcp-kit/class-oauth.php:766
+#: includes/mcp-kit/class-oauth.php:767
 #, php-format
 msgid "After you answer you will go back to %s."
 msgstr "回答すると %s に戻ります。"
 
 #. translators: %s: the AI app's name.
-#: includes/mcp-kit/class-oauth.php:771
+#: includes/mcp-kit/class-oauth.php:772
 #, php-format
 msgid "Allow %s"
 msgstr "%sを許可"
 
-#: includes/mcp-kit/class-oauth.php:772
+#: includes/mcp-kit/class-oauth.php:773
 msgid "Do not allow"
 msgstr "許可しない"
+
+#: includes/mcp-kit/class-oauth.php:1194
+msgid "Claude and ChatGPT: sign in instead"
+msgstr "Claude および ChatGPT: 代わりにサインイン"
+
+#: includes/mcp-kit/class-oauth.php:1195
+msgid "Add the connection address as a custom connector in Claude, or as a custom MCP server in ChatGPT. They open this site so you can approve them; no password to copy."
+msgstr "接続アドレスを Claude のカスタムコネクタとして、または ChatGPT のカスタム MCP サーバーとして追加してください。承認できるようにこのサイトが開きます。パスワードをコピーする必要はありません。"
+
+#: includes/mcp-kit/class-oauth.php:1197
+msgid "AI apps connected to your account:"
+msgstr "アカウントに接続されている AI アプリ:"
+
+#: includes/mcp-kit/class-oauth.php:1206
+msgid "Disconnect"
+msgstr "切断"
+
+#: includes/mcp-kit/class-oauth.php:1212
+msgid "Other AI apps: an application password"
+msgstr "その他の AI アプリ: アプリケーションパスワード"
 
 #: includes/mcp-kit/class-rest-bridge.php:351
 msgid "A required value is missing or has the wrong form. Check the ability's input schema."
@@ -823,65 +1028,45 @@ msgstr "必須の値がないか、形式が正しくありません。アビリ
 msgid "The site refused the request."
 msgstr "サイトへのリクエストが拒否されました。"
 
-#: includes/mcp-kit/class-server.php:124
+#: includes/mcp-kit/class-server.php:159
 msgid "Unknown tool."
 msgstr "不明なツール。"
 
-#: includes/mcp-kit/class-server.php:323
+#: includes/mcp-kit/class-server.php:363
 msgid "Let AI assistants such as Claude, Cursor or VS Code work on this site for you through MCP (Model Context Protocol). They sign in as a WordPress user (Claude and ChatGPT by approving them here, others with an application password) and can do only what that user is allowed to do."
 msgstr "Claude、Cursor、VS Code などの AI アシスタントが、MCP (Model Context Protocol) を介してこのサイトで作業できるようにします。これらは WordPress ユーザーとしてサインインし (Claude と ChatGPT はここでの承認、その他はアプリケーションパスワードを使用)、そのユーザーに許可されている操作のみを実行できます。"
 
-#: includes/mcp-kit/class-server.php:325
+#: includes/mcp-kit/class-server.php:365
 msgid "AI agents need WordPress 6.9 or later. Update WordPress to use them."
 msgstr "AI エージェントには WordPress 6.9 以降が必要です。使用するには WordPress を更新してください。"
 
-#: includes/mcp-kit/class-server.php:338
+#: includes/mcp-kit/class-server.php:378
 msgid "Connection address (MCP endpoint)"
 msgstr "接続アドレス (MCP エンドポイント)"
 
-#: includes/mcp-kit/class-server.php:342
-msgid "Claude and ChatGPT: sign in instead"
-msgstr "Claude および ChatGPT: 代わりにサインイン"
-
-#: includes/mcp-kit/class-server.php:343
-msgid "Add the connection address as a custom connector in Claude, or as a custom MCP server in ChatGPT. They open this site so you can approve them; no password to copy."
-msgstr "接続アドレスを Claude のカスタムコネクタとして、または ChatGPT のカスタム MCP サーバーとして追加してください。承認できるようにこのサイトが開きます。パスワードをコピーする必要はありません。"
-
-#: includes/mcp-kit/class-server.php:345
-msgid "AI apps connected to your account:"
-msgstr "アカウントに接続されている AI アプリ:"
-
-#: includes/mcp-kit/class-server.php:354
-msgid "Disconnect"
-msgstr "切断"
-
-#: includes/mcp-kit/class-server.php:360
-msgid "Other AI apps: an application password"
-msgstr "その他の AI アプリ: アプリケーションパスワード"
-
-#: includes/mcp-kit/class-server.php:362
+#: includes/mcp-kit/class-server.php:384
 msgid "Create an application password for your user"
 msgstr "ユーザー用のアプリケーションパスワードを作成"
 
-#: includes/mcp-kit/class-server.php:363
+#: includes/mcp-kit/class-server.php:385
 msgid "Add this to your AI app’s MCP settings, with your username and that password:"
 msgstr "ユーザー名と該当のパスワードを使用して、AI アプリの MCP 設定にこれを追加してください:"
 
-#: includes/mcp-kit/class-server.php:365
+#: includes/mcp-kit/class-server.php:387
 msgid "VS Code: put the same entry under \"servers\" in .vscode/mcp.json, not under \"mcpServers\"."
 msgstr "VS Code: 同じエントリを .vscode/mcp.json 内の \"mcpServers\" ではなく \"servers\" の下に配置してください。"
 
 #. translators: %d: how many tools an AI agent can use.
-#: includes/mcp-kit/class-server.php:369
+#: includes/mcp-kit/class-server.php:391
 #, php-format
 msgid "Tools an AI agent can use here (%d):"
 msgstr "AI エージェントがここで使用できるツール (%d):"
 
-#: includes/mcp-kit/class-server.php:380
+#: includes/mcp-kit/class-server.php:402
 msgid "User guide: AI agents and MCP"
 msgstr "ユーザーガイド: AI エージェントと MCP"
 
-#: includes/mcp-kit/class-server.php:383
+#: includes/mcp-kit/class-server.php:405
 msgid "Developer docs: abilities, REST and MCP"
 msgstr "開発者向けドキュメント: アビリティ、REST、MCP"
 

@@ -40,6 +40,11 @@ class WooCommerce_Provisioning {
 	public const ORDER_ORG_META = '_zinn_reseller_org_id';
 
 	/**
+	 * User meta recording the customer's ONE client organisation (same key name, user meta).
+	 */
+	public const USER_ORG_META = '_zinn_reseller_org_id';
+
+	/**
 	 * Order meta recording why provisioning failed, so the shop owner can see it.
 	 */
 	public const ORDER_ERROR_META = '_zinn_reseller_error';
@@ -310,7 +315,7 @@ class WooCommerce_Provisioning {
 		$reference = $user_id > 0 ? 'wpuser-' . $user_id : 'wcorder-' . $order->get_id();
 
 		if ( $user_id > 0 ) {
-			$linked = (string) get_user_meta( $user_id, '_zinn_reseller_org_id', true );
+			$linked = (string) get_user_meta( $user_id, self::USER_ORG_META, true );
 			if ( '' !== $linked ) {
 				$order->update_meta_data( self::ORDER_ORG_META, $linked );
 				$order->save();
@@ -348,7 +353,7 @@ class WooCommerce_Provisioning {
 		$order->update_meta_data( self::ORDER_ORG_META, $org_id );
 		$order->save();
 		if ( $user_id > 0 ) {
-			update_user_meta( $user_id, '_zinn_reseller_org_id', $org_id );
+			update_user_meta( $user_id, self::USER_ORG_META, $org_id );
 		}
 		return $org_id;
 	}

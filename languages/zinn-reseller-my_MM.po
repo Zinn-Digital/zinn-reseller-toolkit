@@ -35,7 +35,7 @@ msgid "https://zinndigital.com"
 msgstr "https://zinndigital.com"
 
 #. translators: %d: HTTP status code returned by the hosting API.
-#: includes/class-client.php:163
+#: includes/class-client.php:179
 #, php-format
 msgid "The hosting platform answered with status %d."
 msgstr "ဟို့စ်တင်းပလက်ဖောင်းသည် အခြေအနေပြကုဒ် %d ဖြင့် တုံ့ပြန်ခဲ့သည်။"
@@ -94,19 +94,164 @@ msgstr "ရရှိနိုင်သည် — ပထမနှစ်အတွ�
 msgid "Register it"
 msgstr "မှတ်ပုံတင်ပါ"
 
-#: includes/class-panel-link.php:67
-msgid "Manage my hosting"
-msgstr "ကျွန်ုပ်၏ ဟိုစတင်းကို စီမံခန့်ခွဲရန်"
+#: includes/class-my-hosting.php:120
+msgid "My hosting"
+msgstr "ကျွန်ုပ်၏ ဟို့စ်တင်း"
 
-#: includes/class-panel-link.php:91
+#: includes/class-my-hosting.php:133
+msgid "Pending"
+msgstr "စောင့်ဆိုင်းဆဲ"
+
+#: includes/class-my-hosting.php:134
+msgid "Being set up"
+msgstr "ပြင်ဆင်နေသည်"
+
+#: includes/class-my-hosting.php:135
+msgid "Active"
+msgstr "အသုံးပြုနေသည်"
+
+#: includes/class-my-hosting.php:136
+msgid "Restricted"
+msgstr "ကန့်သတ်ထားသည်"
+
+#: includes/class-my-hosting.php:137
+msgid "Suspended"
+msgstr "ဆိုင်းငံ့ထားသည်"
+
+#: includes/class-my-hosting.php:138
+msgid "Offline for a security review"
+msgstr "လုံခြုံရေးပြန်လည်သုံးသပ်ရန် အော့ဖ်လိုင်းဖြစ်နေသည်"
+
+#: includes/class-my-hosting.php:139
+msgid "Set-up failed, please contact us"
+msgstr "စနစ်ထည့်သွင်းမှု မအောင်မြင်ပါ၊ ကျွန်ုပ်တို့ကို ဆက်သွယ်ပါ"
+
+#: includes/class-my-hosting.php:140
+msgid "Being deleted"
+msgstr "ဖျက်နေသည်"
+
+#: includes/class-my-hosting.php:141
+msgid "Deleted"
+msgstr "ဖျက်ပြီးပါပြီ"
+
+#: includes/class-my-hosting.php:153
+msgid "Unknown"
+msgstr "မသိရှိပါ"
+
+#: includes/class-my-hosting.php:175
+msgid "Details are not available right now"
+msgstr "အသေးစိတ်အချက်အလက်များကို လောလောဆယ် မရနိုင်ပါ"
+
+#: includes/class-my-hosting.php:214
+msgid "We have sent a confirmation link to your email address. Open it to add those services to your account."
+msgstr "သင့်အီးမေးလ်လိပ်စာသို့ အတည်ပြုလင့်ခ်တစ်ခုကို ကျွန်ုပ်တို့ ပေးပို့ထားပါသည်။ အဆိုပါ ဝန်ဆောင်မှုများကို သင့်အကောင့်ထဲသို့ ထည့်သွင်းရန် ၎င်းကို ဖွင့်ပါ။"
+
+#: includes/class-my-hosting.php:215
+msgid "The hosting services are now in your account."
+msgstr "ဟို့စ်တင်းဝန်ဆောင်မှုများ ယခုအခါ သင့်အကောင့်ထဲသို့ ရောက်ရှိနေပါပြီ။"
+
+#: includes/class-my-hosting.php:216
+msgid "That confirmation link has expired or was already used. Please ask for a new one."
+msgstr "ထိုအတည်ပြုခြင်းလင့်ခ်သည် သက်တမ်းကုန်ဆုံးသွားပြီ သို့မဟုတ် အသုံးပြုပြီးဖြစ်ပါသည်။ ကျေးဇူးပြု၍ အသစ်တစ်ခု တောင်းဆိုပါ။"
+
+#: includes/class-my-hosting.php:217
+msgid "We could not send the confirmation email. Please try again later."
+msgstr "အတည်ပြု အီးမေးလ် ကို ပေးပို့၍မရပါ။ နောက်မှ ထပ်မံကြိုးစားပါ။"
+
+#: includes/class-my-hosting.php:232
+msgid "Add the hosting you bought as a guest to this account?"
+msgstr "ဧည့်သည်အဖြစ် သင်ဝယ်ယူခဲ့သော ဟို့စ်တင်းကို ဤအကောင့်ထဲသို့ ထည့်မလား။"
+
+#: includes/class-my-hosting.php:238
+msgid "Confirm"
+msgstr "အတည်ပြုရန်"
+
+#. translators: %d: number of hosting orders placed as a guest.
+#: includes/class-my-hosting.php:249
+#, php-format
+msgid "You placed %d hosting order as a guest with this email address. Add it to your account?"
+msgid_plural "You placed %d hosting orders as a guest with this email address. Add them to your account?"
+msgstr[0] "ဤအီးမေးလ်လိပ်စာဖြင့် ဧည့်သည်အဖြစ် ဟို့စ်တင်း အမှာစာ %d ခုကို သင် ပြုလုပ်ခဲ့သည်။ ၎င်းကို သင့်အကောင့်ထဲသို့ ထည့်မလား။"
+
+#: includes/class-my-hosting.php:262
+msgid "Send me a confirmation link"
+msgstr "အတည်ပြုလင့်ခ်တစ်ခု ကျွန်ုပ်ထံ ပို့ပါ"
+
+#: includes/class-my-hosting.php:285
+msgid "You have no hosting services yet."
+msgstr "သင့်တွင် ဟို့စ်တင်း ဝန်ဆောင်မှုများ မရှိသေးပါ။"
+
+#: includes/class-my-hosting.php:288
+msgid "Website"
+msgstr "ဝက်ဘ်ဆိုက်"
+
+#: includes/class-my-hosting.php:289
+msgid "Status"
+msgstr "အခြေအနေ"
+
+#: includes/class-my-hosting.php:290
+msgid "Plan"
+msgstr "အစီအစဉ်"
+
+#: includes/class-my-hosting.php:291
+msgid "Disk used"
+msgstr "အသုံးပြုထားသော ဒစ်ခ်"
+
+#: includes/class-my-hosting.php:292
+msgid "Bandwidth used"
+msgstr "အသုံးပြုထားသော Bandwidth"
+
+#: includes/class-my-hosting.php:293
+msgid "Panel"
+msgstr "ဘောင်"
+
+#: includes/class-my-hosting.php:308
+msgid "Sign in"
+msgstr "အကောင့်ဝင်ရန်"
+
+#: includes/class-my-hosting.php:423
+#: includes/class-my-hosting.php:467
+#: includes/class-panel-link.php:101
 msgid "Please sign in first."
 msgstr "ကျေးဇူးပြု၍ အရင် လက်မှတ်ထိုးဝင်ရောက်ပါ။"
 
-#: includes/class-panel-link.php:98
+#. translators: %s: the shop's name.
+#: includes/class-my-hosting.php:449
+#, php-format
+msgid "Confirm: add your hosting to your %s account"
+msgstr "အတည်ပြုပါ - သင်၏ဟို့စ်တင်းကို သင်၏ %s အကောင့်သို့ ထည့်ပါ"
+
+#. translators: 1: number of orders, 2: confirmation link.
+#: includes/class-my-hosting.php:452
+#, php-format
+msgid ""
+"You asked to add %1$d hosting order(s) you placed as a guest to your account.\n"
+"\n"
+"To confirm, open this link within one hour, sign in if asked, and press Confirm:\n"
+"%2$s\n"
+"\n"
+"If you did not ask for this, ignore this email and nothing changes."
+msgstr ""
+"ဧည့်သည်အဖြစ် သင်မှာယူခဲ့သော ဟို့စ်တင်းမှာယူမှု %1$d ခုကို သင့်အကောင့်သို့ ပေါင်းထည့်ရန် သင်တောင်းဆိုထားပါသည်။\n"
+"\n"
+"အတည်ပြုရန် ဤလင့်ခ်ကို တစ်နာရီအတွင်း ဖွင့်ပါ၊ အကောင့်ဝင်ရန် တောင်းဆိုပါက ဝင်ရောက်ပြီး အတည်ပြုမည် ကို နှိပ်ပါ-\n"
+"%2$s\n"
+"\n"
+"သင် ဤသို့ မတောင်းဆိုခဲ့ပါက ဤအီးမေးလ်ကို လျစ်လျူရှုထားပါ၊ မည်သည့်အရာမျှ ပြောင်းလဲမည်မဟုတ်ပါ။"
+
+#: includes/class-my-hosting.php:488
+msgid "The customer confirmed by email that this guest order is theirs; it is now in their account."
+msgstr "ဤဧည့်သည်အမှာစာသည် ၎င်းတို့၏အမှာစာဖြစ်ကြောင်း ဖောက်သည်က အီးမေးလ်ဖြင့် အတည်ပြုခဲ့ပြီးဖြစ်သည်၊ ၎င်းသည် ယခုအခါ ၎င်းတို့၏ အကောင့်ထဲတွင် ရှိနေပါသည်။"
+
+#: includes/class-panel-link.php:76
+msgid "Manage my hosting"
+msgstr "ကျွန်ုပ်၏ ဟိုစတင်းကို စီမံခန့်ခွဲရန်"
+
+#: includes/class-panel-link.php:111
 msgid "This account is not linked to a hosting service yet."
 msgstr "ဤအကောင့်သည် ဟိုစတင်းဝန်ဆောင်မှုတစ်ခုနှင့် ချိတ်ဆက်ထားခြင်း မရှိသေးပါ။"
 
-#: includes/class-panel-link.php:108
+#: includes/class-panel-link.php:121
 msgid "The hosting platform did not return a sign-in link."
 msgstr "ဟိုးစတင်း ပလက်ဖောင်းမှ အကောင့်ဝင်ရန် လင့်ခ်တစ်ခု ပြန်မပို့ခဲ့ပါ။"
 
@@ -129,17 +274,17 @@ msgstr "စတိုင်ပုံစံပြုလုပ်ခြင်း"
 
 #: includes/class-settings.php:141
 #: includes/class-settings.php:159
-#: includes/mcp-kit/class-server.php:322
+#: includes/mcp-kit/class-server.php:362
 msgid "AI agents (MCP)"
 msgstr "AI အေဂျင့်များ (MCP)"
 
 #: includes/class-settings.php:160
-#: includes/mcp-kit/class-server.php:331
+#: includes/mcp-kit/class-server.php:371
 msgid "Allow AI agents (MCP)"
 msgstr "AI အေးဂျင့်များ (MCP) ကို ခွင့်ပြုရန်"
 
 #: includes/class-settings.php:161
-#: includes/mcp-kit/class-server.php:333
+#: includes/mcp-kit/class-server.php:373
 msgid "Off: the tools below and their REST routes are not registered at all."
 msgstr "ပိတ်ထားသည်- အောက်ပါ ကိရိယာများနှင့် ၎င်းတို့၏ REST လမ်းကြောင်းများကို မှတ်ပုံတင်ထားခြင်း လုံးဝ မရှိပါ။"
 
@@ -330,101 +475,141 @@ msgstr "ချိတ်ဆက်မထားပါ- %s"
 msgid "Connected. Your reseller programme is %s."
 msgstr "ချိတ်ဆက်ပြီးပါပြီ။ သင်၏ ပြန်လည်ရောင်းချသူ ပရိုဂရမ်မှာ %s ဖြစ်သည်။"
 
-#: includes/class-woocommerce-provisioning.php:121
+#: includes/class-woocommerce-lifecycle.php:121
+msgid "Hosting suspended on Zinn®."
+msgstr "Zinn® တွင် ဟို့စ်တင်းကို ခေတ္တရပ်ဆိုင်းထားသည်။"
+
+#: includes/class-woocommerce-lifecycle.php:130
+msgid "Not released: Zinn® holds this site (abuse, security or account hold). Only Zinn® support can release it."
+msgstr "မထုတ်ပြန်ရသေးပါ- Zinn® သည် ဤဆိုက်ကို ဆိုင်းငံ့ထားပါသည် (အလွဲသုံးစားလုပ်မှု၊ လုံခြုံရေး သို့မဟုတ် အကောင့်ဆိုင်းငံ့မှု)။ Zinn® အကူအညီကသာ ၎င်းကို ပြန်ထုတ်ပေးနိုင်ပါသည်။"
+
+#: includes/class-woocommerce-lifecycle.php:140
+msgid "Hosting unsuspended on Zinn®."
+msgstr "Zinn® တွင် ဟို့စ်တင်း ဆိုင်းငံ့ထားခြင်းကို ပယ်ဖျက်လိုက်ပါပြီ။"
+
+#: includes/class-woocommerce-lifecycle.php:148
+msgid "Hosting was already deleted on Zinn®."
+msgstr "Zinn® တွင် ဟို့စ်တင်း ကို ဖျက်ပြီးပါပြီ။"
+
+#: includes/class-woocommerce-lifecycle.php:161
+msgid "Zinn® did not report this service's domain, so the deletion could not be confirmed. Nothing was changed."
+msgstr "Zinn® သည် ဤဝန်ဆောင်မှု၏ ဒိုမိန်းကို အစီရင်မခံခဲ့သဖြင့် ဖျက်ပစ်ခြင်းကို အတည်မပြုနိုင်ခဲ့ပါ။ မည်သည့်အရာမျှ ပြောင်းလဲခြင်း မရှိပါ။"
+
+#: includes/class-woocommerce-lifecycle.php:176
+msgid "Hosting deletion scheduled on Zinn®."
+msgstr "Zinn® တွင် ဟို့စ်တင်းပယ်ဖျက်ရန် အချိန်သတ်မှတ်ထားသည်။"
+
+#. translators: %s: date and time the hosting will be deleted.
+#: includes/class-woocommerce-lifecycle.php:178
+#, php-format
+msgid "Hosting deletion scheduled on Zinn® for %s. Until then it can be cancelled from the Zinn® panel."
+msgstr "Zinn® ပေါ်တွင် ဟို့စ်တင်းဖျက်ပစ်ရန် %s တွင် အချိန်သတ်မှတ်ထားသည်။ ထိုအချိန်မတိုင်မီအထိ ၎င်းကို Zinn® အကန့်မှ ပယ်ဖျက်နိုင်သည်။"
+
+#: includes/class-woocommerce-lifecycle.php:199
+msgid "The new product has no Zinn® package, so the plan was not changed on Zinn®."
+msgstr "ထုတ်ကုန်အသစ်တွင် Zinn® ပက်ကေ့ဂျ် မရှိသောကြောင့် Zinn® တွင် အစီအစဉ်ကို ပြောင်းလဲခြင်း မရှိပါ။"
+
+#. translators: %s: Zinn package code.
+#: includes/class-woocommerce-lifecycle.php:211
+#, php-format
+msgid "Hosting plan changed on Zinn® to %s."
+msgstr "Zinn® တွင် ဟို့စ်တင်းအစီအစဉ်ကို %s သို့ ပြောင်းလဲလိုက်သည်။"
+
+#: includes/class-woocommerce-provisioning.php:126
 msgid "No Zinn® API key is configured, so nothing was provisioned."
 msgstr "Zinn® API ကီးကို စီစဉ်သတ်မှတ်ထားခြင်း မရှိသောကြောင့် မည်သည့်အရာကိုမျှ ပြင်ဆင်သတ်မှတ်ပေးမထားပါ။"
 
-#: includes/class-woocommerce-provisioning.php:138
+#: includes/class-woocommerce-provisioning.php:143
 msgid "This order did not include a domain name, so there was nothing to provision."
 msgstr "ဤအော်ဒါတွင် ဒိုမိန်းအမည် မပါဝင်သောကြောင့် ပြင်ဆင်သတ်မှတ်ရန် မရှိပါ။"
 
 #. translators: 1: domain name, 2: hosting service id.
-#: includes/class-woocommerce-provisioning.php:166
+#: includes/class-woocommerce-provisioning.php:171
 #, php-format
 msgid "Zinn® hosting provisioned for %1$s (service %2$s)."
 msgstr "%1$s အတွက် Zinn® ဟိုစတင်းကို ပြင်ဆင်သတ်မှတ်ပေးပြီးပါပြီ (ဝန်ဆောင်မှု %2$s)။"
 
 #. translators: %s: the package (plan code) set on the product.
-#: includes/class-woocommerce-provisioning.php:224
+#: includes/class-woocommerce-provisioning.php:229
 #, php-format
 msgid "The hosting platform did not put the client on package \"%s\", so no site was created."
 msgstr "ဟို့စ်တင်ပလက်ဖောင်းသည် ဝယ်ယူသူကို ပက်ကေ့ဂျ် \"%s\" တွင် မထည့်သွင်းထားသောကြောင့် ဝက်ဘ်ဆိုက်ကို ဖန်တီးမထားပါ။"
 
-#: includes/class-woocommerce-provisioning.php:239
+#: includes/class-woocommerce-provisioning.php:244
 msgid "The hosting platform did not return a site."
 msgstr "ဟိုစတင်းပလက်ဖောင်းသည် ဆိုက်ကို ပြန်မပို့ပေးပါ။"
 
-#: includes/class-woocommerce-provisioning.php:290
+#: includes/class-woocommerce-provisioning.php:295
 msgid "This hosting product has no Zinn® package, so nothing was provisioned and no client account was created. Choose a package in the product's Inventory tab, then set the order back to Processing."
 msgstr "ဤဟို့စ်တင်းထုတ်ကုန်တွင် Zinn® ပက်ကေ့ဂျ် မရှိပါ၊ ထို့ကြောင့် မည်သည့်အရာကိုမျှ ပြင်ဆင်သတ်မှတ်မထားသလို မည်သည့်သုံးစွဲသူအကောင့်ကိုမျှ မဖန်တီးထားပါ။ ထုတ်ကုန်၏ စာရင်း တဘ်တွင် ပက်ကေ့ဂျ်တစ်ခုကို ရွေးချယ်ပါ၊ ထို့နောက် အမှာစာကို လုပ်ဆောင်နေသည် သို့ ပြန်လည်သတ်မှတ်ပါ။"
 
-#: includes/class-woocommerce-provisioning.php:342
+#: includes/class-woocommerce-provisioning.php:347
 msgid "The hosting platform did not return a client account."
 msgstr "ဟို့စ်တင်ပလက်ဖောင်းသည် ကလိုင်းယင်အကောင့်တစ်ခုကို ပြန်မပို့ခဲ့ပါ။"
 
 #. translators: %s: the reason provisioning failed.
-#: includes/class-woocommerce-provisioning.php:447
+#: includes/class-woocommerce-provisioning.php:452
 #, php-format
 msgid "Zinn® hosting was NOT provisioned: %s"
 msgstr "Zinn® ဟိုစတင်ကို ပြင်ဆင်သတ်မှတ်မထားပါ- %s"
 
-#: includes/class-woocommerce-provisioning.php:463
+#: includes/class-woocommerce-provisioning.php:468
 msgid "Zinn® product line"
 msgstr "Zinn® ထုတ်ကုန်လိုင်း"
 
-#: includes/class-woocommerce-provisioning.php:464
+#: includes/class-woocommerce-provisioning.php:469
 msgid "The Zinn® product line to provision when this product is bought. Leave blank to use the default from the plugin settings."
 msgstr "ဤထုတ်ကုန်ကို ဝယ်ယူသည့်အခါ ပံ့ပိုးပေးမည့် Zinn® ထုတ်ကုန်လိုင်း။ ပလပ်အင်ဆက်တင်များမှ မူရင်းကို အသုံးပြုရန် ကွက်လပ်ထားပါ။"
 
-#: includes/class-woocommerce-provisioning.php:476
+#: includes/class-woocommerce-provisioning.php:481
 msgid "Zinn® stack"
 msgstr "Zinn® စထပ်"
 
-#: includes/class-woocommerce-provisioning.php:477
+#: includes/class-woocommerce-provisioning.php:482
 msgid "What the site is built on. WordPress unless you choose otherwise."
 msgstr "ဝက်ဘ်ဆိုက်ကို တည်ဆောက်ထားသည့် အရာ။ သင် အခြားတစ်ခုကို မရွေးချယ်ပါက WordPress ဖြစ်သည်။"
 
-#: includes/class-woocommerce-provisioning.php:484
+#: includes/class-woocommerce-provisioning.php:489
 msgid "Required for hosting: the package your client is put on. It sets their allowances and the line on your wholesale statement. An order for a product with no package is not provisioned."
 msgstr "ဟိုစတင်းအတွက် လိုအပ်ချက်- သင့်ဖောက်သည်အား ထည့်သွင်းထားသော ပက်ကေ့ဂျ်။ ၎င်းသည် ၎င်းတို့၏ ခွင့်ပြုချက်ပမာဏနှင့် သင့်လက်ကားစာရင်းရှင်းတမ်းပေါ်ရှိ အကြောင်းအရာကို သတ်မှတ်ပေးသည်။ ပက်ကေ့ဂျ်မရှိသော ထုတ်ကုန်တစ်ခုအတွက် မှာယူမှုကို ဖြည့်ဆည်းပေးမည်မဟုတ်ပါ။"
 
-#: includes/class-woocommerce-provisioning.php:491
+#: includes/class-woocommerce-provisioning.php:496
 msgid "Zinn® package (plan code)"
 msgstr "Zinn® ပက်ကေ့ဂျ် (အစီအစဉ်ကုဒ်)"
 
-#: includes/class-woocommerce-provisioning.php:500
+#: includes/class-woocommerce-provisioning.php:505
 msgid "Zinn® package"
 msgstr "Zinn® ပက်ကေ့ဂျ်"
 
-#: includes/class-woocommerce-provisioning.php:503
+#: includes/class-woocommerce-provisioning.php:508
 msgid "Choose a package"
 msgstr "ပက်ကေ့ဂျ်တစ်ခု ရွေးချယ်ပါ"
 
-#: includes/class-woocommerce-provisioning.php:511
+#: includes/class-woocommerce-provisioning.php:516
 msgid "Zinn® billing interval"
 msgstr "Zinn® ငွေတောင်းခံလွှာ ကြားကာလ"
 
-#: includes/class-woocommerce-provisioning.php:512
+#: includes/class-woocommerce-provisioning.php:517
 msgid "How often the client's line appears on your wholesale statement."
 msgstr "သင့်လက်ကားရှင်းတမ်းတွင် ဖောက်သည်၏လိုင်း ပေါ်လာသည့်အကြိမ်အရေအတွက်။"
 
-#: includes/class-woocommerce-provisioning.php:515
+#: includes/class-woocommerce-provisioning.php:520
 msgid "Monthly"
 msgstr "လစဉ်"
 
-#: includes/class-woocommerce-provisioning.php:516
+#: includes/class-woocommerce-provisioning.php:521
 msgid "Annual"
 msgstr "နှစ်စဉ်"
 
-#: includes/class-woocommerce-provisioning.php:581
+#: includes/class-woocommerce-provisioning.php:586
 msgid "Zinn® hosting"
 msgstr "Zinn® ဟိုစတင်"
 
-#: includes/class-woocommerce-provisioning.php:605
+#: includes/class-woocommerce-provisioning.php:610
 msgid "Service id"
 msgstr "ဝန်ဆောင်မှု ID"
 
-#: includes/class-woocommerce-provisioning.php:612
+#: includes/class-woocommerce-provisioning.php:617
 msgid "Nothing provisioned for this order."
 msgstr "ဤအမှာစာအတွက် မည်သည့်အရာမျှ ပြင်ဆင်သတ်မှတ်ထားခြင်း မရှိပါ။"
 
@@ -765,54 +950,74 @@ msgstr "ဒေါင်းလုဒ်လုပ်ထားသော အပ်�
 msgid "The action could not be completed. Try again, and if it keeps failing, contact the site administrator."
 msgstr "လုပ်ဆောင်ချက် မပြီးမြောက်နိုင်ပါ။ ထပ်မံကြိုးစားကြည့်ပါ၊ မအောင်မြင်သေးပါက ဆိုက်အက်ဒမင်ထံ ဆက်သွယ်ပါ။"
 
-#: includes/mcp-kit/class-oauth.php:726
-#: includes/mcp-kit/class-oauth.php:737
+#: includes/mcp-kit/class-oauth.php:727
+#: includes/mcp-kit/class-oauth.php:738
 msgid "Connect an AI app"
 msgstr "AI အက်ပ်တစ်ခုကို ချိတ်ဆက်ပါ"
 
-#: includes/mcp-kit/class-oauth.php:739
-#: includes/mcp-kit/class-oauth.php:745
-#: includes/mcp-kit/class-oauth.php:786
+#: includes/mcp-kit/class-oauth.php:740
+#: includes/mcp-kit/class-oauth.php:746
+#: includes/mcp-kit/class-oauth.php:787
 msgid "This connection request has expired. Go back to the app and start connecting again."
 msgstr "ဤချိတ်ဆက်မှုတောင်းဆိုမှု သက်တမ်းကုန်သွားပါပြီ။ အက်ပ်သို့ ပြန်သွားပြီး ချိတ်ဆက်မှုကို နောက်တစ်ကြိမ် ပြန်စပါ။"
 
 #. translators: 1: the AI app's name, 2: the plugin's MCP server name, 3: the WordPress user's display name.
-#: includes/mcp-kit/class-oauth.php:753
+#: includes/mcp-kit/class-oauth.php:754
 #, php-format
 msgid "%1$s is asking to use %2$s on this site as %3$s. It can do only what your WordPress account is allowed to do, and you can disconnect it at any time from the AI agents (MCP) settings."
 msgstr "%1$s သည် ဤဆိုက်တွင် %2$s ကို %3$s အဖြစ် အသုံးပြုရန် တောင်းဆိုနေပါသည်။ ၎င်းသည် သင်၏ WordPress အကောင့်ကို ခွင့်ပြုထားသည့်အရာများကိုသာ လုပ်ဆောင်နိုင်ပြီး AI အေးဂျင့်များ (MCP) ဆက်တင်များမှ အချိန်မရွေး ဖြုတ်နိုင်ပါသည်။"
 
 #. translators: 1: the AI app's name, 2: a domain name.
-#: includes/mcp-kit/class-oauth.php:756
+#: includes/mcp-kit/class-oauth.php:757
 #, php-format
 msgid "%1$s identified itself from %2$s."
 msgstr "%1$s သည် %2$s မှ ၎င်းကိုယ်တိုင် အတည်ပြုခဲ့သည်။"
 
 #. translators: 1: the AI app's name, 2: a domain name.
-#: includes/mcp-kit/class-oauth.php:759
+#: includes/mcp-kit/class-oauth.php:760
 #, php-format
 msgid "%1$s registered itself automatically. Only continue if you started this from %2$s."
 msgstr "%1$s သည် အလိုအလျောက် မှတ်ပုံတင်ပြီးဖြစ်သည်။ ဤအရာကို %2$s မှ စတင်ခဲ့လျှင်သာ ဆက်လက်လုပ်ဆောင်ပါ။"
 
-#: includes/mcp-kit/class-oauth.php:763
+#: includes/mcp-kit/class-oauth.php:764
 msgid "Your account cannot use these tools on this site. Ask an administrator."
 msgstr "သင့်အကောင့်သည် ဤဆိုဒ်တွင် ဤကိရိယာများကို အသုံးမပြုနိုင်ပါ။ စီမံခန့်ခွဲသူကို မေးမြန်းပါ။"
 
 #. translators: %s: a domain name.
-#: includes/mcp-kit/class-oauth.php:766
+#: includes/mcp-kit/class-oauth.php:767
 #, php-format
 msgid "After you answer you will go back to %s."
 msgstr "သင်ဖြေဆိုပြီးပါက %s သို့ ပြန်သွားပါမည်။"
 
 #. translators: %s: the AI app's name.
-#: includes/mcp-kit/class-oauth.php:771
+#: includes/mcp-kit/class-oauth.php:772
 #, php-format
 msgid "Allow %s"
 msgstr "%s ကို ခွင့်ပြုရန်"
 
-#: includes/mcp-kit/class-oauth.php:772
+#: includes/mcp-kit/class-oauth.php:773
 msgid "Do not allow"
 msgstr "ခွင့်မပြုပါနှင့်"
+
+#: includes/mcp-kit/class-oauth.php:1194
+msgid "Claude and ChatGPT: sign in instead"
+msgstr "Claude နှင့် ChatGPT- အစားထိုး အကောင့်ဝင်ပါ"
+
+#: includes/mcp-kit/class-oauth.php:1195
+msgid "Add the connection address as a custom connector in Claude, or as a custom MCP server in ChatGPT. They open this site so you can approve them; no password to copy."
+msgstr "ချိတ်ဆက်မှုလိပ်စာကို Claude တွင် စိတ်ကြိုက်ချိတ်ဆက်ကိရိယာအဖြစ် သို့မဟုတ် ChatGPT တွင် စိတ်ကြိုက် MCP ဆာဗာအဖြစ် ထည့်သွင်းပါ။ သင် အတည်ပြုနိုင်ရန် ၎င်းတို့က ဤဆိုဒ်ကို ဖွင့်ပေးမည်ဖြစ်ပြီး ကူးယူရန် စကားဝှက်မလိုပါ။"
+
+#: includes/mcp-kit/class-oauth.php:1197
+msgid "AI apps connected to your account:"
+msgstr "သင့်အကောင့်နှင့် ချိတ်ဆက်ထားသော AI အက်ပ်များ-"
+
+#: includes/mcp-kit/class-oauth.php:1206
+msgid "Disconnect"
+msgstr "ချိတ်ဆက်မှု ဖြတ်ရန်"
+
+#: includes/mcp-kit/class-oauth.php:1212
+msgid "Other AI apps: an application password"
+msgstr "အခြား AI အက်ပ်များ- အက်ပ်စကားဝှက်တစ်ခု"
 
 #: includes/mcp-kit/class-rest-bridge.php:351
 msgid "A required value is missing or has the wrong form. Check the ability's input schema."
@@ -822,65 +1027,45 @@ msgstr "လိုအပ်သော တန်ဖိုးတစ်ခု ပျ�
 msgid "The site refused the request."
 msgstr "ဝက်ဘ်ဆိုက်က တောင်းဆိုချက်ကို ငြင်းပယ်ခဲ့သည်။"
 
-#: includes/mcp-kit/class-server.php:124
+#: includes/mcp-kit/class-server.php:159
 msgid "Unknown tool."
 msgstr "အမည်မသိ ကိရိယာ။"
 
-#: includes/mcp-kit/class-server.php:323
+#: includes/mcp-kit/class-server.php:363
 msgid "Let AI assistants such as Claude, Cursor or VS Code work on this site for you through MCP (Model Context Protocol). They sign in as a WordPress user (Claude and ChatGPT by approving them here, others with an application password) and can do only what that user is allowed to do."
 msgstr "Claude၊ Cursor သို့မဟုတ် VS Code ကဲ့သို့သော AI အကူများကို MCP (Model Context Protocol) မှတစ်ဆင့် ဤဆိုက်တွင် သင့်အတွက် လုပ်ဆောင်ခွင့်ပြုပါ။ ၎င်းတို့သည် WordPress အသုံးပြုသူအဖြစ် လက်မှတ်ထိုးဝင်ရောက်ကြပြီး (Claude နှင့် ChatGPT ကို ဤနေရာတွင် အတည်ပြုပေးခြင်းဖြင့်ဖြစ်စေ၊ အခြားအရာများကို အက်ပ်စကားဝှက်ဖြင့်ဖြစ်စေ) ထိုအသုံးပြုသူ လုပ်ပိုင်ခွင့်ရှိသည့်အရာများကိုသာ လုပ်ဆောင်နိုင်ပါသည်။"
 
-#: includes/mcp-kit/class-server.php:325
+#: includes/mcp-kit/class-server.php:365
 msgid "AI agents need WordPress 6.9 or later. Update WordPress to use them."
 msgstr "AI အေးဂျင့်များသည် WordPress 6.9 သို့မဟုတ် နောက်ပိုင်းဗားရှင်း လိုအပ်ပါသည်။ ၎င်းတို့ကို အသုံးပြုရန် WordPress ကို အပ်ဒိတ်လုပ်ပါ။"
 
-#: includes/mcp-kit/class-server.php:338
+#: includes/mcp-kit/class-server.php:378
 msgid "Connection address (MCP endpoint)"
 msgstr "ချိတ်ဆက်မှု လိပ်စာ (MCP အဆုံးသတ်မှတ်)"
 
-#: includes/mcp-kit/class-server.php:342
-msgid "Claude and ChatGPT: sign in instead"
-msgstr "Claude နှင့် ChatGPT- အစားထိုး အကောင့်ဝင်ပါ"
-
-#: includes/mcp-kit/class-server.php:343
-msgid "Add the connection address as a custom connector in Claude, or as a custom MCP server in ChatGPT. They open this site so you can approve them; no password to copy."
-msgstr "ချိတ်ဆက်မှုလိပ်စာကို Claude တွင် စိတ်ကြိုက်ချိတ်ဆက်ကိရိယာအဖြစ် သို့မဟုတ် ChatGPT တွင် စိတ်ကြိုက် MCP ဆာဗာအဖြစ် ထည့်သွင်းပါ။ သင် အတည်ပြုနိုင်ရန် ၎င်းတို့က ဤဆိုဒ်ကို ဖွင့်ပေးမည်ဖြစ်ပြီး ကူးယူရန် စကားဝှက်မလိုပါ။"
-
-#: includes/mcp-kit/class-server.php:345
-msgid "AI apps connected to your account:"
-msgstr "သင့်အကောင့်နှင့် ချိတ်ဆက်ထားသော AI အက်ပ်များ-"
-
-#: includes/mcp-kit/class-server.php:354
-msgid "Disconnect"
-msgstr "ချိတ်ဆက်မှု ဖြတ်ရန်"
-
-#: includes/mcp-kit/class-server.php:360
-msgid "Other AI apps: an application password"
-msgstr "အခြား AI အက်ပ်များ- အက်ပ်စကားဝှက်တစ်ခု"
-
-#: includes/mcp-kit/class-server.php:362
+#: includes/mcp-kit/class-server.php:384
 msgid "Create an application password for your user"
 msgstr "သင့်အသုံးပြုသူအတွက် အက်ပ်စကားဝှက်တစ်ခု ဖန်တီးပါ"
 
-#: includes/mcp-kit/class-server.php:363
+#: includes/mcp-kit/class-server.php:385
 msgid "Add this to your AI app’s MCP settings, with your username and that password:"
 msgstr "သင့်အသုံးပြုသူအမည်နှင့် ထိုစကားဝှက်ဖြင့် ၎င်းကို သင့် AI အက်ပ်၏ MCP ဆက်တင်များသို့ ထည့်ပါ-"
 
-#: includes/mcp-kit/class-server.php:365
+#: includes/mcp-kit/class-server.php:387
 msgid "VS Code: put the same entry under \"servers\" in .vscode/mcp.json, not under \"mcpServers\"."
 msgstr "VS Code- တူညီသောထည့်သွင်းမှုကို .vscode/mcp.json ရှိ \"mcpServers\" အောက်တွင်မဟုတ်ဘဲ \"servers\" အောက်တွင် ထည့်ပါ။"
 
 #. translators: %d: how many tools an AI agent can use.
-#: includes/mcp-kit/class-server.php:369
+#: includes/mcp-kit/class-server.php:391
 #, php-format
 msgid "Tools an AI agent can use here (%d):"
 msgstr "AI အေးဂျင့် ဤနေရာတွင် အသုံးပြုနိုင်သည့် ကိရိယာများ (%d):"
 
-#: includes/mcp-kit/class-server.php:380
+#: includes/mcp-kit/class-server.php:402
 msgid "User guide: AI agents and MCP"
 msgstr "အသုံးပြုသူလမ်းညွှန်- AI အေးဂျင့်များနှင့် MCP"
 
-#: includes/mcp-kit/class-server.php:383
+#: includes/mcp-kit/class-server.php:405
 msgid "Developer docs: abilities, REST and MCP"
 msgstr "ဆော့ဖ်ဝဲရေးသားသူဆိုင်ရာ စာရွက်စာတမ်းများ- စွမ်းဆောင်ရည်များ၊ REST နှင့် MCP"
 

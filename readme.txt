@@ -7,7 +7,7 @@ Tags: hosting, reseller, domains, woocommerce, api
 Requires at least: 6.6
 Tested up to: 7.2
 Requires PHP: 8.2
-Stable tag: 1.7.36
+Stable tag: 1.7.38
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -207,6 +207,12 @@ Yes. Settings are per site, and uninstalling clears them on every site in the ne
 3. A WooCommerce order: the Zinn® hosting panel shows what provisioning did, or why it did not.
 
 == Changelog ==
+
+= 1.7.38 =
+* WooCommerce: a "My hosting" tab in My Account lists every hosting service the customer has, with its status, plan, disk and bandwidth use and a sign-in link for each; a customer who ordered as a guest can add those orders to their account after confirming a link sent to their email address.
+
+= 1.7.37 =
+* WooCommerce: a refunded, failed or cancelled order, or a subscription put on hold, suspends its hosting; payment after a hold unsuspends it (a Zinn® hold is never released from the shop); a cancelled or expired subscription schedules the deletion and notes the date on the order; a subscription switch changes the hosting plan.
 
 = 1.7.36 =
 * The MCP abilities registry now lists every input argument the tools accept.

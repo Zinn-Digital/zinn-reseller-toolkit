@@ -35,7 +35,7 @@ msgid "https://zinndigital.com"
 msgstr "https://zinndigital.com"
 
 #. translators: %d: HTTP status code returned by the hosting API.
-#: includes/class-client.php:163
+#: includes/class-client.php:179
 #, php-format
 msgid "The hosting platform answered with status %d."
 msgstr "호스팅 플랫폼에서 %d 상태로 응답했습니다."
@@ -94,19 +94,164 @@ msgstr "사용 가능 — 첫해 %1$s %2$s"
 msgid "Register it"
 msgstr "등록하기"
 
-#: includes/class-panel-link.php:67
-msgid "Manage my hosting"
-msgstr "내 호스팅 관리"
+#: includes/class-my-hosting.php:120
+msgid "My hosting"
+msgstr "내 호스팅"
 
-#: includes/class-panel-link.php:91
+#: includes/class-my-hosting.php:133
+msgid "Pending"
+msgstr "대기 중"
+
+#: includes/class-my-hosting.php:134
+msgid "Being set up"
+msgstr "설정 중"
+
+#: includes/class-my-hosting.php:135
+msgid "Active"
+msgstr "활성"
+
+#: includes/class-my-hosting.php:136
+msgid "Restricted"
+msgstr "제한됨"
+
+#: includes/class-my-hosting.php:137
+msgid "Suspended"
+msgstr "일시 중지됨"
+
+#: includes/class-my-hosting.php:138
+msgid "Offline for a security review"
+msgstr "보안 검토를 위해 오프라인 상태임"
+
+#: includes/class-my-hosting.php:139
+msgid "Set-up failed, please contact us"
+msgstr "설정에 실패했습니다. 문의해 주세요"
+
+#: includes/class-my-hosting.php:140
+msgid "Being deleted"
+msgstr "삭제 중"
+
+#: includes/class-my-hosting.php:141
+msgid "Deleted"
+msgstr "삭제됨"
+
+#: includes/class-my-hosting.php:153
+msgid "Unknown"
+msgstr "알 수 없음"
+
+#: includes/class-my-hosting.php:175
+msgid "Details are not available right now"
+msgstr "현재 세부 정보를 사용할 수 없습니다"
+
+#: includes/class-my-hosting.php:214
+msgid "We have sent a confirmation link to your email address. Open it to add those services to your account."
+msgstr "귀하의 이메일 주소로 확인 링크를 보냈습니다. 해당 서비스를 계정에 추가하려면 링크를 여세요."
+
+#: includes/class-my-hosting.php:215
+msgid "The hosting services are now in your account."
+msgstr "호스팅 서비스가 이제 귀하의 계정에 있습니다."
+
+#: includes/class-my-hosting.php:216
+msgid "That confirmation link has expired or was already used. Please ask for a new one."
+msgstr "해당 확인 링크는 만료되었거나 이미 사용되었습니다. 새 링크를 요청해 주세요."
+
+#: includes/class-my-hosting.php:217
+msgid "We could not send the confirmation email. Please try again later."
+msgstr "확인 이메일을 전송하지 못했습니다. 나중에 다시 시도해 주세요."
+
+#: includes/class-my-hosting.php:232
+msgid "Add the hosting you bought as a guest to this account?"
+msgstr "게스트로 구매한 호스팅을 이 계정에 추가하시겠습니까?"
+
+#: includes/class-my-hosting.php:238
+msgid "Confirm"
+msgstr "확인"
+
+#. translators: %d: number of hosting orders placed as a guest.
+#: includes/class-my-hosting.php:249
+#, php-format
+msgid "You placed %d hosting order as a guest with this email address. Add it to your account?"
+msgid_plural "You placed %d hosting orders as a guest with this email address. Add them to your account?"
+msgstr[0] "이 이메일 주소로 게스트로서 %d건의 호스팅 주문을 하셨습니다. 계정에 추가하시겠습니까?"
+
+#: includes/class-my-hosting.php:262
+msgid "Send me a confirmation link"
+msgstr "확인 링크 보내기"
+
+#: includes/class-my-hosting.php:285
+msgid "You have no hosting services yet."
+msgstr "아직 호스팅 서비스가 없습니다."
+
+#: includes/class-my-hosting.php:288
+msgid "Website"
+msgstr "웹사이트"
+
+#: includes/class-my-hosting.php:289
+msgid "Status"
+msgstr "상태"
+
+#: includes/class-my-hosting.php:290
+msgid "Plan"
+msgstr "플랜"
+
+#: includes/class-my-hosting.php:291
+msgid "Disk used"
+msgstr "사용된 디스크 용량"
+
+#: includes/class-my-hosting.php:292
+msgid "Bandwidth used"
+msgstr "사용된 대역폭"
+
+#: includes/class-my-hosting.php:293
+msgid "Panel"
+msgstr "패널"
+
+#: includes/class-my-hosting.php:308
+msgid "Sign in"
+msgstr "로그인"
+
+#: includes/class-my-hosting.php:423
+#: includes/class-my-hosting.php:467
+#: includes/class-panel-link.php:101
 msgid "Please sign in first."
 msgstr "먼저 로그인해 주세요."
 
-#: includes/class-panel-link.php:98
+#. translators: %s: the shop's name.
+#: includes/class-my-hosting.php:449
+#, php-format
+msgid "Confirm: add your hosting to your %s account"
+msgstr "확인: %s 계정에 호스팅을 추가하세요"
+
+#. translators: 1: number of orders, 2: confirmation link.
+#: includes/class-my-hosting.php:452
+#, php-format
+msgid ""
+"You asked to add %1$d hosting order(s) you placed as a guest to your account.\n"
+"\n"
+"To confirm, open this link within one hour, sign in if asked, and press Confirm:\n"
+"%2$s\n"
+"\n"
+"If you did not ask for this, ignore this email and nothing changes."
+msgstr ""
+"게스트로 주문하신 %1$d개의 호스팅 주문을 계정에 추가하도록 요청하셨습니다.\n"
+"\n"
+"확인하려면 1시간 이내에 이 링크를 열고 메시지가 표시되면 로그인한 후 확인을 누르세요.\n"
+"%2$s\n"
+"\n"
+"요청하지 않으셨다면 이 이메일을 무시하셔도 되며 아무것도 변경되지 않습니다."
+
+#: includes/class-my-hosting.php:488
+msgid "The customer confirmed by email that this guest order is theirs; it is now in their account."
+msgstr "고객이 이메일을 통해 이 비회원 주문이 자신의 것임을 확인했습니다. 이제 해당 고객의 계정에 있습니다."
+
+#: includes/class-panel-link.php:76
+msgid "Manage my hosting"
+msgstr "내 호스팅 관리"
+
+#: includes/class-panel-link.php:111
 msgid "This account is not linked to a hosting service yet."
 msgstr "이 계정은 아직 호스팅 서비스에 연결되지 않았습니다."
 
-#: includes/class-panel-link.php:108
+#: includes/class-panel-link.php:121
 msgid "The hosting platform did not return a sign-in link."
 msgstr "호스팅 플랫폼에서 로그인 링크를 반환하지 않았습니다."
 
@@ -129,17 +274,17 @@ msgstr "스타일링"
 
 #: includes/class-settings.php:141
 #: includes/class-settings.php:159
-#: includes/mcp-kit/class-server.php:322
+#: includes/mcp-kit/class-server.php:362
 msgid "AI agents (MCP)"
 msgstr "AI 에이전트(MCP)"
 
 #: includes/class-settings.php:160
-#: includes/mcp-kit/class-server.php:331
+#: includes/mcp-kit/class-server.php:371
 msgid "Allow AI agents (MCP)"
 msgstr "AI 에이전트 허용(MCP)"
 
 #: includes/class-settings.php:161
-#: includes/mcp-kit/class-server.php:333
+#: includes/mcp-kit/class-server.php:373
 msgid "Off: the tools below and their REST routes are not registered at all."
 msgstr "비활성화: 아래 도구와 해당 REST 경로는 전혀 등록되지 않았습니다."
 
@@ -330,101 +475,141 @@ msgstr "연결되지 않음: %s"
 msgid "Connected. Your reseller programme is %s."
 msgstr "연결되었습니다. 리셀러 프로그램은 %s입니다."
 
-#: includes/class-woocommerce-provisioning.php:121
+#: includes/class-woocommerce-lifecycle.php:121
+msgid "Hosting suspended on Zinn®."
+msgstr "Zinn®에서 호스팅이 일시 중단되었습니다."
+
+#: includes/class-woocommerce-lifecycle.php:130
+msgid "Not released: Zinn® holds this site (abuse, security or account hold). Only Zinn® support can release it."
+msgstr "해제되지 않음: Zinn®에서 이 사이트를 보류 중입니다(남용, 보안 또는 계정 보류). Zinn® 지원팀만 이를 해제할 수 있습니다."
+
+#: includes/class-woocommerce-lifecycle.php:140
+msgid "Hosting unsuspended on Zinn®."
+msgstr "Zinn®에서 호스팅 정지가 해제되었습니다."
+
+#: includes/class-woocommerce-lifecycle.php:148
+msgid "Hosting was already deleted on Zinn®."
+msgstr "Zinn®에서 호스팅이 이미 삭제되었습니다."
+
+#: includes/class-woocommerce-lifecycle.php:161
+msgid "Zinn® did not report this service's domain, so the deletion could not be confirmed. Nothing was changed."
+msgstr "Zinn®에서 이 서비스의 도메인을 보고하지 않았으므로 삭제를 확인할 수 없었습니다. 변경된 내용이 없습니다."
+
+#: includes/class-woocommerce-lifecycle.php:176
+msgid "Hosting deletion scheduled on Zinn®."
+msgstr "Zinn®에서 호스팅 삭제가 예약되었습니다."
+
+#. translators: %s: date and time the hosting will be deleted.
+#: includes/class-woocommerce-lifecycle.php:178
+#, php-format
+msgid "Hosting deletion scheduled on Zinn® for %s. Until then it can be cancelled from the Zinn® panel."
+msgstr "Zinn®에서 호스팅 삭제가 %s에 예약되었습니다. 그때까지는 Zinn® 패널에서 취소할 수 있습니다."
+
+#: includes/class-woocommerce-lifecycle.php:199
+msgid "The new product has no Zinn® package, so the plan was not changed on Zinn®."
+msgstr "새 제품에 Zinn® 패키지가 없으므로 Zinn®에서 플랜이 변경되지 않았습니다."
+
+#. translators: %s: Zinn package code.
+#: includes/class-woocommerce-lifecycle.php:211
+#, php-format
+msgid "Hosting plan changed on Zinn® to %s."
+msgstr "Zinn®의 호스팅 플랜이 %s(으)로 변경되었습니다."
+
+#: includes/class-woocommerce-provisioning.php:126
 msgid "No Zinn® API key is configured, so nothing was provisioned."
 msgstr "Zinn® API 키가 구성되지 않았으므로 아무것도 프로비저닝되지 않았습니다."
 
-#: includes/class-woocommerce-provisioning.php:138
+#: includes/class-woocommerce-provisioning.php:143
 msgid "This order did not include a domain name, so there was nothing to provision."
 msgstr "이 주문에는 도메인 이름이 포함되지 않아 프로비저닝할 항목이 없습니다."
 
 #. translators: 1: domain name, 2: hosting service id.
-#: includes/class-woocommerce-provisioning.php:166
+#: includes/class-woocommerce-provisioning.php:171
 #, php-format
 msgid "Zinn® hosting provisioned for %1$s (service %2$s)."
 msgstr "%1$s에 대한 Zinn® 호스팅이 프로비저닝되었습니다(서비스 %2$s)."
 
 #. translators: %s: the package (plan code) set on the product.
-#: includes/class-woocommerce-provisioning.php:224
+#: includes/class-woocommerce-provisioning.php:229
 #, php-format
 msgid "The hosting platform did not put the client on package \"%s\", so no site was created."
 msgstr "호스팅 플랫폼이 클라이언트를 \"%s\" 패키지에 배치하지 않아 사이트가 생성되지 않았습니다."
 
-#: includes/class-woocommerce-provisioning.php:239
+#: includes/class-woocommerce-provisioning.php:244
 msgid "The hosting platform did not return a site."
 msgstr "호스팅 플랫폼에서 사이트를 반환하지 않았습니다."
 
-#: includes/class-woocommerce-provisioning.php:290
+#: includes/class-woocommerce-provisioning.php:295
 msgid "This hosting product has no Zinn® package, so nothing was provisioned and no client account was created. Choose a package in the product's Inventory tab, then set the order back to Processing."
 msgstr "이 호스팅 제품에는 Zinn® 패키지가 없으므로 아무것도 프로비저닝되지 않았으며 클라이언트 계정도 생성되지 않았습니다. 제품의 재고 탭에서 패키지를 선택한 다음 주문을 다시 처리 중으로 설정하십시오."
 
-#: includes/class-woocommerce-provisioning.php:342
+#: includes/class-woocommerce-provisioning.php:347
 msgid "The hosting platform did not return a client account."
 msgstr "호스팅 플랫폼에서 클라이언트 계정을 반환하지 않았습니다."
 
 #. translators: %s: the reason provisioning failed.
-#: includes/class-woocommerce-provisioning.php:447
+#: includes/class-woocommerce-provisioning.php:452
 #, php-format
 msgid "Zinn® hosting was NOT provisioned: %s"
 msgstr "Zinn® 호스팅이 프로비저닝되지 않았습니다: %s"
 
-#: includes/class-woocommerce-provisioning.php:463
+#: includes/class-woocommerce-provisioning.php:468
 msgid "Zinn® product line"
 msgstr "Zinn® 제품군"
 
-#: includes/class-woocommerce-provisioning.php:464
+#: includes/class-woocommerce-provisioning.php:469
 msgid "The Zinn® product line to provision when this product is bought. Leave blank to use the default from the plugin settings."
 msgstr "이 제품을 구매할 때 프로비저닝할 Zinn® 제품 라인입니다. 플러그인 설정의 기본값을 사용하려면 비워 두세요."
 
-#: includes/class-woocommerce-provisioning.php:476
+#: includes/class-woocommerce-provisioning.php:481
 msgid "Zinn® stack"
 msgstr "Zinn® 스택"
 
-#: includes/class-woocommerce-provisioning.php:477
+#: includes/class-woocommerce-provisioning.php:482
 msgid "What the site is built on. WordPress unless you choose otherwise."
 msgstr "사이트가 구축된 기반입니다. 달리 선택하지 않는 한 WordPress입니다."
 
-#: includes/class-woocommerce-provisioning.php:484
+#: includes/class-woocommerce-provisioning.php:489
 msgid "Required for hosting: the package your client is put on. It sets their allowances and the line on your wholesale statement. An order for a product with no package is not provisioned."
 msgstr "호스팅에 필수 항목: 고객이 할당된 패키지입니다. 이는 고객의 할당량 및 귀하의 도매 내역서 항목을 설정합니다. 패키지가 없는 제품에 대한 주문은 프로비저닝되지 않습니다."
 
-#: includes/class-woocommerce-provisioning.php:491
+#: includes/class-woocommerce-provisioning.php:496
 msgid "Zinn® package (plan code)"
 msgstr "Zinn® 패키지(요금제 코드)"
 
-#: includes/class-woocommerce-provisioning.php:500
+#: includes/class-woocommerce-provisioning.php:505
 msgid "Zinn® package"
 msgstr "Zinn® 패키지"
 
-#: includes/class-woocommerce-provisioning.php:503
+#: includes/class-woocommerce-provisioning.php:508
 msgid "Choose a package"
 msgstr "패키지 선택"
 
-#: includes/class-woocommerce-provisioning.php:511
+#: includes/class-woocommerce-provisioning.php:516
 msgid "Zinn® billing interval"
 msgstr "Zinn® 청구 주기"
 
-#: includes/class-woocommerce-provisioning.php:512
+#: includes/class-woocommerce-provisioning.php:517
 msgid "How often the client's line appears on your wholesale statement."
 msgstr "도매 명세서에 클라이언트 행이 표시되는 빈도입니다."
 
-#: includes/class-woocommerce-provisioning.php:515
+#: includes/class-woocommerce-provisioning.php:520
 msgid "Monthly"
 msgstr "월간"
 
-#: includes/class-woocommerce-provisioning.php:516
+#: includes/class-woocommerce-provisioning.php:521
 msgid "Annual"
 msgstr "연간"
 
-#: includes/class-woocommerce-provisioning.php:581
+#: includes/class-woocommerce-provisioning.php:586
 msgid "Zinn® hosting"
 msgstr "Zinn® 호스팅"
 
-#: includes/class-woocommerce-provisioning.php:605
+#: includes/class-woocommerce-provisioning.php:610
 msgid "Service id"
 msgstr "서비스 ID"
 
-#: includes/class-woocommerce-provisioning.php:612
+#: includes/class-woocommerce-provisioning.php:617
 msgid "Nothing provisioned for this order."
 msgstr "이 주문에 프로비저닝된 항목이 없습니다."
 
@@ -765,54 +950,74 @@ msgstr "다운로드된 업데이트의 무결성 검사에 실패하여 설치�
 msgid "The action could not be completed. Try again, and if it keeps failing, contact the site administrator."
 msgstr "작업을 완료할 수 없습니다. 다시 시도해 주시고, 문제가 계속되면 사이트 관리자에게 문의하십시오."
 
-#: includes/mcp-kit/class-oauth.php:726
-#: includes/mcp-kit/class-oauth.php:737
+#: includes/mcp-kit/class-oauth.php:727
+#: includes/mcp-kit/class-oauth.php:738
 msgid "Connect an AI app"
 msgstr "AI 앱 연결"
 
-#: includes/mcp-kit/class-oauth.php:739
-#: includes/mcp-kit/class-oauth.php:745
-#: includes/mcp-kit/class-oauth.php:786
+#: includes/mcp-kit/class-oauth.php:740
+#: includes/mcp-kit/class-oauth.php:746
+#: includes/mcp-kit/class-oauth.php:787
 msgid "This connection request has expired. Go back to the app and start connecting again."
 msgstr "이 연결 요청이 만료되었습니다. 앱으로 돌아가서 다시 연결을 시작하세요."
 
 #. translators: 1: the AI app's name, 2: the plugin's MCP server name, 3: the WordPress user's display name.
-#: includes/mcp-kit/class-oauth.php:753
+#: includes/mcp-kit/class-oauth.php:754
 #, php-format
 msgid "%1$s is asking to use %2$s on this site as %3$s. It can do only what your WordPress account is allowed to do, and you can disconnect it at any time from the AI agents (MCP) settings."
 msgstr "%1$s이(가) 이 사이트에서 %2$s을(를) %3$s(으)로 사용하도록 요청하고 있습니다. 귀하의 WordPress 계정에 허용된 작업만 수행할 수 있으며, AI 에이전트(MCP) 설정에서 언제든지 연결을 해제할 수 있습니다."
 
 #. translators: 1: the AI app's name, 2: a domain name.
-#: includes/mcp-kit/class-oauth.php:756
+#: includes/mcp-kit/class-oauth.php:757
 #, php-format
 msgid "%1$s identified itself from %2$s."
 msgstr "%1$s이(가) %2$s에서 자신을 확인했습니다."
 
 #. translators: 1: the AI app's name, 2: a domain name.
-#: includes/mcp-kit/class-oauth.php:759
+#: includes/mcp-kit/class-oauth.php:760
 #, php-format
 msgid "%1$s registered itself automatically. Only continue if you started this from %2$s."
 msgstr "%1$s이(가) 자동으로 등록되었습니다. %2$s에서 시작한 경우에만 계속 진행하십시오."
 
-#: includes/mcp-kit/class-oauth.php:763
+#: includes/mcp-kit/class-oauth.php:764
 msgid "Your account cannot use these tools on this site. Ask an administrator."
 msgstr "귀하의 계정은 이 사이트에서 이러한 도구를 사용할 수 없습니다. 관리자에게 문의하세요."
 
 #. translators: %s: a domain name.
-#: includes/mcp-kit/class-oauth.php:766
+#: includes/mcp-kit/class-oauth.php:767
 #, php-format
 msgid "After you answer you will go back to %s."
 msgstr "답변한 후 %s(으)로 돌아갑니다."
 
 #. translators: %s: the AI app's name.
-#: includes/mcp-kit/class-oauth.php:771
+#: includes/mcp-kit/class-oauth.php:772
 #, php-format
 msgid "Allow %s"
 msgstr "%s 허용"
 
-#: includes/mcp-kit/class-oauth.php:772
+#: includes/mcp-kit/class-oauth.php:773
 msgid "Do not allow"
 msgstr "허용 안 함"
+
+#: includes/mcp-kit/class-oauth.php:1194
+msgid "Claude and ChatGPT: sign in instead"
+msgstr "Claude 및 ChatGPT: 대신 로그인"
+
+#: includes/mcp-kit/class-oauth.php:1195
+msgid "Add the connection address as a custom connector in Claude, or as a custom MCP server in ChatGPT. They open this site so you can approve them; no password to copy."
+msgstr "연결 주소를 Claude에 사용자 지정 커넥터로 추가하거나 ChatGPT에 사용자 지정 MCP 서버로 추가하세요. 승인할 수 있도록 이 사이트가 열리며, 복사할 비밀번호는 없습니다."
+
+#: includes/mcp-kit/class-oauth.php:1197
+msgid "AI apps connected to your account:"
+msgstr "계정에 연결된 AI 앱:"
+
+#: includes/mcp-kit/class-oauth.php:1206
+msgid "Disconnect"
+msgstr "연결 해제"
+
+#: includes/mcp-kit/class-oauth.php:1212
+msgid "Other AI apps: an application password"
+msgstr "기타 AI 앱: 애플리케이션 비밀번호"
 
 #: includes/mcp-kit/class-rest-bridge.php:351
 msgid "A required value is missing or has the wrong form. Check the ability's input schema."
@@ -822,65 +1027,45 @@ msgstr "필수 값이 누락되었거나 형식이 잘못되었습니다. 어빌
 msgid "The site refused the request."
 msgstr "사이트에서 요청을 거부했습니다."
 
-#: includes/mcp-kit/class-server.php:124
+#: includes/mcp-kit/class-server.php:159
 msgid "Unknown tool."
 msgstr "알 수 없는 도구."
 
-#: includes/mcp-kit/class-server.php:323
+#: includes/mcp-kit/class-server.php:363
 msgid "Let AI assistants such as Claude, Cursor or VS Code work on this site for you through MCP (Model Context Protocol). They sign in as a WordPress user (Claude and ChatGPT by approving them here, others with an application password) and can do only what that user is allowed to do."
 msgstr "Claude, Cursor 또는 VS Code와 같은 AI 어시스턴트가 MCP(Model Context Protocol)를 통해 이 사이트에서 작업할 수 있도록 허용하세요. 이들은 WordPress 사용자로 로그인하며(Claude 및 ChatGPT는 여기에서 승인, 기타는 애플리케이션 비밀번호 사용), 해당 사용자에게 허용된 작업만 수행할 수 있습니다."
 
-#: includes/mcp-kit/class-server.php:325
+#: includes/mcp-kit/class-server.php:365
 msgid "AI agents need WordPress 6.9 or later. Update WordPress to use them."
 msgstr "AI 에이전트에는 WordPress 6.9 이상이 필요합니다. 이를 사용하려면 WordPress를 업데이트하세요."
 
-#: includes/mcp-kit/class-server.php:338
+#: includes/mcp-kit/class-server.php:378
 msgid "Connection address (MCP endpoint)"
 msgstr "연결 주소 (MCP 엔드포인트)"
 
-#: includes/mcp-kit/class-server.php:342
-msgid "Claude and ChatGPT: sign in instead"
-msgstr "Claude 및 ChatGPT: 대신 로그인"
-
-#: includes/mcp-kit/class-server.php:343
-msgid "Add the connection address as a custom connector in Claude, or as a custom MCP server in ChatGPT. They open this site so you can approve them; no password to copy."
-msgstr "연결 주소를 Claude에 사용자 지정 커넥터로 추가하거나 ChatGPT에 사용자 지정 MCP 서버로 추가하세요. 승인할 수 있도록 이 사이트가 열리며, 복사할 비밀번호는 없습니다."
-
-#: includes/mcp-kit/class-server.php:345
-msgid "AI apps connected to your account:"
-msgstr "계정에 연결된 AI 앱:"
-
-#: includes/mcp-kit/class-server.php:354
-msgid "Disconnect"
-msgstr "연결 해제"
-
-#: includes/mcp-kit/class-server.php:360
-msgid "Other AI apps: an application password"
-msgstr "기타 AI 앱: 애플리케이션 비밀번호"
-
-#: includes/mcp-kit/class-server.php:362
+#: includes/mcp-kit/class-server.php:384
 msgid "Create an application password for your user"
 msgstr "사용자를 위한 애플리케이션 비밀번호 생성"
 
-#: includes/mcp-kit/class-server.php:363
+#: includes/mcp-kit/class-server.php:385
 msgid "Add this to your AI app’s MCP settings, with your username and that password:"
 msgstr "사용자 이름과 해당 비밀번호를 사용하여 AI 앱의 MCP 설정에 이것을 추가하십시오:"
 
-#: includes/mcp-kit/class-server.php:365
+#: includes/mcp-kit/class-server.php:387
 msgid "VS Code: put the same entry under \"servers\" in .vscode/mcp.json, not under \"mcpServers\"."
 msgstr "VS Code: 동일한 항목을 .vscode/mcp.json의 \"mcpServers\"가 아닌 \"servers\" 아래에 넣으십시오."
 
 #. translators: %d: how many tools an AI agent can use.
-#: includes/mcp-kit/class-server.php:369
+#: includes/mcp-kit/class-server.php:391
 #, php-format
 msgid "Tools an AI agent can use here (%d):"
 msgstr "AI 에이전트가 여기서 사용할 수 있는 도구 (%d):"
 
-#: includes/mcp-kit/class-server.php:380
+#: includes/mcp-kit/class-server.php:402
 msgid "User guide: AI agents and MCP"
 msgstr "사용자 가이드: AI 에이전트 및 MCP"
 
-#: includes/mcp-kit/class-server.php:383
+#: includes/mcp-kit/class-server.php:405
 msgid "Developer docs: abilities, REST and MCP"
 msgstr "개발자 문서: 능력, REST 및 MCP"
 

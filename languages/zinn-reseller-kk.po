@@ -35,7 +35,7 @@ msgid "https://zinndigital.com"
 msgstr "https://zinndigital.com"
 
 #. translators: %d: HTTP status code returned by the hosting API.
-#: includes/class-client.php:163
+#: includes/class-client.php:179
 #, php-format
 msgid "The hosting platform answered with status %d."
 msgstr "Хостинг платформасы %d күйімен жауап берді."
@@ -94,19 +94,165 @@ msgstr "Қолжетімді — алғашқы жылға %1$s %2$s"
 msgid "Register it"
 msgstr "Оны тіркеңіз"
 
-#: includes/class-panel-link.php:67
-msgid "Manage my hosting"
-msgstr "Хостингімді басқару"
+#: includes/class-my-hosting.php:120
+msgid "My hosting"
+msgstr "Менің хостингім"
 
-#: includes/class-panel-link.php:91
+#: includes/class-my-hosting.php:133
+msgid "Pending"
+msgstr "Күтуде"
+
+#: includes/class-my-hosting.php:134
+msgid "Being set up"
+msgstr "Бапталуда"
+
+#: includes/class-my-hosting.php:135
+msgid "Active"
+msgstr "Белсенді"
+
+#: includes/class-my-hosting.php:136
+msgid "Restricted"
+msgstr "Шектелген"
+
+#: includes/class-my-hosting.php:137
+msgid "Suspended"
+msgstr "Тоқтатылды"
+
+#: includes/class-my-hosting.php:138
+msgid "Offline for a security review"
+msgstr "Қауіпсіздікті тексеру үшін желіден тыс"
+
+#: includes/class-my-hosting.php:139
+msgid "Set-up failed, please contact us"
+msgstr "Баптау сәтсіз аяқталды, бізбен байланысыңыз"
+
+#: includes/class-my-hosting.php:140
+msgid "Being deleted"
+msgstr "Жойылуда"
+
+#: includes/class-my-hosting.php:141
+msgid "Deleted"
+msgstr "Жойылды"
+
+#: includes/class-my-hosting.php:153
+msgid "Unknown"
+msgstr "Беймәлім"
+
+#: includes/class-my-hosting.php:175
+msgid "Details are not available right now"
+msgstr "Мәліметтер қазір қолжетімді емес"
+
+#: includes/class-my-hosting.php:214
+msgid "We have sent a confirmation link to your email address. Open it to add those services to your account."
+msgstr "Электрондық пошта мекенжайыңызға растау сілтемесін жібердік. Сол қызметтерді тіркелгіңізге қосу үшін оны ашыңыз."
+
+#: includes/class-my-hosting.php:215
+msgid "The hosting services are now in your account."
+msgstr "Хостинг қызметтері енді тіркелгіңізде."
+
+#: includes/class-my-hosting.php:216
+msgid "That confirmation link has expired or was already used. Please ask for a new one."
+msgstr "Бұл растау сілтемесінің мерзімі өткен немесе ол қолданылып қойған. Жаңа сілтемені сұраңыз."
+
+#: includes/class-my-hosting.php:217
+msgid "We could not send the confirmation email. Please try again later."
+msgstr "Растау электрондық поштасын жібере алмадық. Кейінірек қайталап көріңіз."
+
+#: includes/class-my-hosting.php:232
+msgid "Add the hosting you bought as a guest to this account?"
+msgstr "Қонақ ретінде сатып алған хостингті осы тіркелгіге қосасыз ба?"
+
+#: includes/class-my-hosting.php:238
+msgid "Confirm"
+msgstr "Растау"
+
+#. translators: %d: number of hosting orders placed as a guest.
+#: includes/class-my-hosting.php:249
+#, php-format
+msgid "You placed %d hosting order as a guest with this email address. Add it to your account?"
+msgid_plural "You placed %d hosting orders as a guest with this email address. Add them to your account?"
+msgstr[0] "Сіз осы электрондық пошта мекенжайымен қонақ ретінде %d хостинг тапсырысын бердіңіз. Оны тіркелгіңізге қосқыңыз келе ме?"
+msgstr[1] "Сіз осы электрондық пошта мекенжайы арқылы қонақ ретінде %d хостинг тапсырысын бердіңіз. Оларды тіркелгіңізге қосасыз ба?"
+
+#: includes/class-my-hosting.php:262
+msgid "Send me a confirmation link"
+msgstr "Маған растау сілтемесін жіберіңіз"
+
+#: includes/class-my-hosting.php:285
+msgid "You have no hosting services yet."
+msgstr "Сізде әлі хостинг қызметтері жоқ."
+
+#: includes/class-my-hosting.php:288
+msgid "Website"
+msgstr "Веб-сайт"
+
+#: includes/class-my-hosting.php:289
+msgid "Status"
+msgstr "Күйі"
+
+#: includes/class-my-hosting.php:290
+msgid "Plan"
+msgstr "Тариф"
+
+#: includes/class-my-hosting.php:291
+msgid "Disk used"
+msgstr "Пайдаланылған диск"
+
+#: includes/class-my-hosting.php:292
+msgid "Bandwidth used"
+msgstr "Қолданылған өткізу қабілеті"
+
+#: includes/class-my-hosting.php:293
+msgid "Panel"
+msgstr "Панель"
+
+#: includes/class-my-hosting.php:308
+msgid "Sign in"
+msgstr "Кіру"
+
+#: includes/class-my-hosting.php:423
+#: includes/class-my-hosting.php:467
+#: includes/class-panel-link.php:101
 msgid "Please sign in first."
 msgstr "Алдымен жүйеге кіріңіз."
 
-#: includes/class-panel-link.php:98
+#. translators: %s: the shop's name.
+#: includes/class-my-hosting.php:449
+#, php-format
+msgid "Confirm: add your hosting to your %s account"
+msgstr "Растаңыз: хостингіңізді %s тіркелгіңізге қосыңыз"
+
+#. translators: 1: number of orders, 2: confirmation link.
+#: includes/class-my-hosting.php:452
+#, php-format
+msgid ""
+"You asked to add %1$d hosting order(s) you placed as a guest to your account.\n"
+"\n"
+"To confirm, open this link within one hour, sign in if asked, and press Confirm:\n"
+"%2$s\n"
+"\n"
+"If you did not ask for this, ignore this email and nothing changes."
+msgstr ""
+"Сіз қонақ ретінде орналастырған %1$d хостинг тапсырысын тіркелгіңізге қосуды сұрадыңыз.\n"
+"\n"
+"Растау үшін осы сілтемені бір сағат ішінде ашыңыз, сұралса жүйеге кіріңіз және Растау түймесін басыңыз:\n"
+"%2$s\n"
+"\n"
+"Егер сіз мұны сұрамаған болсаңыз, осы электрондық поштаны елемеңіз және ештеңе өзгермейді."
+
+#: includes/class-my-hosting.php:488
+msgid "The customer confirmed by email that this guest order is theirs; it is now in their account."
+msgstr "Клиент бұл қонақ тапсырысы өзінікі екенін электрондық пошта арқылы растады; ол қазір оның тіркелгісінде."
+
+#: includes/class-panel-link.php:76
+msgid "Manage my hosting"
+msgstr "Хостингімді басқару"
+
+#: includes/class-panel-link.php:111
 msgid "This account is not linked to a hosting service yet."
 msgstr "Бұл тіркелгі әлі ешқандай хостинг қызметіне байланыстырылмаған."
 
-#: includes/class-panel-link.php:108
+#: includes/class-panel-link.php:121
 msgid "The hosting platform did not return a sign-in link."
 msgstr "Хостинг платформасы кіру сілтемесін қайтармады."
 
@@ -129,17 +275,17 @@ msgstr "Стильдеу"
 
 #: includes/class-settings.php:141
 #: includes/class-settings.php:159
-#: includes/mcp-kit/class-server.php:322
+#: includes/mcp-kit/class-server.php:362
 msgid "AI agents (MCP)"
 msgstr "ЖИ агенттері (MCP)"
 
 #: includes/class-settings.php:160
-#: includes/mcp-kit/class-server.php:331
+#: includes/mcp-kit/class-server.php:371
 msgid "Allow AI agents (MCP)"
 msgstr "ЖИ агенттеріне (MCP) рұқсат беру"
 
 #: includes/class-settings.php:161
-#: includes/mcp-kit/class-server.php:333
+#: includes/mcp-kit/class-server.php:373
 msgid "Off: the tools below and their REST routes are not registered at all."
 msgstr "Өшірулі: төмендегі құралдар және олардың REST бағыттары мүлде тіркелмеген."
 
@@ -331,101 +477,141 @@ msgstr "Байланыспаған: %s"
 msgid "Connected. Your reseller programme is %s."
 msgstr "Қосылды. Сіздің дилерлік бағдарламаңыз — %s."
 
-#: includes/class-woocommerce-provisioning.php:121
+#: includes/class-woocommerce-lifecycle.php:121
+msgid "Hosting suspended on Zinn®."
+msgstr "Zinn® жүйесінде хостинг тоқтатылды."
+
+#: includes/class-woocommerce-lifecycle.php:130
+msgid "Not released: Zinn® holds this site (abuse, security or account hold). Only Zinn® support can release it."
+msgstr "Босатылмады: Zinn® бұл сайтты ұстап тұр (қиянат пайдалану, қауіпсіздік немесе тіркелгіні кідірту). Тек Zinn® қолдауы ғана оны босата алады."
+
+#: includes/class-woocommerce-lifecycle.php:140
+msgid "Hosting unsuspended on Zinn®."
+msgstr "Zinn® жүйесінде хостинг бұғаттаудан шығарылды."
+
+#: includes/class-woocommerce-lifecycle.php:148
+msgid "Hosting was already deleted on Zinn®."
+msgstr "Хостинг Zinn® жүйесінде әлдеқашан жойылған."
+
+#: includes/class-woocommerce-lifecycle.php:161
+msgid "Zinn® did not report this service's domain, so the deletion could not be confirmed. Nothing was changed."
+msgstr "Zinn® бұл қызметтің доменін хабарламады, сондықтан жоюды растау мүмкін болмады. Ештеңе өзгертілмеді."
+
+#: includes/class-woocommerce-lifecycle.php:176
+msgid "Hosting deletion scheduled on Zinn®."
+msgstr "Zinn® жүйесінде хостингті жою жоспарланды."
+
+#. translators: %s: date and time the hosting will be deleted.
+#: includes/class-woocommerce-lifecycle.php:178
+#, php-format
+msgid "Hosting deletion scheduled on Zinn® for %s. Until then it can be cancelled from the Zinn® panel."
+msgstr "Zinn® жүйесінде хостингті жою %s уақытына жоспарланды. Оған дейін оны Zinn® панелінен тоқтатуға болады."
+
+#: includes/class-woocommerce-lifecycle.php:199
+msgid "The new product has no Zinn® package, so the plan was not changed on Zinn®."
+msgstr "Жаңа өнімде Zinn® пакеті жоқ, сондықтан Zinn® жүйесінде тариф өзгертілмеді."
+
+#. translators: %s: Zinn package code.
+#: includes/class-woocommerce-lifecycle.php:211
+#, php-format
+msgid "Hosting plan changed on Zinn® to %s."
+msgstr "Zinn® жүйесіндегі хостинг тарифі %s етіп өзгертілді."
+
+#: includes/class-woocommerce-provisioning.php:126
 msgid "No Zinn® API key is configured, so nothing was provisioned."
 msgstr "Zinn® API кілті бапталмаған, сондықтан ештеңе дайындалмады."
 
-#: includes/class-woocommerce-provisioning.php:138
+#: includes/class-woocommerce-provisioning.php:143
 msgid "This order did not include a domain name, so there was nothing to provision."
 msgstr "Бұл тапсырысқа домен атауы кірмегендіктен, баптау үшін ештеңе болмады."
 
 #. translators: 1: domain name, 2: hosting service id.
-#: includes/class-woocommerce-provisioning.php:166
+#: includes/class-woocommerce-provisioning.php:171
 #, php-format
 msgid "Zinn® hosting provisioned for %1$s (service %2$s)."
 msgstr "%1$s үшін Zinn® хостингі дайындалды (қызмет %2$s)."
 
 #. translators: %s: the package (plan code) set on the product.
-#: includes/class-woocommerce-provisioning.php:224
+#: includes/class-woocommerce-provisioning.php:229
 #, php-format
 msgid "The hosting platform did not put the client on package \"%s\", so no site was created."
 msgstr "Хостинг платформасы клиентті «%s» пакетіне қоспады, сондықтан ешқандай сайт жасалмады."
 
-#: includes/class-woocommerce-provisioning.php:239
+#: includes/class-woocommerce-provisioning.php:244
 msgid "The hosting platform did not return a site."
 msgstr "Хостинг платформасы сайтты қайтармады."
 
-#: includes/class-woocommerce-provisioning.php:290
+#: includes/class-woocommerce-provisioning.php:295
 msgid "This hosting product has no Zinn® package, so nothing was provisioned and no client account was created. Choose a package in the product's Inventory tab, then set the order back to Processing."
 msgstr "Бұл хостинг өнімінде Zinn® пакеті жоқ, сондықтан ештеңе дайындалмады және клиент тіркелгісі жасалмады. Өнімнің Қор қойындысында пакетті таңдаңыз, содан кейін тапсырысты қайтадан Өңделуде күйіне қайтарыңыз."
 
-#: includes/class-woocommerce-provisioning.php:342
+#: includes/class-woocommerce-provisioning.php:347
 msgid "The hosting platform did not return a client account."
 msgstr "Хостинг платформасы клиенттік тіркелгіні қайтармады."
 
 #. translators: %s: the reason provisioning failed.
-#: includes/class-woocommerce-provisioning.php:447
+#: includes/class-woocommerce-provisioning.php:452
 #, php-format
 msgid "Zinn® hosting was NOT provisioned: %s"
 msgstr "Zinn® хостингі дайындалмады: %s"
 
-#: includes/class-woocommerce-provisioning.php:463
+#: includes/class-woocommerce-provisioning.php:468
 msgid "Zinn® product line"
 msgstr "Zinn® өнімдер желісі"
 
-#: includes/class-woocommerce-provisioning.php:464
+#: includes/class-woocommerce-provisioning.php:469
 msgid "The Zinn® product line to provision when this product is bought. Leave blank to use the default from the plugin settings."
 msgstr "Бұл өнім сатып алынған кезде дайындалатын Zinn® өнімдер желісі. Плагин параметрлеріндегі әдепкі мәнді пайдалану үшін бос қалдырыңыз."
 
-#: includes/class-woocommerce-provisioning.php:476
+#: includes/class-woocommerce-provisioning.php:481
 msgid "Zinn® stack"
 msgstr "Zinn® стекі"
 
-#: includes/class-woocommerce-provisioning.php:477
+#: includes/class-woocommerce-provisioning.php:482
 msgid "What the site is built on. WordPress unless you choose otherwise."
 msgstr "Сайт негізделген жүйе. Егер сіз басқасын таңдамасаңыз, WordPress."
 
-#: includes/class-woocommerce-provisioning.php:484
+#: includes/class-woocommerce-provisioning.php:489
 msgid "Required for hosting: the package your client is put on. It sets their allowances and the line on your wholesale statement. An order for a product with no package is not provisioned."
 msgstr "Хостинг үшін қажет: клиентіңіз бекітілген топтама. Ол олардың лимиттерін және көтерме есеп-қисабыңыздағы жолды анықтайды. Топтамасы жоқ өнімге берілген тапсырыс іске асырылмайды."
 
-#: includes/class-woocommerce-provisioning.php:491
+#: includes/class-woocommerce-provisioning.php:496
 msgid "Zinn® package (plan code)"
 msgstr "Zinn® топтамасы (жоспар коды)"
 
-#: includes/class-woocommerce-provisioning.php:500
+#: includes/class-woocommerce-provisioning.php:505
 msgid "Zinn® package"
 msgstr "Zinn® пакеті"
 
-#: includes/class-woocommerce-provisioning.php:503
+#: includes/class-woocommerce-provisioning.php:508
 msgid "Choose a package"
 msgstr "Топтаманы таңдаңыз"
 
-#: includes/class-woocommerce-provisioning.php:511
+#: includes/class-woocommerce-provisioning.php:516
 msgid "Zinn® billing interval"
 msgstr "Zinn® төлем кезеңі"
 
-#: includes/class-woocommerce-provisioning.php:512
+#: includes/class-woocommerce-provisioning.php:517
 msgid "How often the client's line appears on your wholesale statement."
 msgstr "Көтерме сауда үзінді көшірмеңізде клиент жолының қаншалықты жиі көрсетілетіні."
 
-#: includes/class-woocommerce-provisioning.php:515
+#: includes/class-woocommerce-provisioning.php:520
 msgid "Monthly"
 msgstr "Ай сайын"
 
-#: includes/class-woocommerce-provisioning.php:516
+#: includes/class-woocommerce-provisioning.php:521
 msgid "Annual"
 msgstr "Жылдық"
 
-#: includes/class-woocommerce-provisioning.php:581
+#: includes/class-woocommerce-provisioning.php:586
 msgid "Zinn® hosting"
 msgstr "Zinn® хостингі"
 
-#: includes/class-woocommerce-provisioning.php:605
+#: includes/class-woocommerce-provisioning.php:610
 msgid "Service id"
 msgstr "Қызмет идентификаторы"
 
-#: includes/class-woocommerce-provisioning.php:612
+#: includes/class-woocommerce-provisioning.php:617
 msgid "Nothing provisioned for this order."
 msgstr "Бұл тапсырыс үшін ештеңе ұсынылмаған."
 
@@ -767,54 +953,74 @@ msgstr "Жүктелген жаңартудың тұтастығын тексе�
 msgid "The action could not be completed. Try again, and if it keeps failing, contact the site administrator."
 msgstr "Әрекетті аяқтау мүмкін болмады. Қайталап көріңіз, егер қате қайталана берсе, сайт әкімшісіне хабарласыңыз."
 
-#: includes/mcp-kit/class-oauth.php:726
-#: includes/mcp-kit/class-oauth.php:737
+#: includes/mcp-kit/class-oauth.php:727
+#: includes/mcp-kit/class-oauth.php:738
 msgid "Connect an AI app"
 msgstr "AI қолданбасын қосыңыз"
 
-#: includes/mcp-kit/class-oauth.php:739
-#: includes/mcp-kit/class-oauth.php:745
-#: includes/mcp-kit/class-oauth.php:786
+#: includes/mcp-kit/class-oauth.php:740
+#: includes/mcp-kit/class-oauth.php:746
+#: includes/mcp-kit/class-oauth.php:787
 msgid "This connection request has expired. Go back to the app and start connecting again."
 msgstr "Бұл қосылу сұранысының мерзімі аяқталды. Қолданбаға оралып, қайта қосылуды бастаңыз."
 
 #. translators: 1: the AI app's name, 2: the plugin's MCP server name, 3: the WordPress user's display name.
-#: includes/mcp-kit/class-oauth.php:753
+#: includes/mcp-kit/class-oauth.php:754
 #, php-format
 msgid "%1$s is asking to use %2$s on this site as %3$s. It can do only what your WordPress account is allowed to do, and you can disconnect it at any time from the AI agents (MCP) settings."
 msgstr "%1$s осы сайтта %2$s қолданбасын %3$s ретінде пайдалануды сұрауда. Ол тек сіздің WordPress тіркелгіңізге рұқсат етілген әрекеттерді ғана орындай алады және оны кез келген уақытта ЖИ агенттерінің (MCP) баптауларынан ажырата аласыз."
 
 #. translators: 1: the AI app's name, 2: a domain name.
-#: includes/mcp-kit/class-oauth.php:756
+#: includes/mcp-kit/class-oauth.php:757
 #, php-format
 msgid "%1$s identified itself from %2$s."
 msgstr "%1$s өзін %2$s арқылы сәйкестендірді."
 
 #. translators: 1: the AI app's name, 2: a domain name.
-#: includes/mcp-kit/class-oauth.php:759
+#: includes/mcp-kit/class-oauth.php:760
 #, php-format
 msgid "%1$s registered itself automatically. Only continue if you started this from %2$s."
 msgstr "%1$s өзін автоматты түрде тіркеді. Егер мұны %2$s арқылы бастаған болсаңыз ғана жалғастырыңыз."
 
-#: includes/mcp-kit/class-oauth.php:763
+#: includes/mcp-kit/class-oauth.php:764
 msgid "Your account cannot use these tools on this site. Ask an administrator."
 msgstr "Тіркелгіңіз бұл сайтта бұл құралдарды пайдалана алмайды. Әкімшіге хабарласыңыз."
 
 #. translators: %s: a domain name.
-#: includes/mcp-kit/class-oauth.php:766
+#: includes/mcp-kit/class-oauth.php:767
 #, php-format
 msgid "After you answer you will go back to %s."
 msgstr "Жауап бергеннен кейін сіз %s бетіне қайтасыз."
 
 #. translators: %s: the AI app's name.
-#: includes/mcp-kit/class-oauth.php:771
+#: includes/mcp-kit/class-oauth.php:772
 #, php-format
 msgid "Allow %s"
 msgstr "%s рұқсат ету"
 
-#: includes/mcp-kit/class-oauth.php:772
+#: includes/mcp-kit/class-oauth.php:773
 msgid "Do not allow"
 msgstr "Рұқсат бермеу"
+
+#: includes/mcp-kit/class-oauth.php:1194
+msgid "Claude and ChatGPT: sign in instead"
+msgstr "Claude және ChatGPT: оның орнына кіріңіз"
+
+#: includes/mcp-kit/class-oauth.php:1195
+msgid "Add the connection address as a custom connector in Claude, or as a custom MCP server in ChatGPT. They open this site so you can approve them; no password to copy."
+msgstr "Қосылым мекенжайын Claude ішінде пайдаланушылық коннектор ретінде немесе ChatGPT ішінде пайдаланушылық MCP сервері ретінде қосыңыз. Оларды мақұлдауыңыз үшін олар осы сайтты ашады; көшіретін құпия сөз жоқ."
+
+#: includes/mcp-kit/class-oauth.php:1197
+msgid "AI apps connected to your account:"
+msgstr "Тіркелгіңізге байланыстырылған AI қолданбалары:"
+
+#: includes/mcp-kit/class-oauth.php:1206
+msgid "Disconnect"
+msgstr "Байланысты үзу"
+
+#: includes/mcp-kit/class-oauth.php:1212
+msgid "Other AI apps: an application password"
+msgstr "Басқа ЖИ қолданбалары: қолданба құпия сөзі"
 
 #: includes/mcp-kit/class-rest-bridge.php:351
 msgid "A required value is missing or has the wrong form. Check the ability's input schema."
@@ -824,65 +1030,45 @@ msgstr "Қажетті мән жоқ немесе қате пішімде көр
 msgid "The site refused the request."
 msgstr "Сайт сұрауды қабылдамады."
 
-#: includes/mcp-kit/class-server.php:124
+#: includes/mcp-kit/class-server.php:159
 msgid "Unknown tool."
 msgstr "Бейтаныс құрал."
 
-#: includes/mcp-kit/class-server.php:323
+#: includes/mcp-kit/class-server.php:363
 msgid "Let AI assistants such as Claude, Cursor or VS Code work on this site for you through MCP (Model Context Protocol). They sign in as a WordPress user (Claude and ChatGPT by approving them here, others with an application password) and can do only what that user is allowed to do."
 msgstr "MCP (Model Context Protocol) арқылы Claude, Cursor немесе VS Code сияқты ЖИ көмекшілеріне бұл сайтта сіз үшін жұмыс істеуге рұқсат беріңіз. Олар WordPress пайдаланушысы ретінде кіреді (Claude және ChatGPT осында мақұлдау арқылы, басқалары қолданба құпия сөзімен) және тек сол пайдаланушыға рұқсат етілген әрекеттерді ғана орындай алады."
 
-#: includes/mcp-kit/class-server.php:325
+#: includes/mcp-kit/class-server.php:365
 msgid "AI agents need WordPress 6.9 or later. Update WordPress to use them."
 msgstr "ЖИ агенттері үшін WordPress 6.9 немесе одан жаңа нұсқасы қажет. Оларды пайдалану үшін WordPress нұсқасын жаңартыңыз."
 
-#: includes/mcp-kit/class-server.php:338
+#: includes/mcp-kit/class-server.php:378
 msgid "Connection address (MCP endpoint)"
 msgstr "Қосылым мекенжайы (MCP соңғы нүктесі)"
 
-#: includes/mcp-kit/class-server.php:342
-msgid "Claude and ChatGPT: sign in instead"
-msgstr "Claude және ChatGPT: оның орнына кіріңіз"
-
-#: includes/mcp-kit/class-server.php:343
-msgid "Add the connection address as a custom connector in Claude, or as a custom MCP server in ChatGPT. They open this site so you can approve them; no password to copy."
-msgstr "Қосылым мекенжайын Claude ішінде пайдаланушылық коннектор ретінде немесе ChatGPT ішінде пайдаланушылық MCP сервері ретінде қосыңыз. Оларды мақұлдауыңыз үшін олар осы сайтты ашады; көшіретін құпия сөз жоқ."
-
-#: includes/mcp-kit/class-server.php:345
-msgid "AI apps connected to your account:"
-msgstr "Тіркелгіңізге байланыстырылған AI қолданбалары:"
-
-#: includes/mcp-kit/class-server.php:354
-msgid "Disconnect"
-msgstr "Байланысты үзу"
-
-#: includes/mcp-kit/class-server.php:360
-msgid "Other AI apps: an application password"
-msgstr "Басқа ЖИ қолданбалары: қолданба құпия сөзі"
-
-#: includes/mcp-kit/class-server.php:362
+#: includes/mcp-kit/class-server.php:384
 msgid "Create an application password for your user"
 msgstr "Пайдаланушыңыз үшін қолданба құпия сөзін жасаңыз"
 
-#: includes/mcp-kit/class-server.php:363
+#: includes/mcp-kit/class-server.php:385
 msgid "Add this to your AI app’s MCP settings, with your username and that password:"
 msgstr "Бұны пайдаланушы атыңыз бен сол құпия сөзіңізді көрсетіп, AI қолданбаңыздың MCP параметрлеріне қосыңыз:"
 
-#: includes/mcp-kit/class-server.php:365
+#: includes/mcp-kit/class-server.php:387
 msgid "VS Code: put the same entry under \"servers\" in .vscode/mcp.json, not under \"mcpServers\"."
 msgstr "VS Code: бірдей жазбаны .vscode/mcp.json ішіндегі \"mcpServers\" астына емес, \"servers\" астына қойыңыз."
 
 #. translators: %d: how many tools an AI agent can use.
-#: includes/mcp-kit/class-server.php:369
+#: includes/mcp-kit/class-server.php:391
 #, php-format
 msgid "Tools an AI agent can use here (%d):"
 msgstr "ЖИ агенті осында қолдана алатын құралдар (%d):"
 
-#: includes/mcp-kit/class-server.php:380
+#: includes/mcp-kit/class-server.php:402
 msgid "User guide: AI agents and MCP"
 msgstr "Пайдаланушы нұсқаулығы: AI агенттері және MCP"
 
-#: includes/mcp-kit/class-server.php:383
+#: includes/mcp-kit/class-server.php:405
 msgid "Developer docs: abilities, REST and MCP"
 msgstr "Әзірлеуші құжаттамасы: мүмкіндіктер, REST және MCP"
 
