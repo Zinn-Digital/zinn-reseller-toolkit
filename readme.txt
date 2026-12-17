@@ -7,7 +7,7 @@ Tags: hosting, reseller, domains, woocommerce, api
 Requires at least: 6.6
 Tested up to: 7.2
 Requires PHP: 8.2
-Stable tag: 1.7.38
+Stable tag: 1.7.39
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -86,7 +86,7 @@ The complete source is public at https://github.com/Zinn-Digital/zinn-reseller-t
 == Installation ==
 
 1. Install and activate the plugin.
-2. In your Zinn® dashboard, go to **Developer → API keys** and create a key. Give it only the permissions you need: `sites.create`, `sites.view`, `org.create`, `reseller.view` and `reseller.provision` for WooCommerce provisioning (the package list and putting the client on a package), `reseller.view` and `reseller.provision` for the panel link.
+2. In your Zinn® dashboard, go to **Developer → API keys** and create a key. Give it only the permissions you need: `sites.create`, `sites.view`, `sites.delete`, `org.create`, `reseller.view` and `reseller.provision` for WooCommerce provisioning (the package list and putting the client on a package), `reseller.view` and `reseller.provision` for the panel link.
 3. In WordPress, go to **Zinn Digital® → Reseller Toolkit**, paste the key on the **Account** tab, and save.
 4. The status panel at the top of that screen tells you whether a key is set and which features are switched on.
 5. Switch on the modules you want on the **Features** tab.
@@ -116,6 +116,12 @@ for the Zinn® reseller API and requires a reseller account.
   go to `/v1/sites` so the site itself can be provisioned. This is a
   transfer of your customer's personal data to Zinn Digital® as a processor, and you should
   reflect it in your own privacy policy.
+* **Order lifecycle (only with the WooCommerce module on).** When an order is refunded,
+  cancelled or fails, or a subscription goes on hold, its service is suspended through
+  `/v1/reseller/services/<service-id>/suspend`, and unsuspended when it is paid again; a plan
+  change sends the new package. Terminating a service sends a delete to `/v1/sites/<site-id>`
+  with the site's domain typed as confirmation. Only the service identifier and that domain
+  are sent.
 * **Client sign-in (when a signed-in customer presses "Open hosting panel").** This site asks
   `/v1/reseller/services/<service-id>/sso`, using your reseller credential, for a one-time link
   and then redirects the browser to `https://app.zinndigital.com`. No password and no customer
@@ -207,6 +213,10 @@ Yes. Settings are per site, and uninstalling clears them on every site in the ne
 3. A WooCommerce order: the Zinn® hosting panel shows what provisioning did, or why it did not.
 
 == Changelog ==
+
+= 1.7.39 =
+* Readme: the order lifecycle calls (suspend, unsuspend, plan change, site deletion) are named under
+  the external services, and the API key needs `sites.delete` for a termination.
 
 = 1.7.38 =
 * WooCommerce: a "My hosting" tab in My Account lists every hosting service the customer has, with its status, plan, disk and bandwidth use and a sign-in link for each; a customer who ordered as a guest can add those orders to their account after confirming a link sent to their email address.

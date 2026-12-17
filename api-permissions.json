@@ -7,6 +7,9 @@
     {"method": "GET", "path": "/v1/reseller/prices", "needs": ["reseller.view"]},
     {"method": "GET", "path": "/v1/reseller/program", "needs": ["reseller.view"]},
     {"method": "POST", "path": "/v1/reseller/services/{}/sso", "needs": ["reseller.provision"]},
-    {"method": "POST", "path": "/v1/domains/search", "needs": ["sites.view"]}
+    {"method": "POST", "path": "/v1/domains/search", "needs": ["sites.view"]},
+    {"method": "GET", "path": "/v1/reseller/services/{}", "needs": ["reseller.view"]},
+    {"method": "POST", "path": "/v1/reseller/services/{}/package", "needs": ["reseller.provision"]},
+    {"method": "DELETE", "path": "/v1/sites/{}", "needs": ["sites.delete", "sites.view"]}
   ]
 }
