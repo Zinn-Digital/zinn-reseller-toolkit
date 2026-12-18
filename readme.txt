@@ -7,7 +7,7 @@ Tags: hosting, reseller, domains, woocommerce, api
 Requires at least: 6.6
 Tested up to: 7.2
 Requires PHP: 8.2
-Stable tag: 1.7.41
+Stable tag: 1.7.42
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -109,6 +109,9 @@ for the Zinn® reseller API and requires a reseller account.
   authenticated) to check availability and price. **The search term is the visitor's input; no
   other visitor data, IP address or identifier is added by this plugin.**
 * **Programme and plan data.** `/v1/reseller/program` is read to render your plans and prices.
+* **Connection status (when an administrator opens the plugin settings).** `/v1/api-keys/current`
+  is read with your reseller credential to check the key holds every permission the plugin
+  uses. Nothing about your customers or visitors is sent; it runs only once an API key is saved.
 * **Provisioning (when a WooCommerce order is paid).** Three requests, in order. The customer's
   name and e-mail go to `/v1/orgs` so their hosting account can be created, the product's
   package goes to `/v1/reseller/clients/<client-id>/plan` (the package list on the product screen
@@ -213,6 +216,9 @@ Yes. Settings are per site, and uninstalling clears them on every site in the ne
 3. A WooCommerce order: the Zinn® hosting panel shows what provisioning did, or why it did not.
 
 == Changelog ==
+
+= 1.7.42 =
+* The readme's External services section now lists the connection-status check (/v1/api-keys/current, read when an administrator opens the settings); 1.7.41 was never published.
 
 = 1.7.41 =
 * The connection status now checks that the API key holds every permission the plugin uses,
