@@ -461,21 +461,43 @@ msgstr "விற்பனை செய்யும் இடம்"
 msgid "Settings"
 msgstr "அமைப்புகள்"
 
-#: includes/class-settings.php:533
+#. translators: %s: the reseller programme status, e.g. "pending".
+#: includes/class-settings.php:566
+#, php-format
+msgid "Your reseller programme is \"%s\", so it cannot sell yet. Check your Zinn® dashboard."
+msgstr "உங்கள் மறுவிற்பனையாளர் திட்டம் \"%s\" ஆக உள்ளது, எனவே இன்னும் விற்க முடியாது. உங்கள் Zinn® டாஷ்போர்டைச் சரிபார்க்கவும்."
+
+#: includes/class-settings.php:571
+msgid "The plugin's permission list (api-permissions.json) is missing, so the key's permissions could not be checked. Reinstall the plugin."
+msgstr "செருகுநிரலின் அனுமதிப் பட்டியல் (api-permissions.json) இல்லை, எனவே விசையின் அனுமதிகளைச் சரிபார்க்க முடியவில்லை. செருகுநிரலை மீண்டும் நிறுவவும்."
+
+#. translators: 1: how many permissions are missing, 2: their names, comma separated.
+#: includes/class-settings.php:578
+#, php-format
+msgid "This API key is missing %1$d permission the plugin uses: %2$s. Create a key that has it in your Zinn® dashboard (Settings, API keys)."
+msgid_plural "This API key is missing %1$d permissions the plugin uses: %2$s. Create a key that has them in your Zinn® dashboard (Settings, API keys)."
+msgstr[0] "இந்த API விசையானது செருகுநிரல் பயன்படுத்தும் %1$d அனுமதியைக் கொண்டிருக்கவில்லை: %2$s. உங்கள் Zinn® டாஷ்போர்டில் (அமைப்புகள், API விசைகள்) அதைக் கொண்ட ஒரு விசையை உருவாக்கவும்."
+msgstr[1] "செருகுநிரல் பயன்படுத்தும் %1$d அனுமதிகள் இந்த API விசையில் இல்லை: %2$s. உங்கள் Zinn® டாஷ்போர்டில் (அமைப்புகள், API விசைகள்) அவற்றை உள்ளடக்கிய ஒரு விசையை உருவாக்கவும்."
+
+#: includes/class-settings.php:607
 msgid "No API key yet, so nothing is connected."
 msgstr "இன்னும் API விசை இல்லை, எனவே எதுவும் இணைக்கப்படவில்லை."
 
 #. translators: %s: error message returned by the hosting API.
-#: includes/class-settings.php:541
+#: includes/class-settings.php:616
 #, php-format
 msgid "Not connected: %s"
 msgstr "இணைக்கப்படவில்லை: %s"
 
+#: includes/class-settings.php:624
+msgid "Connected, but orders will fail:"
+msgstr "இணைக்கப்பட்டது, ஆனால் ஆர்டர்கள் தோல்வியடையும்:"
+
 #. translators: %s: the reseller programme status, e.g. "active".
-#: includes/class-settings.php:551
+#: includes/class-settings.php:635
 #, php-format
-msgid "Connected. Your reseller programme is %s."
-msgstr "இணைக்கப்பட்டது. உங்கள் மறுவிற்பனையாளர் திட்டம் %s."
+msgid "Connected. Your reseller programme is %s, and this key has every permission the plugin uses."
+msgstr "இணைக்கப்பட்டது. உங்கள் மறுவிற்பனையாளர் திட்டம் %s, மேலும் இந்த விசை செருகுநிரல் பயன்படுத்தும் அனைத்து அனுமதிகளையும் கொண்டுள்ளது."
 
 #: includes/class-woocommerce-lifecycle.php:121
 msgid "Hosting suspended on Zinn®."

@@ -461,21 +461,43 @@ msgstr "Inauza kutoka"
 msgid "Settings"
 msgstr "Mipangilio"
 
-#: includes/class-settings.php:533
+#. translators: %s: the reseller programme status, e.g. "pending".
+#: includes/class-settings.php:566
+#, php-format
+msgid "Your reseller programme is \"%s\", so it cannot sell yet. Check your Zinn® dashboard."
+msgstr "Mpango wako wa muuzaji tena ni \"%s\", kwa hivyo hauwezi kuuza bado. Angalia dashibodi yako ya Zinn®."
+
+#: includes/class-settings.php:571
+msgid "The plugin's permission list (api-permissions.json) is missing, so the key's permissions could not be checked. Reinstall the plugin."
+msgstr "Orodha ya ruhusa za programu-jalizi (api-permissions.json) haipatikani, kwa hivyo ruhusa za ufunguo hazikuweza kuangaliwa. Sakinisha tena programu-jalizi."
+
+#. translators: 1: how many permissions are missing, 2: their names, comma separated.
+#: includes/class-settings.php:578
+#, php-format
+msgid "This API key is missing %1$d permission the plugin uses: %2$s. Create a key that has it in your Zinn® dashboard (Settings, API keys)."
+msgid_plural "This API key is missing %1$d permissions the plugin uses: %2$s. Create a key that has them in your Zinn® dashboard (Settings, API keys)."
+msgstr[0] "Ufunguo huu wa API unakosa ruhusa %1$d ambayo programu-jalizi inatumia: %2$s. Unda ufunguo ulio nayo kwenye dashibodi yako ya Zinn® (Mipangilio, Vifunguo vya API)."
+msgstr[1] "Ufunguo huu wa API unakosa ruhusa %1$d ambazo programu-jalizi hutumia: %2$s. Unda ufunguo ulio nazo kwenye dashibodi yako ya Zinn® (Mipangilio, Vifunguo vya API)."
+
+#: includes/class-settings.php:607
 msgid "No API key yet, so nothing is connected."
 msgstr "Bado hakuna ufunguo wa API, kwa hivyo hakuna kilichounganishwa."
 
 #. translators: %s: error message returned by the hosting API.
-#: includes/class-settings.php:541
+#: includes/class-settings.php:616
 #, php-format
 msgid "Not connected: %s"
 msgstr "Haijaunganishwa: %s"
 
+#: includes/class-settings.php:624
+msgid "Connected, but orders will fail:"
+msgstr "Imeunganishwa, lakini maagizo hayatafaulu:"
+
 #. translators: %s: the reseller programme status, e.g. "active".
-#: includes/class-settings.php:551
+#: includes/class-settings.php:635
 #, php-format
-msgid "Connected. Your reseller programme is %s."
-msgstr "Imeunganishwa. Mpango wako wa muuzaji ni %s."
+msgid "Connected. Your reseller programme is %s, and this key has every permission the plugin uses."
+msgstr "Imeunganishwa. Mpango wako wa muuzaji tena ni %s, na ufunguo huu una kila ruhusa ambayo programu-jalizi hutumia."
 
 #: includes/class-woocommerce-lifecycle.php:121
 msgid "Hosting suspended on Zinn®."

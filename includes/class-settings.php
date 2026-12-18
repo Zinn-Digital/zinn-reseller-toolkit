@@ -519,12 +519,86 @@ class Settings {
 
 
 	/**
-	 * Show whether the key actually works, by making a real call.
+	 * The permissions this toolkit uses, read from `api-permissions.json` beside the plugin
+	 * (the ONE list, P7-206; the same file the WHMCS and HostBill modules read).
 	 *
-	 * ⛔⛔ A LIVE CALL, not a "key is not empty" check. A settings screen that says
-	 * "Connected" because a string is present is the single most misleading thing this
-	 * plugin could show: the reseller walks away believing it works and finds out at the
-	 * first paid order. This asks the API who we are and prints what it said.
+	 * @param string $file Path to the list; defaults to the copy shipped with the plugin.
+	 * @return list<string>|null Null when the list is missing or unreadable.
+	 */
+	public static function needed_permissions( string $file = '' ): ?array {
+		$file = '' !== $file ? $file : dirname( __DIR__ ) . '/api-permissions.json';
+		if ( ! is_readable( $file ) ) {
+			return null;
+		}
+		$listing = json_decode( (string) file_get_contents( $file ), true ); // phpcs:ignore WordPress.WP.AlternativeFunctions.file_get_contents_file_get_contents -- a local file shipped with the plugin.
+		if ( ! is_array( $listing ) || ! isset( $listing['calls'] ) || ! is_array( $listing['calls'] ) ) {
+			return null;
+		}
+		$needed = array();
+		foreach ( $listing['calls'] as $call ) {
+			foreach ( (array) ( $call['needs'] ?? array() ) as $permission ) {
+				$needed[ (string) $permission ] = true;
+			}
+		}
+		$names = array_keys( $needed );
+		sort( $names );
+		return $names;
+	}
+
+	/**
+	 * The connection test's answer, from what the platform said (P7-212).
+	 *
+	 * Two questions, both answered plainly: can the programme sell (`can_sell`), and does this
+	 * key hold every permission the toolkit uses (`GET /v1/api-keys/current` scopes against
+	 * `api-permissions.json`). Reading only `status` said "Connected" to a key that lacked
+	 * `org.create`, and the first paid order failed.
+	 *
+	 * @param array<string,mixed> $program `GET /v1/reseller/program`.
+	 * @param array<string,mixed> $key     `GET /v1/api-keys/current`.
+	 * @param list<string>|null   $needed  The toolkit's permission list, or null if missing.
+	 * @return array{ok:bool,problems:list<string>}
+	 */
+	public static function connection_verdict( array $program, array $key, ?array $needed ): array {
+		$problems = array();
+		if ( empty( $program['can_sell'] ) ) {
+			$problems[] = sprintf(
+				/* translators: %s: the reseller programme status, e.g. "pending". */
+				__( 'Your reseller programme is "%s", so it cannot sell yet. Check your Zinn® dashboard.', 'zinn-reseller' ),
+				isset( $program['status'] ) ? (string) $program['status'] : ''
+			);
+		}
+		if ( null === $needed ) {
+			$problems[] = __( 'The plugin\'s permission list (api-permissions.json) is missing, so the key\'s permissions could not be checked. Reinstall the plugin.', 'zinn-reseller' );
+		} else {
+			$scopes  = array_map( 'strval', (array) ( $key['scopes'] ?? array() ) );
+			$missing = array_values( array_diff( $needed, $scopes ) );
+			if ( array() !== $missing ) {
+				$problems[] = sprintf(
+					/* translators: 1: how many permissions are missing, 2: their names, comma separated. */
+					_n(
+						'This API key is missing %1$d permission the plugin uses: %2$s. Create a key that has it in your Zinn® dashboard (Settings, API keys).',
+						'This API key is missing %1$d permissions the plugin uses: %2$s. Create a key that has them in your Zinn® dashboard (Settings, API keys).',
+						count( $missing ),
+						'zinn-reseller'
+					),
+					count( $missing ),
+					implode( ', ', $missing )
+				);
+			}
+		}
+		return array(
+			'ok'       => array() === $problems,
+			'problems' => $problems,
+		);
+	}
+
+	/**
+	 * Show whether the key actually works, by making real calls.
+	 *
+	 * ⛔⛔ LIVE CALLS, not a "key is not empty" check, and not "the programme answered" either:
+	 * the key must also hold every permission the toolkit uses, or the first paid order fails.
+	 * Each missing permission is named (P7-212, the same check as the WHMCS and HostBill
+	 * modules' Test connection).
 	 *
 	 * @return void
 	 */
@@ -533,22 +607,32 @@ class Settings {
 			echo '<p>' . esc_html__( 'No API key yet, so nothing is connected.', 'zinn-reseller' ) . '</p>';
 			return;
 		}
-		$result = Client::get( '/v1/reseller/program', array(), false );
-		if ( is_wp_error( $result ) ) {
+		$program = Client::get( '/v1/reseller/program', array(), false );
+		$key     = is_wp_error( $program ) ? $program : Client::get( '/v1/api-keys/current', array(), false );
+		if ( is_wp_error( $key ) ) {
 			echo '<p style="color:#b32d2e">' . esc_html(
 				sprintf(
 					/* translators: %s: error message returned by the hosting API. */
 					__( 'Not connected: %s', 'zinn-reseller' ),
-					$result->get_error_message()
+					$key->get_error_message()
 				)
 			) . '</p>';
 			return;
 		}
-		$status = isset( $result['status'] ) ? (string) $result['status'] : '';
+		$verdict = self::connection_verdict( (array) $program, (array) $key, self::needed_permissions() );
+		if ( ! $verdict['ok'] ) {
+			echo '<p style="color:#b32d2e">' . esc_html__( 'Connected, but orders will fail:', 'zinn-reseller' ) . '</p><ul>';
+			foreach ( $verdict['problems'] as $problem ) {
+				echo '<li>' . esc_html( $problem ) . '</li>';
+			}
+			echo '</ul>';
+			return;
+		}
+		$status = isset( $program['status'] ) ? (string) $program['status'] : '';
 		echo '<p style="color:#008a20">' . esc_html(
 			sprintf(
 				/* translators: %s: the reseller programme status, e.g. "active". */
-				__( 'Connected. Your reseller programme is %s.', 'zinn-reseller' ),
+				__( 'Connected. Your reseller programme is %s, and this key has every permission the plugin uses.', 'zinn-reseller' ),
 				$status
 			)
 		) . '</p>';

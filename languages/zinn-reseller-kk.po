@@ -461,21 +461,43 @@ msgstr "Сату орны"
 msgid "Settings"
 msgstr "Баптаулар"
 
-#: includes/class-settings.php:533
+#. translators: %s: the reseller programme status, e.g. "pending".
+#: includes/class-settings.php:566
+#, php-format
+msgid "Your reseller programme is \"%s\", so it cannot sell yet. Check your Zinn® dashboard."
+msgstr "Сіздің қайта сатушы бағдарламаңыз — «%s», сондықтан ол әлі сата алмайды. Zinn® басқару тақтасын тексеріңіз."
+
+#: includes/class-settings.php:571
+msgid "The plugin's permission list (api-permissions.json) is missing, so the key's permissions could not be checked. Reinstall the plugin."
+msgstr "Плагиннің рұқсаттар тізімі (api-permissions.json) жоқ, сондықтан кілттің рұқсаттарын тексеру мүмкін болмады. Плагинді қайта орнатыңыз."
+
+#. translators: 1: how many permissions are missing, 2: their names, comma separated.
+#: includes/class-settings.php:578
+#, php-format
+msgid "This API key is missing %1$d permission the plugin uses: %2$s. Create a key that has it in your Zinn® dashboard (Settings, API keys)."
+msgid_plural "This API key is missing %1$d permissions the plugin uses: %2$s. Create a key that has them in your Zinn® dashboard (Settings, API keys)."
+msgstr[0] "Бұл API кілтінде плагин пайдаланатын %1$d рұқсат жоқ: %2$s. Өзіңіздің Zinn® басқару тақтасында (Параметрлер, API кілттері) осы рұқсаты бар кілтті жасаңыз."
+msgstr[1] "Бұл API кілтінде плагин пайдаланатын %1$d рұқсат жоқ: %2$s. Олар бар кілтті өзіңіздің Zinn® басқару тақтасында (Параметрлер, API кілттері) жасаңыз."
+
+#: includes/class-settings.php:607
 msgid "No API key yet, so nothing is connected."
 msgstr "Әзірше API кілті жоқ, сондықтан ештеңе қосылмаған."
 
 #. translators: %s: error message returned by the hosting API.
-#: includes/class-settings.php:541
+#: includes/class-settings.php:616
 #, php-format
 msgid "Not connected: %s"
 msgstr "Байланыспаған: %s"
 
+#: includes/class-settings.php:624
+msgid "Connected, but orders will fail:"
+msgstr "Қосылды, бірақ тапсырыстар орындалмайды:"
+
 #. translators: %s: the reseller programme status, e.g. "active".
-#: includes/class-settings.php:551
+#: includes/class-settings.php:635
 #, php-format
-msgid "Connected. Your reseller programme is %s."
-msgstr "Қосылды. Сіздің дилерлік бағдарламаңыз — %s."
+msgid "Connected. Your reseller programme is %s, and this key has every permission the plugin uses."
+msgstr "Қосылды. Сіздің қайта сатушы бағдарламаңыз — %s және бұл кілтте плагин пайдаланатын барлық рұқсат бар."
 
 #: includes/class-woocommerce-lifecycle.php:121
 msgid "Hosting suspended on Zinn®."

@@ -465,21 +465,45 @@ msgstr "Prodej od"
 msgid "Settings"
 msgstr "Nastavení"
 
-#: includes/class-settings.php:533
+#. translators: %s: the reseller programme status, e.g. "pending".
+#: includes/class-settings.php:566
+#, php-format
+msgid "Your reseller programme is \"%s\", so it cannot sell yet. Check your Zinn® dashboard."
+msgstr "Váš program prodejce je „%s“, takže zatím nemůže prodávat. Zkontrolujte svou nástěnku Zinn®."
+
+#: includes/class-settings.php:571
+msgid "The plugin's permission list (api-permissions.json) is missing, so the key's permissions could not be checked. Reinstall the plugin."
+msgstr "Seznam oprávnění zásuvného modulu (api-permissions.json) chybí, proto nebylo možné zkontrolovat oprávnění klíče. Přeinstalujte zásuvný modul."
+
+#. translators: 1: how many permissions are missing, 2: their names, comma separated.
+#: includes/class-settings.php:578
+#, php-format
+msgid "This API key is missing %1$d permission the plugin uses: %2$s. Create a key that has it in your Zinn® dashboard (Settings, API keys)."
+msgid_plural "This API key is missing %1$d permissions the plugin uses: %2$s. Create a key that has them in your Zinn® dashboard (Settings, API keys)."
+msgstr[0] "Tomuto klíči API chybí %1$d oprávnění, které zásuvný modul využívá: %2$s. Vytvořte klíč, který jej obsahuje, na své nástěnce Zinn® (Nastavení, Klíče API)."
+msgstr[1] "Tento klíč API postrádá %1$d oprávnění, která zásuvný modul používá: %2$s. Vytvořte klíč, který je má, ve své nástěnce Zinn® (Nastavení, Klíče API)."
+msgstr[2] "Tento klíč API postrádá %1$d oprávnění, která zásuvný modul používá: %2$s. Vytvořte klíč, který je má, ve své nástěnce Zinn® (Nastavení, Klíče API)."
+msgstr[3] "Tomuto klíči API chybí %1$d oprávnění, která zásuvný modul používá: %2$s. Vytvořte klíč, který je má, na své nástěnce Zinn® (Nastavení, Klíče API)."
+
+#: includes/class-settings.php:607
 msgid "No API key yet, so nothing is connected."
 msgstr "Zatím žádný klíč API, takže není nic připojeno."
 
 #. translators: %s: error message returned by the hosting API.
-#: includes/class-settings.php:541
+#: includes/class-settings.php:616
 #, php-format
 msgid "Not connected: %s"
 msgstr "Nepřipojeno: %s"
 
+#: includes/class-settings.php:624
+msgid "Connected, but orders will fail:"
+msgstr "Připojeno, ale objednávky selžou:"
+
 #. translators: %s: the reseller programme status, e.g. "active".
-#: includes/class-settings.php:551
+#: includes/class-settings.php:635
 #, php-format
-msgid "Connected. Your reseller programme is %s."
-msgstr "Připojeno. Váš prodejní program je %s."
+msgid "Connected. Your reseller programme is %s, and this key has every permission the plugin uses."
+msgstr "Připojeno. Váš program pro prodejce je %s a tento klíč má všechna oprávnění, která zásuvný modul používá."
 
 #: includes/class-woocommerce-lifecycle.php:121
 msgid "Hosting suspended on Zinn®."

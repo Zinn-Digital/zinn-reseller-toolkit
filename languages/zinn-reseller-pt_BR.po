@@ -463,21 +463,44 @@ msgstr "Vendendo de"
 msgid "Settings"
 msgstr "Configurações"
 
-#: includes/class-settings.php:533
+#. translators: %s: the reseller programme status, e.g. "pending".
+#: includes/class-settings.php:566
+#, php-format
+msgid "Your reseller programme is \"%s\", so it cannot sell yet. Check your Zinn® dashboard."
+msgstr "O seu programa de revendedor está como \"%s\", portanto ainda não pode vender. Verifique o seu painel do Zinn®."
+
+#: includes/class-settings.php:571
+msgid "The plugin's permission list (api-permissions.json) is missing, so the key's permissions could not be checked. Reinstall the plugin."
+msgstr "A lista de permissões do plugin (api-permissions.json) está ausente, portanto, as permissões da chave não puderam ser verificadas. Reinstale o plugin."
+
+#. translators: 1: how many permissions are missing, 2: their names, comma separated.
+#: includes/class-settings.php:578
+#, php-format
+msgid "This API key is missing %1$d permission the plugin uses: %2$s. Create a key that has it in your Zinn® dashboard (Settings, API keys)."
+msgid_plural "This API key is missing %1$d permissions the plugin uses: %2$s. Create a key that has them in your Zinn® dashboard (Settings, API keys)."
+msgstr[0] "Esta chave de API não tem %1$d permissão usada pelo plugin: %2$s. Crie uma chave que a tenha em seu painel do Zinn® (Configurações, Chaves de API)."
+msgstr[1] "Esta chave de API não possui %1$d permissões usadas pelo plugin: %2$s. Crie uma chave que as possua em seu painel do Zinn® (Configurações, Chaves de API)."
+msgstr[2] "Faltam a esta chave de API %1$d permissões que o plugin utiliza: %2$s. Crie uma chave que as contenha em seu painel Zinn® (Configurações, Chaves de API)."
+
+#: includes/class-settings.php:607
 msgid "No API key yet, so nothing is connected."
 msgstr "Ainda não há chave de API, portanto nada está conectado."
 
 #. translators: %s: error message returned by the hosting API.
-#: includes/class-settings.php:541
+#: includes/class-settings.php:616
 #, php-format
 msgid "Not connected: %s"
 msgstr "Não conectado: %s"
 
+#: includes/class-settings.php:624
+msgid "Connected, but orders will fail:"
+msgstr "Conectado, mas os pedidos falharão:"
+
 #. translators: %s: the reseller programme status, e.g. "active".
-#: includes/class-settings.php:551
+#: includes/class-settings.php:635
 #, php-format
-msgid "Connected. Your reseller programme is %s."
-msgstr "Conectado. Seu programa de revendedor é %s."
+msgid "Connected. Your reseller programme is %s, and this key has every permission the plugin uses."
+msgstr "Conectado. Seu programa de revendedor é %s, e esta chave tem todas as permissões que o plugin usa."
 
 #: includes/class-woocommerce-lifecycle.php:121
 msgid "Hosting suspended on Zinn®."

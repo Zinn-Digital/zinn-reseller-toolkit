@@ -7,7 +7,7 @@ Tags: hosting, reseller, domains, woocommerce, api
 Requires at least: 6.6
 Tested up to: 7.2
 Requires PHP: 8.2
-Stable tag: 1.7.40
+Stable tag: 1.7.41
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -213,6 +213,10 @@ Yes. Settings are per site, and uninstalling clears them on every site in the ne
 3. A WooCommerce order: the Zinn® hosting panel shows what provisioning did, or why it did not.
 
 == Changelog ==
+
+= 1.7.41 =
+* The connection status now checks that the API key holds every permission the plugin uses,
+  and names each missing one, and says when the reseller programme cannot sell yet.
 
 = 1.7.40 =
 * Signed webhook receiver (verify + envelope unwrap) for Zinn Digital® service events.

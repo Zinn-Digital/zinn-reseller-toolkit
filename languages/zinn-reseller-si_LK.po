@@ -461,21 +461,43 @@ msgstr "විකිණීම ආරම්භය"
 msgid "Settings"
 msgstr "සැකසුම්"
 
-#: includes/class-settings.php:533
+#. translators: %s: the reseller programme status, e.g. "pending".
+#: includes/class-settings.php:566
+#, php-format
+msgid "Your reseller programme is \"%s\", so it cannot sell yet. Check your Zinn® dashboard."
+msgstr "ඔබගේ නැවත විකුණුම්කරු වැඩසටහන \"%s\" වේ, එබැවින් එයට තවමත් විකිණීමට නොහැක. ඔබගේ Zinn® උපකරණ පුවරුව පරීක්ෂා කරන්න."
+
+#: includes/class-settings.php:571
+msgid "The plugin's permission list (api-permissions.json) is missing, so the key's permissions could not be checked. Reinstall the plugin."
+msgstr "ප්ලගිනයේ අවසර ලැයිස්තුව (api-permissions.json) නොමැත, එබැවින් යතුරේ අවසර පරීක්ෂා කිරීමට නොහැකි විය. ප්ලගිනය නැවත ස්ථාපනය කරන්න."
+
+#. translators: 1: how many permissions are missing, 2: their names, comma separated.
+#: includes/class-settings.php:578
+#, php-format
+msgid "This API key is missing %1$d permission the plugin uses: %2$s. Create a key that has it in your Zinn® dashboard (Settings, API keys)."
+msgid_plural "This API key is missing %1$d permissions the plugin uses: %2$s. Create a key that has them in your Zinn® dashboard (Settings, API keys)."
+msgstr[0] "මෙම API යතුරෙහි ප්ලගිනය භාවිතා කරන අවසර %1$d ක් නොමැත: %2$s. ඔබගේ Zinn® උපකරණ පුවරුවෙහි (සැකසීම්, API යතුරු) එය සහිත යතුරක් සාදන්න."
+msgstr[1] "මෙම API යතුරේ ප්ලගිනය භාවිතා කරන අවසර %1$dක් මඟහැරී ඇත: %2$s. ඔබගේ Zinn® උපකරණ පුවරුවේ (සැකසීම්, API යතුරු) ඒවා සහිත යතුරක් සාදන්න."
+
+#: includes/class-settings.php:607
 msgid "No API key yet, so nothing is connected."
 msgstr "තවමත් API යතුරක් නොමැත, එබැවින් කිසිවක් සම්බන්ධ කර නොමැත."
 
 #. translators: %s: error message returned by the hosting API.
-#: includes/class-settings.php:541
+#: includes/class-settings.php:616
 #, php-format
 msgid "Not connected: %s"
 msgstr "සම්බන්ධ වී නොමැත: %s"
 
+#: includes/class-settings.php:624
+msgid "Connected, but orders will fail:"
+msgstr "සම්බන්ධ විය, නමුත් ඇණවුම් අසාර්ථක වනු ඇත:"
+
 #. translators: %s: the reseller programme status, e.g. "active".
-#: includes/class-settings.php:551
+#: includes/class-settings.php:635
 #, php-format
-msgid "Connected. Your reseller programme is %s."
-msgstr "සම්බන්ධ විය. ඔබගේ නැවත විකිණුම්කරුගේ වැඩසටහන %s වේ."
+msgid "Connected. Your reseller programme is %s, and this key has every permission the plugin uses."
+msgstr "සම්බන්ධ විය. ඔබගේ නැවත විකුණුම්කරු වැඩසටහන %s වන අතර, මෙම යතුර සතුව ප්ලගිනය භාවිතා කරන සෑම අවසරයක්ම ඇත."
 
 #: includes/class-woocommerce-lifecycle.php:121
 msgid "Hosting suspended on Zinn®."

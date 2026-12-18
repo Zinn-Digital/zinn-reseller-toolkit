@@ -459,21 +459,42 @@ msgstr "판매처"
 msgid "Settings"
 msgstr "설정"
 
-#: includes/class-settings.php:533
+#. translators: %s: the reseller programme status, e.g. "pending".
+#: includes/class-settings.php:566
+#, php-format
+msgid "Your reseller programme is \"%s\", so it cannot sell yet. Check your Zinn® dashboard."
+msgstr "귀하의 리셀러 프로그램이 \"%s\" 상태이므로 아직 판매할 수 없습니다. Zinn® 대시보드를 확인하십시오."
+
+#: includes/class-settings.php:571
+msgid "The plugin's permission list (api-permissions.json) is missing, so the key's permissions could not be checked. Reinstall the plugin."
+msgstr "플러그인의 권한 목록(api-permissions.json)이 없으므로 키의 권한을 확인할 수 없습니다. 플러그인을 다시 설치해 주세요."
+
+#. translators: 1: how many permissions are missing, 2: their names, comma separated.
+#: includes/class-settings.php:578
+#, php-format
+msgid "This API key is missing %1$d permission the plugin uses: %2$s. Create a key that has it in your Zinn® dashboard (Settings, API keys)."
+msgid_plural "This API key is missing %1$d permissions the plugin uses: %2$s. Create a key that has them in your Zinn® dashboard (Settings, API keys)."
+msgstr[0] "이 API 키에는 플러그인이 사용하는 %1$d개의 권한이 누락되었습니다: %2$s. Zinn® 대시보드(설정, API 키)에서 해당 권한이 있는 키를 생성하십시오."
+
+#: includes/class-settings.php:607
 msgid "No API key yet, so nothing is connected."
 msgstr "아직 API 키가 없으므로 아무것도 연결되지 않았습니다."
 
 #. translators: %s: error message returned by the hosting API.
-#: includes/class-settings.php:541
+#: includes/class-settings.php:616
 #, php-format
 msgid "Not connected: %s"
 msgstr "연결되지 않음: %s"
 
+#: includes/class-settings.php:624
+msgid "Connected, but orders will fail:"
+msgstr "연결되었지만 주문 처리에 실패합니다:"
+
 #. translators: %s: the reseller programme status, e.g. "active".
-#: includes/class-settings.php:551
+#: includes/class-settings.php:635
 #, php-format
-msgid "Connected. Your reseller programme is %s."
-msgstr "연결되었습니다. 리셀러 프로그램은 %s입니다."
+msgid "Connected. Your reseller programme is %s, and this key has every permission the plugin uses."
+msgstr "연결되었습니다. 귀하의 리셀러 프로그램은 %s이며, 이 키에는 플러그인이 사용하는 모든 권한이 있습니다."
 
 #: includes/class-woocommerce-lifecycle.php:121
 msgid "Hosting suspended on Zinn®."

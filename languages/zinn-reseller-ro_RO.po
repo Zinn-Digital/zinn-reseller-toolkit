@@ -463,21 +463,44 @@ msgstr "Vânzare de la"
 msgid "Settings"
 msgstr "Setări"
 
-#: includes/class-settings.php:533
+#. translators: %s: the reseller programme status, e.g. "pending".
+#: includes/class-settings.php:566
+#, php-format
+msgid "Your reseller programme is \"%s\", so it cannot sell yet. Check your Zinn® dashboard."
+msgstr "Programul tău de revânzător este „%s”, așa că nu poate vinde încă. Verifică panoul de control Zinn®."
+
+#: includes/class-settings.php:571
+msgid "The plugin's permission list (api-permissions.json) is missing, so the key's permissions could not be checked. Reinstall the plugin."
+msgstr "Lista de permisiuni a modulului (api-permissions.json) lipsește, așa că permisiunile cheii nu au putut fi verificate. Reinstalează modulul."
+
+#. translators: 1: how many permissions are missing, 2: their names, comma separated.
+#: includes/class-settings.php:578
+#, php-format
+msgid "This API key is missing %1$d permission the plugin uses: %2$s. Create a key that has it in your Zinn® dashboard (Settings, API keys)."
+msgid_plural "This API key is missing %1$d permissions the plugin uses: %2$s. Create a key that has them in your Zinn® dashboard (Settings, API keys)."
+msgstr[0] "Acestei chei API îi lipsește permisiunea %1$d pe care o folosește modulul: %2$s. Creează o cheie care o conține în panoul de control Zinn® (Setări, Chei API)."
+msgstr[1] "Acestei chei API îi lipsesc %1$d permisiuni pe care modulul le folosește: %2$s. Creează o cheie care le are în panoul de control Zinn® (Setări, Chei API)."
+msgstr[2] "Acestei chei API îi lipsesc %1$d de permisiuni pe care le folosește modulul: %2$s. Creează o cheie care le are în panoul tău de control Zinn® (Setări, Chei API)."
+
+#: includes/class-settings.php:607
 msgid "No API key yet, so nothing is connected."
 msgstr "Nu există încă o cheie API, deci nimic nu este conectat."
 
 #. translators: %s: error message returned by the hosting API.
-#: includes/class-settings.php:541
+#: includes/class-settings.php:616
 #, php-format
 msgid "Not connected: %s"
 msgstr "Neconectat: %s"
 
+#: includes/class-settings.php:624
+msgid "Connected, but orders will fail:"
+msgstr "Conectat, dar comenzile vor eșua:"
+
 #. translators: %s: the reseller programme status, e.g. "active".
-#: includes/class-settings.php:551
+#: includes/class-settings.php:635
 #, php-format
-msgid "Connected. Your reseller programme is %s."
-msgstr "Conectat. Programul tău de revânzător este %s."
+msgid "Connected. Your reseller programme is %s, and this key has every permission the plugin uses."
+msgstr "Conectat. Programul tău de revânzător este %s, iar această cheie are toate permisiunile pe care le folosește modulul."
 
 #: includes/class-woocommerce-lifecycle.php:121
 msgid "Hosting suspended on Zinn®."
