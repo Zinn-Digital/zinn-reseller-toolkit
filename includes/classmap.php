@@ -17,6 +17,7 @@ return array(
 	'Zinn\\Reseller\\My_Hosting' => 'includes/class-my-hosting.php',
 	'Zinn\\Reseller\\Panel_Link' => 'includes/class-panel-link.php',
 	'Zinn\\Reseller\\Settings' => 'includes/class-settings.php',
+	'Zinn\\Reseller\\Webhook_Receiver' => 'includes/class-webhook-receiver.php',
 	'Zinn\\Reseller\\WooCommerce_Lifecycle' => 'includes/class-woocommerce-lifecycle.php',
 	'Zinn\\Reseller\\WooCommerce_Provisioning' => 'includes/class-woocommerce-provisioning.php',
 );
