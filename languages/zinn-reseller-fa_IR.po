@@ -462,39 +462,43 @@ msgid "Settings"
 msgstr "تنظیمات"
 
 #. translators: %s: the reseller programme status, e.g. "pending".
-#: includes/class-settings.php:566
+#: includes/class-settings.php:567
 #, php-format
 msgid "Your reseller programme is \"%s\", so it cannot sell yet. Check your Zinn® dashboard."
 msgstr "برنامه نماینده فروش شما «%s» است، بنابراین هنوز نمی‌تواند بفروشد. پیشخوان Zinn® خود را بررسی کنید."
 
-#: includes/class-settings.php:571
+#: includes/class-settings.php:574
+msgid "You have no reseller plan yet, so your first order will be refused (\"This organization has no hosting plan\"). Choose a reseller plan in your Zinn® dashboard, then test again."
+msgstr "شما هنوز هیچ طرح نماینده فروش ندارید، بنابراین اولین سفارش شما رد خواهد شد («This organization has no hosting plan»). یک طرح نماینده فروش را در پیشخوان Zinn® خود انتخاب کنید، سپس دوباره آزمایش کنید."
+
+#: includes/class-settings.php:577
 msgid "The plugin's permission list (api-permissions.json) is missing, so the key's permissions could not be checked. Reinstall the plugin."
 msgstr "فهرست مجوزهای افزونه (api-permissions.json) وجود ندارد، بنابراین بررسی مجوزهای کلید امکان‌پذیر نبود. افزونه را دوباره نصب کنید."
 
 #. translators: 1: how many permissions are missing, 2: their names, comma separated.
-#: includes/class-settings.php:578
+#: includes/class-settings.php:584
 #, php-format
 msgid "This API key is missing %1$d permission the plugin uses: %2$s. Create a key that has it in your Zinn® dashboard (Settings, API keys)."
 msgid_plural "This API key is missing %1$d permissions the plugin uses: %2$s. Create a key that has them in your Zinn® dashboard (Settings, API keys)."
 msgstr[0] "این کلید API فاقد %1$d مجوزی است که افزونه استفاده می‌کند: %2$s. در پیشخوان Zinn® خود (تنظیمات، کلیدهای API) کلیدی ایجاد کنید که دارای آن باشد."
 msgstr[1] "این کلید API فاقد %1$d مجوزی است که افزونه استفاده می‌کند: %2$s. کلیدی دارای این مجوزها در پیشخوان Zinn® خود (تنظیمات، کلیدهای API) ایجاد کنید."
 
-#: includes/class-settings.php:607
+#: includes/class-settings.php:613
 msgid "No API key yet, so nothing is connected."
 msgstr "هنوز کلید API وجود ندارد، بنابراین چیزی متصل نیست."
 
 #. translators: %s: error message returned by the hosting API.
-#: includes/class-settings.php:616
+#: includes/class-settings.php:622
 #, php-format
 msgid "Not connected: %s"
 msgstr "متصل نیست: %s"
 
-#: includes/class-settings.php:624
+#: includes/class-settings.php:630
 msgid "Connected, but orders will fail:"
 msgstr "متصل است، اما سفارش‌ها با شکست مواجه خواهند شد:"
 
 #. translators: %s: the reseller programme status, e.g. "active".
-#: includes/class-settings.php:635
+#: includes/class-settings.php:641
 #, php-format
 msgid "Connected. Your reseller programme is %s, and this key has every permission the plugin uses."
 msgstr "متصل شد. برنامه نماینده فروش شما %s است و این کلید تمام مجوزهایی را که افزونه استفاده می‌کند دارد."

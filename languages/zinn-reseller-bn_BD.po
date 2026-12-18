@@ -462,39 +462,43 @@ msgid "Settings"
 msgstr "সেটিংস"
 
 #. translators: %s: the reseller programme status, e.g. "pending".
-#: includes/class-settings.php:566
+#: includes/class-settings.php:567
 #, php-format
 msgid "Your reseller programme is \"%s\", so it cannot sell yet. Check your Zinn® dashboard."
 msgstr "আপনার রিসেলার প্রোগ্রামটি \"%s\", তাই এটি এখনও বিক্রি করতে পারছে না। আপনার Zinn® ড্যাশবোর্ড দেখুন।"
 
-#: includes/class-settings.php:571
+#: includes/class-settings.php:574
+msgid "You have no reseller plan yet, so your first order will be refused (\"This organization has no hosting plan\"). Choose a reseller plan in your Zinn® dashboard, then test again."
+msgstr "আপনার এখনও কোনো রিসেলার প্ল্যান নেই, তাই আপনার প্রথম অর্ডারটি প্রত্যাখ্যান করা হবে (\"This organization has no hosting plan\")। আপনার Zinn® ড্যাশবোর্ডে একটি রিসেলার প্ল্যান বেছে নিন, তারপর আবার পরীক্ষা করুন।"
+
+#: includes/class-settings.php:577
 msgid "The plugin's permission list (api-permissions.json) is missing, so the key's permissions could not be checked. Reinstall the plugin."
 msgstr "প্লাগইনটির অনুমতির তালিকা (api-permissions.json) অনুপস্থিত, তাই কীটির অনুমতি পরীক্ষা করা যায়নি। প্লাগইনটি পুনরায় ইনস্টল করুন।"
 
 #. translators: 1: how many permissions are missing, 2: their names, comma separated.
-#: includes/class-settings.php:578
+#: includes/class-settings.php:584
 #, php-format
 msgid "This API key is missing %1$d permission the plugin uses: %2$s. Create a key that has it in your Zinn® dashboard (Settings, API keys)."
 msgid_plural "This API key is missing %1$d permissions the plugin uses: %2$s. Create a key that has them in your Zinn® dashboard (Settings, API keys)."
 msgstr[0] "এই API কী-তে প্লাগইন কর্তৃক ব্যবহৃত %1$dটি অনুমতির অভাব রয়েছে: %2$s। আপনার Zinn® ড্যাশবোর্ডে (সেটিংস, API কীসমূহ) এটি অন্তর্ভুক্ত করে একটি কী তৈরি করুন।"
 msgstr[1] "এই API কী-তে প্লাগইন ব্যবহার করে এমন %1$dটি অনুমতির ঘাটতি রয়েছে: %2$s। আপনার Zinn® ড্যাশবোর্ডে (সেটিংস, API কীসমূহ) সেগুলি অন্তর্ভুক্ত করে একটি কী তৈরি করুন।"
 
-#: includes/class-settings.php:607
+#: includes/class-settings.php:613
 msgid "No API key yet, so nothing is connected."
 msgstr "এখনও কোনও API কী নেই, তাই কোনও কিছুই সংযুক্ত নয়।"
 
 #. translators: %s: error message returned by the hosting API.
-#: includes/class-settings.php:616
+#: includes/class-settings.php:622
 #, php-format
 msgid "Not connected: %s"
 msgstr "সংযুক্ত নয়: %s"
 
-#: includes/class-settings.php:624
+#: includes/class-settings.php:630
 msgid "Connected, but orders will fail:"
 msgstr "সংযুক্ত, কিন্তু অর্ডার ব্যর্থ হবে:"
 
 #. translators: %s: the reseller programme status, e.g. "active".
-#: includes/class-settings.php:635
+#: includes/class-settings.php:641
 #, php-format
 msgid "Connected. Your reseller programme is %s, and this key has every permission the plugin uses."
 msgstr "সংযুক্ত হয়েছে। আপনার রিসেলার প্রোগ্রাম হলো %s, এবং এই কীতে প্লাগইন ব্যবহার করে এমন প্রতিটি অনুমতি রয়েছে।"

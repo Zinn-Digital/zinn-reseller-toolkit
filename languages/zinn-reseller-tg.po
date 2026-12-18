@@ -462,39 +462,43 @@ msgid "Settings"
 msgstr "Танзимот"
 
 #. translators: %s: the reseller programme status, e.g. "pending".
-#: includes/class-settings.php:566
+#: includes/class-settings.php:567
 #, php-format
 msgid "Your reseller programme is \"%s\", so it cannot sell yet. Check your Zinn® dashboard."
 msgstr "Барномаи бозфурӯшандаи шумо «%s» мебошад, бинобар ин он ҳоло наметавонад фурӯшад. Лавҳаи идоракунии Zinn®-и худро санҷед."
 
-#: includes/class-settings.php:571
+#: includes/class-settings.php:574
+msgid "You have no reseller plan yet, so your first order will be refused (\"This organization has no hosting plan\"). Choose a reseller plan in your Zinn® dashboard, then test again."
+msgstr "Шумо то ҳол тарофаи бозфурӯшанда надоред, бинобар ин фармоиши аввалини шумо рад карда мешавад («Ин созмон тарофаи хостинг надорад»). Дар лавҳаи идоракунии Zinn®-и худ тарофаи бозфурӯшандаро интихоб кунед, сипас дубора санҷед."
+
+#: includes/class-settings.php:577
 msgid "The plugin's permission list (api-permissions.json) is missing, so the key's permissions could not be checked. Reinstall the plugin."
 msgstr "Рӯйхати иҷозатҳои плагин (api-permissions.json) мавҷуд нест, бинобар ин иҷозатҳои калидро санҷидан имконнопазир буд. Плагинро аз нав насб кунед."
 
 #. translators: 1: how many permissions are missing, 2: their names, comma separated.
-#: includes/class-settings.php:578
+#: includes/class-settings.php:584
 #, php-format
 msgid "This API key is missing %1$d permission the plugin uses: %2$s. Create a key that has it in your Zinn® dashboard (Settings, API keys)."
 msgid_plural "This API key is missing %1$d permissions the plugin uses: %2$s. Create a key that has them in your Zinn® dashboard (Settings, API keys)."
 msgstr[0] "Дар ин калиди API %1$d иҷозате, ки плагин истифода мебарад, намерасад: %2$s. Дар лавҳаи идоракунии Zinn®-и худ (Танзимот, Калидҳои API) калидеро созед, ки онро дорад."
 msgstr[1] "Дар ин калиди API %1$d иҷозатҳое, ки плагин истифода мебарад, намерасанд: %2$s. Калидеро, ки дорои инҳо мебошад, дар лавҳаи идоракунии Zinn®-и худ (Танзимот, Калидҳои API) созед."
 
-#: includes/class-settings.php:607
+#: includes/class-settings.php:613
 msgid "No API key yet, so nothing is connected."
 msgstr "Ҳанӯз калиди API нест, бинобар ин чизе пайваст нашудааст."
 
 #. translators: %s: error message returned by the hosting API.
-#: includes/class-settings.php:616
+#: includes/class-settings.php:622
 #, php-format
 msgid "Not connected: %s"
 msgstr "Пайваст нашудааст: %s"
 
-#: includes/class-settings.php:624
+#: includes/class-settings.php:630
 msgid "Connected, but orders will fail:"
 msgstr "Пайваст шуд, аммо фармоишҳо қатъ мегарданд:"
 
 #. translators: %s: the reseller programme status, e.g. "active".
-#: includes/class-settings.php:635
+#: includes/class-settings.php:641
 #, php-format
 msgid "Connected. Your reseller programme is %s, and this key has every permission the plugin uses."
 msgstr "Пайваст шуд. Барномаи бозфурӯшандаи шумо %s мебошад ва ин калид ҳамаи иҷозатҳоеро, ки плагин истифода мебарад, дорад."

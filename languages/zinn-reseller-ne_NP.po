@@ -462,39 +462,43 @@ msgid "Settings"
 msgstr "सेटिङहरू"
 
 #. translators: %s: the reseller programme status, e.g. "pending".
-#: includes/class-settings.php:566
+#: includes/class-settings.php:567
 #, php-format
 msgid "Your reseller programme is \"%s\", so it cannot sell yet. Check your Zinn® dashboard."
 msgstr "तपाईंको पुनर्विक्रेता कार्यक्रम \"%s\" छ, त्यसैले यसले अझै बेच्न सक्दैन। आफ्नो Zinn® ड्यासबोर्ड जाँच गर्नुहोस्।"
 
-#: includes/class-settings.php:571
+#: includes/class-settings.php:574
+msgid "You have no reseller plan yet, so your first order will be refused (\"This organization has no hosting plan\"). Choose a reseller plan in your Zinn® dashboard, then test again."
+msgstr "तपाईंसँग अझै कुनै पुनर्विक्रेता योजना छैन, त्यसैले तपाईंको पहिलो अर्डर अस्वीकार गरिनेछ (\"This organization has no hosting plan\")। तपाईंको Zinn® ड्यासबोर्डमा पुनर्विक्रेता योजना छान्नुहोस्, त्यसपछि फेरि परीक्षण गर्नुहोस्।"
+
+#: includes/class-settings.php:577
 msgid "The plugin's permission list (api-permissions.json) is missing, so the key's permissions could not be checked. Reinstall the plugin."
 msgstr "प्लगइनको अनुमति सूची (api-permissions.json) हराइरहेको छ, त्यसैले कुञ्जीका अनुमतिहरू जाँच गर्न सकिएन। प्लगइन पुन: स्थापना गर्नुहोस्।"
 
 #. translators: 1: how many permissions are missing, 2: their names, comma separated.
-#: includes/class-settings.php:578
+#: includes/class-settings.php:584
 #, php-format
 msgid "This API key is missing %1$d permission the plugin uses: %2$s. Create a key that has it in your Zinn® dashboard (Settings, API keys)."
 msgid_plural "This API key is missing %1$d permissions the plugin uses: %2$s. Create a key that has them in your Zinn® dashboard (Settings, API keys)."
 msgstr[0] "यो API कुञ्जीमा प्लगइनले प्रयोग गर्ने %1$d अनुमति हराइरहेको छ: %2$s। आफ्नो Zinn® ड्यासबोर्ड (सेटिङहरू, API कुञ्जीहरू) मा त्यो अनुमति भएको कुञ्जी सिर्जना गर्नुहोस्।"
 msgstr[1] "यो API कुञ्जीमा प्लगइनले प्रयोग गर्ने %1$d अनुमतिहरू छुटेका छन्: %2$s। आफ्नो Zinn® ड्यासबोर्डमा (सेटिङहरू, API कुञ्जीहरू) ती अनुमतिहरू भएको कुञ्जी सिर्जना गर्नुहोस्।"
 
-#: includes/class-settings.php:607
+#: includes/class-settings.php:613
 msgid "No API key yet, so nothing is connected."
 msgstr "अहिलेसम्म कुनै API कुञ्जी छैन, त्यसैले केही पनि जडान गरिएको छैन।"
 
 #. translators: %s: error message returned by the hosting API.
-#: includes/class-settings.php:616
+#: includes/class-settings.php:622
 #, php-format
 msgid "Not connected: %s"
 msgstr "जडान भएको छैन: %s"
 
-#: includes/class-settings.php:624
+#: includes/class-settings.php:630
 msgid "Connected, but orders will fail:"
 msgstr "जडान भयो, तर अर्डरहरू असफल हुनेछन्:"
 
 #. translators: %s: the reseller programme status, e.g. "active".
-#: includes/class-settings.php:635
+#: includes/class-settings.php:641
 #, php-format
 msgid "Connected. Your reseller programme is %s, and this key has every permission the plugin uses."
 msgstr "जडान भयो। तपाईंको पुनर्विक्रेता कार्यक्रम %s हो, र यो कुञ्जीसँग प्लगइनले प्रयोग गर्ने प्रत्येक अनुमति छ।"

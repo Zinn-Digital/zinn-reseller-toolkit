@@ -462,39 +462,43 @@ msgid "Settings"
 msgstr "Баптаулар"
 
 #. translators: %s: the reseller programme status, e.g. "pending".
-#: includes/class-settings.php:566
+#: includes/class-settings.php:567
 #, php-format
 msgid "Your reseller programme is \"%s\", so it cannot sell yet. Check your Zinn® dashboard."
 msgstr "Сіздің қайта сатушы бағдарламаңыз — «%s», сондықтан ол әлі сата алмайды. Zinn® басқару тақтасын тексеріңіз."
 
-#: includes/class-settings.php:571
+#: includes/class-settings.php:574
+msgid "You have no reseller plan yet, so your first order will be refused (\"This organization has no hosting plan\"). Choose a reseller plan in your Zinn® dashboard, then test again."
+msgstr "Сізде әлі қайта сатушы тарифі жоқ, сондықтан алғашқы тапсырысыңыз қабылданбайды («This organization has no hosting plan»). Zinn® басқару тақтасында қайта сатушы тарифін таңдап, қайта тексеріп көріңіз."
+
+#: includes/class-settings.php:577
 msgid "The plugin's permission list (api-permissions.json) is missing, so the key's permissions could not be checked. Reinstall the plugin."
 msgstr "Плагиннің рұқсаттар тізімі (api-permissions.json) жоқ, сондықтан кілттің рұқсаттарын тексеру мүмкін болмады. Плагинді қайта орнатыңыз."
 
 #. translators: 1: how many permissions are missing, 2: their names, comma separated.
-#: includes/class-settings.php:578
+#: includes/class-settings.php:584
 #, php-format
 msgid "This API key is missing %1$d permission the plugin uses: %2$s. Create a key that has it in your Zinn® dashboard (Settings, API keys)."
 msgid_plural "This API key is missing %1$d permissions the plugin uses: %2$s. Create a key that has them in your Zinn® dashboard (Settings, API keys)."
 msgstr[0] "Бұл API кілтінде плагин пайдаланатын %1$d рұқсат жоқ: %2$s. Өзіңіздің Zinn® басқару тақтасында (Параметрлер, API кілттері) осы рұқсаты бар кілтті жасаңыз."
 msgstr[1] "Бұл API кілтінде плагин пайдаланатын %1$d рұқсат жоқ: %2$s. Олар бар кілтті өзіңіздің Zinn® басқару тақтасында (Параметрлер, API кілттері) жасаңыз."
 
-#: includes/class-settings.php:607
+#: includes/class-settings.php:613
 msgid "No API key yet, so nothing is connected."
 msgstr "Әзірше API кілті жоқ, сондықтан ештеңе қосылмаған."
 
 #. translators: %s: error message returned by the hosting API.
-#: includes/class-settings.php:616
+#: includes/class-settings.php:622
 #, php-format
 msgid "Not connected: %s"
 msgstr "Байланыспаған: %s"
 
-#: includes/class-settings.php:624
+#: includes/class-settings.php:630
 msgid "Connected, but orders will fail:"
 msgstr "Қосылды, бірақ тапсырыстар орындалмайды:"
 
 #. translators: %s: the reseller programme status, e.g. "active".
-#: includes/class-settings.php:635
+#: includes/class-settings.php:641
 #, php-format
 msgid "Connected. Your reseller programme is %s, and this key has every permission the plugin uses."
 msgstr "Қосылды. Сіздің қайта сатушы бағдарламаңыз — %s және бұл кілтте плагин пайдаланатын барлық рұқсат бар."

@@ -464,17 +464,21 @@ msgid "Settings"
 msgstr "הגדרות"
 
 #. translators: %s: the reseller programme status, e.g. "pending".
-#: includes/class-settings.php:566
+#: includes/class-settings.php:567
 #, php-format
 msgid "Your reseller programme is \"%s\", so it cannot sell yet. Check your Zinn® dashboard."
 msgstr "תוכנית המשווק מורשה שלך היא \"%s\", ולכן היא עדיין אינה יכולה למכור. יש לבדוק את לוח בקרה של Zinn® שלך."
 
-#: includes/class-settings.php:571
+#: includes/class-settings.php:574
+msgid "You have no reseller plan yet, so your first order will be refused (\"This organization has no hosting plan\"). Choose a reseller plan in your Zinn® dashboard, then test again."
+msgstr "אין לך עדיין תוכנית משווק מורשה, ולכן ההזמנה הראשונה שלך תידחה (\"This organization has no hosting plan\"). יש לבחור תוכנית משווק מורשה בלוח הבקרה של Zinn®, ולאחר מכן לנסות שוב."
+
+#: includes/class-settings.php:577
 msgid "The plugin's permission list (api-permissions.json) is missing, so the key's permissions could not be checked. Reinstall the plugin."
 msgstr "רשימת ההרשאות של התוסף (api-permissions.json) חסרה, ולכן לא ניתן היה לבדוק את הרשאות המפתח. יש להתקין מחדש את התוסף."
 
 #. translators: 1: how many permissions are missing, 2: their names, comma separated.
-#: includes/class-settings.php:578
+#: includes/class-settings.php:584
 #, php-format
 msgid "This API key is missing %1$d permission the plugin uses: %2$s. Create a key that has it in your Zinn® dashboard (Settings, API keys)."
 msgid_plural "This API key is missing %1$d permissions the plugin uses: %2$s. Create a key that has them in your Zinn® dashboard (Settings, API keys)."
@@ -482,22 +486,22 @@ msgstr[0] "במפתח API זה חסרה הרשאה %1$d שבה התוסף משת
 msgstr[1] "במפתח API זה חסרות %1$d הרשאות שבהן התוסף משתמש: %2$s. יש ליצור מפתח המכיל אותן בלוח הבקרה שלך ב-Zinn® (הגדרות, מפתחות API)."
 msgstr[2] "במפתח API זה חסרות %1$d הרשאות שבהן התוסף משתמש: %2$s. צור מפתח הכולל אותן בלוח הבקרה שלך ב-Zinn® (הגדרות, מפתחות API)."
 
-#: includes/class-settings.php:607
+#: includes/class-settings.php:613
 msgid "No API key yet, so nothing is connected."
 msgstr "אין עדיין מפתח API, כך ששום דבר אינו מחובר."
 
 #. translators: %s: error message returned by the hosting API.
-#: includes/class-settings.php:616
+#: includes/class-settings.php:622
 #, php-format
 msgid "Not connected: %s"
 msgstr "לא מחובר: %s"
 
-#: includes/class-settings.php:624
+#: includes/class-settings.php:630
 msgid "Connected, but orders will fail:"
 msgstr "מחובר, אך הזמנות ייכשלו:"
 
 #. translators: %s: the reseller programme status, e.g. "active".
-#: includes/class-settings.php:635
+#: includes/class-settings.php:641
 #, php-format
 msgid "Connected. Your reseller programme is %s, and this key has every permission the plugin uses."
 msgstr "מחובר. תוכנית משווק מורשה שלך היא %s, ולמפתח זה יש את כל ההרשאות שבהן התוסף משתמש."

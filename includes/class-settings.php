@@ -548,8 +548,9 @@ class Settings {
 	/**
 	 * The connection test's answer, from what the platform said (P7-212).
 	 *
-	 * Two questions, both answered plainly: can the programme sell (`can_sell`), and does this
-	 * key hold every permission the toolkit uses (`GET /v1/api-keys/current` scopes against
+	 * Three questions, all answered plainly: can the programme sell (`can_sell`), does the
+	 * reseller have a plan to sell from (`has_hosting_plan`), and does this key hold every
+	 * permission the toolkit uses (`GET /v1/api-keys/current` scopes against
 	 * `api-permissions.json`). Reading only `status` said "Connected" to a key that lacked
 	 * `org.create`, and the first paid order failed.
 	 *
@@ -566,6 +567,11 @@ class Settings {
 				__( 'Your reseller programme is "%s", so it cannot sell yet. Check your Zinn® dashboard.', 'zinn-reseller' ),
 				isset( $program['status'] ) ? (string) $program['status'] : ''
 			);
+		}
+		// P7-212: an active programme with no reseller plan has `can_sell` true, and its first
+		// order is refused "This organization has no hosting plan". Absent (older API): not judged.
+		if ( array_key_exists( 'has_hosting_plan', $program ) && false === $program['has_hosting_plan'] ) {
+			$problems[] = __( 'You have no reseller plan yet, so your first order will be refused ("This organization has no hosting plan"). Choose a reseller plan in your Zinn® dashboard, then test again.', 'zinn-reseller' );
 		}
 		if ( null === $needed ) {
 			$problems[] = __( 'The plugin\'s permission list (api-permissions.json) is missing, so the key\'s permissions could not be checked. Reinstall the plugin.', 'zinn-reseller' );

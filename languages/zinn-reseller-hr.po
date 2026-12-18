@@ -464,17 +464,21 @@ msgid "Settings"
 msgstr "Postavke"
 
 #. translators: %s: the reseller programme status, e.g. "pending".
-#: includes/class-settings.php:566
+#: includes/class-settings.php:567
 #, php-format
 msgid "Your reseller programme is \"%s\", so it cannot sell yet. Check your Zinn® dashboard."
 msgstr "Vaš program za preprodavača je „%s”, stoga još ne može prodavati. Provjerite svoju Zinn® nadzornu ploču."
 
-#: includes/class-settings.php:571
+#: includes/class-settings.php:574
+msgid "You have no reseller plan yet, so your first order will be refused (\"This organization has no hosting plan\"). Choose a reseller plan in your Zinn® dashboard, then test again."
+msgstr "Još nemate paket preprodavača, stoga će vaša prva narudžba biti odbijena („This organization has no hosting plan”). Odaberite paket preprodavača na svojoj Zinn® nadzornoj ploči, a zatim pokušajte ponovno."
+
+#: includes/class-settings.php:577
 msgid "The plugin's permission list (api-permissions.json) is missing, so the key's permissions could not be checked. Reinstall the plugin."
 msgstr "Popis dopuštenja priključka (api-permissions.json) nedostaje, pa se dopuštenja ključa nisu mogla provjeriti. Ponovno instalirajte priključak."
 
 #. translators: 1: how many permissions are missing, 2: their names, comma separated.
-#: includes/class-settings.php:578
+#: includes/class-settings.php:584
 #, php-format
 msgid "This API key is missing %1$d permission the plugin uses: %2$s. Create a key that has it in your Zinn® dashboard (Settings, API keys)."
 msgid_plural "This API key is missing %1$d permissions the plugin uses: %2$s. Create a key that has them in your Zinn® dashboard (Settings, API keys)."
@@ -482,22 +486,22 @@ msgstr[0] "Ovome API ključu nedostaje %1$d dozvola koju priključak koristi: %2
 msgstr[1] "Ovom API ključu nedostaje %1$d dozvola koje priključak koristi: %2$s. Stvorite ključ koji ih ima na svojoj Zinn® nadzornoj ploči (Postavke, API ključevi)."
 msgstr[2] "Ovom API ključu nedostaje %1$d dozvola koje priključak koristi: %2$s. Izradite ključ koji ih ima na svojoj Zinn® nadzornoj ploči (Postavke, API ključevi)."
 
-#: includes/class-settings.php:607
+#: includes/class-settings.php:613
 msgid "No API key yet, so nothing is connected."
 msgstr "Još nema API ključa, pa ništa nije povezano."
 
 #. translators: %s: error message returned by the hosting API.
-#: includes/class-settings.php:616
+#: includes/class-settings.php:622
 #, php-format
 msgid "Not connected: %s"
 msgstr "Nije povezano: %s"
 
-#: includes/class-settings.php:624
+#: includes/class-settings.php:630
 msgid "Connected, but orders will fail:"
 msgstr "Povezano, ali narudžbe neće uspjeti:"
 
 #. translators: %s: the reseller programme status, e.g. "active".
-#: includes/class-settings.php:635
+#: includes/class-settings.php:641
 #, php-format
 msgid "Connected. Your reseller programme is %s, and this key has every permission the plugin uses."
 msgstr "Povezano. Vaš program za preprodavača je %s, a ovaj ključ ima sve dozvole koje priključak koristi."

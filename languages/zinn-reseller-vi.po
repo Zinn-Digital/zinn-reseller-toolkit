@@ -462,39 +462,43 @@ msgid "Settings"
 msgstr "Cài đặt"
 
 #. translators: %s: the reseller programme status, e.g. "pending".
-#: includes/class-settings.php:566
+#: includes/class-settings.php:567
 #, php-format
 msgid "Your reseller programme is \"%s\", so it cannot sell yet. Check your Zinn® dashboard."
 msgstr "Chương trình đại lý bán lại của bạn là \"%s\", vì vậy chưa thể bán hàng. Hãy kiểm tra bảng điều khiển Zinn® của bạn."
 
-#: includes/class-settings.php:571
+#: includes/class-settings.php:574
+msgid "You have no reseller plan yet, so your first order will be refused (\"This organization has no hosting plan\"). Choose a reseller plan in your Zinn® dashboard, then test again."
+msgstr "Bạn chưa có gói dịch vụ đại lý bán lại nào, vì vậy đơn hàng đầu tiên của bạn sẽ bị từ chối (\"Tổ chức này không có gói dịch vụ lưu trữ web\"). Hãy chọn một gói dịch vụ đại lý bán lại trong bảng điều khiển Zinn® của bạn, sau đó kiểm tra lại."
+
+#: includes/class-settings.php:577
 msgid "The plugin's permission list (api-permissions.json) is missing, so the key's permissions could not be checked. Reinstall the plugin."
 msgstr "Danh sách quyền của plugin (api-permissions.json) bị thiếu, vì vậy không thể kiểm tra các quyền của khóa. Hãy cài đặt lại plugin."
 
 #. translators: 1: how many permissions are missing, 2: their names, comma separated.
-#: includes/class-settings.php:578
+#: includes/class-settings.php:584
 #, php-format
 msgid "This API key is missing %1$d permission the plugin uses: %2$s. Create a key that has it in your Zinn® dashboard (Settings, API keys)."
 msgid_plural "This API key is missing %1$d permissions the plugin uses: %2$s. Create a key that has them in your Zinn® dashboard (Settings, API keys)."
 msgstr[0] "Khóa API này đang thiếu %1$d quyền mà plugin sử dụng: %2$s. Hãy tạo một khóa có quyền này trong bảng điều khiển Zinn® của bạn (Cài đặt, Khóa API)."
 msgstr[1] "Khóa API này thiếu %1$d quyền mà plugin sử dụng: %2$s. Hãy tạo một khóa có các quyền đó trong bảng điều khiển Zinn® của bạn (Cài đặt, Khóa API)."
 
-#: includes/class-settings.php:607
+#: includes/class-settings.php:613
 msgid "No API key yet, so nothing is connected."
 msgstr "Chưa có khóa API, vì vậy chưa có gì được kết nối."
 
 #. translators: %s: error message returned by the hosting API.
-#: includes/class-settings.php:616
+#: includes/class-settings.php:622
 #, php-format
 msgid "Not connected: %s"
 msgstr "Chưa kết nối: %s"
 
-#: includes/class-settings.php:624
+#: includes/class-settings.php:630
 msgid "Connected, but orders will fail:"
 msgstr "Đã kết nối, nhưng các đơn hàng sẽ thất bại:"
 
 #. translators: %s: the reseller programme status, e.g. "active".
-#: includes/class-settings.php:635
+#: includes/class-settings.php:641
 #, php-format
 msgid "Connected. Your reseller programme is %s, and this key has every permission the plugin uses."
 msgstr "Đã kết nối. Chương trình đại lý bán lại của bạn là %s, và khóa này có mọi quyền mà plugin sử dụng."

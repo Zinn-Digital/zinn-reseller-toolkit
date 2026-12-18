@@ -461,38 +461,42 @@ msgid "Settings"
 msgstr "設定"
 
 #. translators: %s: the reseller programme status, e.g. "pending".
-#: includes/class-settings.php:566
+#: includes/class-settings.php:567
 #, php-format
 msgid "Your reseller programme is \"%s\", so it cannot sell yet. Check your Zinn® dashboard."
 msgstr "お客様のリセラープログラムは「%s」であるため、まだ販売できません。Zinn®ダッシュボードをご確認ください。"
 
-#: includes/class-settings.php:571
+#: includes/class-settings.php:574
+msgid "You have no reseller plan yet, so your first order will be refused (\"This organization has no hosting plan\"). Choose a reseller plan in your Zinn® dashboard, then test again."
+msgstr "リセラープランがまだないため、最初の注文は拒否されます (「This organization has no hosting plan」)。Zinn®ダッシュボードでリセラープランを選択し、もう一度テストしてください。"
+
+#: includes/class-settings.php:577
 msgid "The plugin's permission list (api-permissions.json) is missing, so the key's permissions could not be checked. Reinstall the plugin."
 msgstr "プラグインの権限リスト (api-permissions.json) が見つからないため、キーの権限を確認できませんでした。プラグインを再インストールしてください。"
 
 #. translators: 1: how many permissions are missing, 2: their names, comma separated.
-#: includes/class-settings.php:578
+#: includes/class-settings.php:584
 #, php-format
 msgid "This API key is missing %1$d permission the plugin uses: %2$s. Create a key that has it in your Zinn® dashboard (Settings, API keys)."
 msgid_plural "This API key is missing %1$d permissions the plugin uses: %2$s. Create a key that has them in your Zinn® dashboard (Settings, API keys)."
 msgstr[0] "この API キーには、プラグインが使用する %1$d 個の権限が不足しています: %2$s。Zinn® ダッシュボード (設定、API キー) で、この権限を持つキーを作成してください。"
 
-#: includes/class-settings.php:607
+#: includes/class-settings.php:613
 msgid "No API key yet, so nothing is connected."
 msgstr "API キーがまだないため、何も接続されていません。"
 
 #. translators: %s: error message returned by the hosting API.
-#: includes/class-settings.php:616
+#: includes/class-settings.php:622
 #, php-format
 msgid "Not connected: %s"
 msgstr "未接続: %s"
 
-#: includes/class-settings.php:624
+#: includes/class-settings.php:630
 msgid "Connected, but orders will fail:"
 msgstr "接続されましたが、注文は失敗します:"
 
 #. translators: %s: the reseller programme status, e.g. "active".
-#: includes/class-settings.php:635
+#: includes/class-settings.php:641
 #, php-format
 msgid "Connected. Your reseller programme is %s, and this key has every permission the plugin uses."
 msgstr "接続されました。お客様のリセラープログラムは %s で、このキーにはプラグインが使用するすべての権限があります。"

@@ -464,17 +464,21 @@ msgid "Settings"
 msgstr "Impostazioni"
 
 #. translators: %s: the reseller programme status, e.g. "pending".
-#: includes/class-settings.php:566
+#: includes/class-settings.php:567
 #, php-format
 msgid "Your reseller programme is \"%s\", so it cannot sell yet. Check your Zinn® dashboard."
 msgstr "Il tuo programma rivenditore è \"%s\", quindi non può ancora vendere. Controlla la tua dashboard Zinn®."
 
-#: includes/class-settings.php:571
+#: includes/class-settings.php:574
+msgid "You have no reseller plan yet, so your first order will be refused (\"This organization has no hosting plan\"). Choose a reseller plan in your Zinn® dashboard, then test again."
+msgstr "Non hai ancora un piano rivenditore, quindi il tuo primo ordine verrà rifiutato (\"This organization has no hosting plan\"). Scegli un piano rivenditore nella tua dashboard di Zinn®, quindi prova di nuovo."
+
+#: includes/class-settings.php:577
 msgid "The plugin's permission list (api-permissions.json) is missing, so the key's permissions could not be checked. Reinstall the plugin."
 msgstr "Manca l'elenco dei permessi del plugin (api-permissions.json), quindi non è stato possibile verificare i permessi della chiave. Reinstalla il plugin."
 
 #. translators: 1: how many permissions are missing, 2: their names, comma separated.
-#: includes/class-settings.php:578
+#: includes/class-settings.php:584
 #, php-format
 msgid "This API key is missing %1$d permission the plugin uses: %2$s. Create a key that has it in your Zinn® dashboard (Settings, API keys)."
 msgid_plural "This API key is missing %1$d permissions the plugin uses: %2$s. Create a key that has them in your Zinn® dashboard (Settings, API keys)."
@@ -482,22 +486,22 @@ msgstr[0] "A questa chiave API manca %1$d autorizzazione usata dal plugin: %2$s.
 msgstr[1] "A questa chiave API mancano %1$d permessi utilizzati dal plugin: %2$s. Crea una chiave che li contenga nella tua dashboard di Zinn® (Impostazioni, Chiavi API)."
 msgstr[2] "A questa chiave API mancano %1$d permessi utilizzati dal plugin: %2$s. Crea una chiave che li contenga nella tua dashboard di Zinn® (Impostazioni, Chiavi API)."
 
-#: includes/class-settings.php:607
+#: includes/class-settings.php:613
 msgid "No API key yet, so nothing is connected."
 msgstr "Non c'è ancora alcuna chiave API, quindi non è connesso nulla."
 
 #. translators: %s: error message returned by the hosting API.
-#: includes/class-settings.php:616
+#: includes/class-settings.php:622
 #, php-format
 msgid "Not connected: %s"
 msgstr "Non connesso: %s"
 
-#: includes/class-settings.php:624
+#: includes/class-settings.php:630
 msgid "Connected, but orders will fail:"
 msgstr "Connesso, ma gli ordini falliranno:"
 
 #. translators: %s: the reseller programme status, e.g. "active".
-#: includes/class-settings.php:635
+#: includes/class-settings.php:641
 #, php-format
 msgid "Connected. Your reseller programme is %s, and this key has every permission the plugin uses."
 msgstr "Connesso. Il tuo programma rivenditore è %s e questa chiave dispone di tutte le autorizzazioni utilizzate dal plugin."

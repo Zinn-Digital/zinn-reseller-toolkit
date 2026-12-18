@@ -462,39 +462,43 @@ msgid "Settings"
 msgstr "Saituna"
 
 #. translators: %s: the reseller programme status, e.g. "pending".
-#: includes/class-settings.php:566
+#: includes/class-settings.php:567
 #, php-format
 msgid "Your reseller programme is \"%s\", so it cannot sell yet. Check your Zinn® dashboard."
 msgstr "Shirin mai sake sayarwa na ku yana \"%s\", don haka ba zai iya sayarwa ba tukuna. Duba daftarin aiki na Zinn® naku."
 
-#: includes/class-settings.php:571
+#: includes/class-settings.php:574
+msgid "You have no reseller plan yet, so your first order will be refused (\"This organization has no hosting plan\"). Choose a reseller plan in your Zinn® dashboard, then test again."
+msgstr "Ba ku da tsarin mai sake sayarwa tukuna, don haka za a ƙi karɓar odarku ta farko (\"This organization has no hosting plan\"). Zaɓi tsarin mai sake sayarwa a cikin daftarin aiki na Zinn® ɗinku, sannan ku sake gwadawa."
+
+#: includes/class-settings.php:577
 msgid "The plugin's permission list (api-permissions.json) is missing, so the key's permissions could not be checked. Reinstall the plugin."
 msgstr "Jerin izinin fulogin ɗin (api-permissions.json) ya ɓace, saboda haka ba a iya duba izinin mabuɗin ba. Sake shigar da fulogin."
 
 #. translators: 1: how many permissions are missing, 2: their names, comma separated.
-#: includes/class-settings.php:578
+#: includes/class-settings.php:584
 #, php-format
 msgid "This API key is missing %1$d permission the plugin uses: %2$s. Create a key that has it in your Zinn® dashboard (Settings, API keys)."
 msgid_plural "This API key is missing %1$d permissions the plugin uses: %2$s. Create a key that has them in your Zinn® dashboard (Settings, API keys)."
 msgstr[0] "Wannan makullin API ɗin yana rasa izini %1$d da fulogin ɗin yake amfani da shi: %2$s. Ƙirƙiri makullin da yake da shi a cikin daftarin aiki na Zinn® ɗinka (Saituna, Makullan API)."
 msgstr[1] "Wannan makullin API ba shi da izini %1$d da fulogin ke amfani da su: %2$s. Ƙirƙiri makulli mai ɗauke da su a cikin daftarin aiki naka na Zinn® (Saituna, Makullan API)."
 
-#: includes/class-settings.php:607
+#: includes/class-settings.php:613
 msgid "No API key yet, so nothing is connected."
 msgstr "Babu maɓallin API tukuna, don haka babu abin da aka haɗa."
 
 #. translators: %s: error message returned by the hosting API.
-#: includes/class-settings.php:616
+#: includes/class-settings.php:622
 #, php-format
 msgid "Not connected: %s"
 msgstr "Ba a haɗa ba: %s"
 
-#: includes/class-settings.php:624
+#: includes/class-settings.php:630
 msgid "Connected, but orders will fail:"
 msgstr "An haɗa, amma oda za su gaza:"
 
 #. translators: %s: the reseller programme status, e.g. "active".
-#: includes/class-settings.php:635
+#: includes/class-settings.php:641
 #, php-format
 msgid "Connected. Your reseller programme is %s, and this key has every permission the plugin uses."
 msgstr "An haɗa. Shirin mai sake sayarwa naka shine %s, kuma wannan maɓallin yana da kowane izini da fulogin ke amfani da shi."

@@ -460,38 +460,42 @@ msgid "Settings"
 msgstr "ဆက်တင်များ"
 
 #. translators: %s: the reseller programme status, e.g. "pending".
-#: includes/class-settings.php:566
+#: includes/class-settings.php:567
 #, php-format
 msgid "Your reseller programme is \"%s\", so it cannot sell yet. Check your Zinn® dashboard."
 msgstr "သင့်ပြန်လည်ရောင်းချသူ အစီအစဉ်သည် \"%s\" ဖြစ်နေသောကြောင့် ရောင်းချ၍ မရသေးပါ။ သင်၏ Zinn® ဒက်ရှ်ဘုတ်ကို စစ်ဆေးပါ။"
 
-#: includes/class-settings.php:571
+#: includes/class-settings.php:574
+msgid "You have no reseller plan yet, so your first order will be refused (\"This organization has no hosting plan\"). Choose a reseller plan in your Zinn® dashboard, then test again."
+msgstr "သင့်တွင် ပြန်လည်ရောင်းချသူ အစီအစဉ် မရှိသေးပါသဖြင့် သင့်ပထမဆုံး အမှာစာကို ငြင်းပယ်ပါမည် (\"This organization has no hosting plan\")။ သင်၏ Zinn® ဒက်ရှ်ဘုတ်တွင် ပြန်လည်ရောင်းချသူ အစီအစဉ်တစ်ခုကို ရွေးချယ်ပါ၊ ထို့နောက် ထပ်မံစမ်းသပ်ပါ။"
+
+#: includes/class-settings.php:577
 msgid "The plugin's permission list (api-permissions.json) is missing, so the key's permissions could not be checked. Reinstall the plugin."
 msgstr "ပလပ်အင်၏ ခွင့်ပြုချက်စာရင်း (api-permissions.json) ပျောက်ဆုံးနေပါသဖြင့် ကီး၏ ခွင့်ပြုချက်များကို စစ်ဆေး၍မရပါ။ ပလပ်အင်ကို ပြန်လည်ထည့်သွင်းပါ။"
 
 #. translators: 1: how many permissions are missing, 2: their names, comma separated.
-#: includes/class-settings.php:578
+#: includes/class-settings.php:584
 #, php-format
 msgid "This API key is missing %1$d permission the plugin uses: %2$s. Create a key that has it in your Zinn® dashboard (Settings, API keys)."
 msgid_plural "This API key is missing %1$d permissions the plugin uses: %2$s. Create a key that has them in your Zinn® dashboard (Settings, API keys)."
 msgstr[0] "ဤ API သော့တွင် ပလပ်အင်အသုံးပြုသော ခွင့်ပြုချက် %1$d ခု လိုအပ်နေပါသည်- %2$s။ ၎င်းရှိသော သော့တစ်ခုကို သင်၏ Zinn® ဒက်ရှ်ဘုတ် (ဆက်တင်များ၊ API သော့များ) တွင် ဖန်တီးပါ။"
 
-#: includes/class-settings.php:607
+#: includes/class-settings.php:613
 msgid "No API key yet, so nothing is connected."
 msgstr "API သော့ မရှိသေးသဖြင့် မည်သည့်အရာမျှ ချိတ်ဆက်မထားပါ။"
 
 #. translators: %s: error message returned by the hosting API.
-#: includes/class-settings.php:616
+#: includes/class-settings.php:622
 #, php-format
 msgid "Not connected: %s"
 msgstr "ချိတ်ဆက်မထားပါ- %s"
 
-#: includes/class-settings.php:624
+#: includes/class-settings.php:630
 msgid "Connected, but orders will fail:"
 msgstr "ချိတ်ဆက်ထားသော်လည်း အော်ဒါများ မအောင်မြင်ပါ-"
 
 #. translators: %s: the reseller programme status, e.g. "active".
-#: includes/class-settings.php:635
+#: includes/class-settings.php:641
 #, php-format
 msgid "Connected. Your reseller programme is %s, and this key has every permission the plugin uses."
 msgstr "ချိတ်ဆက်ပြီးပါပြီ။ သင်၏ ပြန်လည်ရောင်းချသူ အစီအစဉ်မှာ %s ဖြစ်ပြီး ဤကီးတွင် ပလပ်အင် အသုံးပြုသော ခွင့်ပြုချက်အားလုံး ရှိပါသည်။"

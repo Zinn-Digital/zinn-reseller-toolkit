@@ -460,38 +460,42 @@ msgid "Settings"
 msgstr "ການຕັ້ງຄ່າ"
 
 #. translators: %s: the reseller programme status, e.g. "pending".
-#: includes/class-settings.php:566
+#: includes/class-settings.php:567
 #, php-format
 msgid "Your reseller programme is \"%s\", so it cannot sell yet. Check your Zinn® dashboard."
 msgstr "ໂຄງການຕົວແທນຈຳໜ່າຍຂອງທ່ານແມ່ນ \"%s\", ດັ່ງນັ້ນມັນຈຶ່ງຍັງບໍ່ສາມາດຂາຍໄດ້ເທື່ອ. ກວດເບິ່ງໜ້າປັດ Zinn® ຂອງທ່ານ."
 
-#: includes/class-settings.php:571
+#: includes/class-settings.php:574
+msgid "You have no reseller plan yet, so your first order will be refused (\"This organization has no hosting plan\"). Choose a reseller plan in your Zinn® dashboard, then test again."
+msgstr "ທ່ານຍັງບໍ່ມີແພັກເກດຕົວແທນຈຳໜ່າຍເທື່ອ, ດັ່ງນັ້ນການສັ່ງຊື້ທຳອິດຂອງທ່ານຈະຖືກປະຕິເສດ (\"This organization has no hosting plan\"). ເລືອກແພັກເກດຕົວແທນຈຳໜ່າຍໃນໜ້າປັດ Zinn® ຂອງທ່ານ, ຈາກນັ້ນທົດສອບອີກຄັ້ງ."
+
+#: includes/class-settings.php:577
 msgid "The plugin's permission list (api-permissions.json) is missing, so the key's permissions could not be checked. Reinstall the plugin."
 msgstr "ລາຍການການອະນຸຍາດຂອງປລັກອິນ (api-permissions.json) ຫາຍໄປ, ດັ່ງນັ້ນຈຶ່ງບໍ່ສາມາດກວດສອບການອະນຸຍາດຂອງຄີໄດ້. ກະລຸນາຕິດຕັ້ງປລັກອິນຄືນໃໝ່."
 
 #. translators: 1: how many permissions are missing, 2: their names, comma separated.
-#: includes/class-settings.php:578
+#: includes/class-settings.php:584
 #, php-format
 msgid "This API key is missing %1$d permission the plugin uses: %2$s. Create a key that has it in your Zinn® dashboard (Settings, API keys)."
 msgid_plural "This API key is missing %1$d permissions the plugin uses: %2$s. Create a key that has them in your Zinn® dashboard (Settings, API keys)."
 msgstr[0] "ຄີ API ນີ້ຂາດ %1$d ການອະນຸຍາດທີ່ປລັກອິນໃຊ້: %2$s. ສ້າງຄີທີ່ມີມັນຢູ່ໃນໜ້າປັດ Zinn® ຂອງທ່ານ (ການຕັ້ງຄ່າ, ກະແຈ API)."
 
-#: includes/class-settings.php:607
+#: includes/class-settings.php:613
 msgid "No API key yet, so nothing is connected."
 msgstr "ຍັງບໍ່ມີຄີ API ເທື່ອ, ດັ່ງນັ້ນຈຶ່ງບໍ່ມີຫຍັງເຊື່ອມຕໍ່ຢູ່."
 
 #. translators: %s: error message returned by the hosting API.
-#: includes/class-settings.php:616
+#: includes/class-settings.php:622
 #, php-format
 msgid "Not connected: %s"
 msgstr "ບໍ່ໄດ້ເຊື່ອມຕໍ່: %s"
 
-#: includes/class-settings.php:624
+#: includes/class-settings.php:630
 msgid "Connected, but orders will fail:"
 msgstr "ເຊື່ອມຕໍ່ແລ້ວ, ແຕ່ຄຳສັ່ງຊື້ຈະລົ້ມເຫຼວ:"
 
 #. translators: %s: the reseller programme status, e.g. "active".
-#: includes/class-settings.php:635
+#: includes/class-settings.php:641
 #, php-format
 msgid "Connected. Your reseller programme is %s, and this key has every permission the plugin uses."
 msgstr "ເຊື່ອມຕໍ່ແລ້ວ. ໂປຣແກຣມຕົວແທນຈຳໜ່າຍຂອງທ່ານແມ່ນ %s, ແລະ ຄີນີ້ມີທຸກໆການອະນຸຍາດທີ່ປລັກອິນນຳໃຊ້."

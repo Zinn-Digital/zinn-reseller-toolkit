@@ -462,39 +462,43 @@ msgid "Settings"
 msgstr "Cilësimet"
 
 #. translators: %s: the reseller programme status, e.g. "pending".
-#: includes/class-settings.php:566
+#: includes/class-settings.php:567
 #, php-format
 msgid "Your reseller programme is \"%s\", so it cannot sell yet. Check your Zinn® dashboard."
 msgstr "Programi juaj i rishitësit është \"%s\", kështu që nuk mund të shesë ende. Kontrolloni panelin tuaj të Zinn®."
 
-#: includes/class-settings.php:571
+#: includes/class-settings.php:574
+msgid "You have no reseller plan yet, so your first order will be refused (\"This organization has no hosting plan\"). Choose a reseller plan in your Zinn® dashboard, then test again."
+msgstr "Nuk keni ende asnjë plan rishitësi, prandaj porosia juaj e parë do të refuzohet (\"This organization has no hosting plan\"). Zgjidhni një plan rishitësi te paneli juaj i Zinn®, pastaj provojeni përsëri."
+
+#: includes/class-settings.php:577
 msgid "The plugin's permission list (api-permissions.json) is missing, so the key's permissions could not be checked. Reinstall the plugin."
 msgstr "Lista e lejeve të shtojcës (api-permissions.json) mungon, prandaj lejet e çelësit nuk mund të kontrolloheshin. Riinstaloni shtojcën."
 
 #. translators: 1: how many permissions are missing, 2: their names, comma separated.
-#: includes/class-settings.php:578
+#: includes/class-settings.php:584
 #, php-format
 msgid "This API key is missing %1$d permission the plugin uses: %2$s. Create a key that has it in your Zinn® dashboard (Settings, API keys)."
 msgid_plural "This API key is missing %1$d permissions the plugin uses: %2$s. Create a key that has them in your Zinn® dashboard (Settings, API keys)."
 msgstr[0] "Këtij çelësi API i mungon %1$d leje që përdor shtojca: %2$s. Krijoni një çelës që e ka atë te paneli juaj i Zinn® (Cilësimet, Çelësat API)."
 msgstr[1] "Këtij çelësi API i mungojnë %1$d leje që përdor shtojca: %2$s. Krijoni një çelës që i ka ato në panelin tuaj të Zinn® (Cilësimet, Çelësat API)."
 
-#: includes/class-settings.php:607
+#: includes/class-settings.php:613
 msgid "No API key yet, so nothing is connected."
 msgstr "Ende nuk ka çelës API, kështu që asgjë nuk është e lidhur."
 
 #. translators: %s: error message returned by the hosting API.
-#: includes/class-settings.php:616
+#: includes/class-settings.php:622
 #, php-format
 msgid "Not connected: %s"
 msgstr "E palidhur: %s"
 
-#: includes/class-settings.php:624
+#: includes/class-settings.php:630
 msgid "Connected, but orders will fail:"
 msgstr "E lidhur, por porositë do të dështojnë:"
 
 #. translators: %s: the reseller programme status, e.g. "active".
-#: includes/class-settings.php:635
+#: includes/class-settings.php:641
 #, php-format
 msgid "Connected. Your reseller programme is %s, and this key has every permission the plugin uses."
 msgstr "U lidh. Programi juaj i rishitësit është %s dhe ky çelës ka çdo leje që shtojca përdor."
