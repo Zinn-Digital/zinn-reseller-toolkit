@@ -7,7 +7,7 @@ Tags: hosting, reseller, domains, woocommerce, api
 Requires at least: 6.6
 Tested up to: 7.2
 Requires PHP: 8.2
-Stable tag: 1.7.42
+Stable tag: 1.7.43
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -216,6 +216,9 @@ Yes. Settings are per site, and uninstalling clears them on every site in the ne
 3. A WooCommerce order: the Zinn® hosting panel shows what provisioning did, or why it did not.
 
 == Changelog ==
+
+= 1.7.43 =
+* The key permission listing now names GET /v1/api-keys/current, which the connection status check calls.
 
 = 1.7.42 =
 * The readme's External services section now lists the connection-status check (/v1/api-keys/current, read when an administrator opens the settings); 1.7.41 was never published.
