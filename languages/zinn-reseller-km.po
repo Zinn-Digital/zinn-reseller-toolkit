@@ -1143,65 +1143,89 @@ msgid "Puts a client on one of your plans (client_id, plan_code; interval: month
 msgstr "កំណត់អតិថិជនទៅកាន់គម្រោងណាមួយរបស់អ្នក (client_id, plan_code; interval: month ឬ year)។ សូមធ្វើដូចនេះមុនគេហទំព័រដំបូងរបស់ពួកគេ។"
 
 #: includes/mcp/class-abilities.php:172
+msgid "List the SEO and AI products you can resell"
+msgstr "រាយបញ្ជីផលិតផល SEO និង AI ដែលអ្នកអាចលក់បន្តបាន"
+
+#: includes/mcp/class-abilities.php:173
+msgid "Lists every SEO and AI product you can sell to your clients (SEO Autopilot, AI Visibility, SEO tools, guest posts and more) with our list price, your cost, your own price and your margin, in minor units (currency narrows it)."
+msgstr "រាយបញ្ជីរាល់ផលិតផល SEO និង AI ដែលអ្នកអាចលក់ទៅឱ្យអតិថិជនរបស់អ្នកបាន (SEO Autopilot, ភាពមើលឃើញ AI, ឧបករណ៍ SEO, ការបង្ហោះរបស់ភ្ញៀវ និងច្រើនទៀត) ជាមួយតម្លៃក្នុងបញ្ជីរបស់យើង តម្លៃដើមរបស់អ្នក តម្លៃផ្ទាល់ខ្លួនរបស់អ្នក និងប្រាក់ចំណេញរបស់អ្នក ជាឯកតាតូចៗ (រូបិយប័ណ្ណកំណត់វា)។"
+
+#: includes/mcp/class-abilities.php:186
+msgid "Order an SEO or AI product for a client"
+msgstr "បញ្ជាទិញផលិតផល SEO ឬ AI សម្រាប់អតិថិជន"
+
+#: includes/mcp/class-abilities.php:187
+msgid "Orders an SEO or AI product for one client (client_id, extra_code; site_id optional). billed_to reseller (the default here) charges the client nothing and bills you at your cost until you stop it; billed_to client charges the client at your price. The same order_reference never orders twice."
+msgstr "បញ្ជាទិញផលិតផល SEO ឬ AI សម្រាប់អតិថិជនម្នាក់ (client_id, extra_code; site_id មិនទាមទារទេ)។ billed_to reseller (លំនាំដើមនៅទីនេះ) មិនគិតថ្លៃអ្វីពីអតិថិជនទេ ហើយចេញវិក្កយបត្រឱ្យអ្នកតាមការចំណាយរបស់អ្នករហូតដល់អ្នកបញ្ឈប់វា billed_to client គិតថ្លៃអតិថិជនតាមតម្លៃរបស់អ្នក។ order_reference ដូចគ្នាមិនដែលបញ្ជាទិញពីរដងទេ។"
+
+#: includes/mcp/class-abilities.php:219
+msgid "Stop an SEO or AI product you bill a client for"
+msgstr "បញ្ឈប់ផលិតផល SEO ឬ AI ដែលអ្នកគិតថ្លៃពីអតិថិជន"
+
+#: includes/mcp/class-abilities.php:220
+msgid "Stops an SEO or AI product you ordered with billed_to reseller (client_id, purchase_id). It is billed to you for the period it stopped in, never again."
+msgstr "បញ្ឈប់ផលិតផល SEO ឬ AI ដែលអ្នកបានបញ្ជាទិញជាមួយ billed_to reseller (client_id, purchase_id)។ វាត្រូវបានចេញវិក្កយបត្រជូនអ្នកសម្រាប់រយៈពេលដែលវាត្រូវបានបញ្ឈប់ ហើយនឹងមិនមានចេញទៀតឡើយ។"
+
+#: includes/mcp/class-abilities.php:235
 msgid "List the plans you can sell"
 msgstr "រាយបញ្ជីគម្រោងដែលអ្នកអាចលក់បាន"
 
-#: includes/mcp/class-abilities.php:173
+#: includes/mcp/class-abilities.php:236
 msgid "Lists the hosting plans and their prices (product_line and currency narrow it)."
 msgstr "រាយបញ្ជីគម្រោងបង្ហោះនិងតម្លៃរបស់ពួកវា (product_line និង currency កំណត់វាឱ្យចង្អៀត)។"
 
-#: includes/mcp/class-abilities.php:187
+#: includes/mcp/class-abilities.php:250
 msgid "List your clients' sites"
 msgstr "រាយបញ្ជីគេហទំព័ររបស់អតិថិជនអ្នក"
 
-#: includes/mcp/class-abilities.php:188
+#: includes/mcp/class-abilities.php:251
 msgid "Lists everything you have provisioned for your clients (client_id and status narrow it), a page at a time."
 msgstr "រាយបញ្ជីអ្វីៗគ្រប់យ៉ាងដែលអ្នកបានរៀបចំផ្ដល់ជូនសម្រាប់អតិថិជនរបស់អ្នក (client_id និង status កំណត់ព្រំដែនវា) ម្តងមួយទំព័រ។"
 
-#: includes/mcp/class-abilities.php:199
+#: includes/mcp/class-abilities.php:262
 msgid "Create a site for a client"
 msgstr "បង្កើតគេហទំព័រសម្រាប់អតិថិជន"
 
-#: includes/mcp/class-abilities.php:200
+#: includes/mcp/class-abilities.php:263
 msgid "Creates a hosted site for one of your clients (client_id, product_line, primary_domain; stack_type, default wordpress). The client must be on a plan first (set-client-plan): the site is recorded against that plan and billed to your account at it, as from your shop."
 msgstr "បង្កើតគេហទំព័រដែលបានបង្ហោះសម្រាប់អតិថិជនម្នាក់របស់អ្នក (client_id, product_line, primary_domain; stack_type, លំនាំដើម wordpress)។ អតិថិជនត្រូវតែស្ថិតនៅលើគម្រោងសិន (set-client-plan)៖ គេហទំព័រនេះត្រូវបានកត់ត្រាធៀបនឹងគម្រោងនោះ ហើយគិតប្រាក់ទៅគណនីរបស់អ្នកតាមរយៈវា ដូចចេញពីហាងរបស់អ្នកដែរ។"
 
-#: includes/mcp/class-abilities.php:224
+#: includes/mcp/class-abilities.php:287
 msgid "Suspend a client's site"
 msgstr "ផ្អាកដំណើរការគេហទំព័ររបស់អតិថិជន"
 
-#: includes/mcp/class-abilities.php:225
+#: includes/mcp/class-abilities.php:288
 msgid "Puts a client's site on a non-payment hold (site_id; reason: your own note, never shown to the client). The site stops serving until it is unsuspended."
 msgstr "ដាក់គេហទំព័ររបស់អតិថិជនឱ្យស្ថិតក្នុងការផ្អាកដោយសារការមិនបង់ប្រាក់ (site_id; reason: កំណត់សម្គាល់ផ្ទាល់ខ្លួនរបស់អ្នក មិនដែលត្រូវបានបង្ហាញដល់អតិថិជនឡើយ)។ គេហទំព័រនេះឈប់ដំណើរការរហូតដល់វាត្រូវបានដកការផ្អាក។"
 
-#: includes/mcp/class-abilities.php:243
+#: includes/mcp/class-abilities.php:306
 msgid "Unsuspend a client's site"
 msgstr "លើកលែងការព្យួរគេហទំព័ររបស់អតិថិជន"
 
-#: includes/mcp/class-abilities.php:244
+#: includes/mcp/class-abilities.php:307
 msgid "Lifts a non-payment hold, so the site serves again (site_id)."
 msgstr "ដកការផ្អាកដំណើរការដោយសារការមិនបង់ប្រាក់ចេញ ដើម្បីឱ្យគេហទំព័រអាចដំណើរការឡើងវិញ (site_id)។"
 
-#: includes/mcp/class-abilities.php:253
+#: includes/mcp/class-abilities.php:316
 msgid "Read the Reseller Toolkit settings"
 msgstr "អានការកំណត់ Reseller Toolkit"
 
-#: includes/mcp/class-abilities.php:254
+#: includes/mcp/class-abilities.php:317
 msgid "Returns this plugin's settings (the API address, the plan new orders use, which features are on). The API key is never returned, only whether one is saved."
 msgstr "បង្ហាញការកំណត់នៃកម្មវិធីជំនួយនេះ (អាសយដ្ឋាន API, គម្រោងដែលការបញ្ជាទិញថ្មីប្រើប្រាស់, មុខងារណាខ្លះដែលត្រូវបានបើក)។ សោ API មិនត្រូវបានបង្ហាញឡើងវិញឡើយ ដោយគ្រាន់តែបង្ហាញថាតើមានរក្សាទុកមួយឬអត់ប៉ុណ្ណោះ។"
 
-#: includes/mcp/class-abilities.php:260
+#: includes/mcp/class-abilities.php:323
 msgid "Change the Reseller Toolkit settings"
 msgstr "ផ្លាស់ប្តូរការកំណត់ Reseller Toolkit"
 
-#: includes/mcp/class-abilities.php:261
+#: includes/mcp/class-abilities.php:324
 msgid "Changes the settings you send (plan_code, enable_domain_search, enable_panel_link, enable_woocommerce) and keeps the rest. The API key and address are changed on the screen only."
 msgstr "ផ្លាស់ប្តូរការកំណត់ដែលអ្នកផ្ញើ (plan_code, enable_domain_search, enable_panel_link, enable_woocommerce) និងរក្សាទុកអ្វីដែលនៅសល់។ កូនសោ API និងអាសយដ្ឋានត្រូវបានផ្លាស់ប្តូរនៅលើអេក្រង់តែប៉ុណ្ណោះ។"
 
-#: includes/mcp/class-abilities.php:310
+#: includes/mcp/class-abilities.php:373
 msgid "Add your Zinn Digital® reseller API key on the Reseller Toolkit screen first."
 msgstr "ដំបូងត្រូវបន្ថែមសោ API អ្នកលក់បន្ត Zinn Digital® របស់អ្នកនៅលើអេក្រង់ Reseller Toolkit។"
 
-#: includes/mcp/class-abilities.php:479
+#: includes/mcp/class-abilities.php:614
 msgid "This client is not on a plan yet. Put them on one with set-client-plan, then create the site."
 msgstr "អតិថិជននេះមិនទាន់មានគម្រោងនៅឡើយទេ។ សូមកំណត់គម្រោងមួយឱ្យពួកគេដោយប្រើ set-client-plan បន្ទាប់មកបង្កើតគេហទំព័រ។"

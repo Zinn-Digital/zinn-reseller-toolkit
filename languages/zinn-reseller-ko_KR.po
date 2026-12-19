@@ -1143,65 +1143,89 @@ msgid "Puts a client on one of your plans (client_id, plan_code; interval: month
 msgstr "고객을 요금제 중 하나에 등록합니다 (client_id, plan_code; interval: month 또는 year). 첫 번째 사이트를 만들기 전에 이 작업을 수행하세요."
 
 #: includes/mcp/class-abilities.php:172
+msgid "List the SEO and AI products you can resell"
+msgstr "재판매할 수 있는 SEO 및 AI 제품 나열"
+
+#: includes/mcp/class-abilities.php:173
+msgid "Lists every SEO and AI product you can sell to your clients (SEO Autopilot, AI Visibility, SEO tools, guest posts and more) with our list price, your cost, your own price and your margin, in minor units (currency narrows it)."
+msgstr "고객에게 판매할 수 있는 모든 SEO 및 AI 제품(SEO 오토파일럿, AI 가시성, SEO 도구, 게스트 게시물 등)을 당사 정가, 원가, 자체 가격 및 마진과 함께 소액 단위로(통화에 따라 결정됨) 나열합니다."
+
+#: includes/mcp/class-abilities.php:186
+msgid "Order an SEO or AI product for a client"
+msgstr "클라이언트를 위한 SEO 또는 AI 제품 주문하기"
+
+#: includes/mcp/class-abilities.php:187
+msgid "Orders an SEO or AI product for one client (client_id, extra_code; site_id optional). billed_to reseller (the default here) charges the client nothing and bills you at your cost until you stop it; billed_to client charges the client at your price. The same order_reference never orders twice."
+msgstr "한 클라이언트를 위해 SEO 또는 AI 제품을 주문합니다(client_id, extra_code; site_id는 선택 사항). billed_to reseller(여기서 기본값)는 클라이언트에게 비용을 청구하지 않으며 중지할 때까지 귀하의 비용으로 청구합니다. billed_to client는 귀하의 가격으로 클라이언트에게 청구합니다. 동일한 order_reference로는 두 번 주문할 수 없습니다."
+
+#: includes/mcp/class-abilities.php:219
+msgid "Stop an SEO or AI product you bill a client for"
+msgstr "클라이언트에게 청구하는 SEO 또는 AI 제품 중지"
+
+#: includes/mcp/class-abilities.php:220
+msgid "Stops an SEO or AI product you ordered with billed_to reseller (client_id, purchase_id). It is billed to you for the period it stopped in, never again."
+msgstr "billed_to reseller (client_id, purchase_id)(으)로 주문한 SEO 또는 AI 제품을 중지합니다. 중지된 기간에 대해서만 비용이 청구되며, 이후에는 다시 청구되지 않습니다."
+
+#: includes/mcp/class-abilities.php:235
 msgid "List the plans you can sell"
 msgstr "판매할 수 있는 요금제 목록"
 
-#: includes/mcp/class-abilities.php:173
+#: includes/mcp/class-abilities.php:236
 msgid "Lists the hosting plans and their prices (product_line and currency narrow it)."
 msgstr "호스팅 요금제와 가격을 나열합니다 (product_line 및 currency 매개변수로 범위를 좁힙니다)."
 
-#: includes/mcp/class-abilities.php:187
+#: includes/mcp/class-abilities.php:250
 msgid "List your clients' sites"
 msgstr "고객 사이트 나열"
 
-#: includes/mcp/class-abilities.php:188
+#: includes/mcp/class-abilities.php:251
 msgid "Lists everything you have provisioned for your clients (client_id and status narrow it), a page at a time."
 msgstr "고객을 위해 프로비저닝한 모든 항목을 한 번에 한 페이지씩 나열합니다(client_id 및 status(으)로 범위 축소)."
 
-#: includes/mcp/class-abilities.php:199
+#: includes/mcp/class-abilities.php:262
 msgid "Create a site for a client"
 msgstr "고객을 위한 사이트 만들기"
 
-#: includes/mcp/class-abilities.php:200
+#: includes/mcp/class-abilities.php:263
 msgid "Creates a hosted site for one of your clients (client_id, product_line, primary_domain; stack_type, default wordpress). The client must be on a plan first (set-client-plan): the site is recorded against that plan and billed to your account at it, as from your shop."
 msgstr "고객 중 한 명을 위한 호스팅 사이트를 생성합니다 (client_id, product_line, primary_domain; stack_type, 기본값 wordpress). 고객은 먼저 플랜을 이용 중이어야 합니다 (set-client-plan). 사이트는 해당 플랜에 기록되며, 매장에서 판매된 것처럼 귀하의 계정으로 청구됩니다."
 
-#: includes/mcp/class-abilities.php:224
+#: includes/mcp/class-abilities.php:287
 msgid "Suspend a client's site"
 msgstr "고객 사이트 정지"
 
-#: includes/mcp/class-abilities.php:225
+#: includes/mcp/class-abilities.php:288
 msgid "Puts a client's site on a non-payment hold (site_id; reason: your own note, never shown to the client). The site stops serving until it is unsuspended."
 msgstr "클라이언트 사이트를 미결제로 인한 보류 상태로 설정합니다 (site_id; reason: 직접 작성하는 메모이며 클라이언트에게는 절대 표시되지 않음). 사이트는 정지가 해제될 때까지 서비스 제공을 중단합니다."
 
-#: includes/mcp/class-abilities.php:243
+#: includes/mcp/class-abilities.php:306
 msgid "Unsuspend a client's site"
 msgstr "고객 사이트 정지 해제하기"
 
-#: includes/mcp/class-abilities.php:244
+#: includes/mcp/class-abilities.php:307
 msgid "Lifts a non-payment hold, so the site serves again (site_id)."
 msgstr "사이트가 다시 서비스되도록 미납에 따른 보류 상태를 해제합니다 (site_id)."
 
-#: includes/mcp/class-abilities.php:253
+#: includes/mcp/class-abilities.php:316
 msgid "Read the Reseller Toolkit settings"
 msgstr "리셀러 툴킷 설정을 확인하십시오"
 
-#: includes/mcp/class-abilities.php:254
+#: includes/mcp/class-abilities.php:317
 msgid "Returns this plugin's settings (the API address, the plan new orders use, which features are on). The API key is never returned, only whether one is saved."
 msgstr "이 플러그인의 설정(API 주소, 새 주문이 사용하는 요금제, 활성화된 기능)을 반환합니다. API 키는 반환되지 않으며, 저장 여부만 반환됩니다."
 
-#: includes/mcp/class-abilities.php:260
+#: includes/mcp/class-abilities.php:323
 msgid "Change the Reseller Toolkit settings"
 msgstr "Reseller Toolkit 설정 변경"
 
-#: includes/mcp/class-abilities.php:261
+#: includes/mcp/class-abilities.php:324
 msgid "Changes the settings you send (plan_code, enable_domain_search, enable_panel_link, enable_woocommerce) and keeps the rest. The API key and address are changed on the screen only."
 msgstr "전송한 설정(plan_code, enable_domain_search, enable_panel_link, enable_woocommerce)을 변경하고 나머지는 유지합니다. API 키와 주소는 화면에서만 변경됩니다."
 
-#: includes/mcp/class-abilities.php:310
+#: includes/mcp/class-abilities.php:373
 msgid "Add your Zinn Digital® reseller API key on the Reseller Toolkit screen first."
 msgstr "먼저 Reseller Toolkit 화면에서 Zinn Digital® 리셀러 API 키를 추가하십시오."
 
-#: includes/mcp/class-abilities.php:479
+#: includes/mcp/class-abilities.php:614
 msgid "This client is not on a plan yet. Put them on one with set-client-plan, then create the site."
 msgstr "이 클라이언트는 아직 요금제에 연결되어 있지 않습니다. set-client-plan 명령으로 요금제를 지정한 후 사이트를 생성하십시오."

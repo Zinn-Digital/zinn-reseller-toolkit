@@ -1151,65 +1151,89 @@ msgid "Puts a client on one of your plans (client_id, plan_code; interval: month
 msgstr "Przypisuje klienta do jednego z twoich planów (client_id, plan_code; interval: month lub year). Zrób to przed jego pierwszą witryną."
 
 #: includes/mcp/class-abilities.php:172
+msgid "List the SEO and AI products you can resell"
+msgstr "Wymień produkty SEO i AI, które możesz odsprzedawać"
+
+#: includes/mcp/class-abilities.php:173
+msgid "Lists every SEO and AI product you can sell to your clients (SEO Autopilot, AI Visibility, SEO tools, guest posts and more) with our list price, your cost, your own price and your margin, in minor units (currency narrows it)."
+msgstr "Zawiera listę każdego produktu SEO i AI, który możesz sprzedać swoim klientom (SEO Autopilot, AI Visibility, narzędzia SEO, wpisy gościnne i więcej) wraz z naszą ceną katalogową, twoim kosztem, twoją własną ceną i twoją marżą, w podjednostkach walutowych (waluta to zawęża)."
+
+#: includes/mcp/class-abilities.php:186
+msgid "Order an SEO or AI product for a client"
+msgstr "Zamów produkt SEO lub AI dla klienta"
+
+#: includes/mcp/class-abilities.php:187
+msgid "Orders an SEO or AI product for one client (client_id, extra_code; site_id optional). billed_to reseller (the default here) charges the client nothing and bills you at your cost until you stop it; billed_to client charges the client at your price. The same order_reference never orders twice."
+msgstr "Zamawia produkt SEO lub AI dla jednego klienta (client_id, extra_code; site_id opcjonalne). billed_to reseller (tutaj domyślne) nie obciąża klienta żadnymi opłatami i nalicza opłaty tobie według twoich kosztów, dopóki tego nie zatrzymasz; billed_to klient obciąża klienta według twojej ceny. Ta sama wartość order_reference nigdy nie zamawia dwukrotnie."
+
+#: includes/mcp/class-abilities.php:219
+msgid "Stop an SEO or AI product you bill a client for"
+msgstr "Zatrzymaj produkt SEO lub AI, za który wystawiasz rachunek klientowi"
+
+#: includes/mcp/class-abilities.php:220
+msgid "Stops an SEO or AI product you ordered with billed_to reseller (client_id, purchase_id). It is billed to you for the period it stopped in, never again."
+msgstr "Zatrzymuje produkt SEO lub AI zamówiony przez ciebie z billed_to reseller (client_id, purchase_id). Zostanie naliczona opłata za okres, w którym został zatrzymany, i nigdy więcej."
+
+#: includes/mcp/class-abilities.php:235
 msgid "List the plans you can sell"
 msgstr "Wymień pakiety, które możesz sprzedawać"
 
-#: includes/mcp/class-abilities.php:173
+#: includes/mcp/class-abilities.php:236
 msgid "Lists the hosting plans and their prices (product_line and currency narrow it)."
 msgstr "Wyświetla listę planów hostingowych i ich cen (product_line i currency zawężają wyniki)."
 
-#: includes/mcp/class-abilities.php:187
+#: includes/mcp/class-abilities.php:250
 msgid "List your clients' sites"
 msgstr "Wyświetl witryny swoich klientów"
 
-#: includes/mcp/class-abilities.php:188
+#: includes/mcp/class-abilities.php:251
 msgid "Lists everything you have provisioned for your clients (client_id and status narrow it), a page at a time."
 msgstr "Wyświetla listę wszystkiego, co zostało przez ciebie skonfigurowane dla twoich klientów (client_id i status zawężają wyniki), strona po stronie."
 
-#: includes/mcp/class-abilities.php:199
+#: includes/mcp/class-abilities.php:262
 msgid "Create a site for a client"
 msgstr "Utwórz witrynę dla klienta"
 
-#: includes/mcp/class-abilities.php:200
+#: includes/mcp/class-abilities.php:263
 msgid "Creates a hosted site for one of your clients (client_id, product_line, primary_domain; stack_type, default wordpress). The client must be on a plan first (set-client-plan): the site is recorded against that plan and billed to your account at it, as from your shop."
 msgstr "Tworzy hostowaną witrynę dla jednego z twoich klientów (client_id, product_line, primary_domain; stack_type, domyślnie wordpress). Klient musi najpierw mieć plan (set-client-plan): witryna jest rejestrowana w ramach tego planu i rozliczana na twoim koncie według jego stawki, tak jak z twojego sklepu."
 
-#: includes/mcp/class-abilities.php:224
+#: includes/mcp/class-abilities.php:287
 msgid "Suspend a client's site"
 msgstr "Zawieś witrynę klienta"
 
-#: includes/mcp/class-abilities.php:225
+#: includes/mcp/class-abilities.php:288
 msgid "Puts a client's site on a non-payment hold (site_id; reason: your own note, never shown to the client). The site stops serving until it is unsuspended."
 msgstr "Wstrzymuje witrynę klienta z powodu braku płatności (site_id; reason: twoja własna notatka, nigdy niepokazywana klientowi). Witryna przestaje działać, dopóki jej zawieszenie nie zostanie cofnięte."
 
-#: includes/mcp/class-abilities.php:243
+#: includes/mcp/class-abilities.php:306
 msgid "Unsuspend a client's site"
 msgstr "Odwieś witrynę klienta"
 
-#: includes/mcp/class-abilities.php:244
+#: includes/mcp/class-abilities.php:307
 msgid "Lifts a non-payment hold, so the site serves again (site_id)."
 msgstr "Zdejmuje blokadę z powodu braku płatności, dzięki czemu witryna znów działa (site_id)."
 
-#: includes/mcp/class-abilities.php:253
+#: includes/mcp/class-abilities.php:316
 msgid "Read the Reseller Toolkit settings"
 msgstr "Przeczytaj ustawienia Reseller Toolkit"
 
-#: includes/mcp/class-abilities.php:254
+#: includes/mcp/class-abilities.php:317
 msgid "Returns this plugin's settings (the API address, the plan new orders use, which features are on). The API key is never returned, only whether one is saved."
 msgstr "Zwraca ustawienia tej wtyczki (adres API, plan używany przez nowe zamówienia, włączone funkcje). Klucz API nigdy nie jest zwracany, a jedynie informacja o tym, czy został zapisany."
 
-#: includes/mcp/class-abilities.php:260
+#: includes/mcp/class-abilities.php:323
 msgid "Change the Reseller Toolkit settings"
 msgstr "Zmień ustawienia Reseller Toolkit"
 
-#: includes/mcp/class-abilities.php:261
+#: includes/mcp/class-abilities.php:324
 msgid "Changes the settings you send (plan_code, enable_domain_search, enable_panel_link, enable_woocommerce) and keeps the rest. The API key and address are changed on the screen only."
 msgstr "Zmienia przesyłane przez ciebie ustawienia (plan_code, enable_domain_search, enable_panel_link, enable_woocommerce) i zachowuje resztę. Klucz API i adres są zmieniane tylko na ekranie."
 
-#: includes/mcp/class-abilities.php:310
+#: includes/mcp/class-abilities.php:373
 msgid "Add your Zinn Digital® reseller API key on the Reseller Toolkit screen first."
 msgstr "Najpierw dodaj swój klucz API sprzedawcy Zinn Digital® na ekranie Reseller Toolkit."
 
-#: includes/mcp/class-abilities.php:479
+#: includes/mcp/class-abilities.php:614
 msgid "This client is not on a plan yet. Put them on one with set-client-plan, then create the site."
 msgstr "Ten klient nie ma jeszcze żadnego planu. Przypisz go do planu za pomocą set-client-plan, a następnie utwórz witrynę."

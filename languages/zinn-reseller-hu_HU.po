@@ -1147,65 +1147,89 @@ msgid "Puts a client on one of your plans (client_id, plan_code; interval: month
 msgstr "Hozzárendeli az ügyfelet a csomagok egyikéhez (client_id, plan_code; interval: month vagy year). Ezt az első webhelyük előtt kell elvégezni."
 
 #: includes/mcp/class-abilities.php:172
+msgid "List the SEO and AI products you can resell"
+msgstr "A továbbértékesíthető SEO és AI termékek felsorolása"
+
+#: includes/mcp/class-abilities.php:173
+msgid "Lists every SEO and AI product you can sell to your clients (SEO Autopilot, AI Visibility, SEO tools, guest posts and more) with our list price, your cost, your own price and your margin, in minor units (currency narrows it)."
+msgstr "Felsorolja az összes olyan SEO- és AI-terméket, amelyet eladhat ügyfeleinek (SEO Autopilot, AI Láthatóság, SEO-eszközök, vendégbejegyzések és még több) a mi listaárunkkal, a költséggel, a saját árral és a haszonkulccsal, kisebb egységekben (a pénznem pontosítja)."
+
+#: includes/mcp/class-abilities.php:186
+msgid "Order an SEO or AI product for a client"
+msgstr "SEO- vagy AI-termék rendelése egy ügyfél számára"
+
+#: includes/mcp/class-abilities.php:187
+msgid "Orders an SEO or AI product for one client (client_id, extra_code; site_id optional). billed_to reseller (the default here) charges the client nothing and bills you at your cost until you stop it; billed_to client charges the client at your price. The same order_reference never orders twice."
+msgstr "SEO vagy AI terméket rendel egyetlen ügyfél számára (client_id, extra_code; site_id opcionális). A billed_to reseller (itt az alapértelmezett) nem számít fel semmit az ügyfélnek, és a költségek alapján számláz a leállításig; a billed_to client az eladási ár alapján terheli az ügyfelet. Ugyanaz a order_reference soha nem rendel kétszer."
+
+#: includes/mcp/class-abilities.php:219
+msgid "Stop an SEO or AI product you bill a client for"
+msgstr "Ügyfélnek kiszámlázott SEO- vagy AI-termék leállítása"
+
+#: includes/mcp/class-abilities.php:220
+msgid "Stops an SEO or AI product you ordered with billed_to reseller (client_id, purchase_id). It is billed to you for the period it stopped in, never again."
+msgstr "Leállítja a billed_to reseller (client_id, purchase_id) használatával megrendelt SEO- vagy AI-terméket. Csak azért az időszakért kerül felszámításra, amelyben leállításra került, többé soha."
+
+#: includes/mcp/class-abilities.php:235
 msgid "List the plans you can sell"
 msgstr "Az eladható csomagok listázása"
 
-#: includes/mcp/class-abilities.php:173
+#: includes/mcp/class-abilities.php:236
 msgid "Lists the hosting plans and their prices (product_line and currency narrow it)."
 msgstr "Kilistázza a tárhelycsomagokat és azok árait (a product_line és a currency szűkíti a listát)."
 
-#: includes/mcp/class-abilities.php:187
+#: includes/mcp/class-abilities.php:250
 msgid "List your clients' sites"
 msgstr "Ügyfelek webhelyeinek listázása"
 
-#: includes/mcp/class-abilities.php:188
+#: includes/mcp/class-abilities.php:251
 msgid "Lists everything you have provisioned for your clients (client_id and status narrow it), a page at a time."
 msgstr "Oldalanként kilistáz mindent, ami az ügyfelek számára ki lett építve (a client_id és a status szűkíti a találatokat)."
 
-#: includes/mcp/class-abilities.php:199
+#: includes/mcp/class-abilities.php:262
 msgid "Create a site for a client"
 msgstr "Webhely létrehozása egy ügyfél számára"
 
-#: includes/mcp/class-abilities.php:200
+#: includes/mcp/class-abilities.php:263
 msgid "Creates a hosted site for one of your clients (client_id, product_line, primary_domain; stack_type, default wordpress). The client must be on a plan first (set-client-plan): the site is recorded against that plan and billed to your account at it, as from your shop."
 msgstr "Tárhelyes webhely létrehozása az egyik ügyfél számára (client_id, product_line, primary_domain; stack_type, alapértelmezett: wordpress). Az ügyfélnek először egy csomaggal kell rendelkeznie (set-client-plan): a webhely ezen csomaghoz lesz rögzítve, és ezen keresztül kerül kiszámlázásra a fiók felé, mint a saját áruházból."
 
-#: includes/mcp/class-abilities.php:224
+#: includes/mcp/class-abilities.php:287
 msgid "Suspend a client's site"
 msgstr "Ügyfél webhelyének felfüggesztése"
 
-#: includes/mcp/class-abilities.php:225
+#: includes/mcp/class-abilities.php:288
 msgid "Puts a client's site on a non-payment hold (site_id; reason: your own note, never shown to the client). The site stops serving until it is unsuspended."
 msgstr "Fizetéselmaradás miatti felfüggesztésbe helyezi az ügyfél webhelyét (site_id; reason: saját megjegyzés, amely soha nem jelenik meg az ügyfélnek). A webhely kiszolgálása leáll a felfüggesztés feloldásáig."
 
-#: includes/mcp/class-abilities.php:243
+#: includes/mcp/class-abilities.php:306
 msgid "Unsuspend a client's site"
 msgstr "Ügyfél webhelye felfüggesztésének feloldása"
 
-#: includes/mcp/class-abilities.php:244
+#: includes/mcp/class-abilities.php:307
 msgid "Lifts a non-payment hold, so the site serves again (site_id)."
 msgstr "Feloldja a nemfizetés miatti zárolást, így a webhely újra működik (site_id)."
 
-#: includes/mcp/class-abilities.php:253
+#: includes/mcp/class-abilities.php:316
 msgid "Read the Reseller Toolkit settings"
 msgstr "A Reseller Toolkit beállításainak megtekintése"
 
-#: includes/mcp/class-abilities.php:254
+#: includes/mcp/class-abilities.php:317
 msgid "Returns this plugin's settings (the API address, the plan new orders use, which features are on). The API key is never returned, only whether one is saved."
 msgstr "Visszaadja a bővítmény beállításait (az API-címet, az új megrendelések által használt díjcsomagot, valamint a bekapcsolt funkciókat). Az API-kulcs soha nem kerül visszaadásra, csak az, hogy van-e elmentve egy."
 
-#: includes/mcp/class-abilities.php:260
+#: includes/mcp/class-abilities.php:323
 msgid "Change the Reseller Toolkit settings"
 msgstr "A Reseller Toolkit beállításainak módosítása"
 
-#: includes/mcp/class-abilities.php:261
+#: includes/mcp/class-abilities.php:324
 msgid "Changes the settings you send (plan_code, enable_domain_search, enable_panel_link, enable_woocommerce) and keeps the rest. The API key and address are changed on the screen only."
 msgstr "Módosítja a beküldött beállításokat (plan_code, enable_domain_search, enable_panel_link, enable_woocommerce), a többit pedig megtartja. Az API-kulcs és a cím csak a képernyőn módosul."
 
-#: includes/mcp/class-abilities.php:310
+#: includes/mcp/class-abilities.php:373
 msgid "Add your Zinn Digital® reseller API key on the Reseller Toolkit screen first."
 msgstr "Először adja hozzá a Zinn Digital® viszonteladói API-kulcsot a Reseller Toolkit képernyőn."
 
-#: includes/mcp/class-abilities.php:479
+#: includes/mcp/class-abilities.php:614
 msgid "This client is not on a plan yet. Put them on one with set-client-plan, then create the site."
 msgstr "Ez az ügyfél még nem rendelkezik díjcsomaggal. Rendeljen hozzá egyet a set-client-plan segítségével, majd hozza létre a webhelyet."

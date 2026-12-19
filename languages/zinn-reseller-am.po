@@ -1147,65 +1147,89 @@ msgid "Puts a client on one of your plans (client_id, plan_code; interval: month
 msgstr "ደንበኛን ከእቅዶችዎ በአንዱ ላይ ያስቀምጣል (client_id, plan_code፤ interval: month ወይም year)። ከመጀመሪያው ጣቢያቸው በፊት ይህንን ያድርጉ።"
 
 #: includes/mcp/class-abilities.php:172
+msgid "List the SEO and AI products you can resell"
+msgstr "እንደገና መሸጥ የሚችሏቸውን የSEO እና AI ምርቶች ይዘርዝሩ"
+
+#: includes/mcp/class-abilities.php:173
+msgid "Lists every SEO and AI product you can sell to your clients (SEO Autopilot, AI Visibility, SEO tools, guest posts and more) with our list price, your cost, your own price and your margin, in minor units (currency narrows it)."
+msgstr "ለደንበኞችዎ ሊሸጡ የሚችሉትን እያንዳንዱን የSEO እና AI ምርት (SEO አውቶፓይለት፣ AI Visibility፣ የSEO መሣሪያዎች፣ የእንግዳ ልጥፎች እና ሌሎችንም) ከእኛ የዝርዝር ዋጋ፣ የእርስዎ ወጪ፣ የእርስዎ የራስዎ ዋጋ እና የእርስዎ ትርፍ ጋር በትንንሽ አሃዶች (ምንዛሬ ያጠብበዋል) ይዘረዝራል።"
+
+#: includes/mcp/class-abilities.php:186
+msgid "Order an SEO or AI product for a client"
+msgstr "ለደንበኛ የSEO ወይም AI ምርት ይዘዙ"
+
+#: includes/mcp/class-abilities.php:187
+msgid "Orders an SEO or AI product for one client (client_id, extra_code; site_id optional). billed_to reseller (the default here) charges the client nothing and bills you at your cost until you stop it; billed_to client charges the client at your price. The same order_reference never orders twice."
+msgstr "ለአንድ ደንበኛ የSEO ወይም AI ምርት ያዝዛል (client_id፣ extra_code፤ site_id እንደ አማራጭ)። billed_to reseller (እዚህ ነባሪው የሆነው) ለደንበኛው ምንም አያስከፍልም እና እርስዎ እስኪያቆሙት ድረስ በወጪዎ ለእርስዎ ክፍያ ይጠይቃል፤ billed_to client ደንበኛውን በእርስዎ ዋጋ ያስከፍላል። ተመሳሳዩ order_reference በጭራሽ ሁለት ጊዜ አያዝዝም።"
+
+#: includes/mcp/class-abilities.php:219
+msgid "Stop an SEO or AI product you bill a client for"
+msgstr "ለደንበኛ ክፍያ የሚያስከፍሉበትን የSEO ወይም የAI ምርት ያቁሙ"
+
+#: includes/mcp/class-abilities.php:220
+msgid "Stops an SEO or AI product you ordered with billed_to reseller (client_id, purchase_id). It is billed to you for the period it stopped in, never again."
+msgstr "በbilled_to reseller (client_id, purchase_id) ያዘዙትን የSEO ወይም AI ምርት ያቆማል። በቆመበት ክፍለ ጊዜ ለእርስዎ ክፍያ ይጠየቃል፤ ከዚያ በኋላ በፍጹም አይጠየቅም።"
+
+#: includes/mcp/class-abilities.php:235
 msgid "List the plans you can sell"
 msgstr "ሊሸጧቸው የሚችሏቸውን እቅዶች ይዘርዝሩ"
 
-#: includes/mcp/class-abilities.php:173
+#: includes/mcp/class-abilities.php:236
 msgid "Lists the hosting plans and their prices (product_line and currency narrow it)."
 msgstr "የማስተናገጃ ዕቅዶችን እና ዋጋቸውን ይዘረዝራል (product_line እና currency ያጣብቡታል)።"
 
-#: includes/mcp/class-abilities.php:187
+#: includes/mcp/class-abilities.php:250
 msgid "List your clients' sites"
 msgstr "የደንበኞችዎ ጣቢያዎች ዝርዝር"
 
-#: includes/mcp/class-abilities.php:188
+#: includes/mcp/class-abilities.php:251
 msgid "Lists everything you have provisioned for your clients (client_id and status narrow it), a page at a time."
 msgstr "ለደንበኞችዎ ያቀረቡትን ሁሉ (client_id እና status ያጣሩታል)፣ በአንድ ጊዜ አንድ ገጽ ይዘረዝራል።"
 
-#: includes/mcp/class-abilities.php:199
+#: includes/mcp/class-abilities.php:262
 msgid "Create a site for a client"
 msgstr "ለደንበኛ ጣቢያ ይፍጠሩ"
 
-#: includes/mcp/class-abilities.php:200
+#: includes/mcp/class-abilities.php:263
 msgid "Creates a hosted site for one of your clients (client_id, product_line, primary_domain; stack_type, default wordpress). The client must be on a plan first (set-client-plan): the site is recorded against that plan and billed to your account at it, as from your shop."
 msgstr "ለአንዱ ደንበኛዎ የተስተናገደ ድረ-ገጽ ይፈጥራል (client_id፣ product_line፣ primary_domain፤ stack_type፣ ነባሪው wordpress)። ደንበኛው መጀመሪያ በእቅድ ላይ መሆን አለበት (set-client-plan)፦ ድረ-ገጹ በዚያ እቅድ ሥር ይመዘገባል እንዲሁም ከመደብርዎ እንደሆነ ተደርጎ በእሱ መሠረት ወደ እርስዎ ሒሳብ ክፍያ ይደረጋል።"
 
-#: includes/mcp/class-abilities.php:224
+#: includes/mcp/class-abilities.php:287
 msgid "Suspend a client's site"
 msgstr "የደንበኛን ድረ-ገጽ አግድ"
 
-#: includes/mcp/class-abilities.php:225
+#: includes/mcp/class-abilities.php:288
 msgid "Puts a client's site on a non-payment hold (site_id; reason: your own note, never shown to the client). The site stops serving until it is unsuspended."
 msgstr "የደንበኛን ድረ-ገጽ ባለመክፈል ምክንያት እግድ ላይ ያደርገዋል (site_id፤ reason፦ የራስዎ ማስታወሻ፣ ለደንበኛው በጭራሽ የማይታይ)። ድረ-ገጹ እገዳው እስኪነሳ ድረስ አገልግሎት መስጠት ያቆማል።"
 
-#: includes/mcp/class-abilities.php:243
+#: includes/mcp/class-abilities.php:306
 msgid "Unsuspend a client's site"
 msgstr "የደንበኛን ድረ-ገጽ እገዳ አንሳ"
 
-#: includes/mcp/class-abilities.php:244
+#: includes/mcp/class-abilities.php:307
 msgid "Lifts a non-payment hold, so the site serves again (site_id)."
 msgstr "ድህረ ገጹ ዳግም አገልግሎት መስጠት እንዲችል በክፍያ ባለመፈጸም ምክንያት የተጣለውን እገዳ ያነሳል (site_id)።"
 
-#: includes/mcp/class-abilities.php:253
+#: includes/mcp/class-abilities.php:316
 msgid "Read the Reseller Toolkit settings"
 msgstr "የReseller Toolkit ቅንብሮችን ያንብቡ"
 
-#: includes/mcp/class-abilities.php:254
+#: includes/mcp/class-abilities.php:317
 msgid "Returns this plugin's settings (the API address, the plan new orders use, which features are on). The API key is never returned, only whether one is saved."
 msgstr "የዚህን ተሰኪ ቅንብሮች (የ-API አድራሻውን፣ አዳዲስ ትዕዛዞች የሚጠቀሙበትን ዕቅድ፣ የትኞቹ ባህሪያት እንደበሩ) ይመልሳል። የ-API ቁልፉ በጭራሽ አይመለስም፣ አንዱ መቀመጡ ብቻ ነው የሚመለሰው።"
 
-#: includes/mcp/class-abilities.php:260
+#: includes/mcp/class-abilities.php:323
 msgid "Change the Reseller Toolkit settings"
 msgstr "የዳግም ሻጭ መሣሪያ ስብስብ ቅንብሮችን ይቀይሩ"
 
-#: includes/mcp/class-abilities.php:261
+#: includes/mcp/class-abilities.php:324
 msgid "Changes the settings you send (plan_code, enable_domain_search, enable_panel_link, enable_woocommerce) and keeps the rest. The API key and address are changed on the screen only."
 msgstr "የሚልኩትን ቅንብሮች (plan_code, enable_domain_search, enable_panel_link, enable_woocommerce) ይለውጣል እና ሌሎቹን እንደነበሩ ያቆያል። የኤፒአይ ቁልፍ እና አድራሻው በማያ ገጹ ላይ ብቻ ነው የሚቀየሩት።"
 
-#: includes/mcp/class-abilities.php:310
+#: includes/mcp/class-abilities.php:373
 msgid "Add your Zinn Digital® reseller API key on the Reseller Toolkit screen first."
 msgstr "በመጀመሪያ የእርስዎን Zinn Digital® የዳግም ሻጭ API ቁልፍ በዳግም ሻጭ መሣሪያ ስብስብ ማያ ገጽ ላይ ያክሉ።"
 
-#: includes/mcp/class-abilities.php:479
+#: includes/mcp/class-abilities.php:614
 msgid "This client is not on a plan yet. Put them on one with set-client-plan, then create the site."
 msgstr "ይህ ደንበኛ እስካሁን በዕቅድ ውስጥ አልተካተተም። በset-client-plan አማካኝነት ወደ አንዱ ዕቅድ ያስገቧቸው፣ ከዚያም ድረ-ገጹን ይፍጠሩ።"

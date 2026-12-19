@@ -1147,65 +1147,89 @@ msgid "Puts a client on one of your plans (client_id, plan_code; interval: month
 msgstr "Εκχωρεί έναν πελάτη σε ένα από τα προγράμματά σας (client_id, plan_code; interval: month ή year). Κάντε το αυτό πριν από τον πρώτο του ιστότοπο."
 
 #: includes/mcp/class-abilities.php:172
+msgid "List the SEO and AI products you can resell"
+msgstr "Καταχωρίστε τα προϊόντα SEO και AI που μπορείτε να μεταπωλήσετε"
+
+#: includes/mcp/class-abilities.php:173
+msgid "Lists every SEO and AI product you can sell to your clients (SEO Autopilot, AI Visibility, SEO tools, guest posts and more) with our list price, your cost, your own price and your margin, in minor units (currency narrows it)."
+msgstr "Παραθέτει κάθε προϊόν SEO και AI που μπορείτε να πουλήσετε στους πελάτες σας (Αυτόματος Πιλότος SEO, Ορατότητα AI, εργαλεία SEO, δημοσιεύσεις επισκεπτών και άλλα) με την τιμή καταλόγου μας, το κόστος σας, τη δική σας τιμή και το περιθώριο κέρδους σας, σε υποδιαιρέσεις (προσδιορίζεται από το νόμισμα)."
+
+#: includes/mcp/class-abilities.php:186
+msgid "Order an SEO or AI product for a client"
+msgstr "Παραγγείλετε ένα προϊόν SEO ή AI για έναν πελάτη"
+
+#: includes/mcp/class-abilities.php:187
+msgid "Orders an SEO or AI product for one client (client_id, extra_code; site_id optional). billed_to reseller (the default here) charges the client nothing and bills you at your cost until you stop it; billed_to client charges the client at your price. The same order_reference never orders twice."
+msgstr "Παραγγέλνει ένα SEO ή AI προϊόν για έναν πελάτη (client_id, extra_code· site_id προαιρετικό). Το billed_to reseller (η προεπιλογή εδώ) δεν χρεώνει τίποτα στον πελάτη και τιμολογεί εσάς με το κόστος σας μέχρι να το διακόψετε· το billed_to client χρεώνει τον πελάτη με τη δική σας τιμή. Το ίδιο order_reference δεν παραγγέλνει ποτέ δύο φορές."
+
+#: includes/mcp/class-abilities.php:219
+msgid "Stop an SEO or AI product you bill a client for"
+msgstr "Διακόψτε ένα προϊόν SEO ή AI για το οποίο τιμολογείτε έναν πελάτη"
+
+#: includes/mcp/class-abilities.php:220
+msgid "Stops an SEO or AI product you ordered with billed_to reseller (client_id, purchase_id). It is billed to you for the period it stopped in, never again."
+msgstr "Διακόπτει ένα προϊόν SEO ή AI που παραγγείλατε με billed_to reseller (client_id, purchase_id). Χρεώνεται σε εσάς για την περίοδο κατά την οποία διακόπηκε, ποτέ ξανά."
+
+#: includes/mcp/class-abilities.php:235
 msgid "List the plans you can sell"
 msgstr "Καταχωρίστε τα πλάνα που μπορείτε να πουλήσετε"
 
-#: includes/mcp/class-abilities.php:173
+#: includes/mcp/class-abilities.php:236
 msgid "Lists the hosting plans and their prices (product_line and currency narrow it)."
 msgstr "Παραθέτει τα πακέτα φιλοξενίας και τις τιμές τους (τα product_line και currency το περιορίζουν)."
 
-#: includes/mcp/class-abilities.php:187
+#: includes/mcp/class-abilities.php:250
 msgid "List your clients' sites"
 msgstr "Καταχωρίστε τους ιστότοπους των πελατών σας"
 
-#: includes/mcp/class-abilities.php:188
+#: includes/mcp/class-abilities.php:251
 msgid "Lists everything you have provisioned for your clients (client_id and status narrow it), a page at a time."
 msgstr "Παραθέτει όλα όσα έχετε εκχωρήσει για τους πελάτες σας (τα client_id και status το περιορίζουν), μία σελίδα τη φορά."
 
-#: includes/mcp/class-abilities.php:199
+#: includes/mcp/class-abilities.php:262
 msgid "Create a site for a client"
 msgstr "Δημιουργήστε έναν ιστότοπο για έναν πελάτη"
 
-#: includes/mcp/class-abilities.php:200
+#: includes/mcp/class-abilities.php:263
 msgid "Creates a hosted site for one of your clients (client_id, product_line, primary_domain; stack_type, default wordpress). The client must be on a plan first (set-client-plan): the site is recorded against that plan and billed to your account at it, as from your shop."
 msgstr "Δημιουργεί έναν φιλοξενούμενο ιστότοπο για έναν από τους πελάτες σας (client_id, product_line, primary_domain· stack_type, προεπιλογή wordpress). Ο πελάτης πρέπει πρώτα να βρίσκεται σε ένα πρόγραμμα (set-client-plan): ο ιστότοπος καταγράφεται σε αυτό το πρόγραμμα και χρεώνεται στον λογαριασμό σας σε αυτό, όπως από το κατάστημά σας."
 
-#: includes/mcp/class-abilities.php:224
+#: includes/mcp/class-abilities.php:287
 msgid "Suspend a client's site"
 msgstr "Αναστολή ιστοτόπου πελάτη"
 
-#: includes/mcp/class-abilities.php:225
+#: includes/mcp/class-abilities.php:288
 msgid "Puts a client's site on a non-payment hold (site_id; reason: your own note, never shown to the client). The site stops serving until it is unsuspended."
 msgstr "Θέτει τον ιστότοπο ενός πελάτη σε αναστολή λόγω μη πληρωμής (site_id· reason: η δική σας σημείωση, δεν εμφανίζεται ποτέ στον πελάτη). Ο ιστότοπος σταματά να λειτουργεί μέχρι να αρθεί η αναστολή του."
 
-#: includes/mcp/class-abilities.php:243
+#: includes/mcp/class-abilities.php:306
 msgid "Unsuspend a client's site"
 msgstr "Άρετε την αναστολή του ιστοτόπου ενός πελάτη"
 
-#: includes/mcp/class-abilities.php:244
+#: includes/mcp/class-abilities.php:307
 msgid "Lifts a non-payment hold, so the site serves again (site_id)."
 msgstr "Άρει την αναστολή λόγω μη πληρωμής, ώστε ο ιστότοπος να λειτουργεί ξανά (site_id)."
 
-#: includes/mcp/class-abilities.php:253
+#: includes/mcp/class-abilities.php:316
 msgid "Read the Reseller Toolkit settings"
 msgstr "Διαβάστε τις ρυθμίσεις του Reseller Toolkit"
 
-#: includes/mcp/class-abilities.php:254
+#: includes/mcp/class-abilities.php:317
 msgid "Returns this plugin's settings (the API address, the plan new orders use, which features are on). The API key is never returned, only whether one is saved."
 msgstr "Επιστρέφει τις ρυθμίσεις αυτού του προσθέτου (τη διεύθυνση API, το πλάνο που χρησιμοποιούν οι νέες παραγγελίες, ποιες λειτουργίες είναι ενεργοποιημένες). Το κλειδί API δεν επιστρέφεται ποτέ, παρά μόνο το εάν είναι αποθηκευμένο κάποιο."
 
-#: includes/mcp/class-abilities.php:260
+#: includes/mcp/class-abilities.php:323
 msgid "Change the Reseller Toolkit settings"
 msgstr "Αλλάξτε τις ρυθμίσεις του Reseller Toolkit"
 
-#: includes/mcp/class-abilities.php:261
+#: includes/mcp/class-abilities.php:324
 msgid "Changes the settings you send (plan_code, enable_domain_search, enable_panel_link, enable_woocommerce) and keeps the rest. The API key and address are changed on the screen only."
 msgstr "Αλλάζει τις ρυθμίσεις που στέλνετε (plan_code, enable_domain_search, enable_panel_link, enable_woocommerce) και διατηρεί τις υπόλοιπες. Το κλειδί API και η διεύθυνση αλλάζουν μόνο στην οθόνη."
 
-#: includes/mcp/class-abilities.php:310
+#: includes/mcp/class-abilities.php:373
 msgid "Add your Zinn Digital® reseller API key on the Reseller Toolkit screen first."
 msgstr "Προσθέστε πρώτα το κλειδί API μεταπωλητή Zinn Digital® στην οθόνη Reseller Toolkit."
 
-#: includes/mcp/class-abilities.php:479
+#: includes/mcp/class-abilities.php:614
 msgid "This client is not on a plan yet. Put them on one with set-client-plan, then create the site."
 msgstr "Αυτός ο πελάτης δεν έχει ενταχθεί σε κάποιο πλάνο ακόμα. Προσθέστε τον σε ένα πλάνο με το set-client-plan, και στη συνέχεια δημιουργήστε τον ιστότοπο."

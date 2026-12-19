@@ -7,7 +7,7 @@ Tags: hosting, reseller, domains, woocommerce, api
 Requires at least: 6.6
 Tested up to: 7.2
 Requires PHP: 8.2
-Stable tag: 1.7.45
+Stable tag: 1.7.46
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -22,7 +22,7 @@ Run a hosting business from your own WordPress site. Zinn® Reseller Toolkit con
 * **Live domain search** with your own prices, as a shortcode that needs no JavaScript.
 * **One-click sign-in** from your site to your customer's hosting panel.
 * **Hosting set up the moment a WooCommerce order is paid**, through your own payment gateway, with retries that can never provision twice.
-* **AI agents (MCP)**: let your own AI app see your reseller overview, add clients, set plans and create or suspend sites.
+* **AI agents (MCP)**: let your own AI app see your reseller overview, add clients, set plans and create or suspend sites, and order SEO and AI products for your clients.
 * Every part is a separate switch; anything off loads no code at all.
 
 It has three parts and **they are separate switches**. Turn on only what you need — nothing that is switched off loads any code, registers any hook or enqueues any stylesheet.
@@ -62,7 +62,7 @@ Sell hosting as an ordinary WooCommerce product, take the money through your own
 
 **4. AI agents (MCP)**
 
-Connect an AI app such as Claude to this site with a WordPress application password, and it can work your reseller account for you: read your reseller overview, list or create clients, read or set a client's plan, list your plans and sites, create a site, and suspend or unsuspend one with your own note. Nothing happens unless an administrator connected the app and it called the action, and you can switch it off under **Reseller Toolkit → AI agents (MCP)**.
+Connect an AI app such as Claude to this site with a WordPress application password, and it can work your reseller account for you: read your reseller overview, list or create clients, read or set a client's plan, list your plans and sites, create a site, suspend or unsuspend one with your own note, list the SEO and AI products you can resell with your prices, and order or stop one for a client. Nothing happens unless an administrator connected the app and it called the action, and you can switch it off under **Reseller Toolkit → AI agents (MCP)**.
 
 = Compatibility =
 
@@ -133,8 +133,10 @@ for the Zinn® reseller API and requires a reseller account.
   credential: `/v1/reseller/overview`, `/v1/orgs` (list or create a client: its name and
   currency), `/v1/reseller/clients/<client-id>/plan` (read or set a client's plan),
   `/v1/catalog/plans`, `/v1/reseller/services` (list sites) and
-  `/v1/reseller/services/<site-id>/suspend` / `unsuspend` (with your own note), and `/v1/sites`
-  (create a site: client, product line and domain name). Nothing is sent unless an administrator
+  `/v1/reseller/services/<site-id>/suspend` / `unsuspend` (with your own note), `/v1/sites`
+  (create a site: client, product line and domain name), `/v1/reseller/extra-prices` (your SEO
+  and AI product prices) and `/v1/reseller/clients/<client-id>/extras` (order or stop one for a
+  client: the product code, who is billed, your order reference and optionally a site). Nothing is sent unless an administrator
   connected an AI app with an application password and that app called the action; switch it off
   under Reseller Toolkit → AI agents (MCP).
 
@@ -216,6 +218,9 @@ Yes. Settings are per site, and uninstalling clears them on every site in the ne
 3. A WooCommerce order: the Zinn® hosting panel shows what provisioning did, or why it did not.
 
 == Changelog ==
+
+= 1.7.46 =
+* Three new AI agent (MCP) tools: list the SEO and AI products you can resell with your prices and margins, order one for a client (billed to you by default, never twice for the same reference), and stop one you bill yourself.
 
 = 1.7.45 =
 * The marketplace offer in the Zinn® panel now opens Zinn Hub®, where the marketplace lives.

@@ -104,21 +104,21 @@ final class Abilities {
 			return $out;
 		};
 		$defs   = array(
-			'zinn-reseller/get-overview'    => array(
+			'zinn-reseller/get-overview'     => array(
 				__( 'Read your reseller account', 'zinn-reseller' ),
 				__( 'Returns your reseller account in one read: brand, plans, clients and services counts, and what is set up.', 'zinn-reseller' ),
 				$schema( array() ),
 				array( self::class, 'overview' ),
 				$read,
 			),
-			'zinn-reseller/list-clients'    => array(
+			'zinn-reseller/list-clients'     => array(
 				__( 'List your clients', 'zinn-reseller' ),
 				__( 'Lists your client accounts, a page at a time (cursor, limit).', 'zinn-reseller' ),
 				$schema( $page ),
 				array( self::class, 'list_clients' ),
 				$read,
 			),
-			'zinn-reseller/create-client'   => array(
+			'zinn-reseller/create-client'    => array(
 				__( 'Create a client', 'zinn-reseller' ),
 				__( 'Creates a client account under yours (name; default_currency, a three-letter code). Put them on a plan before their first site.', 'zinn-reseller' ),
 				$schema(
@@ -138,14 +138,14 @@ final class Abilities {
 				array( self::class, 'create_client' ),
 				array( 'destructive' => false ),
 			),
-			'zinn-reseller/get-client-plan' => array(
+			'zinn-reseller/get-client-plan'  => array(
 				__( 'Read a client\'s plan', 'zinn-reseller' ),
 				__( 'Returns which plan a client is on and what it costs you (client_id).', 'zinn-reseller' ),
 				$schema( array( 'client_id' => $id ), array( 'client_id' ) ),
 				array( self::class, 'get_client_plan' ),
 				$read,
 			),
-			'zinn-reseller/set-client-plan' => array(
+			'zinn-reseller/set-client-plan'  => array(
 				__( 'Put a client on a plan', 'zinn-reseller' ),
 				__( 'Puts a client on one of your plans (client_id, plan_code; interval: month or year). Do this before their first site.', 'zinn-reseller' ),
 				$schema(
@@ -168,7 +168,70 @@ final class Abilities {
 					'idempotent'  => true,
 				),
 			),
-			'zinn-reseller/list-plans'      => array(
+			'zinn-reseller/list-seo-prices'  => array(
+				__( 'List the SEO and AI products you can resell', 'zinn-reseller' ),
+				__( 'Lists every SEO and AI product you can sell to your clients (SEO Autopilot, AI Visibility, SEO tools, guest posts and more) with our list price, your cost, your own price and your margin, in minor units (currency narrows it).', 'zinn-reseller' ),
+				$schema(
+					array(
+						'currency' => array(
+							'type'    => 'string',
+							'pattern' => '^[A-Z]{3}$',
+						),
+					)
+				),
+				array( self::class, 'list_seo_prices' ),
+				$read,
+			),
+			'zinn-reseller/order-client-seo' => array(
+				__( 'Order an SEO or AI product for a client', 'zinn-reseller' ),
+				__( 'Orders an SEO or AI product for one client (client_id, extra_code; site_id optional). billed_to reseller (the default here) charges the client nothing and bills you at your cost until you stop it; billed_to client charges the client at your price. The same order_reference never orders twice.', 'zinn-reseller' ),
+				$schema(
+					array(
+						'client_id'       => $id,
+						'extra_code'      => array(
+							'type'      => 'string',
+							'minLength' => 1,
+							'maxLength' => 128,
+						),
+						'site_id'         => $id,
+						'currency'        => array(
+							'type'    => 'string',
+							'pattern' => '^[A-Z]{3}$',
+						),
+						'billed_to'       => array(
+							'type' => 'string',
+							'enum' => array( 'client', 'reseller' ),
+						),
+						'order_reference' => array(
+							'type'    => 'string',
+							'pattern' => '^[A-Za-z0-9._:-]{1,64}$',
+						),
+					),
+					array( 'client_id', 'extra_code' )
+				),
+				array( self::class, 'order_client_seo' ),
+				array(
+					'destructive' => false,
+					'idempotent'  => true,
+				),
+			),
+			'zinn-reseller/stop-client-seo'  => array(
+				__( 'Stop an SEO or AI product you bill a client for', 'zinn-reseller' ),
+				__( 'Stops an SEO or AI product you ordered with billed_to reseller (client_id, purchase_id). It is billed to you for the period it stopped in, never again.', 'zinn-reseller' ),
+				$schema(
+					array(
+						'client_id'   => $id,
+						'purchase_id' => $id,
+					),
+					array( 'client_id', 'purchase_id' )
+				),
+				array( self::class, 'stop_client_seo' ),
+				array(
+					'destructive' => true,
+					'idempotent'  => true,
+				),
+			),
+			'zinn-reseller/list-plans'       => array(
 				__( 'List the plans you can sell', 'zinn-reseller' ),
 				__( 'Lists the hosting plans and their prices (product_line and currency narrow it).', 'zinn-reseller' ),
 				$schema(
@@ -183,7 +246,7 @@ final class Abilities {
 				array( self::class, 'list_plans' ),
 				$read,
 			),
-			'zinn-reseller/list-sites'      => array(
+			'zinn-reseller/list-sites'       => array(
 				__( 'List your clients\' sites', 'zinn-reseller' ),
 				__( 'Lists everything you have provisioned for your clients (client_id and status narrow it), a page at a time.', 'zinn-reseller' ),
 				$schema(
@@ -195,7 +258,7 @@ final class Abilities {
 				array( self::class, 'list_sites' ),
 				$read,
 			),
-			'zinn-reseller/create-site'     => array(
+			'zinn-reseller/create-site'      => array(
 				__( 'Create a site for a client', 'zinn-reseller' ),
 				__( 'Creates a hosted site for one of your clients (client_id, product_line, primary_domain; stack_type, default wordpress). The client must be on a plan first (set-client-plan): the site is recorded against that plan and billed to your account at it, as from your shop.', 'zinn-reseller' ),
 				$schema(
@@ -220,7 +283,7 @@ final class Abilities {
 				array( self::class, 'create_site' ),
 				array( 'destructive' => false ),
 			),
-			'zinn-reseller/suspend-site'    => array(
+			'zinn-reseller/suspend-site'     => array(
 				__( 'Suspend a client\'s site', 'zinn-reseller' ),
 				__( 'Puts a client\'s site on a non-payment hold (site_id; reason: your own note, never shown to the client). The site stops serving until it is unsuspended.', 'zinn-reseller' ),
 				$schema(
@@ -239,7 +302,7 @@ final class Abilities {
 					'idempotent'  => true,
 				),
 			),
-			'zinn-reseller/unsuspend-site'  => array(
+			'zinn-reseller/unsuspend-site'   => array(
 				__( 'Unsuspend a client\'s site', 'zinn-reseller' ),
 				__( 'Lifts a non-payment hold, so the site serves again (site_id).', 'zinn-reseller' ),
 				$schema( array( 'site_id' => $id ), array( 'site_id' ) ),
@@ -249,14 +312,14 @@ final class Abilities {
 					'idempotent'  => true,
 				),
 			),
-			'zinn-reseller/get-settings'    => array(
+			'zinn-reseller/get-settings'     => array(
 				__( 'Read the Reseller Toolkit settings', 'zinn-reseller' ),
 				__( 'Returns this plugin\'s settings (the API address, the plan new orders use, which features are on). The API key is never returned, only whether one is saved.', 'zinn-reseller' ),
 				$schema( array() ),
 				array( self::class, 'settings' ),
 				$read,
 			),
-			'zinn-reseller/update-settings' => array(
+			'zinn-reseller/update-settings'  => array(
 				__( 'Change the Reseller Toolkit settings', 'zinn-reseller' ),
 				__( 'Changes the settings you send (plan_code, enable_domain_search, enable_panel_link, enable_woocommerce) and keeps the rest. The API key and address are changed on the screen only.', 'zinn-reseller' ),
 				$schema(
@@ -418,6 +481,78 @@ final class Abilities {
 		}
 
 		return self::write( '/v1/reseller/clients/' . rawurlencode( (string) $input['client_id'] ) . '/plan', $body );
+	}
+
+	/**
+	 * Zinn-reseller/list-seo-prices.
+	 *
+	 * @param array<string, mixed> $input Input.
+	 * @return array<string, mixed>|\WP_Error
+	 */
+	public static function list_seo_prices( array $input = array() ) {
+		return self::read( '/v1/reseller/extra-prices', array( 'currency' => $input['currency'] ?? null ) );
+	}
+
+	/**
+	 * The body of an SEO order. Reseller-billed unless the agent asks for client billing, because a
+	 * reseller using this plugin bills its clients itself. A reseller-billed order always carries an
+	 * order_reference, so a retried call answers the first purchase instead of ordering again.
+	 *
+	 * @param array<string, mixed> $input Input.
+	 * @return array<string, string>
+	 */
+	public static function seo_order_body( array $input ): array {
+		$billed_to = 'client' === ( $input['billed_to'] ?? '' ) ? 'client' : 'reseller';
+		$body      = array(
+			'extra_code' => (string) preg_replace( '/[^A-Za-z0-9._:-]/', '', (string) $input['extra_code'] ),
+			'billed_to'  => $billed_to,
+		);
+		foreach ( array( 'site_id', 'currency' ) as $field ) {
+			if ( ! empty( $input[ $field ] ) ) {
+				$body[ $field ] = (string) $input[ $field ];
+			}
+		}
+		$reference = (string) ( $input['order_reference'] ?? '' );
+		if ( '' === $reference && 'reseller' === $billed_to ) {
+			$reference = substr( 'wp-' . (string) $input['client_id'] . '-' . $body['extra_code'], 0, 64 );
+		}
+		if ( '' !== $reference ) {
+			$body['order_reference'] = $reference;
+		}
+
+		return $body;
+	}
+
+	/**
+	 * Zinn-reseller/order-client-seo.
+	 *
+	 * @param array<string, mixed> $input Input.
+	 * @return array<string, mixed>|\WP_Error
+	 */
+	public static function order_client_seo( array $input ) {
+		return self::write(
+			'/v1/reseller/clients/' . rawurlencode( (string) $input['client_id'] ) . '/extras',
+			self::seo_order_body( $input )
+		);
+	}
+
+	/**
+	 * Zinn-reseller/stop-client-seo.
+	 *
+	 * @param array<string, mixed> $input Input.
+	 * @return array<string, mixed>|\WP_Error
+	 */
+	public static function stop_client_seo( array $input ) {
+		$error = self::unconnected();
+		if ( $error ) {
+			return $error;
+		}
+		$out = Client::delete(
+			'/v1/reseller/clients/' . rawurlencode( (string) $input['client_id'] ) . '/extras/' . rawurlencode( (string) $input['purchase_id'] ),
+			array()
+		);
+
+		return is_wp_error( $out ) ? $out : (array) $out;
 	}
 
 	/**

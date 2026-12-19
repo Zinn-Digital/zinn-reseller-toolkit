@@ -1143,65 +1143,89 @@ msgid "Puts a client on one of your plans (client_id, plan_code; interval: month
 msgstr "将客户分配到您的某个方案中 (client_id, plan_code; interval: month 或 year)。请在其第一个站点之前执行此操作。"
 
 #: includes/mcp/class-abilities.php:172
+msgid "List the SEO and AI products you can resell"
+msgstr "列出您可以分销的 SEO 和 AI 产品"
+
+#: includes/mcp/class-abilities.php:173
+msgid "Lists every SEO and AI product you can sell to your clients (SEO Autopilot, AI Visibility, SEO tools, guest posts and more) with our list price, your cost, your own price and your margin, in minor units (currency narrows it)."
+msgstr "列出您可以向客户销售的每一款 SEO 和 AI 产品（SEO 自动驾驶、AI 可见度、SEO 工具、访客文章等），附带我们的挂牌价格、您的成本、您自己的价格以及您的利润率，以最小货币单位表示（取决于所选货币）。"
+
+#: includes/mcp/class-abilities.php:186
+msgid "Order an SEO or AI product for a client"
+msgstr "为客户订购 SEO 或 AI 产品"
+
+#: includes/mcp/class-abilities.php:187
+msgid "Orders an SEO or AI product for one client (client_id, extra_code; site_id optional). billed_to reseller (the default here) charges the client nothing and bills you at your cost until you stop it; billed_to client charges the client at your price. The same order_reference never orders twice."
+msgstr "为一位客户订购 SEO 或 AI 产品（client_id、extra_code；site_id 为选填）。billed_to 分销商（此处为默认设置）不向客户收费，并按您的成本向您计费，直至您停止；billed_to 客户则按您的价格向客户收费。相同的 order_reference 绝不会重复订购两次。"
+
+#: includes/mcp/class-abilities.php:219
+msgid "Stop an SEO or AI product you bill a client for"
+msgstr "停止向客户收费的 SEO 或 AI 产品"
+
+#: includes/mcp/class-abilities.php:220
+msgid "Stops an SEO or AI product you ordered with billed_to reseller (client_id, purchase_id). It is billed to you for the period it stopped in, never again."
+msgstr "停止您通过 billed_to 分销商订购的 SEO 或 AI 产品（client_id、purchase_id）。系统仅会在其停止的计费周期内向您收费，之后不再计费。"
+
+#: includes/mcp/class-abilities.php:235
 msgid "List the plans you can sell"
 msgstr "列出您可以销售的方案"
 
-#: includes/mcp/class-abilities.php:173
+#: includes/mcp/class-abilities.php:236
 msgid "Lists the hosting plans and their prices (product_line and currency narrow it)."
 msgstr "列出主机方案及其价格（可通过 product_line 和 currency 缩小范围）。"
 
-#: includes/mcp/class-abilities.php:187
+#: includes/mcp/class-abilities.php:250
 msgid "List your clients' sites"
 msgstr "列出您客户的网站"
 
-#: includes/mcp/class-abilities.php:188
+#: includes/mcp/class-abilities.php:251
 msgid "Lists everything you have provisioned for your clients (client_id and status narrow it), a page at a time."
 msgstr "逐页列出您为客户预配的所有内容（client_id 和 status 可缩小范围）。"
 
-#: includes/mcp/class-abilities.php:199
+#: includes/mcp/class-abilities.php:262
 msgid "Create a site for a client"
 msgstr "为客户创建站点"
 
-#: includes/mcp/class-abilities.php:200
+#: includes/mcp/class-abilities.php:263
 msgid "Creates a hosted site for one of your clients (client_id, product_line, primary_domain; stack_type, default wordpress). The client must be on a plan first (set-client-plan): the site is recorded against that plan and billed to your account at it, as from your shop."
 msgstr "为您的其中一位客户创建托管站点（client_id、product_line、primary_domain；stack_type，默认为 wordpress）。客户必须先加入计划（set-client-plan）：站点将记录在该计划下，并按其费率向您的账户计费，就如同来自您的商店一样。"
 
-#: includes/mcp/class-abilities.php:224
+#: includes/mcp/class-abilities.php:287
 msgid "Suspend a client's site"
 msgstr "暂停客户网站"
 
-#: includes/mcp/class-abilities.php:225
+#: includes/mcp/class-abilities.php:288
 msgid "Puts a client's site on a non-payment hold (site_id; reason: your own note, never shown to the client). The site stops serving until it is unsuspended."
 msgstr "将客户的站点置于未付款暂停状态（site_id；原因：您自己的备注，绝不会向客户显示）。该站点将停止提供服务，直到解除暂停。"
 
-#: includes/mcp/class-abilities.php:243
+#: includes/mcp/class-abilities.php:306
 msgid "Unsuspend a client's site"
 msgstr "取消暂停客户的网站"
 
-#: includes/mcp/class-abilities.php:244
+#: includes/mcp/class-abilities.php:307
 msgid "Lifts a non-payment hold, so the site serves again (site_id)."
 msgstr "解除未付款冻结，以便站点恢复正常访问 (site_id)。"
 
-#: includes/mcp/class-abilities.php:253
+#: includes/mcp/class-abilities.php:316
 msgid "Read the Reseller Toolkit settings"
 msgstr "读取分销商工具包设置"
 
-#: includes/mcp/class-abilities.php:254
+#: includes/mcp/class-abilities.php:317
 msgid "Returns this plugin's settings (the API address, the plan new orders use, which features are on). The API key is never returned, only whether one is saved."
 msgstr "返回此插件的设置（API 地址、新订单使用的方案、启用了哪些功能）。API 密钥绝不会被返回，仅返回是否已保存。"
 
-#: includes/mcp/class-abilities.php:260
+#: includes/mcp/class-abilities.php:323
 msgid "Change the Reseller Toolkit settings"
 msgstr "更改 Reseller Toolkit 设置"
 
-#: includes/mcp/class-abilities.php:261
+#: includes/mcp/class-abilities.php:324
 msgid "Changes the settings you send (plan_code, enable_domain_search, enable_panel_link, enable_woocommerce) and keeps the rest. The API key and address are changed on the screen only."
 msgstr "更改您发送的设置（plan_code、enable_domain_search、enable_panel_link、enable_woocommerce）并保留其余设置。API 密钥和地址仅在屏幕上更改。"
 
-#: includes/mcp/class-abilities.php:310
+#: includes/mcp/class-abilities.php:373
 msgid "Add your Zinn Digital® reseller API key on the Reseller Toolkit screen first."
 msgstr "请先在 Reseller Toolkit 屏幕上添加您的 Zinn Digital® 分销商 API 密钥。"
 
-#: includes/mcp/class-abilities.php:479
+#: includes/mcp/class-abilities.php:614
 msgid "This client is not on a plan yet. Put them on one with set-client-plan, then create the site."
 msgstr "该客户尚未加入任何方案。请使用 set-client-plan 为其分配一个方案，然后再创建站点。"

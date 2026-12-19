@@ -1147,65 +1147,89 @@ msgid "Puts a client on one of your plans (client_id, plan_code; interval: month
 msgstr "আপনার একটি প্ল্যানে একজন গ্রাহককে যুক্ত করে (client_id, plan_code; interval: month বা year)। তাদের প্রথম সাইটের আগে এটি করুন।"
 
 #: includes/mcp/class-abilities.php:172
+msgid "List the SEO and AI products you can resell"
+msgstr "আপনি পুনরায় বিক্রি করতে পারেন এমন SEO এবং AI পণ্যসমূহের তালিকা তৈরি করুন"
+
+#: includes/mcp/class-abilities.php:173
+msgid "Lists every SEO and AI product you can sell to your clients (SEO Autopilot, AI Visibility, SEO tools, guest posts and more) with our list price, your cost, your own price and your margin, in minor units (currency narrows it)."
+msgstr "আপনার ক্লায়েন্টদের কাছে আপনি বিক্রি করতে পারেন এমন প্রতিটি SEO এবং AI পণ্য তালিকাভুক্ত করে (SEO অটো-পাইলট, AI ভিজিবিলিটি, SEO সরঞ্জাম, অতিথি পোস্ট এবং আরও অনেক কিছু) আমাদের তালিকা মূল্য, আপনার খরচ, আপনার নিজস্ব মূল্য এবং আপনার মার্জিন সহ, ক্ষুদ্রতর এককে (মুদ্রা এটি সুনির্দিষ্ট করে)।"
+
+#: includes/mcp/class-abilities.php:186
+msgid "Order an SEO or AI product for a client"
+msgstr "একজন ক্লায়েন্টের জন্য একটি SEO বা AI পণ্য অর্ডার করুন"
+
+#: includes/mcp/class-abilities.php:187
+msgid "Orders an SEO or AI product for one client (client_id, extra_code; site_id optional). billed_to reseller (the default here) charges the client nothing and bills you at your cost until you stop it; billed_to client charges the client at your price. The same order_reference never orders twice."
+msgstr "একজন ক্লায়েন্টের জন্য একটি SEO বা AI পণ্য অর্ডার করে (client_id, extra_code; site_id ঐচ্ছিক)। billed_to reseller (এখানে ডিফল্ট) ক্লায়েন্টকে কোনো চার্জ করে না এবং আপনি এটি বন্ধ না করা পর্যন্ত আপনার খরচে আপনাকে বিল করে; billed_to client ক্লায়েন্টকে আপনার মূল্যে চার্জ করে। একই order_reference কখনোই দুইবার অর্ডার করে না।"
+
+#: includes/mcp/class-abilities.php:219
+msgid "Stop an SEO or AI product you bill a client for"
+msgstr "আপনার ক্লায়েন্টকে বিল করা কোনও SEO বা AI পণ্য বন্ধ করুন"
+
+#: includes/mcp/class-abilities.php:220
+msgid "Stops an SEO or AI product you ordered with billed_to reseller (client_id, purchase_id). It is billed to you for the period it stopped in, never again."
+msgstr "billed_to reseller (client_id, purchase_id) দিয়ে আপনার অর্ডার করা একটি SEO বা AI পণ্য থামায়। এটি যে সময়কালে বন্ধ হয়েছে তার জন্য আপনার কাছে বিল করা হবে, এরপর আর কখনও নয়।"
+
+#: includes/mcp/class-abilities.php:235
 msgid "List the plans you can sell"
 msgstr "আপনি যে প্ল্যানগুলো বিক্রি করতে পারবেন তার তালিকা তৈরি করুন"
 
-#: includes/mcp/class-abilities.php:173
+#: includes/mcp/class-abilities.php:236
 msgid "Lists the hosting plans and their prices (product_line and currency narrow it)."
 msgstr "হোস্টিং প্ল্যান এবং সেগুলির মূল্য তালিকাভুক্ত করে (product_line এবং currency এটি সীমিত করে)।"
 
-#: includes/mcp/class-abilities.php:187
+#: includes/mcp/class-abilities.php:250
 msgid "List your clients' sites"
 msgstr "আপনার গ্রাহকদের সাইট তালিকাভুক্ত করুন"
 
-#: includes/mcp/class-abilities.php:188
+#: includes/mcp/class-abilities.php:251
 msgid "Lists everything you have provisioned for your clients (client_id and status narrow it), a page at a time."
 msgstr "আপনার ক্লায়েন্টদের জন্য আপনি যা যা প্রস্তুত করেছেন তার তালিকা তৈরি করে (client_id এবং status এর পরিধি সীমিত করে), প্রতিবারে এক পৃষ্ঠা করে।"
 
-#: includes/mcp/class-abilities.php:199
+#: includes/mcp/class-abilities.php:262
 msgid "Create a site for a client"
 msgstr "একজন ক্লায়েন্টের জন্য একটি সাইট তৈরি করুন"
 
-#: includes/mcp/class-abilities.php:200
+#: includes/mcp/class-abilities.php:263
 msgid "Creates a hosted site for one of your clients (client_id, product_line, primary_domain; stack_type, default wordpress). The client must be on a plan first (set-client-plan): the site is recorded against that plan and billed to your account at it, as from your shop."
 msgstr "আপনার ক্লায়েন্টদের একজনের জন্য একটি হোস্ট করা সাইট তৈরি করে (client_id, product_line, primary_domain; stack_type, ডিফল্ট wordpress)। ক্লায়েন্টকে প্রথমে একটি প্ল্যানে থাকতে হবে (set-client-plan): সাইটটি সেই প্ল্যানের বিপরীতে রেকর্ড করা হয় এবং আপনার দোকান থেকে হিসেবে আপনার অ্যাকাউন্টে বিল করা হয়।"
 
-#: includes/mcp/class-abilities.php:224
+#: includes/mcp/class-abilities.php:287
 msgid "Suspend a client's site"
 msgstr "গ্রাহকের সাইট স্থগিত করুন"
 
-#: includes/mcp/class-abilities.php:225
+#: includes/mcp/class-abilities.php:288
 msgid "Puts a client's site on a non-payment hold (site_id; reason: your own note, never shown to the client). The site stops serving until it is unsuspended."
 msgstr "কোনো গ্রাহকের সাইটকে অর্থপ্রদান না করার কারণে স্থগিত অবস্থায় রাখে (site_id; reason: আপনার নিজস্ব নোট, যা গ্রাহককে কখনোই দেখানো হয় না)। স্থগিতাদেশ প্রত্যাহার না হওয়া পর্যন্ত সাইটটি পরিবেশন বন্ধ রাখে।"
 
-#: includes/mcp/class-abilities.php:243
+#: includes/mcp/class-abilities.php:306
 msgid "Unsuspend a client's site"
 msgstr "গ্রাহকের সাইটের স্থগিতাদেশ প্রত্যাহার করুন"
 
-#: includes/mcp/class-abilities.php:244
+#: includes/mcp/class-abilities.php:307
 msgid "Lifts a non-payment hold, so the site serves again (site_id)."
 msgstr "অপরিশোধিত বিলের জন্য আরোপিত স্থগিতাদেশ প্রত্যাহার করে, যাতে সাইটটি আবার চালু হয় (site_id)।"
 
-#: includes/mcp/class-abilities.php:253
+#: includes/mcp/class-abilities.php:316
 msgid "Read the Reseller Toolkit settings"
 msgstr "রিসেলার টুলকিট সেটিংস পড়ুন"
 
-#: includes/mcp/class-abilities.php:254
+#: includes/mcp/class-abilities.php:317
 msgid "Returns this plugin's settings (the API address, the plan new orders use, which features are on). The API key is never returned, only whether one is saved."
 msgstr "এই প্লাগইনের সেটিংস (API ঠিকানা, নতুন অর্ডারগুলো যে প্ল্যান ব্যবহার করে, কোন ফিচারগুলো সক্রিয় রয়েছে) প্রদান করে। API কী কখনোই প্রদান করা হয় না, কেবল এটি সংরক্ষিত রয়েছে কি না তা জানানো হয়।"
 
-#: includes/mcp/class-abilities.php:260
+#: includes/mcp/class-abilities.php:323
 msgid "Change the Reseller Toolkit settings"
 msgstr "Reseller Toolkit সেটিংস পরিবর্তন করুন"
 
-#: includes/mcp/class-abilities.php:261
+#: includes/mcp/class-abilities.php:324
 msgid "Changes the settings you send (plan_code, enable_domain_search, enable_panel_link, enable_woocommerce) and keeps the rest. The API key and address are changed on the screen only."
 msgstr "আপনার পাঠানো সেটিংস (plan_code, enable_domain_search, enable_panel_link, enable_woocommerce) পরিবর্তন করে এবং বাকিগুলো অপরিবর্তিত রাখে। API কী এবং ঠিকানা শুধুমাত্র স্ক্রিনেই পরিবর্তিত হয়।"
 
-#: includes/mcp/class-abilities.php:310
+#: includes/mcp/class-abilities.php:373
 msgid "Add your Zinn Digital® reseller API key on the Reseller Toolkit screen first."
 msgstr "প্রথমে Reseller Toolkit স্ক্রিনে আপনার Zinn Digital® রিসেলার API কী যোগ করুন।"
 
-#: includes/mcp/class-abilities.php:479
+#: includes/mcp/class-abilities.php:614
 msgid "This client is not on a plan yet. Put them on one with set-client-plan, then create the site."
 msgstr "এই ক্লায়েন্ট এখনও কোনো প্ল্যানে নেই। set-client-plan ব্যবহার করে তাদের একটি প্ল্যানে যুক্ত করুন, তারপর সাইটটি তৈরি করুন।"

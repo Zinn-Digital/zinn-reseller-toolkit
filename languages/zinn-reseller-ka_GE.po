@@ -1147,65 +1147,89 @@ msgid "Puts a client on one of your plans (client_id, plan_code; interval: month
 msgstr "კლიენტს ათავსებს თქვენს ერთ-ერთ გეგმაში (client_id, plan_code; interval: month ან year). გააკეთეთ ეს მათ პირველ საიტამდე."
 
 #: includes/mcp/class-abilities.php:172
+msgid "List the SEO and AI products you can resell"
+msgstr "ჩამოთვალეთ SEO და AI პროდუქტები, რომელთა გადაყიდვაც შეგიძლიათ"
+
+#: includes/mcp/class-abilities.php:173
+msgid "Lists every SEO and AI product you can sell to your clients (SEO Autopilot, AI Visibility, SEO tools, guest posts and more) with our list price, your cost, your own price and your margin, in minor units (currency narrows it)."
+msgstr "ჩამოთვლის თითოეულ SEO და AI პროდუქტს, რომლის გაყიდვაც შეგიძლიათ თქვენი კლიენტებისთვის (SEO ავტოპილოტი, AI ხილვადობა, SEO ხელსაწყოები, სტუმრის პოსტები და სხვა) ჩვენი სიის ფასით, თქვენი თვითღირებულებით, თქვენი საკუთარი ფასით და თქვენი მარჟით, მცირე ერთეულებში (ვალუტა განსაზღვრავს მას)."
+
+#: includes/mcp/class-abilities.php:186
+msgid "Order an SEO or AI product for a client"
+msgstr "შეუკვეთეთ SEO ან AI პროდუქტი კლიენტისთვის"
+
+#: includes/mcp/class-abilities.php:187
+msgid "Orders an SEO or AI product for one client (client_id, extra_code; site_id optional). billed_to reseller (the default here) charges the client nothing and bills you at your cost until you stop it; billed_to client charges the client at your price. The same order_reference never orders twice."
+msgstr "უკვეთავს SEO ან AI პროდუქტს ერთი კლიენტისთვის (client_id, extra_code; site_id არასავალდებულოა). billed_to reseller (აქ ნაგულისხმევი) კლიენტს არაფერს ახდევინებს და თქვენ გაჭრით თანხას თქვენი თვითღირებულებით, სანამ არ შეაჩერებთ; billed_to client კლიენტს ახდევინებს თქვენი ფასით. ერთი და იგივე order_reference ორჯერ არასოდეს უკვეთავს."
+
+#: includes/mcp/class-abilities.php:219
+msgid "Stop an SEO or AI product you bill a client for"
+msgstr "შეაჩერეთ SEO ან AI პროდუქტი, რომლისთვისაც ინვოისს უწერთ კლიენტს"
+
+#: includes/mcp/class-abilities.php:220
+msgid "Stops an SEO or AI product you ordered with billed_to reseller (client_id, purchase_id). It is billed to you for the period it stopped in, never again."
+msgstr "აჩერებს SEO ან AI პროდუქტს, რომელიც შეუკვეთეთ billed_to reseller (client_id, purchase_id)-ით. გადასახადი დაგერიცხებათ იმ პერიოდისთვის, რომელშიც ის შეჩერდა, და აღარასდროს შემდგომში."
+
+#: includes/mcp/class-abilities.php:235
 msgid "List the plans you can sell"
 msgstr "ჩამოთვალეთ გეგმები, რომელთა გაყიდვაც შეგიძლიათ"
 
-#: includes/mcp/class-abilities.php:173
+#: includes/mcp/class-abilities.php:236
 msgid "Lists the hosting plans and their prices (product_line and currency narrow it)."
 msgstr "ჩამოთვლის ჰოსტინგის გეგმებსა და მათ ფასებს (product_line და currency ავიწროებს მას)."
 
-#: includes/mcp/class-abilities.php:187
+#: includes/mcp/class-abilities.php:250
 msgid "List your clients' sites"
 msgstr "თქვენი კლიენტების საიტების ჩამონათვალი"
 
-#: includes/mcp/class-abilities.php:188
+#: includes/mcp/class-abilities.php:251
 msgid "Lists everything you have provisioned for your clients (client_id and status narrow it), a page at a time."
 msgstr "ჩამოთვლის ყველაფერს, რაც თქვენი კლიენტებისთვის მოამზადეთ (client_id და status ავიწროებს მას), თითო გვერდს ერთ ჯერზე."
 
-#: includes/mcp/class-abilities.php:199
+#: includes/mcp/class-abilities.php:262
 msgid "Create a site for a client"
 msgstr "შექმენით საიტი კლიენტისთვის"
 
-#: includes/mcp/class-abilities.php:200
+#: includes/mcp/class-abilities.php:263
 msgid "Creates a hosted site for one of your clients (client_id, product_line, primary_domain; stack_type, default wordpress). The client must be on a plan first (set-client-plan): the site is recorded against that plan and billed to your account at it, as from your shop."
 msgstr "ქმნის ჰოსტირებულ საიტს თქვენი ერთ-ერთი კლიენტისთვის (client_id, product_line, primary_domain; stack_type, ნაგულისხმევი wordpress). კლიენტი ჯერ უნდა იყოს გეგმაზე (set-client-plan): საიტი აღირიცხება ამ გეგმის მიხედვით და ჩამოიჭრება თქვენს ანგარიშზე, როგორც თქვენი მაღაზიიდან."
 
-#: includes/mcp/class-abilities.php:224
+#: includes/mcp/class-abilities.php:287
 msgid "Suspend a client's site"
 msgstr "კლიენტის საიტის შეჩერება"
 
-#: includes/mcp/class-abilities.php:225
+#: includes/mcp/class-abilities.php:288
 msgid "Puts a client's site on a non-payment hold (site_id; reason: your own note, never shown to the client). The site stops serving until it is unsuspended."
 msgstr "კლიენტის საიტს აყენებს შეჩერების რეჟიმში გადაუხდელობის გამო (site_id; reason: თქვენი საკუთარი შენიშვნა, რომელიც არასოდეს ეჩვენება კლიენტს). საიტი წყვეტს მუშაობას მის განბლოკვამდე."
 
-#: includes/mcp/class-abilities.php:243
+#: includes/mcp/class-abilities.php:306
 msgid "Unsuspend a client's site"
 msgstr "კლიენტის საიტის შეჩერების გაუქმება"
 
-#: includes/mcp/class-abilities.php:244
+#: includes/mcp/class-abilities.php:307
 msgid "Lifts a non-payment hold, so the site serves again (site_id)."
 msgstr "ხსნის გადაუხდელობის გამო დაწესებულ შეზღუდვას, რათა საიტმა კვლავ იმუშაოს (site_id)."
 
-#: includes/mcp/class-abilities.php:253
+#: includes/mcp/class-abilities.php:316
 msgid "Read the Reseller Toolkit settings"
 msgstr "წაიკითხეთ Reseller Toolkit-ის პარამეტრები"
 
-#: includes/mcp/class-abilities.php:254
+#: includes/mcp/class-abilities.php:317
 msgid "Returns this plugin's settings (the API address, the plan new orders use, which features are on). The API key is never returned, only whether one is saved."
 msgstr "აბრუნებს ამ გაფართოების პარამეტრებს (API-ის მისამართს, ტარიფს, რომელსაც ახალი შეკვეთები იყენებს, რომელი ფუნქციებია ჩართული). API გასაღები არასდროს ბრუნდება, მხოლოდ ის, შენახულია თუ არა იგი."
 
-#: includes/mcp/class-abilities.php:260
+#: includes/mcp/class-abilities.php:323
 msgid "Change the Reseller Toolkit settings"
 msgstr "Reseller Toolkit-ის პარამეტრების შეცვლა"
 
-#: includes/mcp/class-abilities.php:261
+#: includes/mcp/class-abilities.php:324
 msgid "Changes the settings you send (plan_code, enable_domain_search, enable_panel_link, enable_woocommerce) and keeps the rest. The API key and address are changed on the screen only."
 msgstr "ცვლის თქვენ მიერ გაგზავნილ პარამეტრებს (plan_code, enable_domain_search, enable_panel_link, enable_woocommerce) და ინარჩუნებს დანარჩენს. API გასაღები და მისამართი იცვლება მხოლოდ ეკრანზე."
 
-#: includes/mcp/class-abilities.php:310
+#: includes/mcp/class-abilities.php:373
 msgid "Add your Zinn Digital® reseller API key on the Reseller Toolkit screen first."
 msgstr "ჯერ დაამატეთ თქვენი Zinn Digital® გადამყიდველის API გასაღები Reseller Toolkit ეკრანზე."
 
-#: includes/mcp/class-abilities.php:479
+#: includes/mcp/class-abilities.php:614
 msgid "This client is not on a plan yet. Put them on one with set-client-plan, then create the site."
 msgstr "ეს კლიენტი ჯერ არ არის არცერთ გეგმაში. დაამატეთ იგი გეგმაში set-client-plan-ის მეშვეობით, შემდეგ კი შექმენით საიტი."

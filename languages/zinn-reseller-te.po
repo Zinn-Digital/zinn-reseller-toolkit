@@ -1147,65 +1147,89 @@ msgid "Puts a client on one of your plans (client_id, plan_code; interval: month
 msgstr "మీ ప్లాన్‌లలో ఒకదానికి క్లయింట్‌ను కేటాయిస్తుంది (client_id, plan_code; interval: month లేదా year). వారి మొదటి సైట్‌కు ముందే దీన్ని చేయండి."
 
 #: includes/mcp/class-abilities.php:172
+msgid "List the SEO and AI products you can resell"
+msgstr "మీరు తిరిగి విక్రయించగల SEO మరియు AI ఉత్పత్తులను జాబితా చేయండి"
+
+#: includes/mcp/class-abilities.php:173
+msgid "Lists every SEO and AI product you can sell to your clients (SEO Autopilot, AI Visibility, SEO tools, guest posts and more) with our list price, your cost, your own price and your margin, in minor units (currency narrows it)."
+msgstr "మీ క్లయింట్లకు మీరు విక్రయించగల ప్రతి SEO మరియు AI ఉత్పత్తిని (SEO ఆటోపైలట్, AI విజిబిలిటీ, SEO సాధనాలు, అతిథి పోస్ట్‌లు మరియు మరిన్ని) మా జాబితా ధర, మీ ఖర్చు, మీ స్వంత ధర మరియు మీ మార్జిన్‌తో సహా, చిన్న యూనిట్లలో (కరెన్సీ దానిని పరిమితం చేస్తుంది) జాబితా చేస్తుంది."
+
+#: includes/mcp/class-abilities.php:186
+msgid "Order an SEO or AI product for a client"
+msgstr "క్లయింట్ కోసం SEO లేదా AI ఉత్పత్తిని ఆర్డర్ చేయండి"
+
+#: includes/mcp/class-abilities.php:187
+msgid "Orders an SEO or AI product for one client (client_id, extra_code; site_id optional). billed_to reseller (the default here) charges the client nothing and bills you at your cost until you stop it; billed_to client charges the client at your price. The same order_reference never orders twice."
+msgstr "ఒక క్లయింట్ కోసం SEO లేదా AI ఉత్పత్తి-ని ఆర్డర్ చేస్తుంది (client_id, extra_code; site_id ఐచ్ఛికం). billed_to రీసెల్లర్ (ఇక్కడ డిఫాల్ట్) క్లయింట్ నుండి ఏమీ వసూలు చేయదు మరియు మీరు దాన్ని ఆపే వరకు మీ ఖర్చుతో మీకు బిల్ చేస్తుంది; billed_to క్లయింట్ మీ ధర వద్ద క్లయింట్-కు ఛార్జ్ చేస్తుంది. అదే order_reference ఎప్పటికీ రెండుసార్లు ఆర్డర్ చేయదు."
+
+#: includes/mcp/class-abilities.php:219
+msgid "Stop an SEO or AI product you bill a client for"
+msgstr "మీరు క్లయింట్‌కు బిల్ చేసే SEO లేదా AI ఉత్పత్తిని ఆపండి"
+
+#: includes/mcp/class-abilities.php:220
+msgid "Stops an SEO or AI product you ordered with billed_to reseller (client_id, purchase_id). It is billed to you for the period it stopped in, never again."
+msgstr "మీరు billed_to reseller (client_id, purchase_id)తో ఆర్డర్ చేసిన SEO లేదా AI ఉత్పత్తిని ఆపివేస్తుంది. ఇది ఆపివేయబడిన కాలానికి మీకు బిల్ చేయబడుతుంది, ఆ తర్వాత ఎప్పటికీ చేయబడదు."
+
+#: includes/mcp/class-abilities.php:235
 msgid "List the plans you can sell"
 msgstr "మీరు విక్రయించగల ప్లాన్‌లను జాబితా చేయండి"
 
-#: includes/mcp/class-abilities.php:173
+#: includes/mcp/class-abilities.php:236
 msgid "Lists the hosting plans and their prices (product_line and currency narrow it)."
 msgstr "హోస్టింగ్ ప్లాన్‌లు మరియు వాటి ధరలను జాబితా చేస్తుంది (product_line మరియు currency దీనిని పరిమితం చేస్తాయి)."
 
-#: includes/mcp/class-abilities.php:187
+#: includes/mcp/class-abilities.php:250
 msgid "List your clients' sites"
 msgstr "మీ క్లయింట్ల సైట్‌లను జాబితా చేయండి"
 
-#: includes/mcp/class-abilities.php:188
+#: includes/mcp/class-abilities.php:251
 msgid "Lists everything you have provisioned for your clients (client_id and status narrow it), a page at a time."
 msgstr "మీ క్లయింట్‌ల కోసం మీరు సమకూర్చిన ప్రతిదాన్ని (client_id మరియు status పరిధిని తగ్గిస్తాయి), ఒకసారికి ఒక పేజీ చొప్పున జాబితా చేస్తుంది."
 
-#: includes/mcp/class-abilities.php:199
+#: includes/mcp/class-abilities.php:262
 msgid "Create a site for a client"
 msgstr "క్లయింట్ కోసం ఒక సైట్‌ను సృష్టించండి"
 
-#: includes/mcp/class-abilities.php:200
+#: includes/mcp/class-abilities.php:263
 msgid "Creates a hosted site for one of your clients (client_id, product_line, primary_domain; stack_type, default wordpress). The client must be on a plan first (set-client-plan): the site is recorded against that plan and billed to your account at it, as from your shop."
 msgstr "మీ క్లయింట్‌లలో ఒకరి కోసం హోస్ట్ చేసిన సైట్‌ను సృష్టిస్తుంది (client_id, product_line, primary_domain; stack_type, డిఫాల్ట్ wordpress). క్లయింట్ మొదట ఒక ప్లాన్‌లో ఉండాలి (set-client-plan): సైట్ ఆ ప్లాన్ కింద నమోదు చేయబడుతుంది మరియు మీ దుకాణం నుండి వచ్చినట్లుగా దాని ప్రకారం మీ ఖాతాకు బిల్ చేయబడుతుంది."
 
-#: includes/mcp/class-abilities.php:224
+#: includes/mcp/class-abilities.php:287
 msgid "Suspend a client's site"
 msgstr "క్లయింట్ సైట్‌ను తాత్కాలికంగా నిలిపివేయండి"
 
-#: includes/mcp/class-abilities.php:225
+#: includes/mcp/class-abilities.php:288
 msgid "Puts a client's site on a non-payment hold (site_id; reason: your own note, never shown to the client). The site stops serving until it is unsuspended."
 msgstr "చెల్లింపు చేయనందున క్లయింట్ యొక్క సైట్‌ను హోల్డ్‌లో ఉంచుతుంది (site_id; reason: మీ స్వంత గమనిక, ఇది క్లయింట్‌కు ఎప్పుడూ చూపబడదు). సస్పెన్షన్ ఎత్తివేసే వరకు సైట్ సేవలను అందించడం ఆపివేస్తుంది."
 
-#: includes/mcp/class-abilities.php:243
+#: includes/mcp/class-abilities.php:306
 msgid "Unsuspend a client's site"
 msgstr "క్లయింట్ సైట్‌పై సస్పెన్షన్‌ను ఎత్తివేయండి"
 
-#: includes/mcp/class-abilities.php:244
+#: includes/mcp/class-abilities.php:307
 msgid "Lifts a non-payment hold, so the site serves again (site_id)."
 msgstr "చెల్లింపు చేయకపోవడం వల్ల విధించిన నిలిపివేతను తొలగిస్తుంది, కాబట్టి సైట్ మళ్లీ సేవలను అందిస్తుంది (site_id)."
 
-#: includes/mcp/class-abilities.php:253
+#: includes/mcp/class-abilities.php:316
 msgid "Read the Reseller Toolkit settings"
 msgstr "Reseller Toolkit సెట్టింగ్‌లను చదవండి"
 
-#: includes/mcp/class-abilities.php:254
+#: includes/mcp/class-abilities.php:317
 msgid "Returns this plugin's settings (the API address, the plan new orders use, which features are on). The API key is never returned, only whether one is saved."
 msgstr "ఈ ప్లగిన్ సెట్టింగ్‌లను (API చిరునామా, కొత్త ఆర్డర్‌లు ఉపయోగించే ప్లాన్, ఏ ఫీచర్లు ఆన్‌లో ఉన్నాయి) అందిస్తుంది. API కీ ఎప్పటికీ తిరిగి ఇవ్వబడదు, ఏదైనా కీ సేవ్ చేయబడి ఉందో లేదో మాత్రమే చూపబడుతుంది."
 
-#: includes/mcp/class-abilities.php:260
+#: includes/mcp/class-abilities.php:323
 msgid "Change the Reseller Toolkit settings"
 msgstr "Reseller Toolkit సెట్టింగ్‌లను మార్చండి"
 
-#: includes/mcp/class-abilities.php:261
+#: includes/mcp/class-abilities.php:324
 msgid "Changes the settings you send (plan_code, enable_domain_search, enable_panel_link, enable_woocommerce) and keeps the rest. The API key and address are changed on the screen only."
 msgstr "మీరు పంపే సెట్టింగ్‌లను (plan_code, enable_domain_search, enable_panel_link, enable_woocommerce) మారుస్తుంది మరియు మిగిలిన వాటిని అలాగే ఉంచుతుంది. API కీ మరియు చిరునామా స్క్రీన్‌పై మాత్రమే మార్చబడతాయి."
 
-#: includes/mcp/class-abilities.php:310
+#: includes/mcp/class-abilities.php:373
 msgid "Add your Zinn Digital® reseller API key on the Reseller Toolkit screen first."
 msgstr "ముందుగా Reseller Toolkit స్క్రీన్‌పై మీ Zinn Digital® పునఃవిక్రేత API కీని జోడించండి."
 
-#: includes/mcp/class-abilities.php:479
+#: includes/mcp/class-abilities.php:614
 msgid "This client is not on a plan yet. Put them on one with set-client-plan, then create the site."
 msgstr "ఈ క్లయింట్ ఇంకా ఏ ప్లాన్‌లోనూ లేరు. set-client-planతో వారిని ఒక ప్లాన్‌లో ఉంచండి, ఆపై సైట్‌ను సృష్టించండి."

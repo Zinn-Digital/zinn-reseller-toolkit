@@ -1143,65 +1143,89 @@ msgid "Puts a client on one of your plans (client_id, plan_code; interval: month
 msgstr "Menempatkan klien pada salah satu paket Anda (client_id, plan_code; interval: month atau year). Lakukan ini sebelum situs pertama mereka."
 
 #: includes/mcp/class-abilities.php:172
+msgid "List the SEO and AI products you can resell"
+msgstr "Cantumkan produk SEO dan AI yang dapat Anda jual kembali"
+
+#: includes/mcp/class-abilities.php:173
+msgid "Lists every SEO and AI product you can sell to your clients (SEO Autopilot, AI Visibility, SEO tools, guest posts and more) with our list price, your cost, your own price and your margin, in minor units (currency narrows it)."
+msgstr "Mencantumkan setiap produk SEO dan AI yang dapat Anda jual kepada klien Anda (SEO Autopilot, AI Visibility, alat SEO, posting tamu, dan banyak lagi) beserta harga katalog kami, biaya Anda, harga Anda sendiri, dan margin Anda, dalam unit minor (mata uang mempersempitnya)."
+
+#: includes/mcp/class-abilities.php:186
+msgid "Order an SEO or AI product for a client"
+msgstr "Pesan produk SEO atau AI untuk klien"
+
+#: includes/mcp/class-abilities.php:187
+msgid "Orders an SEO or AI product for one client (client_id, extra_code; site_id optional). billed_to reseller (the default here) charges the client nothing and bills you at your cost until you stop it; billed_to client charges the client at your price. The same order_reference never orders twice."
+msgstr "Memesan produk SEO atau AI untuk satu klien (client_id, extra_code; site_id opsional). billed_to reseller (default di sini) tidak membebankan biaya apa pun kepada klien dan menagih Anda sesuai biaya Anda sampai Anda menghentikannya; billed_to client membebankan biaya kepada klien sebesar harga Anda. order_reference yang sama tidak pernah memesan dua kali."
+
+#: includes/mcp/class-abilities.php:219
+msgid "Stop an SEO or AI product you bill a client for"
+msgstr "Hentikan produk SEO atau AI yang Anda tagih ke klien"
+
+#: includes/mcp/class-abilities.php:220
+msgid "Stops an SEO or AI product you ordered with billed_to reseller (client_id, purchase_id). It is billed to you for the period it stopped in, never again."
+msgstr "Menghentikan produk SEO atau AI yang Anda pesan dengan billed_to reseller (client_id, purchase_id). Ini ditagihkan kepada Anda untuk periode saat produk dihentikan, tidak pernah lagi sesudahnya."
+
+#: includes/mcp/class-abilities.php:235
 msgid "List the plans you can sell"
 msgstr "Cantumkan paket yang dapat Anda jual"
 
-#: includes/mcp/class-abilities.php:173
+#: includes/mcp/class-abilities.php:236
 msgid "Lists the hosting plans and their prices (product_line and currency narrow it)."
 msgstr "Mencantumkan paket hosting beserta harganya (product_line dan currency mempersempitnya)."
 
-#: includes/mcp/class-abilities.php:187
+#: includes/mcp/class-abilities.php:250
 msgid "List your clients' sites"
 msgstr "Daftarkan situs klien Anda"
 
-#: includes/mcp/class-abilities.php:188
+#: includes/mcp/class-abilities.php:251
 msgid "Lists everything you have provisioned for your clients (client_id and status narrow it), a page at a time."
 msgstr "Menampilkan semua yang telah Anda sediakan untuk klien Anda (client_id dan status mempersempitnya), satu halaman setiap kali."
 
-#: includes/mcp/class-abilities.php:199
+#: includes/mcp/class-abilities.php:262
 msgid "Create a site for a client"
 msgstr "Buat situs untuk klien"
 
-#: includes/mcp/class-abilities.php:200
+#: includes/mcp/class-abilities.php:263
 msgid "Creates a hosted site for one of your clients (client_id, product_line, primary_domain; stack_type, default wordpress). The client must be on a plan first (set-client-plan): the site is recorded against that plan and billed to your account at it, as from your shop."
 msgstr "Membuat situs terhosting untuk salah satu klien Anda (client_id, product_line, primary_domain; stack_type, default wordpress). Klien harus menggunakan paket terlebih dahulu (set-client-plan): situs dicatat pada paket tersebut dan ditagihkan ke akun Anda sesuai paket tersebut, seperti dari toko Anda."
 
-#: includes/mcp/class-abilities.php:224
+#: includes/mcp/class-abilities.php:287
 msgid "Suspend a client's site"
 msgstr "Tangguhkan situs klien"
 
-#: includes/mcp/class-abilities.php:225
+#: includes/mcp/class-abilities.php:288
 msgid "Puts a client's site on a non-payment hold (site_id; reason: your own note, never shown to the client). The site stops serving until it is unsuspended."
 msgstr "Menangguhkan situs klien karena belum melakukan pembayaran (site_id; reason: catatan Anda sendiri, tidak pernah diperlihatkan kepada klien). Situs berhenti melayani sampai penangguhan dicabut."
 
-#: includes/mcp/class-abilities.php:243
+#: includes/mcp/class-abilities.php:306
 msgid "Unsuspend a client's site"
 msgstr "Batalkan penangguhan situs klien"
 
-#: includes/mcp/class-abilities.php:244
+#: includes/mcp/class-abilities.php:307
 msgid "Lifts a non-payment hold, so the site serves again (site_id)."
 msgstr "Mencabut penangguhan akibat gagal bayar, sehingga situs dapat diakses kembali (site_id)."
 
-#: includes/mcp/class-abilities.php:253
+#: includes/mcp/class-abilities.php:316
 msgid "Read the Reseller Toolkit settings"
 msgstr "Membaca pengaturan Toolkit Reseller"
 
-#: includes/mcp/class-abilities.php:254
+#: includes/mcp/class-abilities.php:317
 msgid "Returns this plugin's settings (the API address, the plan new orders use, which features are on). The API key is never returned, only whether one is saved."
 msgstr "Mengembalikan pengaturan plugin ini (alamat API, paket yang digunakan pesanan baru, fitur mana yang aktif). Kunci API tidak pernah dikembalikan, hanya keterangan apakah ada kunci yang tersimpan."
 
-#: includes/mcp/class-abilities.php:260
+#: includes/mcp/class-abilities.php:323
 msgid "Change the Reseller Toolkit settings"
 msgstr "Ubah pengaturan Reseller Toolkit"
 
-#: includes/mcp/class-abilities.php:261
+#: includes/mcp/class-abilities.php:324
 msgid "Changes the settings you send (plan_code, enable_domain_search, enable_panel_link, enable_woocommerce) and keeps the rest. The API key and address are changed on the screen only."
 msgstr "Mengubah pengaturan yang Anda kirimkan (plan_code, enable_domain_search, enable_panel_link, enable_woocommerce) dan mempertahankan sisanya. Kunci API dan alamat hanya diubah di layar."
 
-#: includes/mcp/class-abilities.php:310
+#: includes/mcp/class-abilities.php:373
 msgid "Add your Zinn Digital® reseller API key on the Reseller Toolkit screen first."
 msgstr "Tambahkan kunci API reseller Zinn Digital® Anda di layar Reseller Toolkit terlebih dahulu."
 
-#: includes/mcp/class-abilities.php:479
+#: includes/mcp/class-abilities.php:614
 msgid "This client is not on a plan yet. Put them on one with set-client-plan, then create the site."
 msgstr "Klien ini belum berlangganan paket. Daftarkan mereka ke sebuah paket dengan set-client-plan, lalu buat situsnya."

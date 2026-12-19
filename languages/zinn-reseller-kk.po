@@ -1147,65 +1147,89 @@ msgid "Puts a client on one of your plans (client_id, plan_code; interval: month
 msgstr "Клиентті жоспарларыңыздың біріне қосады (client_id, plan_code; interval: month немесе year). Мұны олардың алғашқы сайтына дейін жасаңыз."
 
 #: includes/mcp/class-abilities.php:172
+msgid "List the SEO and AI products you can resell"
+msgstr "Қайта сатуға болатын SEO және AI өнімдерін тізімдеңіз"
+
+#: includes/mcp/class-abilities.php:173
+msgid "Lists every SEO and AI product you can sell to your clients (SEO Autopilot, AI Visibility, SEO tools, guest posts and more) with our list price, your cost, your own price and your margin, in minor units (currency narrows it)."
+msgstr "Клиенттеріңізге сатуға болатын әрбір SEO және AI өнімін (SEO Автопилот, AI Көрінуі, SEO құралдары, қонақ жазбалары және т.б.) біздің тізімдегі бағасы, өзіндік құныңыз, өз бағаңыз және маржаңызбен шағын бірліктерде (валюта оны нақтылайды) тізімдейді."
+
+#: includes/mcp/class-abilities.php:186
+msgid "Order an SEO or AI product for a client"
+msgstr "Клиент үшін SEO немесе AI өніміне тапсырыс беру"
+
+#: includes/mcp/class-abilities.php:187
+msgid "Orders an SEO or AI product for one client (client_id, extra_code; site_id optional). billed_to reseller (the default here) charges the client nothing and bills you at your cost until you stop it; billed_to client charges the client at your price. The same order_reference never orders twice."
+msgstr "Бір клиент үшін SEO немесе AI өніміне тапсырыс береді (client_id, extra_code; site_id міндетті емес). billed_to reseller (мұнда әдепкі) клиенттен ештеңе алмайды және Сіз оны тоқтатқанға дейін Сізге өзіндік құн бойынша есепшот жазып отырады; billed_to client клиенттен Сіздің бағаңыз бойынша ақы алады. Бірдей order_reference ешқашан екі рет тапсырыс бермейді."
+
+#: includes/mcp/class-abilities.php:219
+msgid "Stop an SEO or AI product you bill a client for"
+msgstr "Клиентке шот ұсынатын SEO немесе AI өнімін тоқтатыңыз"
+
+#: includes/mcp/class-abilities.php:220
+msgid "Stops an SEO or AI product you ordered with billed_to reseller (client_id, purchase_id). It is billed to you for the period it stopped in, never again."
+msgstr "Сіз billed_to reseller (client_id, purchase_id) арқылы тапсырыс берген SEO немесе AI өнімін тоқтатады. Ол тоқтатылған кезең үшін сізге шот ұсынылады, бұдан кейін ешқашан ұсынылмайды."
+
+#: includes/mcp/class-abilities.php:235
 msgid "List the plans you can sell"
 msgstr "Сата алатын тарифтік жоспарларыңыздың тізімін беріңіз"
 
-#: includes/mcp/class-abilities.php:173
+#: includes/mcp/class-abilities.php:236
 msgid "Lists the hosting plans and their prices (product_line and currency narrow it)."
 msgstr "Хостинг жоспарлары мен олардың бағаларын көрсетеді (product_line және currency оны тарылтады)."
 
-#: includes/mcp/class-abilities.php:187
+#: includes/mcp/class-abilities.php:250
 msgid "List your clients' sites"
 msgstr "Клиенттеріңіздің сайттарын тізімдеу"
 
-#: includes/mcp/class-abilities.php:188
+#: includes/mcp/class-abilities.php:251
 msgid "Lists everything you have provisioned for your clients (client_id and status narrow it), a page at a time."
 msgstr "Клиенттеріңіз үшін дайындаған барлық нәрсені тізімдейді (client_id және status оны тарылтады), бір уақытта бір беттен."
 
-#: includes/mcp/class-abilities.php:199
+#: includes/mcp/class-abilities.php:262
 msgid "Create a site for a client"
 msgstr "Клиент үшін сайт жасаңыз"
 
-#: includes/mcp/class-abilities.php:200
+#: includes/mcp/class-abilities.php:263
 msgid "Creates a hosted site for one of your clients (client_id, product_line, primary_domain; stack_type, default wordpress). The client must be on a plan first (set-client-plan): the site is recorded against that plan and billed to your account at it, as from your shop."
 msgstr "Клиенттеріңіздің бірі үшін хостингі бар сайт жасайды (client_id, product_line, primary_domain; stack_type, әдепкі wordpress). Клиент алдымен жоспарда болуы керек (set-client-plan): сайт осы жоспар бойынша жазылады және сіздің дүкеніңізден болғандай, сол бойынша есептік жазбаңызға шот қойылады."
 
-#: includes/mcp/class-abilities.php:224
+#: includes/mcp/class-abilities.php:287
 msgid "Suspend a client's site"
 msgstr "Клиент сайтын уақытша тоқтату"
 
-#: includes/mcp/class-abilities.php:225
+#: includes/mcp/class-abilities.php:288
 msgid "Puts a client's site on a non-payment hold (site_id; reason: your own note, never shown to the client). The site stops serving until it is unsuspended."
 msgstr "Клиенттің сайтын төлем жасалмауына байланысты кідірту күйіне қояды (site_id; reason: сіздің жеке жазбаңыз, клиентке ешқашан көрсетілмейді). Сайт бұғаттау алынғанға дейін қызмет көрсетуді тоқтатады."
 
-#: includes/mcp/class-abilities.php:243
+#: includes/mcp/class-abilities.php:306
 msgid "Unsuspend a client's site"
 msgstr "Клиент сайтын бұғаттаудан шығару"
 
-#: includes/mcp/class-abilities.php:244
+#: includes/mcp/class-abilities.php:307
 msgid "Lifts a non-payment hold, so the site serves again (site_id)."
 msgstr "Төлем жасалмауына байланысты бұғаттауды алып тастайды, соның нәтижесінде сайт қайтадан жұмыс істейді (site_id)."
 
-#: includes/mcp/class-abilities.php:253
+#: includes/mcp/class-abilities.php:316
 msgid "Read the Reseller Toolkit settings"
 msgstr "Reseller Toolkit параметрлерін оқу"
 
-#: includes/mcp/class-abilities.php:254
+#: includes/mcp/class-abilities.php:317
 msgid "Returns this plugin's settings (the API address, the plan new orders use, which features are on). The API key is never returned, only whether one is saved."
 msgstr "Осы плагиннің баптауларын (API мекенжайы, жаңа тапсырыстар қолданатын тариф, қандай мүмкіндіктер қосулы екені) қайтарады. API кілті ешқашан қайтарылмайды, тек оның сақталған-сақталмағаны ғана көрсетіледі."
 
-#: includes/mcp/class-abilities.php:260
+#: includes/mcp/class-abilities.php:323
 msgid "Change the Reseller Toolkit settings"
 msgstr "Reseller Toolkit параметрлерін өзгерту"
 
-#: includes/mcp/class-abilities.php:261
+#: includes/mcp/class-abilities.php:324
 msgid "Changes the settings you send (plan_code, enable_domain_search, enable_panel_link, enable_woocommerce) and keeps the rest. The API key and address are changed on the screen only."
 msgstr "Сіз жіберген баптауларды өзгертеді (plan_code, enable_domain_search, enable_panel_link, enable_woocommerce) және қалғандарын сақтайды. API кілті мен мекенжай тек экранда өзгертіледі."
 
-#: includes/mcp/class-abilities.php:310
+#: includes/mcp/class-abilities.php:373
 msgid "Add your Zinn Digital® reseller API key on the Reseller Toolkit screen first."
 msgstr "Алдымен Reseller Toolkit экранында Zinn Digital® делдалдық API кілтін қосыңыз."
 
-#: includes/mcp/class-abilities.php:479
+#: includes/mcp/class-abilities.php:614
 msgid "This client is not on a plan yet. Put them on one with set-client-plan, then create the site."
 msgstr "Бұл клиент әлі жоспарға қосылмаған. Оны set-client-plan арқылы жоспарға қосыңыз, содан кейін сайтты жасаңыз."

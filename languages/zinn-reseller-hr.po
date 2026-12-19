@@ -1151,65 +1151,89 @@ msgid "Puts a client on one of your plans (client_id, plan_code; interval: month
 msgstr "Dodjeljuje klijenta jednom od vaših planova (client_id, plan_code; interval: month ili year). Učinite to prije njihove prve web-stranice."
 
 #: includes/mcp/class-abilities.php:172
+msgid "List the SEO and AI products you can resell"
+msgstr "Navedite SEO i AI proizvode koje možete preprodavati"
+
+#: includes/mcp/class-abilities.php:173
+msgid "Lists every SEO and AI product you can sell to your clients (SEO Autopilot, AI Visibility, SEO tools, guest posts and more) with our list price, your cost, your own price and your margin, in minor units (currency narrows it)."
+msgstr "Prikazuje svaki SEO i AI proizvod koji možete prodati svojim klijentima (SEO Autopilot, AI Vidljivost, SEO alati, objave gostiju i više) s našom cjenovnom cijenom, Vašim troškom, Vašom vlastitom cijenom i Vašom maržom, u manjim jedinicama (valuta to određuje)."
+
+#: includes/mcp/class-abilities.php:186
+msgid "Order an SEO or AI product for a client"
+msgstr "Naručite SEO ili AI proizvod za klijenta"
+
+#: includes/mcp/class-abilities.php:187
+msgid "Orders an SEO or AI product for one client (client_id, extra_code; site_id optional). billed_to reseller (the default here) charges the client nothing and bills you at your cost until you stop it; billed_to client charges the client at your price. The same order_reference never orders twice."
+msgstr "Naručuje SEO ili AI proizvod za jednog klijenta (client_id, extra_code; site_id neobavezno). billed_to reseller (ovdje zadano) ne naplaćuje ništa klijentu i fakturira Vama po Vašem trošku dok to ne prekinete; billed_to client naplaćuje klijentu po Vašoj cijeni. Ista order_reference nikada ne naručuje dva puta."
+
+#: includes/mcp/class-abilities.php:219
+msgid "Stop an SEO or AI product you bill a client for"
+msgstr "Zaustavite SEO ili AI proizvod koji naplaćujete klijentu"
+
+#: includes/mcp/class-abilities.php:220
+msgid "Stops an SEO or AI product you ordered with billed_to reseller (client_id, purchase_id). It is billed to you for the period it stopped in, never again."
+msgstr "Zaustavlja SEO ili AI proizvod koji ste naručili s billed_to reseller (client_id, purchase_id). Naplaćuje vam se za razdoblje u kojem je zaustavljen, nikada više."
+
+#: includes/mcp/class-abilities.php:235
 msgid "List the plans you can sell"
 msgstr "Navedite pakete koje možete prodavati"
 
-#: includes/mcp/class-abilities.php:173
+#: includes/mcp/class-abilities.php:236
 msgid "Lists the hosting plans and their prices (product_line and currency narrow it)."
 msgstr "Prikazuje popis planova smještaja i njihove cijene (product_line i currency ga sužavaju)."
 
-#: includes/mcp/class-abilities.php:187
+#: includes/mcp/class-abilities.php:250
 msgid "List your clients' sites"
 msgstr "Popišite web-mjesta svojih klijenata"
 
-#: includes/mcp/class-abilities.php:188
+#: includes/mcp/class-abilities.php:251
 msgid "Lists everything you have provisioned for your clients (client_id and status narrow it), a page at a time."
 msgstr "Prikazuje popis svega što ste pripremili za svoje klijente (client_id i status sužavaju odabir), stranicu po stranicu."
 
-#: includes/mcp/class-abilities.php:199
+#: includes/mcp/class-abilities.php:262
 msgid "Create a site for a client"
 msgstr "Stvorite web-mjesto za klijenta"
 
-#: includes/mcp/class-abilities.php:200
+#: includes/mcp/class-abilities.php:263
 msgid "Creates a hosted site for one of your clients (client_id, product_line, primary_domain; stack_type, default wordpress). The client must be on a plan first (set-client-plan): the site is recorded against that plan and billed to your account at it, as from your shop."
 msgstr "Stvara hostiranu web stranicu za jednog od Vaših klijenata (client_id, product_line, primary_domain; stack_type, zadano wordpress). Klijent prvo mora imati paket (set-client-plan): stranica se bilježi prema tom paketu i naplaćuje Vašem računu prema njemu, kao iz Vaše trgovine."
 
-#: includes/mcp/class-abilities.php:224
+#: includes/mcp/class-abilities.php:287
 msgid "Suspend a client's site"
 msgstr "Obustavite klijentovu web-stranicu"
 
-#: includes/mcp/class-abilities.php:225
+#: includes/mcp/class-abilities.php:288
 msgid "Puts a client's site on a non-payment hold (site_id; reason: your own note, never shown to the client). The site stops serving until it is unsuspended."
 msgstr "Stavlja web-mjesto klijenta na čekanje zbog neplaćanja (site_id; reason: Vaša vlastita bilješka, nikada se ne prikazuje klijentu). Web-mjesto prestaje s radom dok mu se ne ukine suspenzija."
 
-#: includes/mcp/class-abilities.php:243
+#: includes/mcp/class-abilities.php:306
 msgid "Unsuspend a client's site"
 msgstr "Ukinite suspenziju klijentove web-stranice"
 
-#: includes/mcp/class-abilities.php:244
+#: includes/mcp/class-abilities.php:307
 msgid "Lifts a non-payment hold, so the site serves again (site_id)."
 msgstr "Uklanja suspenziju zbog neplaćanja, tako da web-mjesto ponovno radi (site_id)."
 
-#: includes/mcp/class-abilities.php:253
+#: includes/mcp/class-abilities.php:316
 msgid "Read the Reseller Toolkit settings"
 msgstr "Pročitajte postavke alata za preprodavače"
 
-#: includes/mcp/class-abilities.php:254
+#: includes/mcp/class-abilities.php:317
 msgid "Returns this plugin's settings (the API address, the plan new orders use, which features are on). The API key is never returned, only whether one is saved."
 msgstr "Vraća postavke ovog priključka (adresu API-ja, paket koji koriste nove narudžbe, koje su značajke uključene). API ključ se nikada ne vraća, samo podatak je li spremljen."
 
-#: includes/mcp/class-abilities.php:260
+#: includes/mcp/class-abilities.php:323
 msgid "Change the Reseller Toolkit settings"
 msgstr "Promijenite postavke Reseller Toolkita"
 
-#: includes/mcp/class-abilities.php:261
+#: includes/mcp/class-abilities.php:324
 msgid "Changes the settings you send (plan_code, enable_domain_search, enable_panel_link, enable_woocommerce) and keeps the rest. The API key and address are changed on the screen only."
 msgstr "Mijenja postavke koje pošaljete (plan_code, enable_domain_search, enable_panel_link, enable_woocommerce) i zadržava ostale. API ključ i adresa mijenjaju se samo na zaslonu."
 
-#: includes/mcp/class-abilities.php:310
+#: includes/mcp/class-abilities.php:373
 msgid "Add your Zinn Digital® reseller API key on the Reseller Toolkit screen first."
 msgstr "Prvo dodajte svoj Zinn Digital® API ključ preprodavača na zaslonu Reseller Toolkit."
 
-#: includes/mcp/class-abilities.php:479
+#: includes/mcp/class-abilities.php:614
 msgid "This client is not on a plan yet. Put them on one with set-client-plan, then create the site."
 msgstr "Ovaj klijent još nije dodijeljen nijednom planu. Dodijelite mu ga pomoću naredbe set-client-plan, a zatim izradite web-mjesto."

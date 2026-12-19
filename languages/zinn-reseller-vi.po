@@ -1147,65 +1147,89 @@ msgid "Puts a client on one of your plans (client_id, plan_code; interval: month
 msgstr "Gán một khách hàng vào một trong các gói của bạn (client_id, plan_code; interval: month hoặc year). Hãy thực hiện việc này trước trang web đầu tiên của họ."
 
 #: includes/mcp/class-abilities.php:172
+msgid "List the SEO and AI products you can resell"
+msgstr "Liệt kê các sản phẩm SEO và AI mà bạn có thể bán lại"
+
+#: includes/mcp/class-abilities.php:173
+msgid "Lists every SEO and AI product you can sell to your clients (SEO Autopilot, AI Visibility, SEO tools, guest posts and more) with our list price, your cost, your own price and your margin, in minor units (currency narrows it)."
+msgstr "Liệt kê mọi sản phẩm SEO và AI bạn có thể bán cho khách hàng của mình (Lái tự động SEO, Mức độ hiển thị của AI, công cụ SEO, bài viết của khách và nhiều nội dung khác) cùng với giá niêm yết của chúng tôi, chi phí của bạn, giá của chính bạn và tỷ suất lợi nhuận của bạn, theo đơn vị phụ (tiền tệ thu hẹp phạm vi)."
+
+#: includes/mcp/class-abilities.php:186
+msgid "Order an SEO or AI product for a client"
+msgstr "Đặt mua sản phẩm SEO hoặc AI cho khách hàng"
+
+#: includes/mcp/class-abilities.php:187
+msgid "Orders an SEO or AI product for one client (client_id, extra_code; site_id optional). billed_to reseller (the default here) charges the client nothing and bills you at your cost until you stop it; billed_to client charges the client at your price. The same order_reference never orders twice."
+msgstr "Đặt một sản phẩm SEO hoặc AI cho một khách hàng (client_id, extra_code; site_id là tùy chọn). billed_to đại lý bán lại (mặc định tại đây) không tính phí khách hàng và lập hóa đơn cho bạn theo giá vốn của bạn cho đến khi bạn dừng lại; billed_to khách hàng sẽ tính phí khách hàng theo giá của bạn. Cùng một order_reference sẽ không bao giờ đặt hàng hai lần."
+
+#: includes/mcp/class-abilities.php:219
+msgid "Stop an SEO or AI product you bill a client for"
+msgstr "Dừng sản phẩm SEO hoặc AI mà bạn tính phí cho khách hàng"
+
+#: includes/mcp/class-abilities.php:220
+msgid "Stops an SEO or AI product you ordered with billed_to reseller (client_id, purchase_id). It is billed to you for the period it stopped in, never again."
+msgstr "Dừng một sản phẩm SEO hoặc AI mà bạn đã đặt hàng với billed_to đại lý bán lại (client_id, purchase_id). Khoản phí sẽ được tính cho bạn trong khoảng thời gian sản phẩm dừng lại, và không bao giờ bị tính lại nữa."
+
+#: includes/mcp/class-abilities.php:235
 msgid "List the plans you can sell"
 msgstr "Liệt kê các gói bạn có thể bán"
 
-#: includes/mcp/class-abilities.php:173
+#: includes/mcp/class-abilities.php:236
 msgid "Lists the hosting plans and their prices (product_line and currency narrow it)."
 msgstr "Liệt kê các gói lưu trữ và giá của chúng (product_line và currency dùng để thu hẹp phạm vi)."
 
-#: includes/mcp/class-abilities.php:187
+#: includes/mcp/class-abilities.php:250
 msgid "List your clients' sites"
 msgstr "Liệt kê các trang web của khách hàng của bạn"
 
-#: includes/mcp/class-abilities.php:188
+#: includes/mcp/class-abilities.php:251
 msgid "Lists everything you have provisioned for your clients (client_id and status narrow it), a page at a time."
 msgstr "Liệt kê mọi thứ bạn đã cấp phép cho khách hàng của mình (client_id và status giúp thu hẹp phạm vi), mỗi lần một trang."
 
-#: includes/mcp/class-abilities.php:199
+#: includes/mcp/class-abilities.php:262
 msgid "Create a site for a client"
 msgstr "Tạo một trang web cho khách hàng"
 
-#: includes/mcp/class-abilities.php:200
+#: includes/mcp/class-abilities.php:263
 msgid "Creates a hosted site for one of your clients (client_id, product_line, primary_domain; stack_type, default wordpress). The client must be on a plan first (set-client-plan): the site is recorded against that plan and billed to your account at it, as from your shop."
 msgstr "Tạo một trang web được lưu trữ cho một trong các khách hàng của bạn (client_id, product_line, primary_domain; stack_type, mặc định wordpress). Trước tiên, khách hàng phải sử dụng một gói (set-client-plan): trang web được ghi nhận theo gói đó và được lập hóa đơn cho tài khoản của bạn theo gói đó, như từ cửa hàng của bạn."
 
-#: includes/mcp/class-abilities.php:224
+#: includes/mcp/class-abilities.php:287
 msgid "Suspend a client's site"
 msgstr "Tạm ngưng trang web của khách hàng"
 
-#: includes/mcp/class-abilities.php:225
+#: includes/mcp/class-abilities.php:288
 msgid "Puts a client's site on a non-payment hold (site_id; reason: your own note, never shown to the client). The site stops serving until it is unsuspended."
 msgstr "Đưa trang web của khách hàng vào trạng thái tạm ngưng do chưa thanh toán (site_id; lý do: ghi chú riêng của bạn, không bao giờ hiển thị cho khách hàng). Trang web sẽ ngừng hoạt động cho đến khi được mở lại."
 
-#: includes/mcp/class-abilities.php:243
+#: includes/mcp/class-abilities.php:306
 msgid "Unsuspend a client's site"
 msgstr "Bỏ tạm ngưng trang web của khách hàng"
 
-#: includes/mcp/class-abilities.php:244
+#: includes/mcp/class-abilities.php:307
 msgid "Lifts a non-payment hold, so the site serves again (site_id)."
 msgstr "Gỡ bỏ lệnh tạm ngưng do chưa thanh toán, để trang web hoạt động trở lại (site_id)."
 
-#: includes/mcp/class-abilities.php:253
+#: includes/mcp/class-abilities.php:316
 msgid "Read the Reseller Toolkit settings"
 msgstr "Đọc cài đặt Reseller Toolkit"
 
-#: includes/mcp/class-abilities.php:254
+#: includes/mcp/class-abilities.php:317
 msgid "Returns this plugin's settings (the API address, the plan new orders use, which features are on). The API key is never returned, only whether one is saved."
 msgstr "Trả về cài đặt của plugin này (địa chỉ API, gói mà các đơn hàng mới sử dụng, các tính năng nào đang được bật). Khóa API không bao giờ được trả về, chỉ cho biết liệu đã có khóa được lưu hay chưa."
 
-#: includes/mcp/class-abilities.php:260
+#: includes/mcp/class-abilities.php:323
 msgid "Change the Reseller Toolkit settings"
 msgstr "Thay đổi cài đặt Reseller Toolkit"
 
-#: includes/mcp/class-abilities.php:261
+#: includes/mcp/class-abilities.php:324
 msgid "Changes the settings you send (plan_code, enable_domain_search, enable_panel_link, enable_woocommerce) and keeps the rest. The API key and address are changed on the screen only."
 msgstr "Thay đổi các cài đặt bạn gửi (plan_code, enable_domain_search, enable_panel_link, enable_woocommerce) và giữ nguyên các cài đặt còn lại. Khóa API và địa chỉ chỉ được thay đổi trên màn hình."
 
-#: includes/mcp/class-abilities.php:310
+#: includes/mcp/class-abilities.php:373
 msgid "Add your Zinn Digital® reseller API key on the Reseller Toolkit screen first."
 msgstr "Trước tiên hãy thêm khóa API đại lý Zinn Digital® của bạn trên màn hình Reseller Toolkit."
 
-#: includes/mcp/class-abilities.php:479
+#: includes/mcp/class-abilities.php:614
 msgid "This client is not on a plan yet. Put them on one with set-client-plan, then create the site."
 msgstr "Khách hàng này hiện chưa có gói dịch vụ nào. Hãy chỉ định một gói cho họ bằng set-client-plan, sau đó tạo trang web."
