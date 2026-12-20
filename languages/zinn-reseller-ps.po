@@ -34,94 +34,95 @@ msgstr "Neil Lock — CEO, Zinn Digital® Ltd"
 msgid "https://zinndigital.com"
 msgstr "https://zinndigital.com"
 
-#: includes/class-checkout-domain.php:130
+#: includes/class-checkout-domain.php:131
 msgid "Domain for this hosting"
 msgstr "د دې کوربه توب لپاره ډومین"
 
-#: includes/class-checkout-domain.php:131
+#: includes/class-checkout-domain.php:132
 msgid "required"
 msgstr "اړین"
 
-#: includes/class-checkout-domain.php:134
+#: includes/class-checkout-domain.php:135
 msgid "example.com"
 msgstr "example.com"
 
-#: includes/class-checkout-domain.php:135
+#: includes/class-checkout-domain.php:136
 msgid "The website address this hosting is for. You can point the domain at us after you order."
 msgstr "د ویبپاڼې پته چې دا کوربه توب یې لپاره دی. تاسو کولی شئ د امر کولو وروسته ډومین زموږ لوري ته وښایئ."
 
-#: includes/class-checkout-domain.php:162
+#: includes/class-checkout-domain.php:163
 msgid "Please enter the domain this hosting is for, such as example.com."
 msgstr "مهرباني وکړئ هغه ډومین دننه کړئ چې دا کوربه توب یې لپاره دی، لکه example.com."
 
-#: includes/class-checkout-domain.php:197
+#: includes/class-checkout-domain.php:198
+#: includes/class-checkout-domain.php:231
 msgid "Domain"
 msgstr "ډومین"
 
-#: includes/class-checkout-domain.php:241
+#: includes/class-checkout-domain.php:258
 msgid "Choose domain"
 msgstr "ډومین وټاکئ"
 
-#: includes/class-client.php:157
+#: includes/class-client.php:175
 msgid "This service cannot be returned to use from its current state."
 msgstr "دا خدمت له خپل اوسني حالت څخه بیرته کارولو ته نشي ګرځیدلی."
 
-#: includes/class-client.php:159
+#: includes/class-client.php:177
 msgid "This service cannot be suspended from its current state. It may already be suspended, still being set up, or held by our abuse team."
 msgstr "دا خدمت د خپل اوسني حالت څخه نشي ځنډول کیدی. ممکن دا دمخه ځنډول شوی وي، لاهم تنظیم کیږي، یا زموږ د ناوړه ګټې اخیستنې ټیم لخوا ساتل شوی وي."
 
-#: includes/class-client.php:161
+#: includes/class-client.php:179
 msgid "This service is also being held by our abuse team, so releasing your own hold would not bring it back. Please contact support to have that reviewed."
 msgstr "دا خدمت زموږ د ناوړه ګټې اخیستنې د ډلې لخوا هم ساتل شوی دی، نو ستاسو د خپل ځنډ لغوه کول به دا بېرته فعال نه کړي. مهرباني وکړئ د دې بیاکتنې لپاره د ملاتړ سره اړیکه ونیسئ."
 
-#: includes/class-client.php:163
+#: includes/class-client.php:181
 msgid "The account this service belongs to is also restricted by our team, so releasing your own hold would not bring it back. Please contact support to have that reviewed."
 msgstr "هغه حساب چې دا خدمت ورسره تړاو لري زموږ د ټیم لخوا هم محدود شوی دی، نو ستاسو د خپل ځنډ لیرې کول به هغه بېرته را نه ولي. مهرباني وکړئ د دې بیاکتنې لپاره له ملاتړ سره اړیکه ونیسئ."
 
-#: includes/class-client.php:165
+#: includes/class-client.php:183
 msgid "This service is also suspended because its .htaccess file grew over the size limit, so releasing your own hold would not bring it back. It comes back on its own once that file is brought under the limit."
 msgstr "دا خدمت هم ځنډول شوی دی ځکه چې د دې .htaccess دوتنه د اندازې له حده زیاته شوې ده، نو ستاسو د خپل ځنډ لیرې کول به دا بېرته فعال نه کړي. کله چې دا دوتنه د حد څخه کمه شي، دا په خپله بېرته فعالېږي."
 
-#: includes/class-client.php:167
+#: includes/class-client.php:185
 msgid "This service is also suspended for an unpaid payment request on the account it belongs to, so releasing your own hold would not bring it back. It comes back on its own once that invoice is paid."
 msgstr "دا خدمت په هغه حساب کې د نا ادا شوې تادیې غوښتنې له امله هم ځنډول شوی چې ورسره تړاو لري، نو ستاسو د خپل ځنډ لیرې کول به دا بېرته فعال نه کړي. کله چې هغه رسید تادیه شي نو دا به پخپله بېرته فعال شي."
 
-#: includes/class-client.php:169
+#: includes/class-client.php:187
 msgid "This service is not on a hold you placed, so it cannot be released here. If it is suspended, it was suspended by our abuse team and only they can return it to service."
 msgstr "دا خدمت ستاسو لخوا په لګول شوي ځنډ کې نه دی، نو دلته نشي خوشې کیدی. که دا وځنډول شي، دا زموږ د ناوړه ګټې اخیستنې ټیم لخوا ځنډول شوی او یوازې دوی کولی شي دا بیرته خدمت ته راولي."
 
 #. translators: %d: number of days the reseller plan has been over its fair use.
-#: includes/class-client.php:176
+#: includes/class-client.php:194
 #, php-format
 msgid "Your reseller plan has been over its fair-use storage or visits for more than %d days, so new sites cannot be added. Existing sites stay online. Move up a tier to add sites again."
 msgstr "ستاسو د بیا پلورونکي پلان له %d ورځو څخه ډیر د خپل عادلانه کارونې زېرمتون یا لیدنو څخه زیات شوی، نو نوي سایټونه نشي اضافه کیدی. شته سایټونه آنلاین پاتې کیږي. د سایټونو بیا اضافه کولو لپاره لوړې کچې ته لاړ شئ."
 
-#: includes/class-client.php:180
+#: includes/class-client.php:198
 msgid "The organisation that manages this hosting cannot add new sites at the moment. Ask them to add capacity."
 msgstr "هغه سازمان چې دا کوربه توب اداره کوي دا مهال نوي سایټونه نشي اضافه کولی. له هغوی څخه وغواړئ چې ظرفیت لوړ کړي."
 
-#: includes/class-client.php:182
+#: includes/class-client.php:200
 msgid "You have used every client account your reseller plan includes. Move to a larger reseller plan under Billing to add more."
 msgstr "تاسو د پیرودونکي هر حساب کارولی دی چې ستاسو د بیا پلورونکي پلان کې شامل دی. د نورو اضافه کولو لپاره تر بلینګ لاندې لوی بیا پلورونکي پلان ته لاړ شئ."
 
-#: includes/class-client.php:184
+#: includes/class-client.php:202
 msgid "Your reseller trial includes one client account. Choose a reseller plan under Billing to add more."
 msgstr "ستاسو د بیا پلورونکي ازمایښت کې د پیرودونکي یو حساب شامل دی. د نورو اضافه کولو لپاره تر بلینګ لاندې د بیا پلورونکي پلان وټاکئ."
 
-#: includes/class-client.php:186
+#: includes/class-client.php:204
 msgid "Your reseller trial has ended, so no new client accounts can be added. Your existing client accounts are kept. Choose a reseller plan under Billing to add more."
 msgstr "ستاسو د بیا پلورونکي ازمایښتي موده پای ته رسېدلې، نو د نوي پېرودونکي حسابونه نه شي اضافه کېدای. ستاسو د پېرودونکي شته حسابونه ساتل کېږي. د نورو اضافه کولو لپاره د بلینګ لاندې د بیا پلورونکي پلان وټاکئ."
 
-#: includes/class-client.php:188
+#: includes/class-client.php:206
 msgid "Client accounts come with the agency and reseller plans, and your plan does not include them. Choose an agency plan, or apply to resell, to add client accounts. Nothing has been created."
 msgstr "د پېرودونکي حسابونه د استازولۍ او بیا پلورونکي له پلانونو سره راځي، او ستاسو په پلان کې شامل نه دي. د پېرودونکي حسابونو اضافه کولو لپاره د استازولۍ پلان وټاکئ، یا د بیا پلورلو غوښتنه وکړئ. هیڅ نه دي جوړ شوي."
 
-#: includes/class-client.php:190
+#: includes/class-client.php:208
 msgid "This needs a paid reseller plan. Your trial includes the reseller panel, branding and one client account. Choose a reseller plan under Billing."
 msgstr "دا یو تادیه شوي د بیا پلورونکي پلان ته اړتیا لري. ستاسو په ازمایښت کې د بیا پلورونکي پینل، برانډینګ او د یوه پېرودونکي حساب شامل دي. د بلینګ لاندې د بیا پلورونکي پلان وټاکئ."
 
 #. translators: %d: HTTP status code returned by the hosting API.
-#: includes/class-client.php:271
+#: includes/class-client.php:289
 #, php-format
 msgid "The hosting platform answered with status %d."
 msgstr "د کوربه توب پلاتفورم د %d حالت سره ځواب ورکړ."
@@ -228,88 +229,96 @@ msgstr "نامعلوم"
 msgid "Details are not available right now"
 msgstr "توضیحات دا مهال شتون نه لري"
 
-#: includes/class-my-hosting.php:214
+#: includes/class-my-hosting.php:188
+msgid "Being restored"
+msgstr "د بیا رغولو په حال کې"
+
+#: includes/class-my-hosting.php:189
+msgid "Being suspended"
+msgstr "د ځنډېدو په حال کې"
+
+#: includes/class-my-hosting.php:221
 msgid "We have sent a confirmation link to your email address. Open it to add those services to your account."
 msgstr "موږ ستاسو برېښنالیک پته ته د تایید لینک لیږلی دی. خپل حساب ته د هغو خدمتونو اضافه کولو لپاره یې پرانیزئ."
 
-#: includes/class-my-hosting.php:215
+#: includes/class-my-hosting.php:222
 msgid "The hosting services are now in your account."
 msgstr "د کوربه توب خدمتونه اوس ستاسو په حساب کې دي."
 
-#: includes/class-my-hosting.php:216
+#: includes/class-my-hosting.php:223
 msgid "That confirmation link has expired or was already used. Please ask for a new one."
 msgstr "د تایید هغه لینک ختم شوی دی او یا لا دمخه کارول شوی دی. مهرباني وکړئ د نوي غوښتنه وکړئ."
 
-#: includes/class-my-hosting.php:217
+#: includes/class-my-hosting.php:224
 msgid "We could not send the confirmation email. Please try again later."
 msgstr "موږ د تایید برېښنالیک ونه شو لېږلی. مهرباني وکړئ وروسته بیا هڅه وکړئ."
 
-#: includes/class-my-hosting.php:232
+#: includes/class-my-hosting.php:239
 msgid "Add the hosting you bought as a guest to this account?"
 msgstr "هغه کوربه توب چې تاسو د میلمه په توګه اخیستی دی پدې حساب کې اضافه کړئ؟"
 
-#: includes/class-my-hosting.php:238
+#: includes/class-my-hosting.php:245
 msgid "Confirm"
 msgstr "تایید کړه"
 
 #. translators: %d: number of hosting orders placed as a guest.
-#: includes/class-my-hosting.php:249
+#: includes/class-my-hosting.php:256
 #, php-format
 msgid "You placed %d hosting order as a guest with this email address. Add it to your account?"
 msgid_plural "You placed %d hosting orders as a guest with this email address. Add them to your account?"
 msgstr[0] "تاسو د دې برېښنالیک پتې سره د مېلمه په توګه د کوربه توب %d امر ورکړی دی. ایا دا ستاسو حساب ته اضافه کړو؟"
 msgstr[1] "تاسو د دې برېښنالیک پتې سره د مېلمه په توګه د کوربه توب %d فرمایشونه ثبت کړي دي. هغه ستاسو حساب ته اضافه شي؟"
 
-#: includes/class-my-hosting.php:262
+#: includes/class-my-hosting.php:269
 msgid "Send me a confirmation link"
 msgstr "ما ته د تایید لینک واستوئ"
 
-#: includes/class-my-hosting.php:285
+#: includes/class-my-hosting.php:292
 msgid "You have no hosting services yet."
 msgstr "تاسو تراوسه د کوربه توب خدمتونه نه لرئ."
 
-#: includes/class-my-hosting.php:288
+#: includes/class-my-hosting.php:295
 msgid "Website"
 msgstr "ویبپاڼه"
 
-#: includes/class-my-hosting.php:289
+#: includes/class-my-hosting.php:296
 msgid "Status"
 msgstr "حالت"
 
-#: includes/class-my-hosting.php:290
+#: includes/class-my-hosting.php:297
 msgid "Plan"
 msgstr "پلان"
 
-#: includes/class-my-hosting.php:291
+#: includes/class-my-hosting.php:298
 msgid "Disk used"
 msgstr "کارول شوې ډیسک"
 
-#: includes/class-my-hosting.php:292
+#: includes/class-my-hosting.php:299
 msgid "Bandwidth used"
 msgstr "کارول شوې بینډ ویت"
 
-#: includes/class-my-hosting.php:293
+#: includes/class-my-hosting.php:300
 msgid "Panel"
 msgstr "پینل"
 
-#: includes/class-my-hosting.php:308
+#: includes/class-my-hosting.php:315
 msgid "Sign in"
 msgstr "ننوتل"
 
-#: includes/class-my-hosting.php:423
-#: includes/class-my-hosting.php:467
+#: includes/class-my-hosting.php:430
+#: includes/class-my-hosting.php:474
 #: includes/class-panel-link.php:101
 msgid "Please sign in first."
 msgstr "مهرباني وکړئ لومړی ننوځئ."
 
 #. translators: %s: the shop's name.
-#: includes/class-my-hosting.php:449
+#: includes/class-my-hosting.php:456
 #, php-format
 msgid "Confirm: add your hosting to your %s account"
 msgstr "تایید کړئ: خپل کوربه توب خپل %s حساب ته اضافه کړئ"
 
 #. translators: 1: number of orders, 2: confirmation link.
-#: includes/class-my-hosting.php:452
+#: includes/class-my-hosting.php:459
 #, php-format
 msgid ""
 "You asked to add %1$d hosting order(s) you placed as a guest to your account.\n"
@@ -326,7 +335,7 @@ msgstr ""
 "\n"
 "که تاسو دا غوښتنه نه وي کړې، دا برېښنالیک له پامه وغورځوئ او هیڅ بدلون به رانشي."
 
-#: includes/class-my-hosting.php:488
+#: includes/class-my-hosting.php:495
 msgid "The customer confirmed by email that this guest order is theirs; it is now in their account."
 msgstr "پېرودونکي د برېښنالیک له لارې تایید کړه چې د مېلمه دا فرمایش د دوی دی؛ دا اوس د دوی په حساب کې دی."
 

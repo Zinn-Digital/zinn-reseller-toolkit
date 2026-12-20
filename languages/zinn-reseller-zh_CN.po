@@ -34,94 +34,95 @@ msgstr "Neil Lock — CEO, Zinn Digital® Ltd"
 msgid "https://zinndigital.com"
 msgstr "https://zinndigital.com"
 
-#: includes/class-checkout-domain.php:130
+#: includes/class-checkout-domain.php:131
 msgid "Domain for this hosting"
 msgstr "用于此网站托管的域名"
 
-#: includes/class-checkout-domain.php:131
+#: includes/class-checkout-domain.php:132
 msgid "required"
 msgstr "必填"
 
-#: includes/class-checkout-domain.php:134
+#: includes/class-checkout-domain.php:135
 msgid "example.com"
 msgstr "example.com"
 
-#: includes/class-checkout-domain.php:135
+#: includes/class-checkout-domain.php:136
 msgid "The website address this hosting is for. You can point the domain at us after you order."
 msgstr "此网站托管所适用的网站地址。您可以在订购后将域名指向我们。"
 
-#: includes/class-checkout-domain.php:162
+#: includes/class-checkout-domain.php:163
 msgid "Please enter the domain this hosting is for, such as example.com."
 msgstr "请输入此网站托管适用的域名，例如 example.com。"
 
-#: includes/class-checkout-domain.php:197
+#: includes/class-checkout-domain.php:198
+#: includes/class-checkout-domain.php:231
 msgid "Domain"
 msgstr "域名"
 
-#: includes/class-checkout-domain.php:241
+#: includes/class-checkout-domain.php:258
 msgid "Choose domain"
 msgstr "选择域名"
 
-#: includes/class-client.php:157
+#: includes/class-client.php:175
 msgid "This service cannot be returned to use from its current state."
 msgstr "此服务无法从其当前状态恢复使用。"
 
-#: includes/class-client.php:159
+#: includes/class-client.php:177
 msgid "This service cannot be suspended from its current state. It may already be suspended, still being set up, or held by our abuse team."
 msgstr "无法从当前状态暂停此服务。它可能已被暂停、仍在设置中，或被我们的反滥用团队扣留。"
 
-#: includes/class-client.php:161
+#: includes/class-client.php:179
 msgid "This service is also being held by our abuse team, so releasing your own hold would not bring it back. Please contact support to have that reviewed."
 msgstr "我们的滥用处理团队也暂停了此服务，因此仅解除您自己的暂停并不能使其恢复。请联系支持以进行审核。"
 
-#: includes/class-client.php:163
+#: includes/class-client.php:181
 msgid "The account this service belongs to is also restricted by our team, so releasing your own hold would not bring it back. Please contact support to have that reviewed."
 msgstr "此服务所属的账户也受到了我们团队的限制，因此即使您解除自己的冻结也无法恢复它。请联系支持以对此进行复审。"
 
-#: includes/class-client.php:165
+#: includes/class-client.php:183
 msgid "This service is also suspended because its .htaccess file grew over the size limit, so releasing your own hold would not bring it back. It comes back on its own once that file is brought under the limit."
 msgstr "此服务也已被暂停，因为其 .htaccess 文件超出了大小限制，因此解除您自己的保留状态并不会恢复它。一旦该文件的大小降至限制以下，它就会自动恢复。"
 
-#: includes/class-client.php:167
+#: includes/class-client.php:185
 msgid "This service is also suspended for an unpaid payment request on the account it belongs to, so releasing your own hold would not bring it back. It comes back on its own once that invoice is paid."
 msgstr "此服务还因其所属账户上有一笔未付款的付款请求而被暂停，因此解除您自己的暂停并不能使其恢复。一旦该发票付清，它就会自行恢复。"
 
-#: includes/class-client.php:169
+#: includes/class-client.php:187
 msgid "This service is not on a hold you placed, so it cannot be released here. If it is suspended, it was suspended by our abuse team and only they can return it to service."
 msgstr "此服务并非处于您设置的保留状态，因此无法在此处释放。如果它已被暂停，则是由我们的反滥用团队暂停的，且只有他们才能将其恢复服务。"
 
 #. translators: %d: number of days the reseller plan has been over its fair use.
-#: includes/class-client.php:176
+#: includes/class-client.php:194
 #, php-format
 msgid "Your reseller plan has been over its fair-use storage or visits for more than %d days, so new sites cannot be added. Existing sites stay online. Move up a tier to add sites again."
 msgstr "您的分销商方案超出合理使用存储或访问次数已超过 %d 天，因此无法添加新站点。现有站点仍保持在线。请升级至更高层级以重新添加站点。"
 
-#: includes/class-client.php:180
+#: includes/class-client.php:198
 msgid "The organisation that manages this hosting cannot add new sites at the moment. Ask them to add capacity."
 msgstr "管理此网站托管的组织目前无法添加新站点。请联系他们以扩充容量。"
 
-#: includes/class-client.php:182
+#: includes/class-client.php:200
 msgid "You have used every client account your reseller plan includes. Move to a larger reseller plan under Billing to add more."
 msgstr "您已用完您的分销商方案所包含的每个客户账户。请在账单下升级到更大的分销商方案以添加更多。"
 
-#: includes/class-client.php:184
+#: includes/class-client.php:202
 msgid "Your reseller trial includes one client account. Choose a reseller plan under Billing to add more."
 msgstr "您的分销商试用包含一个客户账户。请在账单下选择分销商方案以添加更多。"
 
-#: includes/class-client.php:186
+#: includes/class-client.php:204
 msgid "Your reseller trial has ended, so no new client accounts can be added. Your existing client accounts are kept. Choose a reseller plan under Billing to add more."
 msgstr "您的分销商试用期已结束，因此无法添加新的客户账户。您现有的客户账户已被保留。请在账单下选择一个分销商方案以添加更多。"
 
-#: includes/class-client.php:188
+#: includes/class-client.php:206
 msgid "Client accounts come with the agency and reseller plans, and your plan does not include them. Choose an agency plan, or apply to resell, to add client accounts. Nothing has been created."
 msgstr "客户账户包含在机构和分销商方案中，而您的方案不包含这些账户。请选择机构方案，或申请成为分销商，以添加客户账户。未创建任何内容。"
 
-#: includes/class-client.php:190
+#: includes/class-client.php:208
 msgid "This needs a paid reseller plan. Your trial includes the reseller panel, branding and one client account. Choose a reseller plan under Billing."
 msgstr "这需要付费的分销商方案。您的试用包含分销商面板、品牌定制以及一个客户账户。请在“账单”下选择分销商方案。"
 
 #. translators: %d: HTTP status code returned by the hosting API.
-#: includes/class-client.php:271
+#: includes/class-client.php:289
 #, php-format
 msgid "The hosting platform answered with status %d."
 msgstr "托管平台返回了状态 %d。"
@@ -228,87 +229,95 @@ msgstr "未知"
 msgid "Details are not available right now"
 msgstr "详情目前不可用"
 
-#: includes/class-my-hosting.php:214
+#: includes/class-my-hosting.php:188
+msgid "Being restored"
+msgstr "正在恢复"
+
+#: includes/class-my-hosting.php:189
+msgid "Being suspended"
+msgstr "正在暂停"
+
+#: includes/class-my-hosting.php:221
 msgid "We have sent a confirmation link to your email address. Open it to add those services to your account."
 msgstr "我们已向您的电子邮件地址发送了确认链接。打开它以将这些服务添加到您的账户。"
 
-#: includes/class-my-hosting.php:215
+#: includes/class-my-hosting.php:222
 msgid "The hosting services are now in your account."
 msgstr "主机托管服务现已进入您的账户。"
 
-#: includes/class-my-hosting.php:216
+#: includes/class-my-hosting.php:223
 msgid "That confirmation link has expired or was already used. Please ask for a new one."
 msgstr "该确认链接已过期或已被使用。请申请新链接。"
 
-#: includes/class-my-hosting.php:217
+#: includes/class-my-hosting.php:224
 msgid "We could not send the confirmation email. Please try again later."
 msgstr "我们无法发送确认电子邮件。请稍后重试。"
 
-#: includes/class-my-hosting.php:232
+#: includes/class-my-hosting.php:239
 msgid "Add the hosting you bought as a guest to this account?"
 msgstr "将您以访客身份购买的主机托管添加到此账户？"
 
-#: includes/class-my-hosting.php:238
+#: includes/class-my-hosting.php:245
 msgid "Confirm"
 msgstr "确认"
 
 #. translators: %d: number of hosting orders placed as a guest.
-#: includes/class-my-hosting.php:249
+#: includes/class-my-hosting.php:256
 #, php-format
 msgid "You placed %d hosting order as a guest with this email address. Add it to your account?"
 msgid_plural "You placed %d hosting orders as a guest with this email address. Add them to your account?"
 msgstr[0] "您已使用此电子邮件地址作为访客提交了 %d 笔主机托管订单。是否将其添加到您的账户中？"
 
-#: includes/class-my-hosting.php:262
+#: includes/class-my-hosting.php:269
 msgid "Send me a confirmation link"
 msgstr "向我发送确认链接"
 
-#: includes/class-my-hosting.php:285
+#: includes/class-my-hosting.php:292
 msgid "You have no hosting services yet."
 msgstr "您目前没有任何主机托管服务。"
 
-#: includes/class-my-hosting.php:288
+#: includes/class-my-hosting.php:295
 msgid "Website"
 msgstr "网站"
 
-#: includes/class-my-hosting.php:289
+#: includes/class-my-hosting.php:296
 msgid "Status"
 msgstr "状态"
 
-#: includes/class-my-hosting.php:290
+#: includes/class-my-hosting.php:297
 msgid "Plan"
 msgstr "方案"
 
-#: includes/class-my-hosting.php:291
+#: includes/class-my-hosting.php:298
 msgid "Disk used"
 msgstr "已用磁盘空间"
 
-#: includes/class-my-hosting.php:292
+#: includes/class-my-hosting.php:299
 msgid "Bandwidth used"
 msgstr "已用带宽"
 
-#: includes/class-my-hosting.php:293
+#: includes/class-my-hosting.php:300
 msgid "Panel"
 msgstr "面板"
 
-#: includes/class-my-hosting.php:308
+#: includes/class-my-hosting.php:315
 msgid "Sign in"
 msgstr "登录"
 
-#: includes/class-my-hosting.php:423
-#: includes/class-my-hosting.php:467
+#: includes/class-my-hosting.php:430
+#: includes/class-my-hosting.php:474
 #: includes/class-panel-link.php:101
 msgid "Please sign in first."
 msgstr "请先登录。"
 
 #. translators: %s: the shop's name.
-#: includes/class-my-hosting.php:449
+#: includes/class-my-hosting.php:456
 #, php-format
 msgid "Confirm: add your hosting to your %s account"
 msgstr "确认：将您的主机托管添加到您的 %s 账户"
 
 #. translators: 1: number of orders, 2: confirmation link.
-#: includes/class-my-hosting.php:452
+#: includes/class-my-hosting.php:459
 #, php-format
 msgid ""
 "You asked to add %1$d hosting order(s) you placed as a guest to your account.\n"
@@ -325,7 +334,7 @@ msgstr ""
 "\n"
 "如果您没有提出此请求，请忽略此电子邮件，一切都不会改变。"
 
-#: includes/class-my-hosting.php:488
+#: includes/class-my-hosting.php:495
 msgid "The customer confirmed by email that this guest order is theirs; it is now in their account."
 msgstr "客户已通过电子邮件确认此访客订单属于他们；该订单现已进入他们的账户。"
 

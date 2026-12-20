@@ -34,94 +34,95 @@ msgstr "Neil Lock — CEO, Zinn Digital® Ltd"
 msgid "https://zinndigital.com"
 msgstr "https://zinndigital.com"
 
-#: includes/class-checkout-domain.php:130
+#: includes/class-checkout-domain.php:131
 msgid "Domain for this hosting"
 msgstr "Ààyè fún alejo yìí"
 
-#: includes/class-checkout-domain.php:131
+#: includes/class-checkout-domain.php:132
 msgid "required"
 msgstr "a nilo"
 
-#: includes/class-checkout-domain.php:134
+#: includes/class-checkout-domain.php:135
 msgid "example.com"
 msgstr "example.com"
 
-#: includes/class-checkout-domain.php:135
+#: includes/class-checkout-domain.php:136
 msgid "The website address this hosting is for. You can point the domain at us after you order."
 msgstr "Adirẹsi oju opo wẹẹbu ti alejo yii wa fun. O le tọka ààyè si wa lẹhin ti o ba paṣẹ."
 
-#: includes/class-checkout-domain.php:162
+#: includes/class-checkout-domain.php:163
 msgid "Please enter the domain this hosting is for, such as example.com."
 msgstr "Jọ̀wọ́ tẹ ààyè tí alejo yìí wà fún wọlé, bíi example.com."
 
-#: includes/class-checkout-domain.php:197
+#: includes/class-checkout-domain.php:198
+#: includes/class-checkout-domain.php:231
 msgid "Domain"
 msgstr "Ààyè"
 
-#: includes/class-checkout-domain.php:241
+#: includes/class-checkout-domain.php:258
 msgid "Choose domain"
 msgstr "Yan ààyè"
 
-#: includes/class-client.php:157
+#: includes/class-client.php:175
 msgid "This service cannot be returned to use from its current state."
 msgstr "A ko le da iṣẹ́ yìí pada sí lílò lati ipo rẹ̀ lọwọlọwọ."
 
-#: includes/class-client.php:159
+#: includes/class-client.php:177
 msgid "This service cannot be suspended from its current state. It may already be suspended, still being set up, or held by our abuse team."
 msgstr "A ko le da iṣẹ́ yìí dúró lati ipò rẹ̀ lọ́wọ́lọ́wọ́. Ó lè ti jẹ́ dídádúró tẹ́lẹ̀, ó ṣì ń ṣe àgbékalẹ̀ rẹ̀, tàbí kí àwọn ẹgbẹ́ tó ń rí sí ìlòkulò wa di mú."
 
-#: includes/class-client.php:161
+#: includes/class-client.php:179
 msgid "This service is also being held by our abuse team, so releasing your own hold would not bring it back. Please contact support to have that reviewed."
 msgstr "Ẹgbẹ́ tó ń bójútó ìlòkulò wa tún ti dádúró iṣẹ́ yìí, nítorí náà mímú ìdádúró tìrẹ kúrò kò ní mú un padà wá. Ẹ jọ̀wọ́ kàn sí ìtìlẹ́yìn kí wọ́n lè ṣàyẹ̀wò rẹ̀."
 
-#: includes/class-client.php:163
+#: includes/class-client.php:181
 msgid "The account this service belongs to is also restricted by our team, so releasing your own hold would not bring it back. Please contact support to have that reviewed."
 msgstr "Àkánsílẹ̀ tí iṣẹ́ yìí jẹ́ tirẹ̀ náà ni a ti fòfin de láti ọwọ́ ẹgbẹ́ wa, nítorí náà yíyọ ìdúró tirẹ̀ kò ní mú un padà wá. Jọ̀wọ́ kàn sí ìtìlẹ́yìn kí a lè ṣe àtúnyẹ̀wò rẹ̀."
 
-#: includes/class-client.php:165
+#: includes/class-client.php:183
 msgid "This service is also suspended because its .htaccess file grew over the size limit, so releasing your own hold would not bring it back. It comes back on its own once that file is brought under the limit."
 msgstr "Iṣẹ́ yìí tún ti di dídúró nítorí pé fáìlì .htaccess rẹ̀ ti kọjá ààlà ìwọ̀n, nítorí náà mímú ìdádúró tìrẹ kúrò kò ní mú un padà wá. Yóò padà wá fúnrarẹ̀ ní kété tí a bá mú fáìlì náà wá sí abẹ́ ààlà náà."
 
-#: includes/class-client.php:167
+#: includes/class-client.php:185
 msgid "This service is also suspended for an unpaid payment request on the account it belongs to, so releasing your own hold would not bring it back. It comes back on its own once that invoice is paid."
 msgstr "A tún ti da iṣẹ́ yìí dúró fún ìbéèrè isanwo tí a kò san lórí àkánsílẹ̀ tí ó jẹ́ ti rẹ̀, nítorí náà yíyọ ìdádúró tirẹ̀ kò ní mú un padà wá. Yóò padà wá fúnra rẹ̀ ní kété tí a bá san iwe-owo yẹn."
 
-#: includes/class-client.php:169
+#: includes/class-client.php:187
 msgid "This service is not on a hold you placed, so it cannot be released here. If it is suspended, it was suspended by our abuse team and only they can return it to service."
 msgstr "Iṣẹ́ yìí kò sí lábẹ́ ìdádúró tí ẹ fi sí i, nítorí náà a kò lè tú u sílẹ̀ níbí. Tí a bá ti dá a dúró, ẹgbẹ́ tó ń rí sí ìlòkulò wa ló dá a dúró, àwọn nìkan ló sì lè dá a padà sí iṣẹ́."
 
 #. translators: %d: number of days the reseller plan has been over its fair use.
-#: includes/class-client.php:176
+#: includes/class-client.php:194
 #, php-format
 msgid "Your reseller plan has been over its fair-use storage or visits for more than %d days, so new sites cannot be added. Existing sites stay online. Move up a tier to add sites again."
 msgstr "Ètò olùtúntà yín ti kọjá ibùdó-ìfipamọ́ tàbí àwọn ìbẹ̀wò lílò-ododo rẹ̀ fún ohun tí ó ju %d ọjọ́ lọ, nítorí náà a kò lè fi àwọn ojúlé wẹ́ẹ̀bù tuntun kún un. Àwọn ojúlé wẹ́ẹ̀bù tó wà tẹ́lẹ̀ yóò wà lórí ayélujára. Gbe lọ sí ipele tí ó ga jù bẹ́ẹ̀ lọ láti fi àwọn ojúlé wẹ́ẹ̀bù kún un lẹ́ẹ̀kan síi."
 
-#: includes/class-client.php:180
+#: includes/class-client.php:198
 msgid "The organisation that manages this hosting cannot add new sites at the moment. Ask them to add capacity."
 msgstr "Àjọ tó ń ṣàkóso alejo yìí kò lè fi àwọn ojúlé wẹ́ẹ̀bù tuntun kún un ní báyìí. Bèèrè lọ́wọ́ wọn láti fi àyè kún un."
 
-#: includes/class-client.php:182
+#: includes/class-client.php:200
 msgid "You have used every client account your reseller plan includes. Move to a larger reseller plan under Billing to add more."
 msgstr "O ti lo gbogbo àkánsílẹ̀ oníbàárà tí ètò olùtúntà rẹ ní nínú. Yípadà sí ètò olùtúntà tó tóbi síi lábẹ́ Ìsanwó láti fi kún un."
 
-#: includes/class-client.php:184
+#: includes/class-client.php:202
 msgid "Your reseller trial includes one client account. Choose a reseller plan under Billing to add more."
 msgstr "Ìdánwò olùtúntà rẹ pẹ̀lú àkánsílẹ̀ oníbàárà kan. Yan ètò olùtúntà lábẹ́ Ìsanwó láti fi kún un síi."
 
-#: includes/class-client.php:186
+#: includes/class-client.php:204
 msgid "Your reseller trial has ended, so no new client accounts can be added. Your existing client accounts are kept. Choose a reseller plan under Billing to add more."
 msgstr "Àkókò ìdánwò olùtúntà yín ti parí, nítorí náà a kò lè fi àwọn àkópọ̀ oníbàárà tuntun kún un. A tọ́jú àwọn àkópọ̀ oníbàárà yín tó wà tẹ́lẹ̀. Yan ètò olùtúntà lábẹ́ Ìsanwó láti fi kún un sí i."
 
-#: includes/class-client.php:188
+#: includes/class-client.php:206
 msgid "Client accounts come with the agency and reseller plans, and your plan does not include them. Choose an agency plan, or apply to resell, to add client accounts. Nothing has been created."
 msgstr "Àwọn àkópọ̀ oníbàárà ń wá pẹ̀lú àwọn ètò ile-iṣẹ àti olùtúntà, ètò rẹ kò sì pẹ̀lú wọn. Yan ètò ile-iṣẹ kan, tàbí béèrè láti tún tà, láti fi àwọn àkópọ̀ oníbàárà kún un. Kò sí ohun tí a dá."
 
-#: includes/class-client.php:190
+#: includes/class-client.php:208
 msgid "This needs a paid reseller plan. Your trial includes the reseller panel, branding and one client account. Choose a reseller plan under Billing."
 msgstr "Èyí nílò ètò olùtúntà sísanwó. Àkókò ìdánwò rẹ pẹ̀lú pánẹ́ẹ̀lì olùtúntà, àmì ìdámọ̀ àti àkánsílẹ̀ oníbàárà kan. Yan ètò olùtúntà kan lábẹ́ Ìsanwó."
 
 #. translators: %d: HTTP status code returned by the hosting API.
-#: includes/class-client.php:271
+#: includes/class-client.php:289
 #, php-format
 msgid "The hosting platform answered with status %d."
 msgstr "Pẹpẹ ìgbàlejò náà fèsì pẹ̀lú ipò %d."
@@ -228,87 +229,95 @@ msgstr "Aìmọ̀"
 msgid "Details are not available right now"
 msgstr "Awọn alaye ko si ni akoko yii"
 
-#: includes/class-my-hosting.php:214
+#: includes/class-my-hosting.php:188
+msgid "Being restored"
+msgstr "Ń ṣe àpadàbọ̀sípò lọ́wọ́"
+
+#: includes/class-my-hosting.php:189
+msgid "Being suspended"
+msgstr "Ní dídádúró lọ́wọ́"
+
+#: includes/class-my-hosting.php:221
 msgid "We have sent a confirmation link to your email address. Open it to add those services to your account."
 msgstr "A ti fi ọ̀nà ìsopọ̀ ìmúdájú ránṣẹ́ sí àdírẹ́sì imeeli rẹ. Ṣí i láti fi àwọn iṣẹ́ wọ̀nyẹn kún àkánsílẹ̀ rẹ."
 
-#: includes/class-my-hosting.php:215
+#: includes/class-my-hosting.php:222
 msgid "The hosting services are now in your account."
 msgstr "Àwọn iṣẹ́ alejo ti wà nínú àkánsílẹ̀ rẹ báyìí."
 
-#: includes/class-my-hosting.php:216
+#: includes/class-my-hosting.php:223
 msgid "That confirmation link has expired or was already used. Please ask for a new one."
 msgstr "Ọ̀nà ìsopọ̀ ìmúdájú yẹn ti parí tàbí a ti lò ó tẹ́lẹ̀. Ẹ jọ̀wọ́ béèrè fún òmíràn."
 
-#: includes/class-my-hosting.php:217
+#: includes/class-my-hosting.php:224
 msgid "We could not send the confirmation email. Please try again later."
 msgstr "A ko le fi imeeli ìmúdájú ránṣẹ́. Jọ̀wọ́ gbìyànjú lẹ́ẹ̀kan síi nígbà tó yá."
 
-#: includes/class-my-hosting.php:232
+#: includes/class-my-hosting.php:239
 msgid "Add the hosting you bought as a guest to this account?"
 msgstr "Ṣe afikun alejo ti o ra bi alejo si àkánsílẹ̀ yii?"
 
-#: includes/class-my-hosting.php:238
+#: includes/class-my-hosting.php:245
 msgid "Confirm"
 msgstr "Fidi rẹ mulẹ"
 
 #. translators: %d: number of hosting orders placed as a guest.
-#: includes/class-my-hosting.php:249
+#: includes/class-my-hosting.php:256
 #, php-format
 msgid "You placed %d hosting order as a guest with this email address. Add it to your account?"
 msgid_plural "You placed %d hosting orders as a guest with this email address. Add them to your account?"
 msgstr[0] "O fi aṣẹ alejo %d lelẹ gẹ́gẹ́ bí àlejò pẹlu àdírẹ́sì imeeli yi. Ṣafikun rẹ si àkánsílẹ̀ rẹ?"
 
-#: includes/class-my-hosting.php:262
+#: includes/class-my-hosting.php:269
 msgid "Send me a confirmation link"
 msgstr "Fi ọ̀nà ìsopọ̀ ìmúdájú ránṣẹ́ sí mi"
 
-#: includes/class-my-hosting.php:285
+#: includes/class-my-hosting.php:292
 msgid "You have no hosting services yet."
 msgstr "O kò tíì ní àwọn iṣẹ́ alejo kankan."
 
-#: includes/class-my-hosting.php:288
+#: includes/class-my-hosting.php:295
 msgid "Website"
 msgstr "Oju opo wẹẹbu"
 
-#: includes/class-my-hosting.php:289
+#: includes/class-my-hosting.php:296
 msgid "Status"
 msgstr "Ipò"
 
-#: includes/class-my-hosting.php:290
+#: includes/class-my-hosting.php:297
 msgid "Plan"
 msgstr "Ètò"
 
-#: includes/class-my-hosting.php:291
+#: includes/class-my-hosting.php:298
 msgid "Disk used"
 msgstr "Ààyè àwo tí a lò"
 
-#: includes/class-my-hosting.php:292
+#: includes/class-my-hosting.php:299
 msgid "Bandwidth used"
 msgstr "Bandwidth tí a lò"
 
-#: includes/class-my-hosting.php:293
+#: includes/class-my-hosting.php:300
 msgid "Panel"
 msgstr "Pánẹ́ẹ̀lì"
 
-#: includes/class-my-hosting.php:308
+#: includes/class-my-hosting.php:315
 msgid "Sign in"
 msgstr "Wọle"
 
-#: includes/class-my-hosting.php:423
-#: includes/class-my-hosting.php:467
+#: includes/class-my-hosting.php:430
+#: includes/class-my-hosting.php:474
 #: includes/class-panel-link.php:101
 msgid "Please sign in first."
 msgstr "Jọ̀wọ́ wọlé ná."
 
 #. translators: %s: the shop's name.
-#: includes/class-my-hosting.php:449
+#: includes/class-my-hosting.php:456
 #, php-format
 msgid "Confirm: add your hosting to your %s account"
 msgstr "Fidiie mulẹ: fi alejo rẹ kun àkánsílẹ̀ %s rẹ"
 
 #. translators: 1: number of orders, 2: confirmation link.
-#: includes/class-my-hosting.php:452
+#: includes/class-my-hosting.php:459
 #, php-format
 msgid ""
 "You asked to add %1$d hosting order(s) you placed as a guest to your account.\n"
@@ -325,7 +334,7 @@ msgstr ""
 "\n"
 "Ti o ko ba beere fun eyi, fojufo imeeli yii ati pe ko si ohun ti yoo yipada."
 
-#: includes/class-my-hosting.php:488
+#: includes/class-my-hosting.php:495
 msgid "The customer confirmed by email that this guest order is theirs; it is now in their account."
 msgstr "Oníbàárà fi ìdí rẹ múlẹ̀ nípa imeeli pé tiwọn ni àṣẹ àlejò yìí; ó wà nínú àkánsílẹ̀ wọn báyìí."
 

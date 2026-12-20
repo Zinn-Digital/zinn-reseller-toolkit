@@ -34,94 +34,95 @@ msgstr "Neil Lock — CEO, Zinn Digital® Ltd"
 msgid "https://zinndigital.com"
 msgstr "https://zinndigital.com"
 
-#: includes/class-checkout-domain.php:130
+#: includes/class-checkout-domain.php:131
 msgid "Domain for this hosting"
 msgstr "დომენი ამ ჰოსტინგისთვის"
 
-#: includes/class-checkout-domain.php:131
+#: includes/class-checkout-domain.php:132
 msgid "required"
 msgstr "სავალდებულო"
 
-#: includes/class-checkout-domain.php:134
+#: includes/class-checkout-domain.php:135
 msgid "example.com"
 msgstr "example.com"
 
-#: includes/class-checkout-domain.php:135
+#: includes/class-checkout-domain.php:136
 msgid "The website address this hosting is for. You can point the domain at us after you order."
 msgstr "ვებსაიტის მისამართი, რომლისთვისაც განკუთვნილია ეს ჰოსტინგი. შეკვეთის შემდეგ შეგიძლიათ დომენი ჩვენკენ გადმოამისამართოთ."
 
-#: includes/class-checkout-domain.php:162
+#: includes/class-checkout-domain.php:163
 msgid "Please enter the domain this hosting is for, such as example.com."
 msgstr "გთხოვთ შეიყვანოთ დომენი, რომლისთვისაც განკუთვნილია ეს ჰოსტინგი, მაგალითად example.com."
 
-#: includes/class-checkout-domain.php:197
+#: includes/class-checkout-domain.php:198
+#: includes/class-checkout-domain.php:231
 msgid "Domain"
 msgstr "დომენი"
 
-#: includes/class-checkout-domain.php:241
+#: includes/class-checkout-domain.php:258
 msgid "Choose domain"
 msgstr "აირჩიეთ დომენი"
 
-#: includes/class-client.php:157
+#: includes/class-client.php:175
 msgid "This service cannot be returned to use from its current state."
 msgstr "ამ სერვისის დაბრუნება გამოყენებაში არსებული მდგომარეობიდან შეუძლებელია."
 
-#: includes/class-client.php:159
+#: includes/class-client.php:177
 msgid "This service cannot be suspended from its current state. It may already be suspended, still being set up, or held by our abuse team."
 msgstr "ამ სერვისის შეჩერება მისი ამჟამინდელი მდგომარეობიდან შეუძლებელია. ის შესაძლოა უკვე შეჩერებულია, ჯერ კიდევ ყენდება, ან შეჩერებულია ჩვენი ბოროტად გამოყენების პრევენციის გუნდის მიერ."
 
-#: includes/class-client.php:161
+#: includes/class-client.php:179
 msgid "This service is also being held by our abuse team, so releasing your own hold would not bring it back. Please contact support to have that reviewed."
 msgstr "ეს სერვისი ასევე შეჩერებულია ჩვენი ბოროტად გამოყენების აღკვეთის გუნდის მიერ, ამიტომ თქვენი საკუთარი შეჩერების მოხსნა მას უკან არ დააბრუნებს. გთხოვთ, დაუკავშირდით მხარდაჭერა-ს ამის გადასახედად."
 
-#: includes/class-client.php:163
+#: includes/class-client.php:181
 msgid "The account this service belongs to is also restricted by our team, so releasing your own hold would not bring it back. Please contact support to have that reviewed."
 msgstr "ანგარიში, რომელსაც ეს სერვისი ეკუთვნის, ასევე შეზღუდულია ჩვენი გუნდის მიერ, ამიტომ თქვენ მიერ შეზღუდვის მოხსნა მას ვერ აღადგენს. გთხოვთ, გადასახედად დაუკავშირდით მხარდაჭერას."
 
-#: includes/class-client.php:165
+#: includes/class-client.php:183
 msgid "This service is also suspended because its .htaccess file grew over the size limit, so releasing your own hold would not bring it back. It comes back on its own once that file is brought under the limit."
 msgstr "ეს სერვისი ასევე შეჩერებულია, რადგან მისი .htaccess ფაილი ზომის ლიმიტს გადასცდა, ამიტომ თქვენი შეჩერების მოხსნა მას ვერ აღადგენს. ის თავისით აღდგება, როგორც კი ეს ფაილი ლიმიტის ფარგლებში დაბრუნდება."
 
-#: includes/class-client.php:167
+#: includes/class-client.php:185
 msgid "This service is also suspended for an unpaid payment request on the account it belongs to, so releasing your own hold would not bring it back. It comes back on its own once that invoice is paid."
 msgstr "ეს სერვისი ასევე შეჩერებულია იმ ანგარიშზე არსებული გადაუხდელი გადახდის მოთხოვნის გამო, რომელსაც ის ეკუთვნის, ამიტომ თქვენი შეჩერების მოხსნა მას არ აღადგენს. ის თავისით აღდგება მას შემდეგ, რაც აღნიშნული ინვოისი გადაიხდება."
 
-#: includes/class-client.php:169
+#: includes/class-client.php:187
 msgid "This service is not on a hold you placed, so it cannot be released here. If it is suspended, it was suspended by our abuse team and only they can return it to service."
 msgstr "ეს სერვისი არ იმყოფება თქვენ მიერ დაწესებულ შეჩერებაზე, ამიტომ მისი აქ განბლოკვა შეუძლებელია. თუ ის შეჩერებულია, ის შეაჩერა ჩვენმა ბოროტად გამოყენების წინააღმდეგ ბრძოლის გუნდმა და მხოლოდ მათ შეუძლიათ მისი სერვისში დაბრუნება."
 
 #. translators: %d: number of days the reseller plan has been over its fair use.
-#: includes/class-client.php:176
+#: includes/class-client.php:194
 #, php-format
 msgid "Your reseller plan has been over its fair-use storage or visits for more than %d days, so new sites cannot be added. Existing sites stay online. Move up a tier to add sites again."
 msgstr "თქვენი რესელერის ტარიფი %d დღეზე მეტია აღემატება სამართლიანი გამოყენების საცავს ან ვიზიტებს, ამიტომ ახალი საიტები ვერ დაემატება. არსებული საიტები ონლაინ რჩება. კვლავ საიტების დასამატებლად გადადით უფრო მაღალ დონეზე."
 
-#: includes/class-client.php:180
+#: includes/class-client.php:198
 msgid "The organisation that manages this hosting cannot add new sites at the moment. Ask them to add capacity."
 msgstr "ორგანიზაციას, რომელიც მართავს ამ ჰოსტინგს, ამჟამად არ შეუძლია ახალი საიტები დამატება. სთხოვეთ მათ მოცულობის გაზრდა."
 
-#: includes/class-client.php:182
+#: includes/class-client.php:200
 msgid "You have used every client account your reseller plan includes. Move to a larger reseller plan under Billing to add more."
 msgstr "თქვენ გამოიყენეთ ყველა კლიენტის ანგარიში, რომელსაც თქვენი რესელერის ტარიფი მოიცავს. მეტის დასამატებლად გადადით უფრო დიდ რესელერის ტარიფზე განყოფილებაში ანგარიშსწორება."
 
-#: includes/class-client.php:184
+#: includes/class-client.php:202
 msgid "Your reseller trial includes one client account. Choose a reseller plan under Billing to add more."
 msgstr "თქვენი რესელერის საცდელი პერიოდი მოიცავს კლიენტის ერთ ანგარიშს. მეტის დასამატებლად აირჩიეთ რესელერის ტარიფი ანგარიშსწორების განყოფილებაში."
 
-#: includes/class-client.php:186
+#: includes/class-client.php:204
 msgid "Your reseller trial has ended, so no new client accounts can be added. Your existing client accounts are kept. Choose a reseller plan under Billing to add more."
 msgstr "თქვენი რესელერის საცდელი პერიოდი დასრულდა, ამიტომ კლიენტის ახალი ანგარიშები ვერ დაემატება. თქვენი კლიენტის არსებული ანგარიშები შენარჩუნებულია. მეტის დასამატებლად აირჩიეთ რესელერის ტარიფი ანგარიშსწორება განყოფილებაში."
 
-#: includes/class-client.php:188
+#: includes/class-client.php:206
 msgid "Client accounts come with the agency and reseller plans, and your plan does not include them. Choose an agency plan, or apply to resell, to add client accounts. Nothing has been created."
 msgstr "კლიენტის ანგარიშები მოყვება სააგენტოსა და რესელერის ტარიფებს, ხოლო თქვენი ტარიფი მათ არ მოიცავს. კლიენტის ანგარიშების დასამატებლად აირჩიეთ სააგენტოს ტარიფი ან განაცხადეთ რესელერობაზე. არაფერი შექმნილა."
 
-#: includes/class-client.php:190
+#: includes/class-client.php:208
 msgid "This needs a paid reseller plan. Your trial includes the reseller panel, branding and one client account. Choose a reseller plan under Billing."
 msgstr "ამისთვის საჭიროა რესელერის ფასიანი ტარიფი. თქვენი საცდელი პერიოდი მოიცავს რესელერის პანელს, ბრენდირებას და კლიენტის ერთ ანგარიშს. აირჩიეთ რესელერის ტარიფი განყოფილებაში „ანგარიშსწორება“."
 
 #. translators: %d: HTTP status code returned by the hosting API.
-#: includes/class-client.php:271
+#: includes/class-client.php:289
 #, php-format
 msgid "The hosting platform answered with status %d."
 msgstr "ჰოსტინგის პლატფორმის პასუხის სტატუსია %d."
@@ -228,88 +229,96 @@ msgstr "უცნობი"
 msgid "Details are not available right now"
 msgstr "დეტალები ამჟამად მიუწვდომელია"
 
-#: includes/class-my-hosting.php:214
+#: includes/class-my-hosting.php:188
+msgid "Being restored"
+msgstr "აღდგენის პროცესშია"
+
+#: includes/class-my-hosting.php:189
+msgid "Being suspended"
+msgstr "ჩერდება"
+
+#: includes/class-my-hosting.php:221
 msgid "We have sent a confirmation link to your email address. Open it to add those services to your account."
 msgstr "ჩვენ გამოვაგზავნეთ დადასტურების ბმული თქვენს ელფოსტის მისამართზე. გახსენით ის, რათა დაამატოთ ეს სერვისები თქვენს ანგარიშზე."
 
-#: includes/class-my-hosting.php:215
+#: includes/class-my-hosting.php:222
 msgid "The hosting services are now in your account."
 msgstr "ჰოსტინგის სერვისები უკვე თქვენს ანგარიშშია."
 
-#: includes/class-my-hosting.php:216
+#: includes/class-my-hosting.php:223
 msgid "That confirmation link has expired or was already used. Please ask for a new one."
 msgstr "დადასტურების ეს ბმული ვადაგასულია ან უკვე გამოყენებულია. გთხოვთ, მოითხოვოთ ახალი."
 
-#: includes/class-my-hosting.php:217
+#: includes/class-my-hosting.php:224
 msgid "We could not send the confirmation email. Please try again later."
 msgstr "დადასტურების ელფოსტა ვერ გაიგზავნა. გთხოვთ, სცადოთ მოგვიანებით."
 
-#: includes/class-my-hosting.php:232
+#: includes/class-my-hosting.php:239
 msgid "Add the hosting you bought as a guest to this account?"
 msgstr "დაემატოს სტუმრის სახით შეძენილი ჰოსტინგი ამ ანგარიშს?"
 
-#: includes/class-my-hosting.php:238
+#: includes/class-my-hosting.php:245
 msgid "Confirm"
 msgstr "დადასტურება"
 
 #. translators: %d: number of hosting orders placed as a guest.
-#: includes/class-my-hosting.php:249
+#: includes/class-my-hosting.php:256
 #, php-format
 msgid "You placed %d hosting order as a guest with this email address. Add it to your account?"
 msgid_plural "You placed %d hosting orders as a guest with this email address. Add them to your account?"
 msgstr[0] "თქვენ განათავსეთ ჰოსტინგის %d შეკვეთა სტუმრის სახით ამ ელფოსტის მისამართით. გსურთ მისი დამატება თქვენს ანგარიშში?"
 msgstr[1] "თქვენ ამ ელფოსტის მისამართით სტუმრის სახით განათავსეთ ჰოსტინგის %d შეკვეთა. გსურთ მათი დამატება თქვენს ანგარიშზე?"
 
-#: includes/class-my-hosting.php:262
+#: includes/class-my-hosting.php:269
 msgid "Send me a confirmation link"
 msgstr "გამომიგზავნეთ დადასტურების ბმული"
 
-#: includes/class-my-hosting.php:285
+#: includes/class-my-hosting.php:292
 msgid "You have no hosting services yet."
 msgstr "თქვენ ჯერ არ გაქვთ ჰოსტინგის სერვისები."
 
-#: includes/class-my-hosting.php:288
+#: includes/class-my-hosting.php:295
 msgid "Website"
 msgstr "ვებსაიტი"
 
-#: includes/class-my-hosting.php:289
+#: includes/class-my-hosting.php:296
 msgid "Status"
 msgstr "სტატუსი"
 
-#: includes/class-my-hosting.php:290
+#: includes/class-my-hosting.php:297
 msgid "Plan"
 msgstr "ტარიფი"
 
-#: includes/class-my-hosting.php:291
+#: includes/class-my-hosting.php:298
 msgid "Disk used"
 msgstr "გამოყენებული დისკის ადგილი"
 
-#: includes/class-my-hosting.php:292
+#: includes/class-my-hosting.php:299
 msgid "Bandwidth used"
 msgstr "გამოყენებული გამტარუნარიანობა"
 
-#: includes/class-my-hosting.php:293
+#: includes/class-my-hosting.php:300
 msgid "Panel"
 msgstr "პანელი"
 
-#: includes/class-my-hosting.php:308
+#: includes/class-my-hosting.php:315
 msgid "Sign in"
 msgstr "შესვლა"
 
-#: includes/class-my-hosting.php:423
-#: includes/class-my-hosting.php:467
+#: includes/class-my-hosting.php:430
+#: includes/class-my-hosting.php:474
 #: includes/class-panel-link.php:101
 msgid "Please sign in first."
 msgstr "გთხოვთ, ჯერ შეხვიდეთ სისტემაში."
 
 #. translators: %s: the shop's name.
-#: includes/class-my-hosting.php:449
+#: includes/class-my-hosting.php:456
 #, php-format
 msgid "Confirm: add your hosting to your %s account"
 msgstr "დაადასტურეთ: დაამატეთ თქვენი ჰოსტინგი თქვენს %s ანგარიშზე"
 
 #. translators: 1: number of orders, 2: confirmation link.
-#: includes/class-my-hosting.php:452
+#: includes/class-my-hosting.php:459
 #, php-format
 msgid ""
 "You asked to add %1$d hosting order(s) you placed as a guest to your account.\n"
@@ -326,7 +335,7 @@ msgstr ""
 "\n"
 "თუ ეს თქვენ არ მოგითხოვიათ, უგულებელყავით ეს ელფოსტა და არაფერი შეიცვლება."
 
-#: includes/class-my-hosting.php:488
+#: includes/class-my-hosting.php:495
 msgid "The customer confirmed by email that this guest order is theirs; it is now in their account."
 msgstr "კლიენტმა ელფოსტით დაადასტურა, რომ სტუმრის ეს შეკვეთა მას ეკუთვნის; ის ახლა მის ანგარიშშია."
 

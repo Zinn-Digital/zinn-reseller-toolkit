@@ -43,6 +43,7 @@ class Checkout_Domain {
 		add_filter( 'woocommerce_add_cart_item_data', array( __CLASS__, 'cart_item_data' ), 10, 2 );
 		add_filter( 'woocommerce_get_item_data', array( __CLASS__, 'item_data' ), 10, 2 );
 		add_action( 'woocommerce_checkout_create_order_line_item', array( __CLASS__, 'order_item' ), 10, 3 );
+		add_filter( 'woocommerce_order_item_display_meta_key', array( __CLASS__, 'meta_label' ), 10, 2 );
 		add_filter( 'woocommerce_product_add_to_cart_url', array( __CLASS__, 'loop_url' ), 10, 2 );
 		add_filter( 'woocommerce_product_add_to_cart_text', array( __CLASS__, 'loop_text' ), 10, 2 );
 		add_filter( 'woocommerce_product_supports', array( __CLASS__, 'supports' ), 10, 3 );
@@ -214,6 +215,22 @@ class Checkout_Domain {
 		if ( is_object( $item ) && method_exists( $item, 'add_meta_data' ) && is_array( $values ) && ! empty( $values[ self::FIELD ] ) ) {
 			$item->add_meta_data( WooCommerce_Provisioning::ITEM_DOMAIN_META, (string) $values[ self::FIELD ], true );
 		}
+	}
+
+	/**
+	 * Label the order line's domain "Domain" on the order-received page, e-mails and the order
+	 * screen, as the cart does, instead of the raw meta key `zinn_domain`.
+	 *
+	 * @param mixed $display_key The label WooCommerce would show.
+	 * @param mixed $meta        The meta row (`WC_Meta_Data`, with a `key`).
+	 * @return string
+	 */
+	public static function meta_label( $display_key, $meta ): string {
+		$key = is_object( $meta ) && isset( $meta->key ) ? (string) $meta->key : '';
+		if ( WooCommerce_Provisioning::ITEM_DOMAIN_META === $key ) {
+			return __( 'Domain', 'zinn-reseller' );
+		}
+		return is_scalar( $display_key ) ? (string) $display_key : '';
 	}
 
 	/**

@@ -34,94 +34,95 @@ msgstr "Neil Lock — CEO, Zinn Digital® Ltd"
 msgid "https://zinndigital.com"
 msgstr "https://zinndigital.com"
 
-#: includes/class-checkout-domain.php:130
+#: includes/class-checkout-domain.php:131
 msgid "Domain for this hosting"
 msgstr "Tên miền cho lưu trữ web này"
 
-#: includes/class-checkout-domain.php:131
+#: includes/class-checkout-domain.php:132
 msgid "required"
 msgstr "bắt buộc"
 
-#: includes/class-checkout-domain.php:134
+#: includes/class-checkout-domain.php:135
 msgid "example.com"
 msgstr "example.com"
 
-#: includes/class-checkout-domain.php:135
+#: includes/class-checkout-domain.php:136
 msgid "The website address this hosting is for. You can point the domain at us after you order."
 msgstr "Địa chỉ trang web mà dịch vụ lưu trữ web này dành cho. Bạn có thể trỏ tên miền về chúng tôi sau khi đặt hàng."
 
-#: includes/class-checkout-domain.php:162
+#: includes/class-checkout-domain.php:163
 msgid "Please enter the domain this hosting is for, such as example.com."
 msgstr "Vui lòng nhập tên miền mà dịch vụ lưu trữ web này dành cho, chẳng hạn như example.com."
 
-#: includes/class-checkout-domain.php:197
+#: includes/class-checkout-domain.php:198
+#: includes/class-checkout-domain.php:231
 msgid "Domain"
 msgstr "Tên miền"
 
-#: includes/class-checkout-domain.php:241
+#: includes/class-checkout-domain.php:258
 msgid "Choose domain"
 msgstr "Chọn tên miền"
 
-#: includes/class-client.php:157
+#: includes/class-client.php:175
 msgid "This service cannot be returned to use from its current state."
 msgstr "Dịch vụ này không thể được đưa trở lại sử dụng từ trạng thái hiện tại."
 
-#: includes/class-client.php:159
+#: includes/class-client.php:177
 msgid "This service cannot be suspended from its current state. It may already be suspended, still being set up, or held by our abuse team."
 msgstr "Dịch vụ này không thể bị tạm ngưng từ trạng thái hiện tại. Dịch vụ có thể đã bị tạm ngưng, vẫn đang được thiết lập hoặc bị giữ bởi nhóm phòng chống lạm dụng của chúng tôi."
 
-#: includes/class-client.php:161
+#: includes/class-client.php:179
 msgid "This service is also being held by our abuse team, so releasing your own hold would not bring it back. Please contact support to have that reviewed."
 msgstr "Dịch vụ này cũng đang bị nhóm xử lý vi phạm của chúng tôi tạm ngưng, vì vậy việc quý khách tự mở khóa sẽ không kích hoạt lại được. Vui lòng liên hệ với bộ phận hỗ trợ để việc này được xem xét lại."
 
-#: includes/class-client.php:163
+#: includes/class-client.php:181
 msgid "The account this service belongs to is also restricted by our team, so releasing your own hold would not bring it back. Please contact support to have that reviewed."
 msgstr "Tài khoản của dịch vụ này cũng bị nhóm của chúng tôi giới hạn, vì vậy việc quý vị tự gỡ bỏ lệnh tạm giữ sẽ không khôi phục lại dịch vụ. Vui lòng liên hệ với hỗ trợ để được xem xét lại."
 
-#: includes/class-client.php:165
+#: includes/class-client.php:183
 msgid "This service is also suspended because its .htaccess file grew over the size limit, so releasing your own hold would not bring it back. It comes back on its own once that file is brought under the limit."
 msgstr "Dịch vụ này cũng bị tạm ngưng vì tệp .htaccess của nó đã vượt quá giới hạn kích thước, do đó việc bạn tự bỏ giữ sẽ không thể khôi phục lại dịch vụ. Dịch vụ sẽ tự hoạt động trở lại khi tệp đó được giảm xuống dưới mức giới hạn."
 
-#: includes/class-client.php:167
+#: includes/class-client.php:185
 msgid "This service is also suspended for an unpaid payment request on the account it belongs to, so releasing your own hold would not bring it back. It comes back on its own once that invoice is paid."
 msgstr "Dịch vụ này cũng bị tạm ngưng do có yêu cầu thanh toán chưa trả trên tài khoản mà nó trực thuộc, vì vậy việc giải tỏa lệnh giữ của riêng bạn sẽ không mang nó trở lại. Nó sẽ tự động hoạt động trở lại sau khi hóa đơn đó được thanh toán."
 
-#: includes/class-client.php:169
+#: includes/class-client.php:187
 msgid "This service is not on a hold you placed, so it cannot be released here. If it is suspended, it was suspended by our abuse team and only they can return it to service."
 msgstr "Dịch vụ này không nằm trong trạng thái tạm giữ do bạn đặt, vì vậy không thể mở lại tại đây. Nếu dịch vụ bị đình chỉ, điều đó được thực hiện bởi nhóm xử lý lạm dụng của chúng tôi và chỉ họ mới có thể khôi phục dịch vụ."
 
 #. translators: %d: number of days the reseller plan has been over its fair use.
-#: includes/class-client.php:176
+#: includes/class-client.php:194
 #, php-format
 msgid "Your reseller plan has been over its fair-use storage or visits for more than %d days, so new sites cannot be added. Existing sites stay online. Move up a tier to add sites again."
 msgstr "Gói dịch vụ đại lý bán lại của bạn đã vượt quá dung lượng lưu trữ hoặc số lượt truy cập sử dụng hợp lý trong hơn %d ngày, vì vậy không thể thêm trang web mới. Các trang web hiện tại vẫn trực tuyến. Hãy nâng lên cấp cao hơn để thêm trang web lại."
 
-#: includes/class-client.php:180
+#: includes/class-client.php:198
 msgid "The organisation that manages this hosting cannot add new sites at the moment. Ask them to add capacity."
 msgstr "Tổ chức quản lý dịch vụ lưu trữ web này hiện không thể thêm trang web mới. Hãy yêu cầu họ tăng dung lượng."
 
-#: includes/class-client.php:182
+#: includes/class-client.php:200
 msgid "You have used every client account your reseller plan includes. Move to a larger reseller plan under Billing to add more."
 msgstr "Bạn đã sử dụng tất cả tài khoản khách hàng có trong gói dịch vụ đại lý bán lại của mình. Hãy chuyển sang gói dịch vụ đại lý bán lại lớn hơn trong phần Thanh toán để thêm tài khoản mới."
 
-#: includes/class-client.php:184
+#: includes/class-client.php:202
 msgid "Your reseller trial includes one client account. Choose a reseller plan under Billing to add more."
 msgstr "Bản dùng thử đại lý bán lại của bạn bao gồm một tài khoản khách hàng. Hãy chọn một gói dịch vụ đại lý bán lại trong mục Thanh toán để thêm tiếp."
 
-#: includes/class-client.php:186
+#: includes/class-client.php:204
 msgid "Your reseller trial has ended, so no new client accounts can be added. Your existing client accounts are kept. Choose a reseller plan under Billing to add more."
 msgstr "Giai đoạn dùng thử đại lý bán lại của bạn đã kết thúc, do đó không thể thêm tài khoản khách hàng mới. Các tài khoản khách hàng hiện có của bạn vẫn được giữ lại. Hãy chọn một gói dịch vụ đại lý bán lại trong mục Thanh toán để thêm tiếp."
 
-#: includes/class-client.php:188
+#: includes/class-client.php:206
 msgid "Client accounts come with the agency and reseller plans, and your plan does not include them. Choose an agency plan, or apply to resell, to add client accounts. Nothing has been created."
 msgstr "Tài khoản khách hàng đi kèm với các gói cước đại lý và đại lý bán lại, và gói dịch vụ của bạn không bao gồm chúng. Hãy chọn một gói dịch vụ đại lý, hoặc đăng ký để bán lại, nhằm thêm tài khoản khách hàng. Chưa có gì được tạo."
 
-#: includes/class-client.php:190
+#: includes/class-client.php:208
 msgid "This needs a paid reseller plan. Your trial includes the reseller panel, branding and one client account. Choose a reseller plan under Billing."
 msgstr "Tính năng này cần có gói dịch vụ đại lý bán lại trả phí. Bản dùng thử của bạn bao gồm bảng điều khiển đại lý bán lại, thương hiệu và một tài khoản khách hàng. Hãy chọn một gói dịch vụ đại lý bán lại trong mục Thanh toán."
 
 #. translators: %d: HTTP status code returned by the hosting API.
-#: includes/class-client.php:271
+#: includes/class-client.php:289
 #, php-format
 msgid "The hosting platform answered with status %d."
 msgstr "Nền tảng lưu trữ đã phản hồi với trạng thái %d."
@@ -228,88 +229,96 @@ msgstr "Không xác định"
 msgid "Details are not available right now"
 msgstr "Chi tiết hiện không khả dụng"
 
-#: includes/class-my-hosting.php:214
+#: includes/class-my-hosting.php:188
+msgid "Being restored"
+msgstr "Đang khôi phục"
+
+#: includes/class-my-hosting.php:189
+msgid "Being suspended"
+msgstr "Đang bị tạm ngưng"
+
+#: includes/class-my-hosting.php:221
 msgid "We have sent a confirmation link to your email address. Open it to add those services to your account."
 msgstr "Chúng tôi đã gửi một liên kết xác nhận đến địa chỉ email của bạn. Hãy mở nó để thêm các dịch vụ đó vào tài khoản của bạn."
 
-#: includes/class-my-hosting.php:215
+#: includes/class-my-hosting.php:222
 msgid "The hosting services are now in your account."
 msgstr "Các dịch vụ lưu trữ web hiện đã có trong tài khoản của bạn."
 
-#: includes/class-my-hosting.php:216
+#: includes/class-my-hosting.php:223
 msgid "That confirmation link has expired or was already used. Please ask for a new one."
 msgstr "Liên kết xác nhận đó đã hết hạn hoặc đã được sử dụng. Vui lòng yêu cầu liên kết mới."
 
-#: includes/class-my-hosting.php:217
+#: includes/class-my-hosting.php:224
 msgid "We could not send the confirmation email. Please try again later."
 msgstr "Chúng tôi không thể gửi email xác nhận. Vui lòng thử lại sau."
 
-#: includes/class-my-hosting.php:232
+#: includes/class-my-hosting.php:239
 msgid "Add the hosting you bought as a guest to this account?"
 msgstr "Thêm lưu trữ web bạn đã mua với tư cách khách vào tài khoản này?"
 
-#: includes/class-my-hosting.php:238
+#: includes/class-my-hosting.php:245
 msgid "Confirm"
 msgstr "Xác nhận"
 
 #. translators: %d: number of hosting orders placed as a guest.
-#: includes/class-my-hosting.php:249
+#: includes/class-my-hosting.php:256
 #, php-format
 msgid "You placed %d hosting order as a guest with this email address. Add it to your account?"
 msgid_plural "You placed %d hosting orders as a guest with this email address. Add them to your account?"
 msgstr[0] "Bạn đã đặt %d đơn hàng lưu trữ web với tư cách khách bằng địa chỉ email này. Thêm vào tài khoản của bạn?"
 msgstr[1] "Bạn đã đặt %d đơn hàng lưu trữ web với tư cách khách bằng địa chỉ email này. Thêm chúng vào tài khoản của bạn?"
 
-#: includes/class-my-hosting.php:262
+#: includes/class-my-hosting.php:269
 msgid "Send me a confirmation link"
 msgstr "Gửi cho tôi liên kết xác nhận"
 
-#: includes/class-my-hosting.php:285
+#: includes/class-my-hosting.php:292
 msgid "You have no hosting services yet."
 msgstr "Bạn chưa có dịch vụ lưu trữ web nào."
 
-#: includes/class-my-hosting.php:288
+#: includes/class-my-hosting.php:295
 msgid "Website"
 msgstr "Trang web"
 
-#: includes/class-my-hosting.php:289
+#: includes/class-my-hosting.php:296
 msgid "Status"
 msgstr "Trạng thái"
 
-#: includes/class-my-hosting.php:290
+#: includes/class-my-hosting.php:297
 msgid "Plan"
 msgstr "Gói dịch vụ"
 
-#: includes/class-my-hosting.php:291
+#: includes/class-my-hosting.php:298
 msgid "Disk used"
 msgstr "Dung lượng đĩa đã dùng"
 
-#: includes/class-my-hosting.php:292
+#: includes/class-my-hosting.php:299
 msgid "Bandwidth used"
 msgstr "Băng thông đã dùng"
 
-#: includes/class-my-hosting.php:293
+#: includes/class-my-hosting.php:300
 msgid "Panel"
 msgstr "Bảng"
 
-#: includes/class-my-hosting.php:308
+#: includes/class-my-hosting.php:315
 msgid "Sign in"
 msgstr "Đăng nhập"
 
-#: includes/class-my-hosting.php:423
-#: includes/class-my-hosting.php:467
+#: includes/class-my-hosting.php:430
+#: includes/class-my-hosting.php:474
 #: includes/class-panel-link.php:101
 msgid "Please sign in first."
 msgstr "Vui lòng đăng nhập trước."
 
 #. translators: %s: the shop's name.
-#: includes/class-my-hosting.php:449
+#: includes/class-my-hosting.php:456
 #, php-format
 msgid "Confirm: add your hosting to your %s account"
 msgstr "Xác nhận: thêm lưu trữ web của bạn vào tài khoản %s của bạn"
 
 #. translators: 1: number of orders, 2: confirmation link.
-#: includes/class-my-hosting.php:452
+#: includes/class-my-hosting.php:459
 #, php-format
 msgid ""
 "You asked to add %1$d hosting order(s) you placed as a guest to your account.\n"
@@ -326,7 +335,7 @@ msgstr ""
 "\n"
 "Nếu bạn không yêu cầu điều này, hãy bỏ qua email này và sẽ không có gì thay đổi."
 
-#: includes/class-my-hosting.php:488
+#: includes/class-my-hosting.php:495
 msgid "The customer confirmed by email that this guest order is theirs; it is now in their account."
 msgstr "Khách hàng đã xác nhận qua email rằng đơn hàng của khách này là của họ; hiện đơn hàng đã có trong tài khoản của họ."
 

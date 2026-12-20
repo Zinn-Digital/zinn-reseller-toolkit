@@ -39,6 +39,24 @@ class Client {
 	private const TIMEOUT = 8;
 
 	/**
+	 * Whether a service read carries a suspend or unsuspend that has not finished yet.
+	 *
+	 * ⛔ P7-213 (1.7.48): a suspend is QUEUED, so the read straight after it still says
+	 * `active`. Cached for five minutes, that read hid the finished suspend for five minutes
+	 * even though the write forgot the previous one. A read with a change in flight is never
+	 * cached, so the next page load shows the outcome.
+	 *
+	 * @param mixed $decoded A decoded response body.
+	 * @return bool
+	 */
+	public static function change_in_flight( $decoded ): bool {
+		if ( ! is_array( $decoded ) || ! isset( $decoded['serving_change'] ) || ! is_array( $decoded['serving_change'] ) ) {
+			return false;
+		}
+		return in_array( (string) ( $decoded['serving_change']['state'] ?? '' ), array( 'queued', 'running' ), true );
+	}
+
+	/**
 	 * Perform a GET and return the decoded body.
 	 *
 	 * @param string               $path  API path beginning with `/v1/`.
@@ -60,7 +78,7 @@ class Client {
 		$response = wp_remote_get( $url, self::args() );
 		$decoded  = self::decode( $response );
 
-		if ( $cache && ! is_wp_error( $decoded ) ) {
+		if ( $cache && ! is_wp_error( $decoded ) && ! self::change_in_flight( $decoded ) ) {
 			set_transient( 'zinn_res_' . md5( $url ), $decoded, self::CACHE_TTL );
 		}
 		return $decoded;

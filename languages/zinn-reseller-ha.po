@@ -34,94 +34,95 @@ msgstr "Neil Lock — CEO, Zinn Digital® Ltd"
 msgid "https://zinndigital.com"
 msgstr "https://zinndigital.com"
 
-#: includes/class-checkout-domain.php:130
+#: includes/class-checkout-domain.php:131
 msgid "Domain for this hosting"
 msgstr "Domain na wannan hosting"
 
-#: includes/class-checkout-domain.php:131
+#: includes/class-checkout-domain.php:132
 msgid "required"
 msgstr "ake buƙata"
 
-#: includes/class-checkout-domain.php:134
+#: includes/class-checkout-domain.php:135
 msgid "example.com"
 msgstr "example.com"
 
-#: includes/class-checkout-domain.php:135
+#: includes/class-checkout-domain.php:136
 msgid "The website address this hosting is for. You can point the domain at us after you order."
 msgstr "Adireshin gidan yanar gizo wanda aka yi wannan hosting dominsa. Za ku iya nuna domain ɗin zuwa gare mu bayan kun yi oda."
 
-#: includes/class-checkout-domain.php:162
+#: includes/class-checkout-domain.php:163
 msgid "Please enter the domain this hosting is for, such as example.com."
 msgstr "Da fatan za a shigar da domain ɗin da aka yi wannan hosting ɗin dominsa, kamar example.com."
 
-#: includes/class-checkout-domain.php:197
+#: includes/class-checkout-domain.php:198
+#: includes/class-checkout-domain.php:231
 msgid "Domain"
 msgstr "Domain"
 
-#: includes/class-checkout-domain.php:241
+#: includes/class-checkout-domain.php:258
 msgid "Choose domain"
 msgstr "Zaɓi domain"
 
-#: includes/class-client.php:157
+#: includes/class-client.php:175
 msgid "This service cannot be returned to use from its current state."
 msgstr "Ba za a iya mayar da wannan sabis ɗin ya ci gaba da aiki daga halin da yake ciki a yanzu ba."
 
-#: includes/class-client.php:159
+#: includes/class-client.php:177
 msgid "This service cannot be suspended from its current state. It may already be suspended, still being set up, or held by our abuse team."
 msgstr "Ba za a iya dakatar da wannan sabis daga halin da yake ciki a yanzu ba. Yana iya zama an riga an dakatar da shi, ana ci gaba da saitawa, ko kuma tawagar mu ta cin zarafi ta riƙe shi."
 
-#: includes/class-client.php:161
+#: includes/class-client.php:179
 msgid "This service is also being held by our abuse team, so releasing your own hold would not bring it back. Please contact support to have that reviewed."
 msgstr "Wannan sabis ɗin kuma ƙungiyarmu mai yaƙi da cin zarafi ta riƙe shi, saboda haka sakin riƙewar da kanka ba zai mayar da shi ba. Da fatan za a tuntuɓi taimako domin a duba batun."
 
-#: includes/class-client.php:163
+#: includes/class-client.php:181
 msgid "The account this service belongs to is also restricted by our team, so releasing your own hold would not bring it back. Please contact support to have that reviewed."
 msgstr "Asusun da wannan sabis ɗin yake ciki shi ma tawagarmu ta takaita shi, don haka sakin naku riƙon ba zai dawo da shi ba. Da fatan za a tuntuɓi taimako domin a sake dubawa."
 
-#: includes/class-client.php:165
+#: includes/class-client.php:183
 msgid "This service is also suspended because its .htaccess file grew over the size limit, so releasing your own hold would not bring it back. It comes back on its own once that file is brought under the limit."
 msgstr "Wannan sabis an kuma dakatar da shi saboda fayil ɗin .htaccess ɗinsa ya zarce ƙa'idar girma, saboda haka sakin takunkuminku ba zai dawo da shi ba. Zai dawo da kansa da zarar an rage girman fayil ɗin zuwa ƙasa da ƙa'idar."
 
-#: includes/class-client.php:167
+#: includes/class-client.php:185
 msgid "This service is also suspended for an unpaid payment request on the account it belongs to, so releasing your own hold would not bring it back. It comes back on its own once that invoice is paid."
 msgstr "An dakatar da wannan sabis ɗin kuma saboda buƙatar biya da ba a biya ba a asusun da yake ciki, don haka janye riƙonku ba zai dawo da shi ba. Zai dawo da kansa da zarar an biya wannan rasiti."
 
-#: includes/class-client.php:169
+#: includes/class-client.php:187
 msgid "This service is not on a hold you placed, so it cannot be released here. If it is suspended, it was suspended by our abuse team and only they can return it to service."
 msgstr "Wannan sabis ba ya ƙarƙashin tsayarwar da kuka sanya, don haka ba za a iya sakin shi a nan ba. Idan an dakatar da shi, ƙungiyarmu ta kula da zamba ce ta dakatar da shi kuma su kaɗai ne za su iya mayar da shi sabis."
 
 #. translators: %d: number of days the reseller plan has been over its fair use.
-#: includes/class-client.php:176
+#: includes/class-client.php:194
 #, php-format
 msgid "Your reseller plan has been over its fair-use storage or visits for more than %d days, so new sites cannot be added. Existing sites stay online. Move up a tier to add sites again."
 msgstr "Tsarin mai sake sayarwa naka ya wuce wurin ajiya na amfani mai adalci ko ziyara fiye da kwanaki %d, don haka ba za a iya ƙara sababbin shafuka ba. Shafukan da ke akwai za su ci gaba da kasancewa a kan layi. Matsa zuwa mataki na gaba don sake ƙara shafuka."
 
-#: includes/class-client.php:180
+#: includes/class-client.php:198
 msgid "The organisation that manages this hosting cannot add new sites at the moment. Ask them to add capacity."
 msgstr "Ƙungiyar da ke kula da wannan hosting ɗin ba za ta iya ƙara sababbin shafuka ba a halin yanzu. Nemi su ƙara ƙarfin aiki."
 
-#: includes/class-client.php:182
+#: includes/class-client.php:200
 msgid "You have used every client account your reseller plan includes. Move to a larger reseller plan under Billing to add more."
 msgstr "Kun yi amfani da kowane asusun abokin ciniki da tsarin mai sake sayarwa naku ya ƙunsa. Koma zuwa wani babban tsarin mai sake sayarwa a ƙarƙashin Biyan Kuɗi don ƙara wasu."
 
-#: includes/class-client.php:184
+#: includes/class-client.php:202
 msgid "Your reseller trial includes one client account. Choose a reseller plan under Billing to add more."
 msgstr "Gwajin mai sake sayarwa naka ya haɗa da asusun abokin ciniki guda ɗaya. Zaɓi tsarin mai sake sayarwa a ƙarƙashin Billing don ƙara ƙari."
 
-#: includes/class-client.php:186
+#: includes/class-client.php:204
 msgid "Your reseller trial has ended, so no new client accounts can be added. Your existing client accounts are kept. Choose a reseller plan under Billing to add more."
 msgstr "Gwajin mai sake sayarwa naka ya ƙare, don haka ba za a iya ƙara sababbin asusun abokin ciniki ba. Ana adana asusun abokin ciniki na yanzu. Zaɓi tsari na mai sake sayarwa a ƙarƙashin Biyan kuɗi don ƙara ƙari."
 
-#: includes/class-client.php:188
+#: includes/class-client.php:206
 msgid "Client accounts come with the agency and reseller plans, and your plan does not include them. Choose an agency plan, or apply to resell, to add client accounts. Nothing has been created."
 msgstr "Asusun abokin ciniki na zuwa ne tare da tsarurruka na hukuma da na mai sake sayarwa, kuma tsarin ku bai haɗa da su ba. Zaɓi tsarin hukuma, ko nemi zama mai sake sayarwa, don ƙara asusun abokin ciniki. Ba a ƙirƙiri komai ba."
 
-#: includes/class-client.php:190
+#: includes/class-client.php:208
 msgid "This needs a paid reseller plan. Your trial includes the reseller panel, branding and one client account. Choose a reseller plan under Billing."
 msgstr "Wannan yana buƙatar tsari mai sake sayarwa na biyan kuɗi. Gwajin ku ya ƙunshi allon mai sake sayarwa, sanya alama da kuma asusu na abokin ciniki guda ɗaya. Zaɓi tsari mai sake sayarwa a ƙarƙashin Biyan kuɗi."
 
 #. translators: %d: HTTP status code returned by the hosting API.
-#: includes/class-client.php:271
+#: includes/class-client.php:289
 #, php-format
 msgid "The hosting platform answered with status %d."
 msgstr "Dandalin karɓar baƙuncin ya ba da amsa da matsayin %d."
@@ -228,88 +229,96 @@ msgstr "Ba a sani ba"
 msgid "Details are not available right now"
 msgstr "Babu cikakkun bayanai a yanzu"
 
-#: includes/class-my-hosting.php:214
+#: includes/class-my-hosting.php:188
+msgid "Being restored"
+msgstr "Ana maidowa"
+
+#: includes/class-my-hosting.php:189
+msgid "Being suspended"
+msgstr "Ana dakatarwa"
+
+#: includes/class-my-hosting.php:221
 msgid "We have sent a confirmation link to your email address. Open it to add those services to your account."
 msgstr "Mun aika mahada ta tabbatarwa zuwa adireshin imel ɗinku. Buɗe ta domin ƙara waɗannan ayyuka zuwa asusunku."
 
-#: includes/class-my-hosting.php:215
+#: includes/class-my-hosting.php:222
 msgid "The hosting services are now in your account."
 msgstr "Ayyukan hosting ɗin a yanzu suna cikin asusunka."
 
-#: includes/class-my-hosting.php:216
+#: includes/class-my-hosting.php:223
 msgid "That confirmation link has expired or was already used. Please ask for a new one."
 msgstr "Waccan mahadar tabbatarwa ta ƙare ko kuma an riga an yi amfani da ita. Da fatan za a nemi sabuwa."
 
-#: includes/class-my-hosting.php:217
+#: includes/class-my-hosting.php:224
 msgid "We could not send the confirmation email. Please try again later."
 msgstr "Ba mu iya aika imel ɗin tabbatarwa ba. Da fatan za a sake gwadawa daga baya."
 
-#: includes/class-my-hosting.php:232
+#: includes/class-my-hosting.php:239
 msgid "Add the hosting you bought as a guest to this account?"
 msgstr "A ƙara hosting ɗin da kuka saya a matsayin baƙo zuwa wannan asusu?"
 
-#: includes/class-my-hosting.php:238
+#: includes/class-my-hosting.php:245
 msgid "Confirm"
 msgstr "Tabbatar"
 
 #. translators: %d: number of hosting orders placed as a guest.
-#: includes/class-my-hosting.php:249
+#: includes/class-my-hosting.php:256
 #, php-format
 msgid "You placed %d hosting order as a guest with this email address. Add it to your account?"
 msgid_plural "You placed %d hosting orders as a guest with this email address. Add them to your account?"
 msgstr[0] "Kun yi odar hosting guda %d a matsayin baƙo tare da wannan adireshin imel. Ƙara shi a cikin asusunku?"
 msgstr[1] "Kun yi odar hosting guda %d a matsayin bako da wannan adireshin imel. A ƙara su a asusunku?"
 
-#: includes/class-my-hosting.php:262
+#: includes/class-my-hosting.php:269
 msgid "Send me a confirmation link"
 msgstr "Aika mini mahada ta tabbatarwa"
 
-#: includes/class-my-hosting.php:285
+#: includes/class-my-hosting.php:292
 msgid "You have no hosting services yet."
 msgstr "Ba ku da wani ayyukan hosting tukuna."
 
-#: includes/class-my-hosting.php:288
+#: includes/class-my-hosting.php:295
 msgid "Website"
 msgstr "Gidan yanar gizo"
 
-#: includes/class-my-hosting.php:289
+#: includes/class-my-hosting.php:296
 msgid "Status"
 msgstr "Matsayi"
 
-#: includes/class-my-hosting.php:290
+#: includes/class-my-hosting.php:297
 msgid "Plan"
 msgstr "Tsari"
 
-#: includes/class-my-hosting.php:291
+#: includes/class-my-hosting.php:298
 msgid "Disk used"
 msgstr "Faifan da aka yi amfani da shi"
 
-#: includes/class-my-hosting.php:292
+#: includes/class-my-hosting.php:299
 msgid "Bandwidth used"
 msgstr "Bandwidth da aka yi amfani da shi"
 
-#: includes/class-my-hosting.php:293
+#: includes/class-my-hosting.php:300
 msgid "Panel"
 msgstr "Kwamiti"
 
-#: includes/class-my-hosting.php:308
+#: includes/class-my-hosting.php:315
 msgid "Sign in"
 msgstr "Shiga"
 
-#: includes/class-my-hosting.php:423
-#: includes/class-my-hosting.php:467
+#: includes/class-my-hosting.php:430
+#: includes/class-my-hosting.php:474
 #: includes/class-panel-link.php:101
 msgid "Please sign in first."
 msgstr "Da fatan za a fara shiga."
 
 #. translators: %s: the shop's name.
-#: includes/class-my-hosting.php:449
+#: includes/class-my-hosting.php:456
 #, php-format
 msgid "Confirm: add your hosting to your %s account"
 msgstr "Tabbatar: ƙara hosting ɗinku zuwa asusunku na %s"
 
 #. translators: 1: number of orders, 2: confirmation link.
-#: includes/class-my-hosting.php:452
+#: includes/class-my-hosting.php:459
 #, php-format
 msgid ""
 "You asked to add %1$d hosting order(s) you placed as a guest to your account.\n"
@@ -326,7 +335,7 @@ msgstr ""
 "\n"
 "Idan ba ku nemi wannan ba, yi watsi da wannan imel kuma babu abin da zai canza."
 
-#: includes/class-my-hosting.php:488
+#: includes/class-my-hosting.php:495
 msgid "The customer confirmed by email that this guest order is theirs; it is now in their account."
 msgstr "Abokin ciniki ya tabbatar ta imel cewa wannan odar bako tasa ce; a yanzu tana cikin asusunsa."
 

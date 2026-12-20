@@ -34,94 +34,95 @@ msgstr "Neil Lock — CEO, Zinn Digital® Ltd"
 msgid "https://zinndigital.com"
 msgstr "https://zinndigital.com"
 
-#: includes/class-checkout-domain.php:130
+#: includes/class-checkout-domain.php:131
 msgid "Domain for this hosting"
 msgstr "Domain untuk pengehosan ini"
 
-#: includes/class-checkout-domain.php:131
+#: includes/class-checkout-domain.php:132
 msgid "required"
 msgstr "diperlukan"
 
-#: includes/class-checkout-domain.php:134
+#: includes/class-checkout-domain.php:135
 msgid "example.com"
 msgstr "example.com"
 
-#: includes/class-checkout-domain.php:135
+#: includes/class-checkout-domain.php:136
 msgid "The website address this hosting is for. You can point the domain at us after you order."
 msgstr "Alamat laman Web bagi pengehosan ini. Anda boleh menghalakan domain kepada kami selepas anda membuat pesanan."
 
-#: includes/class-checkout-domain.php:162
+#: includes/class-checkout-domain.php:163
 msgid "Please enter the domain this hosting is for, such as example.com."
 msgstr "Sila masukkan domain untuk pengehosan ini, seperti example.com."
 
-#: includes/class-checkout-domain.php:197
+#: includes/class-checkout-domain.php:198
+#: includes/class-checkout-domain.php:231
 msgid "Domain"
 msgstr "Domain"
 
-#: includes/class-checkout-domain.php:241
+#: includes/class-checkout-domain.php:258
 msgid "Choose domain"
 msgstr "Pilih domain"
 
-#: includes/class-client.php:157
+#: includes/class-client.php:175
 msgid "This service cannot be returned to use from its current state."
 msgstr "Perkhidmatan ini tidak boleh dikembalikan untuk digunakan daripada keadaannya sekarang."
 
-#: includes/class-client.php:159
+#: includes/class-client.php:177
 msgid "This service cannot be suspended from its current state. It may already be suspended, still being set up, or held by our abuse team."
 msgstr "Perkhidmatan ini tidak boleh digantung daripada keadaannya sekarang. Ia mungkin telah digantung, masih dalam proses penyediaan, atau ditahan oleh pasukan penyalahgunaan kami."
 
-#: includes/class-client.php:161
+#: includes/class-client.php:179
 msgid "This service is also being held by our abuse team, so releasing your own hold would not bring it back. Please contact support to have that reviewed."
 msgstr "Perkhidmatan ini juga ditahan oleh pasukan penyalahgunaan kami, jadi melepaskan sekatan anda sendiri tidak akan mengembalikannya. Sila hubungi sokongan untuk menyemak perkara tersebut."
 
-#: includes/class-client.php:163
+#: includes/class-client.php:181
 msgid "The account this service belongs to is also restricted by our team, so releasing your own hold would not bring it back. Please contact support to have that reviewed."
 msgstr "Akaun tempat perkhidmatan ini berada juga dihadkan oleh pasukan kami, jadi melepaskan sekatan anda sendiri tidak akan memulihkannya. Sila hubungi sokongan untuk menyemaknya semula."
 
-#: includes/class-client.php:165
+#: includes/class-client.php:183
 msgid "This service is also suspended because its .htaccess file grew over the size limit, so releasing your own hold would not bring it back. It comes back on its own once that file is brought under the limit."
 msgstr "Perkhidmatan ini juga digantung kerana fail .htaccess miliknya melebihi had saiz, jadi melepaskan sekatan anda sendiri tidak akan mengembalikannya. Ia akan kembali aktif dengan sendirinya setelah fail itu dikurangkan di bawah had."
 
-#: includes/class-client.php:167
+#: includes/class-client.php:185
 msgid "This service is also suspended for an unpaid payment request on the account it belongs to, so releasing your own hold would not bring it back. It comes back on its own once that invoice is paid."
 msgstr "Perkhidmatan ini juga digantung kerana permintaan pembayaran yang belum dijelaskan pada akaun pemiliknya, jadi melepaskan sekatan anda sendiri tidak akan mengembalikannya. Ia akan kembali pulih secara automatik sebaik sahaja invois tersebut dibayar."
 
-#: includes/class-client.php:169
+#: includes/class-client.php:187
 msgid "This service is not on a hold you placed, so it cannot be released here. If it is suspended, it was suspended by our abuse team and only they can return it to service."
 msgstr "Perkhidmatan ini bukan dalam penahanan yang anda letakkan, jadi ia tidak boleh dilepaskan di sini. Jika ia digantung, ia telah digantung oleh pasukan penyalahgunaan kami dan hanya mereka yang boleh mengembalikannya kepada perkhidmatan."
 
 #. translators: %d: number of days the reseller plan has been over its fair use.
-#: includes/class-client.php:176
+#: includes/class-client.php:194
 #, php-format
 msgid "Your reseller plan has been over its fair-use storage or visits for more than %d days, so new sites cannot be added. Existing sites stay online. Move up a tier to add sites again."
 msgstr "Pelan penyemak semula anda telah melebihi had storan atau lawatan penggunaan saksama selama lebih daripada %d hari, jadi tapak baharu tidak boleh ditambah. Tapak sedia ada kekal dalam talian. Naik taraf tahap untuk menambah tapak semula."
 
-#: includes/class-client.php:180
+#: includes/class-client.php:198
 msgid "The organisation that manages this hosting cannot add new sites at the moment. Ask them to add capacity."
 msgstr "Organisasi yang menguruskan pengehosan ini tidak dapat menambah tapak baharu pada masa ini. Minta mereka menambah kapasiti."
 
-#: includes/class-client.php:182
+#: includes/class-client.php:200
 msgid "You have used every client account your reseller plan includes. Move to a larger reseller plan under Billing to add more."
 msgstr "Anda telah menggunakan setiap akaun klien yang disertakan dalam pelan penyemak semula anda. Beralih kepada pelan penyemak semula yang lebih besar di bawah Pengebilan untuk menambah lagi."
 
-#: includes/class-client.php:184
+#: includes/class-client.php:202
 msgid "Your reseller trial includes one client account. Choose a reseller plan under Billing to add more."
 msgstr "Percubaan penyemak semula anda termasuk satu akaun klien. Pilih pelan penyemak semula di bawah Pengebilan untuk menambah lagi."
 
-#: includes/class-client.php:186
+#: includes/class-client.php:204
 msgid "Your reseller trial has ended, so no new client accounts can be added. Your existing client accounts are kept. Choose a reseller plan under Billing to add more."
 msgstr "Tempoh percubaan penyemak semula anda telah tamat, jadi tiada akaun klien baharu boleh ditambah. Akaun klien sedia ada anda dikekalkan. Pilih pelan penyemak semula di bawah Pengebilan untuk menambah lagi."
 
-#: includes/class-client.php:188
+#: includes/class-client.php:206
 msgid "Client accounts come with the agency and reseller plans, and your plan does not include them. Choose an agency plan, or apply to resell, to add client accounts. Nothing has been created."
 msgstr "Akaun klien disertakan dengan pelan agensi dan penyemak semula, dan pelan anda tidak menyertakannya. Pilih pelan agensi, atau memohon untuk menjual semula, untuk menambah akaun klien. Tiada apa-apa yang telah dicipta."
 
-#: includes/class-client.php:190
+#: includes/class-client.php:208
 msgid "This needs a paid reseller plan. Your trial includes the reseller panel, branding and one client account. Choose a reseller plan under Billing."
 msgstr "Ini memerlukan pelan penyemak semula berbayar. Percubaan anda merangkumi panel penyemak semula, penjenamaan dan satu akaun klien. Pilih pelan penyemak semula di bawah Pengebilan."
 
 #. translators: %d: HTTP status code returned by the hosting API.
-#: includes/class-client.php:271
+#: includes/class-client.php:289
 #, php-format
 msgid "The hosting platform answered with status %d."
 msgstr "Platform pengehosan membalas dengan status %d."
@@ -228,87 +229,95 @@ msgstr "Tidak diketahui"
 msgid "Details are not available right now"
 msgstr "Butiran tidak tersedia buat masa ini"
 
-#: includes/class-my-hosting.php:214
+#: includes/class-my-hosting.php:188
+msgid "Being restored"
+msgstr "Sedang dipulihkan"
+
+#: includes/class-my-hosting.php:189
+msgid "Being suspended"
+msgstr "Sedang digantung"
+
+#: includes/class-my-hosting.php:221
 msgid "We have sent a confirmation link to your email address. Open it to add those services to your account."
 msgstr "Kami telah menghantar pautan pengesahan ke alamat e-mel anda. Buka ia untuk menambah perkhidmatan tersebut ke akaun anda."
 
-#: includes/class-my-hosting.php:215
+#: includes/class-my-hosting.php:222
 msgid "The hosting services are now in your account."
 msgstr "Perkhidmatan pengehosan kini berada dalam akaun anda."
 
-#: includes/class-my-hosting.php:216
+#: includes/class-my-hosting.php:223
 msgid "That confirmation link has expired or was already used. Please ask for a new one."
 msgstr "Pautan pengesahan tersebut telah tamat tempoh atau telah digunakan. Sila minta pautan yang baharu."
 
-#: includes/class-my-hosting.php:217
+#: includes/class-my-hosting.php:224
 msgid "We could not send the confirmation email. Please try again later."
 msgstr "Kami tidak dapat menghantar e-mel pengesahan. Sila cuba sebentar lagi."
 
-#: includes/class-my-hosting.php:232
+#: includes/class-my-hosting.php:239
 msgid "Add the hosting you bought as a guest to this account?"
 msgstr "Tambahkan pengehosan yang anda beli sebagai tetamu ke akaun ini?"
 
-#: includes/class-my-hosting.php:238
+#: includes/class-my-hosting.php:245
 msgid "Confirm"
 msgstr "Sahkan"
 
 #. translators: %d: number of hosting orders placed as a guest.
-#: includes/class-my-hosting.php:249
+#: includes/class-my-hosting.php:256
 #, php-format
 msgid "You placed %d hosting order as a guest with this email address. Add it to your account?"
 msgid_plural "You placed %d hosting orders as a guest with this email address. Add them to your account?"
 msgstr[0] "Anda membuat %d pesanan pengehosan sebagai tetamu dengan alamat e-mel ini. Tambahkannya pada akaun anda?"
 
-#: includes/class-my-hosting.php:262
+#: includes/class-my-hosting.php:269
 msgid "Send me a confirmation link"
 msgstr "Hantarkan saya pautan pengesahan"
 
-#: includes/class-my-hosting.php:285
+#: includes/class-my-hosting.php:292
 msgid "You have no hosting services yet."
 msgstr "Anda belum mempunyai perkhidmatan pengehosan lagi."
 
-#: includes/class-my-hosting.php:288
+#: includes/class-my-hosting.php:295
 msgid "Website"
 msgstr "Laman Web"
 
-#: includes/class-my-hosting.php:289
+#: includes/class-my-hosting.php:296
 msgid "Status"
 msgstr "Status"
 
-#: includes/class-my-hosting.php:290
+#: includes/class-my-hosting.php:297
 msgid "Plan"
 msgstr "Pelan"
 
-#: includes/class-my-hosting.php:291
+#: includes/class-my-hosting.php:298
 msgid "Disk used"
 msgstr "Cakera digunakan"
 
-#: includes/class-my-hosting.php:292
+#: includes/class-my-hosting.php:299
 msgid "Bandwidth used"
 msgstr "Lebar jalur digunakan"
 
-#: includes/class-my-hosting.php:293
+#: includes/class-my-hosting.php:300
 msgid "Panel"
 msgstr "Panel"
 
-#: includes/class-my-hosting.php:308
+#: includes/class-my-hosting.php:315
 msgid "Sign in"
 msgstr "Log masuk"
 
-#: includes/class-my-hosting.php:423
-#: includes/class-my-hosting.php:467
+#: includes/class-my-hosting.php:430
+#: includes/class-my-hosting.php:474
 #: includes/class-panel-link.php:101
 msgid "Please sign in first."
 msgstr "Sila log masuk dahulu."
 
 #. translators: %s: the shop's name.
-#: includes/class-my-hosting.php:449
+#: includes/class-my-hosting.php:456
 #, php-format
 msgid "Confirm: add your hosting to your %s account"
 msgstr "Sahkan: tambahkan pengehosan anda ke akaun %s anda"
 
 #. translators: 1: number of orders, 2: confirmation link.
-#: includes/class-my-hosting.php:452
+#: includes/class-my-hosting.php:459
 #, php-format
 msgid ""
 "You asked to add %1$d hosting order(s) you placed as a guest to your account.\n"
@@ -325,7 +334,7 @@ msgstr ""
 "\n"
 "Jika anda tidak meminta perkara ini, abaikan e-mel ini dan tiada apa yang akan berubah."
 
-#: includes/class-my-hosting.php:488
+#: includes/class-my-hosting.php:495
 msgid "The customer confirmed by email that this guest order is theirs; it is now in their account."
 msgstr "Pelanggan mengesahkan melalui e-mel bahawa pesanan tetamu ini adalah milik mereka; ia kini berada dalam akaun mereka."
 

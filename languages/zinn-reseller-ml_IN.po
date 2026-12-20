@@ -34,94 +34,95 @@ msgstr "Neil Lock — CEO, Zinn Digital® Ltd"
 msgid "https://zinndigital.com"
 msgstr "https://zinndigital.com"
 
-#: includes/class-checkout-domain.php:130
+#: includes/class-checkout-domain.php:131
 msgid "Domain for this hosting"
 msgstr "ഈ ഹോസ്റ്റിംഗിനായുള്ള ഡൊമെയ്ൻ"
 
-#: includes/class-checkout-domain.php:131
+#: includes/class-checkout-domain.php:132
 msgid "required"
 msgstr "ആവശ്യമാണ്"
 
-#: includes/class-checkout-domain.php:134
+#: includes/class-checkout-domain.php:135
 msgid "example.com"
 msgstr "example.com"
 
-#: includes/class-checkout-domain.php:135
+#: includes/class-checkout-domain.php:136
 msgid "The website address this hosting is for. You can point the domain at us after you order."
 msgstr "ഈ ഹോസ്റ്റിംഗ് ഉദ്ദേശിച്ചുള്ള വെബ്സൈറ്റ് വിലാസം. ഓർഡർ ചെയ്തതിനുശേഷം നിങ്ങൾക്ക് ഡൊമെയ്ൻ ഞങ്ങളിലേക്ക് ചൂണ്ടിക്കാണിക്കാം."
 
-#: includes/class-checkout-domain.php:162
+#: includes/class-checkout-domain.php:163
 msgid "Please enter the domain this hosting is for, such as example.com."
 msgstr "ഈ ഹോസ്റ്റിംഗ് ഏതിനായുള്ളതാണോ ആ ഡൊമെയ്ൻ ദയവായി നൽകുക, ഉദാഹരണത്തിന് example.com."
 
-#: includes/class-checkout-domain.php:197
+#: includes/class-checkout-domain.php:198
+#: includes/class-checkout-domain.php:231
 msgid "Domain"
 msgstr "ഡൊമെയ്ൻ"
 
-#: includes/class-checkout-domain.php:241
+#: includes/class-checkout-domain.php:258
 msgid "Choose domain"
 msgstr "ഡൊമെയ്ൻ തിരഞ്ഞെടുക്കുക"
 
-#: includes/class-client.php:157
+#: includes/class-client.php:175
 msgid "This service cannot be returned to use from its current state."
 msgstr "ഈ സേവനം അതിന്റെ നിലവിലെ അവസ്ഥയിൽ നിന്ന് വീണ്ടും ഉപയോഗത്തിലേക്ക് കൊണ്ടുവരാൻ കഴിയില്ല."
 
-#: includes/class-client.php:159
+#: includes/class-client.php:177
 msgid "This service cannot be suspended from its current state. It may already be suspended, still being set up, or held by our abuse team."
 msgstr "ഈ സേവനം നിലവിലെ അവസ്ഥയിൽ നിന്ന് താൽക്കാലികമായി നിർത്താൻ കഴിയില്ല. ഇത് ഇതിനകം താൽക്കാലികമായി നിർത്തിയതോ, ഇപ്പോഴും സജ്ജീകരിക്കപ്പെടുന്നതോ, അല്ലെങ്കിൽ ഞങ്ങളുടെ ദുരുപയോഗ പ്രതിരോധ സംഘം തടഞ്ഞുവെച്ചതോ ആകാം."
 
-#: includes/class-client.php:161
+#: includes/class-client.php:179
 msgid "This service is also being held by our abuse team, so releasing your own hold would not bring it back. Please contact support to have that reviewed."
 msgstr "ഈ സേവനം ഞങ്ങളുടെ ദുരുപയോഗ നിവാരണ ടീമും തടഞ്ഞുവെച്ചിരിക്കുകയാണ്, അതിനാൽ നിങ്ങളുടെ സ്വന്തം തടഞ്ഞുവെക്കൽ നീക്കം ചെയ്തതുകൊണ്ട് ഇത് പുനഃസ്ഥാപിക്കപ്പെടില്ല. ഇത് പുനഃപരിശോധിക്കുന്നതിനായി ദയവായി പിന്തുണ-യുമായി ബന്ധപ്പെടുക."
 
-#: includes/class-client.php:163
+#: includes/class-client.php:181
 msgid "The account this service belongs to is also restricted by our team, so releasing your own hold would not bring it back. Please contact support to have that reviewed."
 msgstr "ഈ സേവനം ഉൾപ്പെടുന്ന അക്കൗണ്ട് ഞങ്ങളുടെ ടീമും നിയന്ത്രിച്ചിരിക്കുന്നു, അതിനാൽ നിങ്ങളുടെ സ്വന്തം ഹോൾഡ് റിലീസ് ചെയ്യുന്നത് അത് തിരികെ കൊണ്ടുവരില്ല. അത് അവലോകനം ചെയ്യുന്നതിനായി ദയവായി പിന്തുണയുമായി ബന്ധപ്പെടുക."
 
-#: includes/class-client.php:165
+#: includes/class-client.php:183
 msgid "This service is also suspended because its .htaccess file grew over the size limit, so releasing your own hold would not bring it back. It comes back on its own once that file is brought under the limit."
 msgstr "ഈ സേവനത്തിന്റെ .htaccess ഫയൽ വലുപ്പ പരിധി കവിഞ്ഞതിനാൽ ഇതും സസ്പെൻഡ് ചെയ്തിരിക്കുകയാണ്, അതിനാൽ നിങ്ങളുടെ സ്വന്തം ഹോൾഡ് റിലീസ് ചെയ്തതുകൊണ്ട് ഇത് പുനഃസ്ഥാപിക്കപ്പെടില്ല. ആ ഫയൽ പരിധിക്ക് താഴെയായാൽ ഇത് സ്വയമേവ തിരികെ വരുന്നതാണ്."
 
-#: includes/class-client.php:167
+#: includes/class-client.php:185
 msgid "This service is also suspended for an unpaid payment request on the account it belongs to, so releasing your own hold would not bring it back. It comes back on its own once that invoice is paid."
 msgstr "ഈ സേവനം ഉൾപ്പെടുന്ന അക്കൗണ്ടിലെ പണമടയ്ക്കാത്ത പേയ്മെന്റ് അഭ്യർത്ഥന കാരണം സസ്പെൻഡ് ചെയ്തിട്ടുമുണ്ട്, അതിനാൽ നിങ്ങളുടെ സ്വന്തം ഹോൾഡ് ഒഴിവാക്കുന്നത് അത് തിരികെ കൊണ്ടുവരില്ല. ആ ഇൻവോയ്സ് അടച്ചു കഴിഞ്ഞാൽ അത് സ്വയം പുനഃസ്ഥാപിക്കപ്പെടും."
 
-#: includes/class-client.php:169
+#: includes/class-client.php:187
 msgid "This service is not on a hold you placed, so it cannot be released here. If it is suspended, it was suspended by our abuse team and only they can return it to service."
 msgstr "ഈ സേവനം നിങ്ങൾ ഏർപ്പെടുത്തിയ ഹോൾഡിൽ അല്ല, അതിനാൽ ഇത് ഇവിടെ റിലീസ് ചെയ്യാൻ കഴിയില്ല. ഇത് സസ്പെൻഡ് ചെയ്തിട്ടുണ്ടെങ്കിൽ, അത് ഞങ്ങളുടെ ദുരുപയോഗ ടീമാണ് സസ്പെൻഡ് ചെയ്തത്, അവർക്ക് മാത്രമേ ഇത് വീണ്ടും സേവനത്തിലേക്ക് തിരികെ കൊണ്ടുവരാൻ കഴിയൂ."
 
 #. translators: %d: number of days the reseller plan has been over its fair use.
-#: includes/class-client.php:176
+#: includes/class-client.php:194
 #, php-format
 msgid "Your reseller plan has been over its fair-use storage or visits for more than %d days, so new sites cannot be added. Existing sites stay online. Move up a tier to add sites again."
 msgstr "നിങ്ങളുടെ റീസെല്ലർ പ്ലാൻ ന്യായമായ ഉപയോഗത്തിനുള്ള സ്റ്റോറേജ് അല്ലെങ്കിൽ സന്ദർശനങ്ങൾ %d ദിവസത്തിൽ കൂടുതൽ കവിഞ്ഞിരിക്കുന്നു, അതിനാൽ പുതിയ സൈറ്റുകൾ ചേർക്കാൻ കഴിയില്ല. നിലവിലുള്ള സൈറ്റുകൾ ഓൺലൈനിൽ തുടരും. സൈറ്റുകൾ വീണ്ടും ചേർക്കുന്നതിന് ഉയർന്ന തലത്തിലേക്ക് മാറുക."
 
-#: includes/class-client.php:180
+#: includes/class-client.php:198
 msgid "The organisation that manages this hosting cannot add new sites at the moment. Ask them to add capacity."
 msgstr "ഈ ഹോസ്റ്റിംഗ് നിയന്ത്രിക്കുന്ന ഓർഗനൈസേഷന് ഇപ്പോൾ പുതിയ സൈറ്റുകൾ ചേർക്കാൻ കഴിയില്ല. ശേഷി വർദ്ധിപ്പിക്കാൻ അവരോട് ആവശ്യപ്പെടുക."
 
-#: includes/class-client.php:182
+#: includes/class-client.php:200
 msgid "You have used every client account your reseller plan includes. Move to a larger reseller plan under Billing to add more."
 msgstr "നിങ്ങളുടെ റീസെല്ലർ പ്ലാനിൽ ഉൾപ്പെടുത്തിയിട്ടുള്ള ഓരോ ക്ലയന്റ് അക്കൗണ്ടും നിങ്ങൾ ഉപയോഗിച്ചു കഴിഞ്ഞു. കൂടുതൽ ചേർക്കുന്നതിന് ബില്ലിംഗ് എന്നതിന് കീഴിലുള്ള വലിയ റീസെല്ലർ പ്ലാനിലേക്ക് മാറുക."
 
-#: includes/class-client.php:184
+#: includes/class-client.php:202
 msgid "Your reseller trial includes one client account. Choose a reseller plan under Billing to add more."
 msgstr "നിങ്ങളുടെ റീസെല്ലർ ട്രയലിൽ ഒരു ക്ലയന്റ് അക്കൗണ്ട് ഉൾപ്പെടുന്നു. കൂടുതൽ ചേർക്കാൻ ബില്ലിംഗ് എന്നതിന് കീഴിൽ ഒരു റീസെല്ലർ പ്ലാൻ തിരഞ്ഞെടുക്കുക."
 
-#: includes/class-client.php:186
+#: includes/class-client.php:204
 msgid "Your reseller trial has ended, so no new client accounts can be added. Your existing client accounts are kept. Choose a reseller plan under Billing to add more."
 msgstr "നിങ്ങളുടെ റീസെല്ലർ ട്രയൽ അവസാനിച്ചു, അതിനാൽ പുതിയ ക്ലയന്റ് അക്കൗണ്ടുകൾ ചേർക്കാനാകില്ല. നിങ്ങളുടെ നിലവിലുള്ള ക്ലയന്റ് അക്കൗണ്ടുകൾ നിലനിർത്തുന്നു. കൂടുതൽ ചേർക്കാൻ ബില്ലിംഗ് എന്നതിന് കീഴിൽ ഒരു റീസെല്ലർ പ്ലാൻ തിരഞ്ഞെടുക്കുക."
 
-#: includes/class-client.php:188
+#: includes/class-client.php:206
 msgid "Client accounts come with the agency and reseller plans, and your plan does not include them. Choose an agency plan, or apply to resell, to add client accounts. Nothing has been created."
 msgstr "ക്ലയന്റ് അക്കൗണ്ടുകൾ ഏജൻസി, റീസെല്ലർ പ്ലാനുകൾക്കൊപ്പമാണ് വരുന്നത്, നിങ്ങളുടെ പ്ലാനിൽ അവ ഉൾപ്പെടുന്നില്ല. ക്ലയന്റ് അക്കൗണ്ടുകൾ ചേർക്കുന്നതിന് ഒരു ഏജൻസി പ്ലാൻ തിരഞ്ഞെടുക്കുക, അല്ലെങ്കിൽ റീസെല്ലർ ആകാൻ അപേക്ഷിക്കുക. ഒന്നും സൃഷ്ടിച്ചിട്ടില്ല."
 
-#: includes/class-client.php:190
+#: includes/class-client.php:208
 msgid "This needs a paid reseller plan. Your trial includes the reseller panel, branding and one client account. Choose a reseller plan under Billing."
 msgstr "ഇതിന് പണമടച്ചുള്ള ഒരു റീസെല്ലർ പ്ലാൻ ആവശ്യമാണ്. നിങ്ങളുടെ ട്രയലിൽ റീസെല്ലർ പാനൽ, ബ്രാൻഡിംഗ്, ഒരു ക്ലയന്റ് അക്കൗണ്ട് എന്നിവ ഉൾപ്പെടുന്നു. ബില്ലിംഗ് എന്നതിന് കീഴിൽ ഒരു റീസെല്ലർ പ്ലാൻ തിരഞ്ഞെടുക്കുക."
 
 #. translators: %d: HTTP status code returned by the hosting API.
-#: includes/class-client.php:271
+#: includes/class-client.php:289
 #, php-format
 msgid "The hosting platform answered with status %d."
 msgstr "ഹോസ്റ്റിംഗ് പ്ലാറ്റ്‌ഫോം നൽകിയ മറുപടി സ്റ്റാറ്റസ് %d ആണ്."
@@ -228,88 +229,96 @@ msgstr "അജ്ഞാതം"
 msgid "Details are not available right now"
 msgstr "വിശദാംശങ്ങൾ ഇപ്പോൾ ലഭ്യമല്ല"
 
-#: includes/class-my-hosting.php:214
+#: includes/class-my-hosting.php:188
+msgid "Being restored"
+msgstr "പുനഃസ്ഥാപിക്കുന്നു"
+
+#: includes/class-my-hosting.php:189
+msgid "Being suspended"
+msgstr "സസ്‌പെൻഡ് ചെയ്തുകൊണ്ടിരിക്കുന്നു"
+
+#: includes/class-my-hosting.php:221
 msgid "We have sent a confirmation link to your email address. Open it to add those services to your account."
 msgstr "ഞങ്ങൾ നിങ്ങളുടെ ഇമെയിൽ വിലാസത്തിലേക്ക് ഒരു സ്ഥിരീകരണ ലിങ്ക് അയച്ചിട്ടുണ്ട്. ആ സേവനങ്ങൾ നിങ്ങളുടെ അക്കൗണ്ടിലേക്ക് ചേർക്കുന്നതിന് അത് തുറക്കുക."
 
-#: includes/class-my-hosting.php:215
+#: includes/class-my-hosting.php:222
 msgid "The hosting services are now in your account."
 msgstr "ഹോസ്റ്റിംഗ് സേവനങ്ങൾ ഇപ്പോൾ നിങ്ങളുടെ അക്കൗണ്ടിലുണ്ട്."
 
-#: includes/class-my-hosting.php:216
+#: includes/class-my-hosting.php:223
 msgid "That confirmation link has expired or was already used. Please ask for a new one."
 msgstr "ആ സ്ഥിരീകരണ ലിങ്കിന്റെ കാലാവധി കഴിഞ്ഞു അല്ലെങ്കിൽ അത് ഇതിനകം ഉപയോഗിച്ചു കഴിഞ്ഞു. ദയവായി പുതിയൊരെണ്ണം ആവശ്യപ്പെടുക."
 
-#: includes/class-my-hosting.php:217
+#: includes/class-my-hosting.php:224
 msgid "We could not send the confirmation email. Please try again later."
 msgstr "സ്ഥിരീകരണ ഇമെയിൽ അയയ്‌ക്കാൻ ഞങ്ങൾക്ക് കഴിഞ്ഞില്ല. ദയവായി പിന്നീട് വീണ്ടും ശ്രമിക്കുക."
 
-#: includes/class-my-hosting.php:232
+#: includes/class-my-hosting.php:239
 msgid "Add the hosting you bought as a guest to this account?"
 msgstr "അതിഥിയായി നിങ്ങൾ വാങ്ങിയ ഹോസ്റ്റിംഗ് ഈ അക്കൗണ്ടിലേക്ക് ചേർക്കണമോ?"
 
-#: includes/class-my-hosting.php:238
+#: includes/class-my-hosting.php:245
 msgid "Confirm"
 msgstr "സ്ഥിരീകരിക്കുക"
 
 #. translators: %d: number of hosting orders placed as a guest.
-#: includes/class-my-hosting.php:249
+#: includes/class-my-hosting.php:256
 #, php-format
 msgid "You placed %d hosting order as a guest with this email address. Add it to your account?"
 msgid_plural "You placed %d hosting orders as a guest with this email address. Add them to your account?"
 msgstr[0] "ഈ ഇമെയിൽ വിലാസം ഉപയോഗിച്ച് ഒരു അതിഥിയായി നിങ്ങൾ %d ഹോസ്റ്റിംഗ് ഓർഡർ നൽകിയിട്ടുണ്ട്. ഇത് നിങ്ങളുടെ അക്കൗണ്ടിലേക്ക് ചേർക്കണോ?"
 msgstr[1] "ഈ ഇമെയിൽ വിലാസം ഉപയോഗിച്ച് ഒരു അതിഥിയായി നിങ്ങൾ %d ഹോസ്റ്റിംഗ് ഓർഡറുകൾ നൽകിയിട്ടുണ്ട്. അവ നിങ്ങളുടെ അക്കൗണ്ടിലേക്ക് ചേർക്കണോ?"
 
-#: includes/class-my-hosting.php:262
+#: includes/class-my-hosting.php:269
 msgid "Send me a confirmation link"
 msgstr "എനിക്ക് ഒരു സ്ഥിരീകരണ ലിങ്ക് അയയ്ക്കുക"
 
-#: includes/class-my-hosting.php:285
+#: includes/class-my-hosting.php:292
 msgid "You have no hosting services yet."
 msgstr "നിങ്ങൾക്ക് ഇതുവരെ ഹോസ്റ്റിംഗ് സേവനങ്ങൾ ഒന്നുമില്ല."
 
-#: includes/class-my-hosting.php:288
+#: includes/class-my-hosting.php:295
 msgid "Website"
 msgstr "വെബ്സൈറ്റ്"
 
-#: includes/class-my-hosting.php:289
+#: includes/class-my-hosting.php:296
 msgid "Status"
 msgstr "നില"
 
-#: includes/class-my-hosting.php:290
+#: includes/class-my-hosting.php:297
 msgid "Plan"
 msgstr "പ്ലാൻ"
 
-#: includes/class-my-hosting.php:291
+#: includes/class-my-hosting.php:298
 msgid "Disk used"
 msgstr "ഉപയോഗിച്ച ഡിസ്ക്"
 
-#: includes/class-my-hosting.php:292
+#: includes/class-my-hosting.php:299
 msgid "Bandwidth used"
 msgstr "ഉപയോഗിച്ച ബാൻഡ്‌വിഡ്ത്ത്"
 
-#: includes/class-my-hosting.php:293
+#: includes/class-my-hosting.php:300
 msgid "Panel"
 msgstr "പാനൽ"
 
-#: includes/class-my-hosting.php:308
+#: includes/class-my-hosting.php:315
 msgid "Sign in"
 msgstr "സൈൻ ഇൻ ചെയ്യുക"
 
-#: includes/class-my-hosting.php:423
-#: includes/class-my-hosting.php:467
+#: includes/class-my-hosting.php:430
+#: includes/class-my-hosting.php:474
 #: includes/class-panel-link.php:101
 msgid "Please sign in first."
 msgstr "ദയവായി ആദ്യം സൈൻ ഇൻ ചെയ്യുക."
 
 #. translators: %s: the shop's name.
-#: includes/class-my-hosting.php:449
+#: includes/class-my-hosting.php:456
 #, php-format
 msgid "Confirm: add your hosting to your %s account"
 msgstr "സ്ഥിരീകരിക്കുക: നിങ്ങളുടെ %s അക്കൗണ്ടിലേക്ക് നിങ്ങളുടെ ഹോസ്റ്റിംഗ് ചേർക്കുക"
 
 #. translators: 1: number of orders, 2: confirmation link.
-#: includes/class-my-hosting.php:452
+#: includes/class-my-hosting.php:459
 #, php-format
 msgid ""
 "You asked to add %1$d hosting order(s) you placed as a guest to your account.\n"
@@ -326,7 +335,7 @@ msgstr ""
 "\n"
 "നിങ്ങൾ ഇത് ആവശ്യപ്പെട്ടിട്ടില്ലെങ്കിൽ, ഈ ഇമെയിൽ അവഗണിക്കുക, മാറ്റങ്ങളൊന്നും സംഭവിക്കില്ല."
 
-#: includes/class-my-hosting.php:488
+#: includes/class-my-hosting.php:495
 msgid "The customer confirmed by email that this guest order is theirs; it is now in their account."
 msgstr "ഈ ഗസ്റ്റ് ഓർഡർ തങ്ങളുടേതാണെന്ന് ഉപഭോക്താവ് ഇമെയിൽ വഴി സ്ഥിരീകരിച്ചു; ഇത് ഇപ്പോൾ അവരുടെ അക്കൗണ്ടിലുണ്ട്."
 

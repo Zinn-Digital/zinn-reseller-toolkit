@@ -34,94 +34,95 @@ msgstr "Neil Lock — CEO, Zinn Digital® Ltd"
 msgid "https://zinndigital.com"
 msgstr "https://zinndigital.com"
 
-#: includes/class-checkout-domain.php:130
+#: includes/class-checkout-domain.php:131
 msgid "Domain for this hosting"
 msgstr "ለዚህ ሆስቲንግ ዶሜን"
 
-#: includes/class-checkout-domain.php:131
+#: includes/class-checkout-domain.php:132
 msgid "required"
 msgstr "አስፈላጊ"
 
-#: includes/class-checkout-domain.php:134
+#: includes/class-checkout-domain.php:135
 msgid "example.com"
 msgstr "example.com"
 
-#: includes/class-checkout-domain.php:135
+#: includes/class-checkout-domain.php:136
 msgid "The website address this hosting is for. You can point the domain at us after you order."
 msgstr "ይህ ሆስቲንግ የሚያገለግልበት የድህረ ገጽ አድራሻ። ካዘዙ በኋላ ዶሜኑን ወደ እኛ ማመልከት ይችላሉ።"
 
-#: includes/class-checkout-domain.php:162
+#: includes/class-checkout-domain.php:163
 msgid "Please enter the domain this hosting is for, such as example.com."
 msgstr "እባክዎ ይህ ሆስቲንግ የሚሆንለትን ዶሜን ያስገቡ፣ ለምሳሌ example.com።"
 
-#: includes/class-checkout-domain.php:197
+#: includes/class-checkout-domain.php:198
+#: includes/class-checkout-domain.php:231
 msgid "Domain"
 msgstr "ዶሜን"
 
-#: includes/class-checkout-domain.php:241
+#: includes/class-checkout-domain.php:258
 msgid "Choose domain"
 msgstr "ዶሜን ይምረጡ"
 
-#: includes/class-client.php:157
+#: includes/class-client.php:175
 msgid "This service cannot be returned to use from its current state."
 msgstr "ይህ አገልግሎት አሁን ካለበት ሁኔታ ወደ አገልግሎት መመለስ አይችልም።"
 
-#: includes/class-client.php:159
+#: includes/class-client.php:177
 msgid "This service cannot be suspended from its current state. It may already be suspended, still being set up, or held by our abuse team."
 msgstr "ይህ አገልግሎት ከአሁኑ ሁኔታው ሊታገድ አይችልም። አስቀድሞ የታገደ፣ አሁንም በመዋቀር ላይ ያለ፣ ወይም በደል መቆጣጠሪያ ቡድናችን የተያዘ ሊሆን ይችላል።"
 
-#: includes/class-client.php:161
+#: includes/class-client.php:179
 msgid "This service is also being held by our abuse team, so releasing your own hold would not bring it back. Please contact support to have that reviewed."
 msgstr "ይህ አገልግሎት በእኛ አላግባብ አጠቃቀም ቡድንም ታግዶ ይገኛል፣ ስለዚህ የእርስዎን እገዳ ማንሳት ብቻ መልሶ አያስጀምረውም። እባክዎ እንዲገመገም ድጋፍን ያነጋግሩ።"
 
-#: includes/class-client.php:163
+#: includes/class-client.php:181
 msgid "The account this service belongs to is also restricted by our team, so releasing your own hold would not bring it back. Please contact support to have that reviewed."
 msgstr "ይህ አገልግሎት የሚገኝበት መለያ በቡድናችንም የታገደ ስለሆነ፣ የእርስዎን እገዳ ማንሳት መልሶ አያመጣውም። እባክዎ እንዲገመገም ድጋፍን ያነጋግሩ።"
 
-#: includes/class-client.php:165
+#: includes/class-client.php:183
 msgid "This service is also suspended because its .htaccess file grew over the size limit, so releasing your own hold would not bring it back. It comes back on its own once that file is brought under the limit."
 msgstr "የእሱ .htaccess ፋይል ከመጠን ገደቡ በላይ ስለጨመረ ይህ አገልግሎት እንዲሁ ታግዷል፤ ስለዚህ የእርስዎን እገዳ ማንሳት መልሶ አያስጀምረውም። ያ ፋይል ከገደቡ በታች ሲሆን በራሱ ይመለሳል።"
 
-#: includes/class-client.php:167
+#: includes/class-client.php:185
 msgid "This service is also suspended for an unpaid payment request on the account it belongs to, so releasing your own hold would not bring it back. It comes back on its own once that invoice is paid."
 msgstr "ይህ አገልግሎት ባለቤት በሆነበት መለያ ላይ ባለመከፈለ የክፍያ ጥያቄ ምክንያት የታገደ ስለሆነ የእርስዎን እገዳ ማንሳት አገልግሎቱን መልሶ አያመጣውም። ያ ደረሰኝ አንዴ ከተከፈለ በኋላ በራሱ ይመለሳል።"
 
-#: includes/class-client.php:169
+#: includes/class-client.php:187
 msgid "This service is not on a hold you placed, so it cannot be released here. If it is suspended, it was suspended by our abuse team and only they can return it to service."
 msgstr "ይህ አገልግሎት እርስዎ ባደረጉት እገዳ ላይ አይደለም፣ ስለዚህ እዚህ መልቀቅ አይቻልም። ከታገደ፣ የታገደው በእኛ የአላግባብ አጠቃቀም ቡድን ነው እና ወደ አገልግሎት መመለስ የሚችሉት እነሱ ብቻ ናቸው።"
 
 #. translators: %d: number of days the reseller plan has been over its fair use.
-#: includes/class-client.php:176
+#: includes/class-client.php:194
 #, php-format
 msgid "Your reseller plan has been over its fair-use storage or visits for more than %d days, so new sites cannot be added. Existing sites stay online. Move up a tier to add sites again."
 msgstr "የእርስዎ የዳግም ሻጭ ዕቅድ ከተገቢው የአጠቃቀም ማከማቻ ወይም ጉብኝቶች በላይ ከ%d ቀናት በላይ ሆኖታል፣ ስለዚህ አዳዲስ ድህረ ገጾች ሊጨመሩ አይችሉም። ነባር ድህረ ገጾች በመስመር ላይ ይቆያሉ። እንደገና ድህረ ገጾች ለመጨመር ወደ ከፍተኛ ደረጃ ይሸጋገሩ።"
 
-#: includes/class-client.php:180
+#: includes/class-client.php:198
 msgid "The organisation that manages this hosting cannot add new sites at the moment. Ask them to add capacity."
 msgstr "ይህን ሆስቲንግ የሚያስተዳድረው ድርጅት በአሁኑ ጊዜ አዳዲስ ድህረ ገጾች ማከል አይችልም። አቅም እንዲጨምሩ ይጠይቋቸው።"
 
-#: includes/class-client.php:182
+#: includes/class-client.php:200
 msgid "You have used every client account your reseller plan includes. Move to a larger reseller plan under Billing to add more."
 msgstr "የእርስዎ ዳግም ሻጭ ዕቅድ የሚያካትታቸውን እያንዳንዱን የደንበኛ መለያ ተጠቅመዋል። ተጨማሪ ለመጨመር በክፍያ ስር ወደ ትልቅ የዳግም ሻጭ ዕቅድ ይሂዱ።"
 
-#: includes/class-client.php:184
+#: includes/class-client.php:202
 msgid "Your reseller trial includes one client account. Choose a reseller plan under Billing to add more."
 msgstr "የእርስዎ የዳግም ሻጭ የሙከራ ጊዜ አንድ የደንበኛ መለያ ያካትታል። ተጨማሪዎችን ለመጨመር በክፍያ ስር የዳግም ሻጭ ዕቅድ ይምረጡ።"
 
-#: includes/class-client.php:186
+#: includes/class-client.php:204
 msgid "Your reseller trial has ended, so no new client accounts can be added. Your existing client accounts are kept. Choose a reseller plan under Billing to add more."
 msgstr "የእርስዎ የዳግም ሻጭ የሙከራ ጊዜ አብቅቷል፣ ስለዚህ አዲስ የደንበኛ መለያዎችን ማከል አይቻልም። ነባር የደንበኛ መለያዎችዎ ተጠብቀው ይቆያሉ። ተጨማሪዎችን ለማከል በክፍያ ስር የዳግም ሻጭ ዕቅድ ይምረጡ።"
 
-#: includes/class-client.php:188
+#: includes/class-client.php:206
 msgid "Client accounts come with the agency and reseller plans, and your plan does not include them. Choose an agency plan, or apply to resell, to add client accounts. Nothing has been created."
 msgstr "የደንበኛ መለያዎች ከኤጀንሲ እና ከዳግም ሻጭ እቅዶች ጋር ይመጣሉ፣ እና የእርስዎ ዕቅድ አያካትታቸውም። የደንበኛ መለያዎችን ለማከል የኤጀንሲ ዕቅድ ይምረጡ፣ ወይም እንደገና ለመሸጥ ያመልክቱ። ምንም አልተፈጠረም።"
 
-#: includes/class-client.php:190
+#: includes/class-client.php:208
 msgid "This needs a paid reseller plan. Your trial includes the reseller panel, branding and one client account. Choose a reseller plan under Billing."
 msgstr "ይህ የሚከፈልበት የዳግም ሻጭ ዕቅድ ያስፈልገዋል። የእርስዎ የሙከራ ጊዜ የዳግም ሻጭ ፓነልን፣ የምርት ስም ማስተዋወቅን እና አንድ የደንበኛ መለያ ያካትታል። በክፍያ ስር የዳግም ሻጭ ዕቅድ ይምረጡ።"
 
 #. translators: %d: HTTP status code returned by the hosting API.
-#: includes/class-client.php:271
+#: includes/class-client.php:289
 #, php-format
 msgid "The hosting platform answered with status %d."
 msgstr "የማስተናገጃ መድረኩ በሁኔታ %d ምላሽ ሰጥቷል።"
@@ -228,88 +229,96 @@ msgstr "ያልታወቀ"
 msgid "Details are not available right now"
 msgstr "ዝርዝሮች በአሁኑ ጊዜ አይገኙም"
 
-#: includes/class-my-hosting.php:214
+#: includes/class-my-hosting.php:188
+msgid "Being restored"
+msgstr "እየተመለሰ ነው"
+
+#: includes/class-my-hosting.php:189
+msgid "Being suspended"
+msgstr "እየታገደ ነው"
+
+#: includes/class-my-hosting.php:221
 msgid "We have sent a confirmation link to your email address. Open it to add those services to your account."
 msgstr "የማረጋገጫ አገናኝ ወደ እርስዎ የኢሜይል አድራሻ ልከናል:: እነዚያን አገልግሎቶች ወደ እርስዎ መለያ ለማከል ይክፈቱት::"
 
-#: includes/class-my-hosting.php:215
+#: includes/class-my-hosting.php:222
 msgid "The hosting services are now in your account."
 msgstr "የሆስቲንግ አገልግሎቶች አሁን በእርስዎ መለያ ውስጥ ናቸው።"
 
-#: includes/class-my-hosting.php:216
+#: includes/class-my-hosting.php:223
 msgid "That confirmation link has expired or was already used. Please ask for a new one."
 msgstr "ያ የማረጋገጫ አገናኝ ጊዜው አልፎበታል ወይም አስቀድሞ ጥቅም ላይ ውሏል። እባክዎ አዲስ ይጠይቁ።"
 
-#: includes/class-my-hosting.php:217
+#: includes/class-my-hosting.php:224
 msgid "We could not send the confirmation email. Please try again later."
 msgstr "የማረጋገጫ ኢሜይሉን መላክ አልተቻለም። እባክዎ ትንሽ ቆይተው እንደገና ይሞክሩ።"
 
-#: includes/class-my-hosting.php:232
+#: includes/class-my-hosting.php:239
 msgid "Add the hosting you bought as a guest to this account?"
 msgstr "እንደ እንግዳ የገዙትን ሆስቲንግ ወደዚህ መለያ ያክሉት?"
 
-#: includes/class-my-hosting.php:238
+#: includes/class-my-hosting.php:245
 msgid "Confirm"
 msgstr "ያረጋግጡ"
 
 #. translators: %d: number of hosting orders placed as a guest.
-#: includes/class-my-hosting.php:249
+#: includes/class-my-hosting.php:256
 #, php-format
 msgid "You placed %d hosting order as a guest with this email address. Add it to your account?"
 msgid_plural "You placed %d hosting orders as a guest with this email address. Add them to your account?"
 msgstr[0] "በዚህ ኢሜይል አድራሻ እንደ እንግዳ %d የሆስቲንግ ትዕዛዝ አስቀምጠዋል። ወደ መለያዎ ይታከል?"
 msgstr[1] "በዚህ የኢሜይል አድራሻ እንደ እንግዳ %d የሆስቲንግ ትዕዛዞችን አስቀምጠዋል። ወደ መለያዎ ይጨመሩ?"
 
-#: includes/class-my-hosting.php:262
+#: includes/class-my-hosting.php:269
 msgid "Send me a confirmation link"
 msgstr "የማረጋገጫ አገናኝ ይላኩልኝ"
 
-#: includes/class-my-hosting.php:285
+#: includes/class-my-hosting.php:292
 msgid "You have no hosting services yet."
 msgstr "እስካሁን ምንም የሆስቲንግ አገልግሎቶች የሉዎትም።"
 
-#: includes/class-my-hosting.php:288
+#: includes/class-my-hosting.php:295
 msgid "Website"
 msgstr "ድህረ ገጽ"
 
-#: includes/class-my-hosting.php:289
+#: includes/class-my-hosting.php:296
 msgid "Status"
 msgstr "ሁኔታ"
 
-#: includes/class-my-hosting.php:290
+#: includes/class-my-hosting.php:297
 msgid "Plan"
 msgstr "ዕቅድ"
 
-#: includes/class-my-hosting.php:291
+#: includes/class-my-hosting.php:298
 msgid "Disk used"
 msgstr "ጥቅም ላይ የዋለ ዲስክ"
 
-#: includes/class-my-hosting.php:292
+#: includes/class-my-hosting.php:299
 msgid "Bandwidth used"
 msgstr "ጥቅም ላይ የዋለ የመተላለፊያ ይዘት"
 
-#: includes/class-my-hosting.php:293
+#: includes/class-my-hosting.php:300
 msgid "Panel"
 msgstr "ፓነል"
 
-#: includes/class-my-hosting.php:308
+#: includes/class-my-hosting.php:315
 msgid "Sign in"
 msgstr "ይግቡ"
 
-#: includes/class-my-hosting.php:423
-#: includes/class-my-hosting.php:467
+#: includes/class-my-hosting.php:430
+#: includes/class-my-hosting.php:474
 #: includes/class-panel-link.php:101
 msgid "Please sign in first."
 msgstr "እባክዎ መጀመሪያ ይግቡ።"
 
 #. translators: %s: the shop's name.
-#: includes/class-my-hosting.php:449
+#: includes/class-my-hosting.php:456
 #, php-format
 msgid "Confirm: add your hosting to your %s account"
 msgstr "ያረጋግጡ፡ ሆስቲንግዎን ወደ እርስዎ %s መለያ ያክሉ"
 
 #. translators: 1: number of orders, 2: confirmation link.
-#: includes/class-my-hosting.php:452
+#: includes/class-my-hosting.php:459
 #, php-format
 msgid ""
 "You asked to add %1$d hosting order(s) you placed as a guest to your account.\n"
@@ -326,7 +335,7 @@ msgstr ""
 "\n"
 "ይህን ካልጠየቁ፣ ይህን ኢሜይል ችላ ይበሉ እና ምንም የሚቀየር ነገር የለም።"
 
-#: includes/class-my-hosting.php:488
+#: includes/class-my-hosting.php:495
 msgid "The customer confirmed by email that this guest order is theirs; it is now in their account."
 msgstr "ደንበኛው ይህ የእንግዳ ትዕዛዝ የእሳቸው መሆኑን በኢሜይል አረጋግጠዋል፤ አሁን በመለያቸው ውስጥ ይገኛል።"
 

@@ -181,11 +181,18 @@ class My_Hosting {
 				continue;
 			}
 			$status = (string) $detail['status'];
+			$label  = self::status_label( $status );
+			// A suspend or unsuspend is queued: say so, never the status it is leaving (P7-213).
+			if ( Client::change_in_flight( $detail ) ) {
+				$label = 'unsuspend' === ( $detail['serving_change']['kind'] ?? '' )
+					? __( 'Being restored', 'zinn-reseller' )
+					: __( 'Being suspended', 'zinn-reseller' );
+			}
 			$rows[] = array(
 				'id'          => $id,
 				'domain'      => (string) ( $detail['primary_domain'] ?? '' ),
 				'status'      => $status,
-				'label'       => self::status_label( $status ),
+				'label'       => $label,
 				'plan'        => (string) ( $detail['plan_name'] ?? '' ),
 				'disk'        => isset( $detail['disk_used_bytes'] ) ? (int) $detail['disk_used_bytes'] : null,
 				'bandwidth'   => isset( $detail['bandwidth_used_bytes'] ) ? (int) $detail['bandwidth_used_bytes'] : null,

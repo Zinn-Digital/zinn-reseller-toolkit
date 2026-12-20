@@ -34,94 +34,95 @@ msgstr "Neil Lock — CEO, Zinn Digital® Ltd"
 msgid "https://zinndigital.com"
 msgstr "https://zinndigital.com"
 
-#: includes/class-checkout-domain.php:130
+#: includes/class-checkout-domain.php:131
 msgid "Domain for this hosting"
 msgstr "דומיין לאחסון זה"
 
-#: includes/class-checkout-domain.php:131
+#: includes/class-checkout-domain.php:132
 msgid "required"
 msgstr "נדרש"
 
-#: includes/class-checkout-domain.php:134
+#: includes/class-checkout-domain.php:135
 msgid "example.com"
 msgstr "example.com"
 
-#: includes/class-checkout-domain.php:135
+#: includes/class-checkout-domain.php:136
 msgid "The website address this hosting is for. You can point the domain at us after you order."
 msgstr "כתובת אתר האינטרנט שעבורה מיועד אחסון זה. תוכל להפנות את הדומיין אלינו לאחר ביצוע ההזמנה."
 
-#: includes/class-checkout-domain.php:162
+#: includes/class-checkout-domain.php:163
 msgid "Please enter the domain this hosting is for, such as example.com."
 msgstr "נא להזין את הדומיין שעבורו מיועד אחסון זה, כגון example.com."
 
-#: includes/class-checkout-domain.php:197
+#: includes/class-checkout-domain.php:198
+#: includes/class-checkout-domain.php:231
 msgid "Domain"
 msgstr "דומיין"
 
-#: includes/class-checkout-domain.php:241
+#: includes/class-checkout-domain.php:258
 msgid "Choose domain"
 msgstr "בחירת דומיין"
 
-#: includes/class-client.php:157
+#: includes/class-client.php:175
 msgid "This service cannot be returned to use from its current state."
 msgstr "לא ניתן להחזיר שירות זה לשימוש ממצבו הנוכחי."
 
-#: includes/class-client.php:159
+#: includes/class-client.php:177
 msgid "This service cannot be suspended from its current state. It may already be suspended, still being set up, or held by our abuse team."
 msgstr "לא ניתן להשהות שירות זה ממצבו הנוכחי. ייתכן שהוא כבר מושהה, עדיין בתהליך הגדרה, או מעוכב על ידי צוות השימוש לרעה שלנו."
 
-#: includes/class-client.php:161
+#: includes/class-client.php:179
 msgid "This service is also being held by our abuse team, so releasing your own hold would not bring it back. Please contact support to have that reviewed."
 msgstr "שירות זה מושהה גם על ידי צוות הטיפול בשימוש לרעה שלנו, כך ששחרור ההשהיה שלך לא יחזיר אותו. נא לפנות אל תמיכה כדי לבדוק זאת."
 
-#: includes/class-client.php:163
+#: includes/class-client.php:181
 msgid "The account this service belongs to is also restricted by our team, so releasing your own hold would not bring it back. Please contact support to have that reviewed."
 msgstr "החשבון ששירות זה שייך אליו מוגבל גם על ידי הצוות שלנו, כך ששחרור ההשהיה שלך לא יחזיר אותו. יש לפנות אל תמיכה כדי לבדוק זאת."
 
-#: includes/class-client.php:165
+#: includes/class-client.php:183
 msgid "This service is also suspended because its .htaccess file grew over the size limit, so releasing your own hold would not bring it back. It comes back on its own once that file is brought under the limit."
 msgstr "שירות זה מושעה גם משום שקובץ ה-.htaccess שלו חרג ממגבלת הגודל, ולכן שחרור ההשהיה שלך לא יחזיר אותו לפעולה. הוא חוזר לפעול מעצמו ברגע שקובץ זה מוחזר אל מתחת למגבלה."
 
-#: includes/class-client.php:167
+#: includes/class-client.php:185
 msgid "This service is also suspended for an unpaid payment request on the account it belongs to, so releasing your own hold would not bring it back. It comes back on its own once that invoice is paid."
 msgstr "שירות זה מושהה גם עקב בקשת תשלום שלא שולמה בחשבון שאליו הוא שייך, ולכן שחרור ההשהיה שלכם לא יחזיר אותו. הוא יחזור לפעול מעצמו ברגע שחשבונית זו תשולם."
 
-#: includes/class-client.php:169
+#: includes/class-client.php:187
 msgid "This service is not on a hold you placed, so it cannot be released here. If it is suspended, it was suspended by our abuse team and only they can return it to service."
 msgstr "שירות זה אינו בהשהיה שהחלת, ולכן לא ניתן לשחררו כאן. אם הוא מושעה, הוא הושעה על ידי צוות השימוש לרעה שלנו ורק הם יכולים להחזירו לשירות."
 
 #. translators: %d: number of days the reseller plan has been over its fair use.
-#: includes/class-client.php:176
+#: includes/class-client.php:194
 #, php-format
 msgid "Your reseller plan has been over its fair-use storage or visits for more than %d days, so new sites cannot be added. Existing sites stay online. Move up a tier to add sites again."
 msgstr "תוכנית משווק מורשה שלך חרגה מסף השימוש ההוגן בנפח או בביקורים במשך יותר מ-%d ימים, ולכן לא ניתן להוסיף אתרים חדשים. אתרים קיימים יישארו מקוונים. שדרג לרמה גבוהה יותר כדי להוסיף אתרים שוב."
 
-#: includes/class-client.php:180
+#: includes/class-client.php:198
 msgid "The organisation that manages this hosting cannot add new sites at the moment. Ask them to add capacity."
 msgstr "הארגון שמנהל את אחסון זה אינו יכול להוסיף אתרים חדשים כעת. בקש מהם להגדיל את הקיבולת."
 
-#: includes/class-client.php:182
+#: includes/class-client.php:200
 msgid "You have used every client account your reseller plan includes. Move to a larger reseller plan under Billing to add more."
 msgstr "השתמשת בכל חשבון לקוח שתוכנית המשווק המורשה שלך כוללת. עליך לעבור לתוכנית משווק מורשה גדולה יותר תחת חיוב כדי להוסיף עוד."
 
-#: includes/class-client.php:184
+#: includes/class-client.php:202
 msgid "Your reseller trial includes one client account. Choose a reseller plan under Billing to add more."
 msgstr "תקופת הניסיון שלך כמשווק מורשה כוללת חשבון לקוח אחד. יש לבחור תוכנית למשווק מורשה תחת חיוב כדי להוסיף עוד."
 
-#: includes/class-client.php:186
+#: includes/class-client.php:204
 msgid "Your reseller trial has ended, so no new client accounts can be added. Your existing client accounts are kept. Choose a reseller plan under Billing to add more."
 msgstr "תקופת הניסיון שלך כמשווק מורשה הסתיימה, לכן לא ניתן להוסיף חשבונות לקוח חדשים. חשבונות הלקוח הקיימים שלך נשמרים. כדי להוסיף עוד, יש לבחור תוכנית משווק מורשה תחת חיוב."
 
-#: includes/class-client.php:188
+#: includes/class-client.php:206
 msgid "Client accounts come with the agency and reseller plans, and your plan does not include them. Choose an agency plan, or apply to resell, to add client accounts. Nothing has been created."
 msgstr "חשבונות לקוח מגיעים עם תוכניות סוכנות ומשווק מורשה, והתוכנית שלך אינה כוללת אותם. יש לבחור תוכנית סוכנות, או להגיש בקשה למכירה חוזרת, כדי להוסיף חשבונות לקוח. דבר לא נוצר."
 
-#: includes/class-client.php:190
+#: includes/class-client.php:208
 msgid "This needs a paid reseller plan. Your trial includes the reseller panel, branding and one client account. Choose a reseller plan under Billing."
 msgstr "פעולה זו דורשת תוכנית משווק מורשה בתשלום. תקופת הניסיון שלך כוללת את לוח המשווק המורשה, מיתוג וחשבון לקוח אחד. יש לבחור תוכנית משווק מורשה תחת חיוב."
 
 #. translators: %d: HTTP status code returned by the hosting API.
-#: includes/class-client.php:271
+#: includes/class-client.php:289
 #, php-format
 msgid "The hosting platform answered with status %d."
 msgstr "פלטפורמת האחסון הגיבה עם סטטוס %d."
@@ -228,32 +229,40 @@ msgstr "לא ידוע"
 msgid "Details are not available right now"
 msgstr "הפרטים אינם זמינים כרגע"
 
-#: includes/class-my-hosting.php:214
+#: includes/class-my-hosting.php:188
+msgid "Being restored"
+msgstr "בשחזור"
+
+#: includes/class-my-hosting.php:189
+msgid "Being suspended"
+msgstr "מושעה כעת"
+
+#: includes/class-my-hosting.php:221
 msgid "We have sent a confirmation link to your email address. Open it to add those services to your account."
 msgstr "שלחנו קישור אישור לכתובת הדוא״ל שלך. יש לפתוח אותו כדי להוסיף את השירותים האלה לחשבון שלך."
 
-#: includes/class-my-hosting.php:215
+#: includes/class-my-hosting.php:222
 msgid "The hosting services are now in your account."
 msgstr "שירותי האחסון נמצאים כעת בחשבונך."
 
-#: includes/class-my-hosting.php:216
+#: includes/class-my-hosting.php:223
 msgid "That confirmation link has expired or was already used. Please ask for a new one."
 msgstr "תוקף קישור אישור זה פג או שכבר נעשה בו שימוש. נא לבקש קישור חדש."
 
-#: includes/class-my-hosting.php:217
+#: includes/class-my-hosting.php:224
 msgid "We could not send the confirmation email. Please try again later."
 msgstr "לא הצלחנו לשלוח את דוא״ל האישור. נא לנסות שוב מאוחר יותר."
 
-#: includes/class-my-hosting.php:232
+#: includes/class-my-hosting.php:239
 msgid "Add the hosting you bought as a guest to this account?"
 msgstr "להוסיף את האחסון שרכשת כאורח לחשבון זה?"
 
-#: includes/class-my-hosting.php:238
+#: includes/class-my-hosting.php:245
 msgid "Confirm"
 msgstr "אישור"
 
 #. translators: %d: number of hosting orders placed as a guest.
-#: includes/class-my-hosting.php:249
+#: includes/class-my-hosting.php:256
 #, php-format
 msgid "You placed %d hosting order as a guest with this email address. Add it to your account?"
 msgid_plural "You placed %d hosting orders as a guest with this email address. Add them to your account?"
@@ -261,56 +270,56 @@ msgstr[0] "ביצעת %d הזמנת אחסון כאורח באמצעות כתו�
 msgstr[1] "ביצעת %d הזמנות אחסון כאורח עם כתובת דוא״ל זו. להוסיף אותן אל החשבון שלך?"
 msgstr[2] "ביצעת %d הזמנות אחסון כאורח באמצעות כתובת דוא״ל זו. להוסיף אותן לחשבונך?"
 
-#: includes/class-my-hosting.php:262
+#: includes/class-my-hosting.php:269
 msgid "Send me a confirmation link"
 msgstr "שלחו לי קישור אישור"
 
-#: includes/class-my-hosting.php:285
+#: includes/class-my-hosting.php:292
 msgid "You have no hosting services yet."
 msgstr "אין לך שירותי אחסון עדיין."
 
-#: includes/class-my-hosting.php:288
+#: includes/class-my-hosting.php:295
 msgid "Website"
 msgstr "אתר אינטרנט"
 
-#: includes/class-my-hosting.php:289
+#: includes/class-my-hosting.php:296
 msgid "Status"
 msgstr "סטטוס"
 
-#: includes/class-my-hosting.php:290
+#: includes/class-my-hosting.php:297
 msgid "Plan"
 msgstr "תוכנית"
 
-#: includes/class-my-hosting.php:291
+#: includes/class-my-hosting.php:298
 msgid "Disk used"
 msgstr "שטח דיסק בשימוש"
 
-#: includes/class-my-hosting.php:292
+#: includes/class-my-hosting.php:299
 msgid "Bandwidth used"
 msgstr "רוחב פס בשימוש"
 
-#: includes/class-my-hosting.php:293
+#: includes/class-my-hosting.php:300
 msgid "Panel"
 msgstr "לוח"
 
-#: includes/class-my-hosting.php:308
+#: includes/class-my-hosting.php:315
 msgid "Sign in"
 msgstr "התחברות"
 
-#: includes/class-my-hosting.php:423
-#: includes/class-my-hosting.php:467
+#: includes/class-my-hosting.php:430
+#: includes/class-my-hosting.php:474
 #: includes/class-panel-link.php:101
 msgid "Please sign in first."
 msgstr "נא להתחבר תחילה."
 
 #. translators: %s: the shop's name.
-#: includes/class-my-hosting.php:449
+#: includes/class-my-hosting.php:456
 #, php-format
 msgid "Confirm: add your hosting to your %s account"
 msgstr "אישור: הוסף את האחסון שלך לחשבון ה-%s שלך"
 
 #. translators: 1: number of orders, 2: confirmation link.
-#: includes/class-my-hosting.php:452
+#: includes/class-my-hosting.php:459
 #, php-format
 msgid ""
 "You asked to add %1$d hosting order(s) you placed as a guest to your account.\n"
@@ -327,7 +336,7 @@ msgstr ""
 "\n"
 "אם לא ביקשת זאת, ניתן להתעלם מהודעת דוא״ל זו ושום דבר לא ישתנה."
 
-#: includes/class-my-hosting.php:488
+#: includes/class-my-hosting.php:495
 msgid "The customer confirmed by email that this guest order is theirs; it is now in their account."
 msgstr "הלקוח אישר בדוא״ל שהזמנת אורח זו היא שלו; כעת היא בחשבון שלו."
 

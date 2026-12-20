@@ -34,94 +34,95 @@ msgstr "Neil Lock — CEO, Zinn Digital® Ltd"
 msgid "https://zinndigital.com"
 msgstr "https://zinndigital.com"
 
-#: includes/class-checkout-domain.php:130
+#: includes/class-checkout-domain.php:131
 msgid "Domain for this hosting"
 msgstr "ដូម៉ែនសម្រាប់សេវាបង្ហោះនេះ"
 
-#: includes/class-checkout-domain.php:131
+#: includes/class-checkout-domain.php:132
 msgid "required"
 msgstr "តម្រូវ​ឱ្យ​មាន"
 
-#: includes/class-checkout-domain.php:134
+#: includes/class-checkout-domain.php:135
 msgid "example.com"
 msgstr "example.com"
 
-#: includes/class-checkout-domain.php:135
+#: includes/class-checkout-domain.php:136
 msgid "The website address this hosting is for. You can point the domain at us after you order."
 msgstr "អាសយដ្ឋានគេហទំព័រដែលសេវាបង្ហោះនេះត្រូវបានផ្តល់ជូន។ អ្នកអាចចង្អុលដូម៉ែនមករកយើងបានបន្ទាប់ពីអ្នកបញ្ជាទិញ។"
 
-#: includes/class-checkout-domain.php:162
+#: includes/class-checkout-domain.php:163
 msgid "Please enter the domain this hosting is for, such as example.com."
 msgstr "សូមបញ្ចូលដូម៉ែនដែលសេវាបង្ហោះនេះត្រូវបានកំណត់សម្រាប់ ដូចជា example.com។"
 
-#: includes/class-checkout-domain.php:197
+#: includes/class-checkout-domain.php:198
+#: includes/class-checkout-domain.php:231
 msgid "Domain"
 msgstr "ដូម៉ែន"
 
-#: includes/class-checkout-domain.php:241
+#: includes/class-checkout-domain.php:258
 msgid "Choose domain"
 msgstr "ជ្រើសរើសដូម៉ែន"
 
-#: includes/class-client.php:157
+#: includes/class-client.php:175
 msgid "This service cannot be returned to use from its current state."
 msgstr "សេវាកម្មនេះមិនអាចត្រឡប់ទៅប្រើប្រាស់វិញពីស្ថានភាពបច្ចុប្បន្នរបស់វាបានទេ។"
 
-#: includes/class-client.php:159
+#: includes/class-client.php:177
 msgid "This service cannot be suspended from its current state. It may already be suspended, still being set up, or held by our abuse team."
 msgstr "សេវាកម្មនេះមិនអាចផ្អាកពីស្ថានភាពបច្ចុប្បន្នរបស់វាបានទេ។ វាប្រហែលជាត្រូវបានផ្អាករួចហើយ កំពុងស្ថិតក្នុងការដំឡើង ឬត្រូវបានឃាត់ទុកដោយក្រុមការងាររំលោភបំពានរបស់យើង។"
 
-#: includes/class-client.php:161
+#: includes/class-client.php:179
 msgid "This service is also being held by our abuse team, so releasing your own hold would not bring it back. Please contact support to have that reviewed."
 msgstr "សេវាកម្ម នេះក៏ត្រូវបានឃាត់ទុកដោយក្រុមការងារដោះស្រាយការបំពានរបស់យើងផងដែរ ដូច្នេះការដោះលែងការឃាត់ទុកដោយខ្លួនឯងនឹងមិនអាចនាំវាមកវិញបានទេ។ សូមទាក់ទង ជំនួយ ដើម្បីឱ្យមានការពិនិត្យឡើងវិញ។"
 
-#: includes/class-client.php:163
+#: includes/class-client.php:181
 msgid "The account this service belongs to is also restricted by our team, so releasing your own hold would not bring it back. Please contact support to have that reviewed."
 msgstr "គណនីដែលសេវាកម្មនេះស្ថិតនៅក៏ត្រូវបានកម្រិតដោយក្រុមការងាររបស់យើងផងដែរ ដូច្នេះការដកការផ្អាកផ្ទាល់ខ្លួនរបស់អ្នកនឹងមិនអាចនាំវាមកវិញបានទេ។ សូមទាក់ទងជំនួយដើម្បីឱ្យមានការពិនិត្យឡើងវិញ។"
 
-#: includes/class-client.php:165
+#: includes/class-client.php:183
 msgid "This service is also suspended because its .htaccess file grew over the size limit, so releasing your own hold would not bring it back. It comes back on its own once that file is brought under the limit."
 msgstr "សេវាកម្មនេះក៏ត្រូវបានផ្អាកផងដែរ ដោយសារឯកសារ .htaccess របស់វាបានកើនឡើងលើសកំណត់ទំហំ ដូច្នេះការដកការផ្អាកផ្ទាល់ខ្លួនរបស់អ្នកនឹងមិនអាចយកវាមកវិញបានទេ។ វានឹងដំណើរការឡើងវិញដោយស្វ័យប្រវត្តិ នៅពេលដែលឯកសារនោះត្រូវបានកាត់បន្ថយមកនៅក្រោមកម្រិតកំណត់។"
 
-#: includes/class-client.php:167
+#: includes/class-client.php:185
 msgid "This service is also suspended for an unpaid payment request on the account it belongs to, so releasing your own hold would not bring it back. It comes back on its own once that invoice is paid."
 msgstr "សេវាកម្មនេះក៏ត្រូវបានផ្អាកផងដែរ ដោយសារសំណើការទូទាត់ដែលមិនទាន់បានបង់នៅលើគណនីដែលវាជាកម្មសិទ្ធិ ដូច្នេះការដកការផ្អាកផ្ទាល់ខ្លួនរបស់អ្នកនឹងមិនធ្វើឱ្យវាត្រឡប់មកវិញនោះទេ។ វានឹងត្រឡប់មកវិញដោយស្វ័យប្រវត្តិនៅពេលដែលវិក្កយបត្រនោះត្រូវបានបង់។"
 
-#: includes/class-client.php:169
+#: includes/class-client.php:187
 msgid "This service is not on a hold you placed, so it cannot be released here. If it is suspended, it was suspended by our abuse team and only they can return it to service."
 msgstr "សេវាកម្មនេះមិនស្ថិតនៅលើការផ្អាកដែលលោកអ្នកបានដាក់នោះទេ ដូច្នេះវាមិនអាចបញ្ចេញនៅទីនេះបានទេ។ ប្រសិនបើវាត្រូវបានផ្អាក វាត្រូវបានផ្អាកដោយក្រុមការងាររំលោភបំពានរបស់យើង ហើយមានតែពួកគេប៉ុណ្ណោះដែលអាចប្រគល់វាត្រឡប់មកសេវាកម្មវិញបាន។"
 
 #. translators: %d: number of days the reseller plan has been over its fair use.
-#: includes/class-client.php:176
+#: includes/class-client.php:194
 #, php-format
 msgid "Your reseller plan has been over its fair-use storage or visits for more than %d days, so new sites cannot be added. Existing sites stay online. Move up a tier to add sites again."
 msgstr "គម្រោងអ្នកលក់បន្តរបស់អ្នកបានលើសទំហំផ្ទុក ឬការចូលមើលសម្រាប់ការប្រើប្រាស់ដោយត្រឹមត្រូវអស់រយៈពេលជាង %d ថ្ងៃ ដូច្នេះមិនអាចបន្ថែមគេហទំព័រថ្មីបានទេ។ គេហទំព័រដែលមានស្រាប់នៅតែដំណើរការលើអ៊ីនធឺណិត។ សូមឡើងទៅកម្រិតខ្ពស់ជាងនេះ ដើម្បីបន្ថែមគេហទំព័រម្តងទៀត។"
 
-#: includes/class-client.php:180
+#: includes/class-client.php:198
 msgid "The organisation that manages this hosting cannot add new sites at the moment. Ask them to add capacity."
 msgstr "ស្ថាប័នដែលគ្រប់គ្រងសេវាបង្ហោះនេះ មិនអាចបន្ថែមគេហទំព័រថ្មីៗបានទេនៅពេលនេះ។ សូមស្នើឱ្យពួកគេបន្ថែមទំហំផ្ទុក។"
 
-#: includes/class-client.php:182
+#: includes/class-client.php:200
 msgid "You have used every client account your reseller plan includes. Move to a larger reseller plan under Billing to add more."
 msgstr "អ្នកបានប្រើប្រាស់គ្រប់គណនីអតិថិជនទាំងអស់ដែលគម្រោងអ្នកលក់បន្តរបស់អ្នករួមបញ្ចូល។ សូមប្តូរទៅគម្រោងអ្នកលក់បន្តធំជាងនេះនៅក្រោមផ្នែក ការទូទាត់ប្រាក់ ដើម្បីបន្ថែមទៀត។"
 
-#: includes/class-client.php:184
+#: includes/class-client.php:202
 msgid "Your reseller trial includes one client account. Choose a reseller plan under Billing to add more."
 msgstr "ការសាកល្បងប្រើជាអ្នកលក់បន្តរបស់អ្នករួមបញ្ចូលគណនីអតិថិជនមួយ។ ជ្រើសរើសគម្រោងអ្នកលក់បន្តនៅក្រោម ការទូទាត់ប្រាក់ ដើម្បីបន្ថែមទៀត។"
 
-#: includes/class-client.php:186
+#: includes/class-client.php:204
 msgid "Your reseller trial has ended, so no new client accounts can be added. Your existing client accounts are kept. Choose a reseller plan under Billing to add more."
 msgstr "រយៈពេលសាកល្បងរបស់អ្នកលក់បន្តរបស់អ្នកបានបញ្ចប់ហើយ ដូច្នេះមិនអាចបន្ថែមគណនីអតិថិជនថ្មីបានទេ។ គណនីអតិថិជនដែលមានស្រាប់របស់អ្នកត្រូវបានរក្សាទុក។ ជ្រើសរើសគម្រោងអ្នកលក់បន្តនៅក្រោម ការទូទាត់ប្រាក់ ដើម្បីបន្ថែមទៀត។"
 
-#: includes/class-client.php:188
+#: includes/class-client.php:206
 msgid "Client accounts come with the agency and reseller plans, and your plan does not include them. Choose an agency plan, or apply to resell, to add client accounts. Nothing has been created."
 msgstr "គណនីអតិថិជនមានភ្ជាប់មកជាមួយគម្រោងទីភ្នាក់ងារ និងអ្នកលក់បន្ត ហើយគម្រោងរបស់អ្នកមិនរាប់បញ្ចូលពួកវាទេ។ ជ្រើសរើសគម្រោងទីភ្នាក់ងារ ឬដាក់ពាក្យដើម្បីលក់បន្ត ដើម្បីបន្ថែមគណនីអតិថិជន។ គ្មានអ្វីត្រូវបានបង្កើតឡើយ។"
 
-#: includes/class-client.php:190
+#: includes/class-client.php:208
 msgid "This needs a paid reseller plan. Your trial includes the reseller panel, branding and one client account. Choose a reseller plan under Billing."
 msgstr "នេះទាមទារគម្រោងអ្នកលក់បន្តដែលបង់ប្រាក់។ ការសាកល្បងរបស់អ្នករួមបញ្ចូលផ្ទាំងអ្នកលក់បន្ត ការកំណត់ម៉ាក និងគណនីអតិថិជនមួយ។ ជ្រើសរើសគម្រោងអ្នកលក់បន្តនៅក្រោម ការទូទាត់ប្រាក់។"
 
 #. translators: %d: HTTP status code returned by the hosting API.
-#: includes/class-client.php:271
+#: includes/class-client.php:289
 #, php-format
 msgid "The hosting platform answered with status %d."
 msgstr "ថ្នាលបង្ហោះគេហទំព័របានឆ្លើយតបជាមួយស្ថានភាព %d។"
@@ -228,87 +229,95 @@ msgstr "មិនស្គាល់"
 msgid "Details are not available right now"
 msgstr "ព័ត៌មានលម្អិតមិនទាន់មាននៅពេលនេះទេ"
 
-#: includes/class-my-hosting.php:214
+#: includes/class-my-hosting.php:188
+msgid "Being restored"
+msgstr "កំពុងត្រូវបានស្តារឡើងវិញ"
+
+#: includes/class-my-hosting.php:189
+msgid "Being suspended"
+msgstr "កំពុងត្រូវបានផ្អាក"
+
+#: includes/class-my-hosting.php:221
 msgid "We have sent a confirmation link to your email address. Open it to add those services to your account."
 msgstr "យើងបានផ្ញើតំណបញ្ជាក់ទៅកាន់អាសយដ្ឋានអ៊ីមែលរបស់អ្នកហើយ។ បើកវាដើម្បីបន្ថែមសេវាកម្មទាំងនោះទៅក្នុងគណនីរបស់អ្នក។"
 
-#: includes/class-my-hosting.php:215
+#: includes/class-my-hosting.php:222
 msgid "The hosting services are now in your account."
 msgstr "ឥឡូវនេះសេវាកម្មសេវាបង្ហោះមាននៅក្នុងគណនីរបស់អ្នកហើយ។"
 
-#: includes/class-my-hosting.php:216
+#: includes/class-my-hosting.php:223
 msgid "That confirmation link has expired or was already used. Please ask for a new one."
 msgstr "តំណបញ្ជាក់នោះបានផុតកំណត់ ឬត្រូវបានប្រើប្រាស់រួចហើយ។ សូមស្នើសុំតំណថ្មី។"
 
-#: includes/class-my-hosting.php:217
+#: includes/class-my-hosting.php:224
 msgid "We could not send the confirmation email. Please try again later."
 msgstr "យើងមិនអាចផ្ញើអ៊ីមែលបញ្ជាក់បានទេ។ សូមព្យាយាមម្តងទៀតនៅពេលក្រោយ។"
 
-#: includes/class-my-hosting.php:232
+#: includes/class-my-hosting.php:239
 msgid "Add the hosting you bought as a guest to this account?"
 msgstr "បន្ថែមសេវាបង្ហោះដែលអ្នកបានទិញជាភ្ញៀវទៅក្នុងគណនីនេះទេ?"
 
-#: includes/class-my-hosting.php:238
+#: includes/class-my-hosting.php:245
 msgid "Confirm"
 msgstr "បញ្ជាក់"
 
 #. translators: %d: number of hosting orders placed as a guest.
-#: includes/class-my-hosting.php:249
+#: includes/class-my-hosting.php:256
 #, php-format
 msgid "You placed %d hosting order as a guest with this email address. Add it to your account?"
 msgid_plural "You placed %d hosting orders as a guest with this email address. Add them to your account?"
 msgstr[0] "អ្នកបានធ្វើការបញ្ជាទិញសេវាបង្ហោះចំនួន %d ក្នុងនាមជាភ្ញៀវដោយប្រើអាសយដ្ឋានអ៊ីមែលនេះ។ បន្ថែមវាទៅក្នុងគណនីរបស់អ្នកឬ?"
 
-#: includes/class-my-hosting.php:262
+#: includes/class-my-hosting.php:269
 msgid "Send me a confirmation link"
 msgstr "ផ្ញើតំណបញ្ជាក់ឱ្យខ្ញុំ"
 
-#: includes/class-my-hosting.php:285
+#: includes/class-my-hosting.php:292
 msgid "You have no hosting services yet."
 msgstr "អ្នកមិនទាន់មានសេវាកម្មសេវាបង្ហោះនៅឡើយទេ។"
 
-#: includes/class-my-hosting.php:288
+#: includes/class-my-hosting.php:295
 msgid "Website"
 msgstr "គេហទំព័រ"
 
-#: includes/class-my-hosting.php:289
+#: includes/class-my-hosting.php:296
 msgid "Status"
 msgstr "ស្ថានភាព"
 
-#: includes/class-my-hosting.php:290
+#: includes/class-my-hosting.php:297
 msgid "Plan"
 msgstr "គម្រោង"
 
-#: includes/class-my-hosting.php:291
+#: includes/class-my-hosting.php:298
 msgid "Disk used"
 msgstr "ទំហំថាសដែលបានប្រើ"
 
-#: includes/class-my-hosting.php:292
+#: includes/class-my-hosting.php:299
 msgid "Bandwidth used"
 msgstr "កម្រិតបញ្ជូនដែលបានប្រើ"
 
-#: includes/class-my-hosting.php:293
+#: includes/class-my-hosting.php:300
 msgid "Panel"
 msgstr "ផ្ទាំង"
 
-#: includes/class-my-hosting.php:308
+#: includes/class-my-hosting.php:315
 msgid "Sign in"
 msgstr "ចូល"
 
-#: includes/class-my-hosting.php:423
-#: includes/class-my-hosting.php:467
+#: includes/class-my-hosting.php:430
+#: includes/class-my-hosting.php:474
 #: includes/class-panel-link.php:101
 msgid "Please sign in first."
 msgstr "សូមចូលជាមុនសិន។"
 
 #. translators: %s: the shop's name.
-#: includes/class-my-hosting.php:449
+#: includes/class-my-hosting.php:456
 #, php-format
 msgid "Confirm: add your hosting to your %s account"
 msgstr "បញ្ជាក់៖ បន្ថែមសេវាបង្ហោះរបស់អ្នកទៅកាន់គណនី %s របស់អ្នក"
 
 #. translators: 1: number of orders, 2: confirmation link.
-#: includes/class-my-hosting.php:452
+#: includes/class-my-hosting.php:459
 #, php-format
 msgid ""
 "You asked to add %1$d hosting order(s) you placed as a guest to your account.\n"
@@ -325,7 +334,7 @@ msgstr ""
 "\n"
 "ប្រសិនបើអ្នកមិនបានស្នើសុំរឿងនេះទេ សូមមិនបាច់អើពើនឹងអ៊ីមែលនេះ ហើយគ្មានអ្វីនឹងផ្លាស់ប្តូរឡើយ។"
 
-#: includes/class-my-hosting.php:488
+#: includes/class-my-hosting.php:495
 msgid "The customer confirmed by email that this guest order is theirs; it is now in their account."
 msgstr "អតិថិជនបានបញ្ជាក់តាមរយៈអ៊ីមែលថាការបញ្ជាទិញជាភ្ញៀវនេះជារបស់គាត់។ ឥឡូវនេះវាស្ថិតនៅក្នុងគណនីរបស់គាត់ហើយ។"
 

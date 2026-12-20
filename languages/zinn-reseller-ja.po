@@ -34,94 +34,95 @@ msgstr "Neil Lock — CEO, Zinn Digital® Ltd"
 msgid "https://zinndigital.com"
 msgstr "https://zinndigital.com"
 
-#: includes/class-checkout-domain.php:130
+#: includes/class-checkout-domain.php:131
 msgid "Domain for this hosting"
 msgstr "このホスティングのドメイン"
 
-#: includes/class-checkout-domain.php:131
+#: includes/class-checkout-domain.php:132
 msgid "required"
 msgstr "必須"
 
-#: includes/class-checkout-domain.php:134
+#: includes/class-checkout-domain.php:135
 msgid "example.com"
 msgstr "example.com"
 
-#: includes/class-checkout-domain.php:135
+#: includes/class-checkout-domain.php:136
 msgid "The website address this hosting is for. You can point the domain at us after you order."
 msgstr "このホスティングの対象となるウェブサイトのアドレスです。ご注文後にドメインを当社へ向けることができます。"
 
-#: includes/class-checkout-domain.php:162
+#: includes/class-checkout-domain.php:163
 msgid "Please enter the domain this hosting is for, such as example.com."
 msgstr "このホスティングの対象となるドメインを入力してください (例: example.com)。"
 
-#: includes/class-checkout-domain.php:197
+#: includes/class-checkout-domain.php:198
+#: includes/class-checkout-domain.php:231
 msgid "Domain"
 msgstr "ドメイン"
 
-#: includes/class-checkout-domain.php:241
+#: includes/class-checkout-domain.php:258
 msgid "Choose domain"
 msgstr "ドメインを選択"
 
-#: includes/class-client.php:157
+#: includes/class-client.php:175
 msgid "This service cannot be returned to use from its current state."
 msgstr "このサービスは現在の状態から使用に戻すことはできません。"
 
-#: includes/class-client.php:159
+#: includes/class-client.php:177
 msgid "This service cannot be suspended from its current state. It may already be suspended, still being set up, or held by our abuse team."
 msgstr "このサービスは現在の状態から停止することはできません。すでに停止されているか、まだ設定中であるか、または不正対策チームによって保留されている可能性があります。"
 
-#: includes/class-client.php:161
+#: includes/class-client.php:179
 msgid "This service is also being held by our abuse team, so releasing your own hold would not bring it back. Please contact support to have that reviewed."
 msgstr "このサービスは弊社の不正利用対策チームによっても保留されているため、ご自身の保留を解除しても復元されません。再確認をご希望の場合はサポートにお問い合わせください。"
 
-#: includes/class-client.php:163
+#: includes/class-client.php:181
 msgid "The account this service belongs to is also restricted by our team, so releasing your own hold would not bring it back. Please contact support to have that reviewed."
 msgstr "このサービスが属するアカウントも Google のチームによって制限されているため、ご自身で保留を解除しても復元されません。再確認を依頼するにはサポートにお問い合わせください。"
 
-#: includes/class-client.php:165
+#: includes/class-client.php:183
 msgid "This service is also suspended because its .htaccess file grew over the size limit, so releasing your own hold would not bring it back. It comes back on its own once that file is brought under the limit."
 msgstr "このサービスは .htaccess ファイルがサイズ制限を超えたため停止されており、ご自身による保留を解除しても復元されません。該当ファイルが制限内に収まると、自動的に復元されます。"
 
-#: includes/class-client.php:167
+#: includes/class-client.php:185
 msgid "This service is also suspended for an unpaid payment request on the account it belongs to, so releasing your own hold would not bring it back. It comes back on its own once that invoice is paid."
 msgstr "このサービスは、所属するアカウントでの未払いの支払いリクエストのためにも一時停止されているため、お客様ご自身の保留を解除しても復元されません。該当する請求書が支払われると、自動的に復元されます。"
 
-#: includes/class-client.php:169
+#: includes/class-client.php:187
 msgid "This service is not on a hold you placed, so it cannot be released here. If it is suspended, it was suspended by our abuse team and only they can return it to service."
 msgstr "このサービスはお客様が保留したものではないため、ここから解除することはできません。停止されている場合、当社の不正対策チームによって停止されており、そのチームのみがサービスに戻すことができます。"
 
 #. translators: %d: number of days the reseller plan has been over its fair use.
-#: includes/class-client.php:176
+#: includes/class-client.php:194
 #, php-format
 msgid "Your reseller plan has been over its fair-use storage or visits for more than %d days, so new sites cannot be added. Existing sites stay online. Move up a tier to add sites again."
 msgstr "ご利用のリセラープランは、フェアユースのストレージまたはアクセス数を%d日を超えて超過しているため、新しいサイトを追加できません。既存のサイトはオンラインのままです。サイトを再度追加するには、上位の階層に移行してください。"
 
-#: includes/class-client.php:180
+#: includes/class-client.php:198
 msgid "The organisation that manages this hosting cannot add new sites at the moment. Ask them to add capacity."
 msgstr "このホスティングを管理する組織は、現在新しいサイトを追加できません。容量を追加するよう依頼してください。"
 
-#: includes/class-client.php:182
+#: includes/class-client.php:200
 msgid "You have used every client account your reseller plan includes. Move to a larger reseller plan under Billing to add more."
 msgstr "リセラープランに含まれるクライアントアカウントをすべて使用しました。さらに追加するには、請求でより大きなリセラープランに移行してください。"
 
-#: includes/class-client.php:184
+#: includes/class-client.php:202
 msgid "Your reseller trial includes one client account. Choose a reseller plan under Billing to add more."
 msgstr "お客様のリセラー試用版には1つのクライアントアカウントが含まれています。さらに追加するには、請求の配下でリセラープランを選択してください。"
 
-#: includes/class-client.php:186
+#: includes/class-client.php:204
 msgid "Your reseller trial has ended, so no new client accounts can be added. Your existing client accounts are kept. Choose a reseller plan under Billing to add more."
 msgstr "リセラーの試用期間が終了したため、新しいクライアントアカウントを追加できません。既存のクライアントアカウントは保持されます。さらに追加するには、請求の下にあるリセラープランを選択してください。"
 
-#: includes/class-client.php:188
+#: includes/class-client.php:206
 msgid "Client accounts come with the agency and reseller plans, and your plan does not include them. Choose an agency plan, or apply to resell, to add client accounts. Nothing has been created."
 msgstr "クライアントアカウントは代理店およびリセラーのプランに含まれており、ご利用のプランには含まれていません。クライアントアカウントを追加するには、代理店プランを選択するか、リセラーへの登録を申請してください。何も作成されませんでした。"
 
-#: includes/class-client.php:190
+#: includes/class-client.php:208
 msgid "This needs a paid reseller plan. Your trial includes the reseller panel, branding and one client account. Choose a reseller plan under Billing."
 msgstr "これには有料のリセラープランが必要です。トライアルにはリセラーパネル、ブランディング、および1つのクライアントアカウントが含まれています。「請求」でリセラープランを選択してください。"
 
 #. translators: %d: HTTP status code returned by the hosting API.
-#: includes/class-client.php:271
+#: includes/class-client.php:289
 #, php-format
 msgid "The hosting platform answered with status %d."
 msgstr "ホスティングプラットフォームからステータス %d が返されました。"
@@ -228,87 +229,95 @@ msgstr "不明"
 msgid "Details are not available right now"
 msgstr "現在詳細は利用できません"
 
-#: includes/class-my-hosting.php:214
+#: includes/class-my-hosting.php:188
+msgid "Being restored"
+msgstr "復元中"
+
+#: includes/class-my-hosting.php:189
+msgid "Being suspended"
+msgstr "一時停止中"
+
+#: includes/class-my-hosting.php:221
 msgid "We have sent a confirmation link to your email address. Open it to add those services to your account."
 msgstr "確認リンクをお客様のメールアドレスに送信しました。それらのサービスをアカウントに追加するには、リンクを開いてください。"
 
-#: includes/class-my-hosting.php:215
+#: includes/class-my-hosting.php:222
 msgid "The hosting services are now in your account."
 msgstr "ホスティングサービスがアカウントに追加されました。"
 
-#: includes/class-my-hosting.php:216
+#: includes/class-my-hosting.php:223
 msgid "That confirmation link has expired or was already used. Please ask for a new one."
 msgstr "その確認用リンクは有効期限が切れているか、すでに使用されています。新しいものをリクエストしてください。"
 
-#: includes/class-my-hosting.php:217
+#: includes/class-my-hosting.php:224
 msgid "We could not send the confirmation email. Please try again later."
 msgstr "確認メールを送信できませんでした。後でもう一度お試しください。"
 
-#: includes/class-my-hosting.php:232
+#: includes/class-my-hosting.php:239
 msgid "Add the hosting you bought as a guest to this account?"
 msgstr "ゲストとして購入したホスティングをこのアカウントに追加しますか ?"
 
-#: includes/class-my-hosting.php:238
+#: includes/class-my-hosting.php:245
 msgid "Confirm"
 msgstr "確認"
 
 #. translators: %d: number of hosting orders placed as a guest.
-#: includes/class-my-hosting.php:249
+#: includes/class-my-hosting.php:256
 #, php-format
 msgid "You placed %d hosting order as a guest with this email address. Add it to your account?"
 msgid_plural "You placed %d hosting orders as a guest with this email address. Add them to your account?"
 msgstr[0] "このメールアドレスを使用してゲストとして %d 件のホスティングの注文を行いました。アカウントに追加しますか ?"
 
-#: includes/class-my-hosting.php:262
+#: includes/class-my-hosting.php:269
 msgid "Send me a confirmation link"
 msgstr "確認リンクを送信する"
 
-#: includes/class-my-hosting.php:285
+#: includes/class-my-hosting.php:292
 msgid "You have no hosting services yet."
 msgstr "ホスティングサービスはまだありません。"
 
-#: includes/class-my-hosting.php:288
+#: includes/class-my-hosting.php:295
 msgid "Website"
 msgstr "ウェブサイト"
 
-#: includes/class-my-hosting.php:289
+#: includes/class-my-hosting.php:296
 msgid "Status"
 msgstr "ステータス"
 
-#: includes/class-my-hosting.php:290
+#: includes/class-my-hosting.php:297
 msgid "Plan"
 msgstr "プラン"
 
-#: includes/class-my-hosting.php:291
+#: includes/class-my-hosting.php:298
 msgid "Disk used"
 msgstr "使用ディスク容量"
 
-#: includes/class-my-hosting.php:292
+#: includes/class-my-hosting.php:299
 msgid "Bandwidth used"
 msgstr "使用帯域幅"
 
-#: includes/class-my-hosting.php:293
+#: includes/class-my-hosting.php:300
 msgid "Panel"
 msgstr "パネル"
 
-#: includes/class-my-hosting.php:308
+#: includes/class-my-hosting.php:315
 msgid "Sign in"
 msgstr "ログイン"
 
-#: includes/class-my-hosting.php:423
-#: includes/class-my-hosting.php:467
+#: includes/class-my-hosting.php:430
+#: includes/class-my-hosting.php:474
 #: includes/class-panel-link.php:101
 msgid "Please sign in first."
 msgstr "最初にログインしてください。"
 
 #. translators: %s: the shop's name.
-#: includes/class-my-hosting.php:449
+#: includes/class-my-hosting.php:456
 #, php-format
 msgid "Confirm: add your hosting to your %s account"
 msgstr "確認: %s アカウントにホスティングを追加してください"
 
 #. translators: 1: number of orders, 2: confirmation link.
-#: includes/class-my-hosting.php:452
+#: includes/class-my-hosting.php:459
 #, php-format
 msgid ""
 "You asked to add %1$d hosting order(s) you placed as a guest to your account.\n"
@@ -325,7 +334,7 @@ msgstr ""
 "\n"
 "このリクエストに見覚えがない場合は、このメールを無視してください。何も変更されません。"
 
-#: includes/class-my-hosting.php:488
+#: includes/class-my-hosting.php:495
 msgid "The customer confirmed by email that this guest order is theirs; it is now in their account."
 msgstr "顧客はメールでこのゲスト注文が自分のものであることを確認しました。現在はその顧客のアカウントにあります。"
 

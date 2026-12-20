@@ -7,7 +7,7 @@ Tags: hosting, reseller, domains, woocommerce, api
 Requires at least: 6.6
 Tested up to: 7.2
 Requires PHP: 8.2
-Stable tag: 1.7.47
+Stable tag: 1.7.48
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -218,6 +218,9 @@ Yes. Settings are per site, and uninstalling clears them on every site in the ne
 3. A WooCommerce order: the Zinn® hosting panel shows what provisioning did, or why it did not.
 
 == Changelog ==
+
+= 1.7.48 =
+* The order-received page, order e-mails and the order screen label the hosting domain "Domain", as the cart does, instead of the raw key. My hosting says "Being suspended" or "Being restored" while a suspend or unsuspend is under way, and shows the outcome on the next page load (a read taken mid-change is never cached).
 
 = 1.7.47 =
 * Hosting products ask for the customer's domain on the product page and carry it onto the order, so a shop sells hosting out of the box. Platform refusals in order notes are written in the shop's language. My hosting shows the new state at once after a suspend, unsuspend, plan change or deletion. An order with several hosting products now provisions one site for each, from each line's own domain (before, only the first was provisioned); suspend, cancel and package changes act on the right site of each line.

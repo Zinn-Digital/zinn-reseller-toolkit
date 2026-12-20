@@ -34,94 +34,95 @@ msgstr "Neil Lock — CEO, Zinn Digital® Ltd"
 msgid "https://zinndigital.com"
 msgstr "https://zinndigital.com"
 
-#: includes/class-checkout-domain.php:130
+#: includes/class-checkout-domain.php:131
 msgid "Domain for this hosting"
 msgstr "Энэ хостингийн домэйн"
 
-#: includes/class-checkout-domain.php:131
+#: includes/class-checkout-domain.php:132
 msgid "required"
 msgstr "шаардлагатай"
 
-#: includes/class-checkout-domain.php:134
+#: includes/class-checkout-domain.php:135
 msgid "example.com"
 msgstr "example.com"
 
-#: includes/class-checkout-domain.php:135
+#: includes/class-checkout-domain.php:136
 msgid "The website address this hosting is for. You can point the domain at us after you order."
 msgstr "Энэхүү хостинг зориулагдсан вэбсайт хаяг. Та захиалга хийснийхээ дараа домэйнийг бидэн рүү чиглүүлж болно."
 
-#: includes/class-checkout-domain.php:162
+#: includes/class-checkout-domain.php:163
 msgid "Please enter the domain this hosting is for, such as example.com."
 msgstr "Энэхүү хостинг зориулагдсан домэйнийг оруулна уу, жишээ нь example.com."
 
-#: includes/class-checkout-domain.php:197
+#: includes/class-checkout-domain.php:198
+#: includes/class-checkout-domain.php:231
 msgid "Domain"
 msgstr "Домэйн"
 
-#: includes/class-checkout-domain.php:241
+#: includes/class-checkout-domain.php:258
 msgid "Choose domain"
 msgstr "Домэйн сонгох"
 
-#: includes/class-client.php:157
+#: includes/class-client.php:175
 msgid "This service cannot be returned to use from its current state."
 msgstr "Энэ үйлчилгээг одоогийн төлөвөөс нь ашиглалтад буцаан оруулах боломжгүй."
 
-#: includes/class-client.php:159
+#: includes/class-client.php:177
 msgid "This service cannot be suspended from its current state. It may already be suspended, still being set up, or held by our abuse team."
 msgstr "Энэ үйлчилгээг одоогийн төлөвөөс нь түдгэлзүүлэх боломжгүй. Энэ нь аль хэдийн түдгэлзүүлэгдсэн, тохируулагдаж байгаа, эсвэл манай зөрчлийн баг саатуулсан байж магадгүй."
 
-#: includes/class-client.php:161
+#: includes/class-client.php:179
 msgid "This service is also being held by our abuse team, so releasing your own hold would not bring it back. Please contact support to have that reviewed."
 msgstr "Энэхүү үйлчилгээ-г манай зүй бус ашиглалтын баг мөн түдгэлзүүлсэн тул өөрийн түдгэлзүүлэлтийг цуцалснаар үүнийг сэргээх боломжгүй юм. Үүнийг хянуулахын тулд дэмжлэг-тэй холбогдоно уу."
 
-#: includes/class-client.php:163
+#: includes/class-client.php:181
 msgid "The account this service belongs to is also restricted by our team, so releasing your own hold would not bring it back. Please contact support to have that reviewed."
 msgstr "Энэхүү үйлчилгээний хамаарах бүртгэлийг манай баг мөн хязгаарласан тул та өөрийн түдгэлзүүлэлтийг цуцалснаар үүнийг сэргээх боломжгүй. Үүнийг хянуулахын тулд дэмжлэгтэй холбогдоно уу."
 
-#: includes/class-client.php:165
+#: includes/class-client.php:183
 msgid "This service is also suspended because its .htaccess file grew over the size limit, so releasing your own hold would not bring it back. It comes back on its own once that file is brought under the limit."
 msgstr "Энэ үйлчилгээний .htaccess файл хэмжээний хязгаараас хэтэрсэн тул түдгэлзүүлэгдсэн бөгөөд та өөрийн саатуулалтыг цуцалсан ч энэ нь сэргэхгүй. Тухайн файлыг хязгаарт багтааж багасгасны дараа энэ нь өөрөө автоматаар сэргэнэ."
 
-#: includes/class-client.php:167
+#: includes/class-client.php:185
 msgid "This service is also suspended for an unpaid payment request on the account it belongs to, so releasing your own hold would not bring it back. It comes back on its own once that invoice is paid."
 msgstr "Энэ үйлчилгээ нь харьяалагдах бүртгэл дээрх төлөгдөөгүй төлбөрийн хүсэлтийн улмаас мөн түдгэлзсэн тул та өөрийн түдгэлзүүлэлтийг цуцалсан ч үйлчилгээ сэргэхгүй. Тухайн нэхэмжлэх төлөгдсөний дараа энэ нь автоматаар сэргэнэ."
 
-#: includes/class-client.php:169
+#: includes/class-client.php:187
 msgid "This service is not on a hold you placed, so it cannot be released here. If it is suspended, it was suspended by our abuse team and only they can return it to service."
 msgstr "Энэ үйлчилгээ нь таны тавьсан түдгэлзүүлэлтэд ороогүй тул эндээс чөлөөлөх боломжгүй. Хэрэв түр зогсоосон бол манай зүй бус ашиглалтын баг зогсоосон бөгөөд зөвхөн тэд л үүнийг буцаан үйлчилгээнд оруулах боломжтой."
 
 #. translators: %d: number of days the reseller plan has been over its fair use.
-#: includes/class-client.php:176
+#: includes/class-client.php:194
 #, php-format
 msgid "Your reseller plan has been over its fair-use storage or visits for more than %d days, so new sites cannot be added. Existing sites stay online. Move up a tier to add sites again."
 msgstr "Таны дахин борлуулагчийн багц зүй зохистой ашиглалтын хадгалах зай эсвэл хандалтын хэмжээг %d-с олон хоног хэтрүүлсэн тул шинэ сайтууд нэмэх боломжгүй. Одоо байгаа сайтууд онлайн хэвээр байна. Сайтуудыг дахин нэмэхийн тулд зэрэглэлээ ахиулна уу."
 
-#: includes/class-client.php:180
+#: includes/class-client.php:198
 msgid "The organisation that manages this hosting cannot add new sites at the moment. Ask them to add capacity."
 msgstr "Энэ хостинг удирддаг байгууллага одоогоор шинэ сайтууд нэмэх боломжгүй байна. Тэднээс багтаамж нэмэхийг хүснэ үү."
 
-#: includes/class-client.php:182
+#: includes/class-client.php:200
 msgid "You have used every client account your reseller plan includes. Move to a larger reseller plan under Billing to add more."
 msgstr "Та өөрийн дахин борлуулагчийн багцад багтсан харилцагчийн бүртгэл бүрийг ашигласан байна. Нэмж үүсгэхийн тулд Төлбөр тооцоо хэсгээс илүү том дахин борлуулагчийн багц руу шилжинэ үү."
 
-#: includes/class-client.php:184
+#: includes/class-client.php:202
 msgid "Your reseller trial includes one client account. Choose a reseller plan under Billing to add more."
 msgstr "Таны дахин борлуулагчийн туршилтад нэг харилцагчийн бүртгэл багтсан болно. Нэмж оруулахын тулд Төлбөр тооцоо хэсгээс дахин борлуулагчийн багцыг сонгоно уу."
 
-#: includes/class-client.php:186
+#: includes/class-client.php:204
 msgid "Your reseller trial has ended, so no new client accounts can be added. Your existing client accounts are kept. Choose a reseller plan under Billing to add more."
 msgstr "Таны дахин борлуулагчийн туршилтын хугацаа дууссан тул харилцагчийн шинэ бүртгэл нэмэх боломжгүй. Таны одоо байгаа харилцагчийн бүртгэлүүд хадгалагдана. Цаашид нэмэхийн тулд Төлбөр тооцоо хэсгээс дахин борлуулагчийн багцыг сонгоно уу."
 
-#: includes/class-client.php:188
+#: includes/class-client.php:206
 msgid "Client accounts come with the agency and reseller plans, and your plan does not include them. Choose an agency plan, or apply to resell, to add client accounts. Nothing has been created."
 msgstr "Харилцагчийн бүртгэлүүд нь агентлаг болон дахин борлуулагчийн багцуудад дагалдаж ирдэг бөгөөд таны багцад эдгээр нь багтаагүй байна. Харилцагчийн бүртгэл нэмэхийн тулд агентлагийн багц сонгох эсвэл дахин борлуулагчаар бүртгүүлэх хүсэлт гаргана уу. Юу ч үүсгэгдээгүй байна."
 
-#: includes/class-client.php:190
+#: includes/class-client.php:208
 msgid "This needs a paid reseller plan. Your trial includes the reseller panel, branding and one client account. Choose a reseller plan under Billing."
 msgstr "Үүнд төлбөртэй дахин борлуулагчийн багц шаардлагатай. Таны туршилтын хугацаанд дахин борлуулагчийн удирдлагын хэсэг, брэндинг болон нэг харилцагчийн бүртгэл багтана. Төлбөр тооцоо хэсгээс дахин борлуулагчийн багц сонгоно уу."
 
 #. translators: %d: HTTP status code returned by the hosting API.
-#: includes/class-client.php:271
+#: includes/class-client.php:289
 #, php-format
 msgid "The hosting platform answered with status %d."
 msgstr "Хостинг платформ нь %d төлөвтэйгөөр хариу өглөө."
@@ -228,88 +229,96 @@ msgstr "Тодорхойгүй"
 msgid "Details are not available right now"
 msgstr "Дэлгэрэнгүй мэдээлэл одоогоор боломжгүй байна"
 
-#: includes/class-my-hosting.php:214
+#: includes/class-my-hosting.php:188
+msgid "Being restored"
+msgstr "Сэргээгдэж байна"
+
+#: includes/class-my-hosting.php:189
+msgid "Being suspended"
+msgstr "Түдгэлзүүлж байна"
+
+#: includes/class-my-hosting.php:221
 msgid "We have sent a confirmation link to your email address. Open it to add those services to your account."
 msgstr "Бид таны и-мэйл хаяг руу баталгаажуулах холбоос илгээлээ. Эдгээр үйлчилгээг бүртгэлдээ нэмэхийн тулд үүнийг нээнэ үү."
 
-#: includes/class-my-hosting.php:215
+#: includes/class-my-hosting.php:222
 msgid "The hosting services are now in your account."
 msgstr "Хостинг үйлчилгээ одоо таны бүртгэлд байна."
 
-#: includes/class-my-hosting.php:216
+#: includes/class-my-hosting.php:223
 msgid "That confirmation link has expired or was already used. Please ask for a new one."
 msgstr "Баталгаажуулах тэр холбоосын хугацаа дууссан эсвэл аль хэдийн ашиглагдсан байна. Шинээр холбоос хүснэ үү."
 
-#: includes/class-my-hosting.php:217
+#: includes/class-my-hosting.php:224
 msgid "We could not send the confirmation email. Please try again later."
 msgstr "Баталгаажуулах и-мэйлийг илгээж чадсангүй. Дараа дахин оролдоно уу."
 
-#: includes/class-my-hosting.php:232
+#: includes/class-my-hosting.php:239
 msgid "Add the hosting you bought as a guest to this account?"
 msgstr "Зочноор худалдаж авсан хостингийг энэ бүртгэлд нэмэх үү?"
 
-#: includes/class-my-hosting.php:238
+#: includes/class-my-hosting.php:245
 msgid "Confirm"
 msgstr "Батлах"
 
 #. translators: %d: number of hosting orders placed as a guest.
-#: includes/class-my-hosting.php:249
+#: includes/class-my-hosting.php:256
 #, php-format
 msgid "You placed %d hosting order as a guest with this email address. Add it to your account?"
 msgid_plural "You placed %d hosting orders as a guest with this email address. Add them to your account?"
 msgstr[0] "Та энэ и-мэйл хаягаар зочноор %d хостинг захиалга өгсөн байна. Үүнийг бүртгэлдээ нэмэх үү?"
 msgstr[1] "Та энэ и-мэйл хаягаар зочноор %d хостингийн захиалга хийсэн байна. Тэдгээрийг бүртгэлдээ нэмэх үү?"
 
-#: includes/class-my-hosting.php:262
+#: includes/class-my-hosting.php:269
 msgid "Send me a confirmation link"
 msgstr "Надад баталгаажуулах холбоос илгээнэ үү"
 
-#: includes/class-my-hosting.php:285
+#: includes/class-my-hosting.php:292
 msgid "You have no hosting services yet."
 msgstr "Танд одоогоор хостинг үйлчилгээ байхгүй байна."
 
-#: includes/class-my-hosting.php:288
+#: includes/class-my-hosting.php:295
 msgid "Website"
 msgstr "Вэбсайт"
 
-#: includes/class-my-hosting.php:289
+#: includes/class-my-hosting.php:296
 msgid "Status"
 msgstr "Төлөв"
 
-#: includes/class-my-hosting.php:290
+#: includes/class-my-hosting.php:297
 msgid "Plan"
 msgstr "Багц"
 
-#: includes/class-my-hosting.php:291
+#: includes/class-my-hosting.php:298
 msgid "Disk used"
 msgstr "Ашигласан дискний хэмжээ"
 
-#: includes/class-my-hosting.php:292
+#: includes/class-my-hosting.php:299
 msgid "Bandwidth used"
 msgstr "Ашигласан зурвасын өргөн"
 
-#: includes/class-my-hosting.php:293
+#: includes/class-my-hosting.php:300
 msgid "Panel"
 msgstr "Самбар"
 
-#: includes/class-my-hosting.php:308
+#: includes/class-my-hosting.php:315
 msgid "Sign in"
 msgstr "Нэвтрэх"
 
-#: includes/class-my-hosting.php:423
-#: includes/class-my-hosting.php:467
+#: includes/class-my-hosting.php:430
+#: includes/class-my-hosting.php:474
 #: includes/class-panel-link.php:101
 msgid "Please sign in first."
 msgstr "Эхлээд нэвтэрнэ үү."
 
 #. translators: %s: the shop's name.
-#: includes/class-my-hosting.php:449
+#: includes/class-my-hosting.php:456
 #, php-format
 msgid "Confirm: add your hosting to your %s account"
 msgstr "Баталгаажуулах: %s бүртгэлдээ хостингоо нэмнэ үү"
 
 #. translators: 1: number of orders, 2: confirmation link.
-#: includes/class-my-hosting.php:452
+#: includes/class-my-hosting.php:459
 #, php-format
 msgid ""
 "You asked to add %1$d hosting order(s) you placed as a guest to your account.\n"
@@ -326,7 +335,7 @@ msgstr ""
 "\n"
 "Хэрэв та үүнийг хүсээгүй бол энэ и-мэйлийг үл тооно уу, ямар ч өөрчлөлт орохгүй."
 
-#: includes/class-my-hosting.php:488
+#: includes/class-my-hosting.php:495
 msgid "The customer confirmed by email that this guest order is theirs; it is now in their account."
 msgstr "Харилцагч энэ зочны захиалга өөрийнх нь мөн болохыг и-мэйлээр баталгаажуулсан; энэ нь одоо тэдний бүртгэлд байна."
 
