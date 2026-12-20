@@ -34,8 +34,94 @@ msgstr "Neil Lock — CEO, Zinn Digital® Ltd"
 msgid "https://zinndigital.com"
 msgstr "https://zinndigital.com"
 
+#: includes/class-checkout-domain.php:130
+msgid "Domain for this hosting"
+msgstr "이 호스팅의 도메인"
+
+#: includes/class-checkout-domain.php:131
+msgid "required"
+msgstr "필수"
+
+#: includes/class-checkout-domain.php:134
+msgid "example.com"
+msgstr "example.com"
+
+#: includes/class-checkout-domain.php:135
+msgid "The website address this hosting is for. You can point the domain at us after you order."
+msgstr "이 호스팅이 적용될 웹사이트 주소입니다. 주문 후 도메인이 당사를 가리키도록 설정할 수 있습니다."
+
+#: includes/class-checkout-domain.php:162
+msgid "Please enter the domain this hosting is for, such as example.com."
+msgstr "이 호스팅이 사용될 도메인을 입력해 주세요(예: example.com)."
+
+#: includes/class-checkout-domain.php:197
+msgid "Domain"
+msgstr "도메인"
+
+#: includes/class-checkout-domain.php:241
+msgid "Choose domain"
+msgstr "도메인 선택"
+
+#: includes/class-client.php:157
+msgid "This service cannot be returned to use from its current state."
+msgstr "이 서비스는 현재 상태에서 다시 사용하도록 되돌릴 수 없습니다."
+
+#: includes/class-client.php:159
+msgid "This service cannot be suspended from its current state. It may already be suspended, still being set up, or held by our abuse team."
+msgstr "이 서비스는 현재 상태에서 정지할 수 없습니다. 이미 정지되었거나, 아직 설정 중이거나, 어뷰징 대응 팀에 의해 보류되었을 수 있습니다."
+
+#: includes/class-client.php:161
+msgid "This service is also being held by our abuse team, so releasing your own hold would not bring it back. Please contact support to have that reviewed."
+msgstr "이 서비스는 당사의 악용 신고 팀에 의해서도 보류된 상태이므로, 직접 보류를 해제하더라도 복구되지 않습니다. 이 문제를 검토받으시려면 지원팀에 문의해 주세요."
+
+#: includes/class-client.php:163
+msgid "The account this service belongs to is also restricted by our team, so releasing your own hold would not bring it back. Please contact support to have that reviewed."
+msgstr "이 서비스가 속한 계정 역시 당사 팀에 의해 제한되어 있으므로, 직접 설정을 해제하더라도 복구되지 않습니다. 이 문제를 검토받으시려면 지원팀에 문의해 주십시오."
+
+#: includes/class-client.php:165
+msgid "This service is also suspended because its .htaccess file grew over the size limit, so releasing your own hold would not bring it back. It comes back on its own once that file is brought under the limit."
+msgstr "이 서비스는 .htaccess 파일이 크기 제한을 초과하여 정지되었으므로, 직접 설정을 해제해도 다시 복구되지 않습니다. 해당 파일이 제한 크기 이하로 줄어들면 자동으로 다시 활성화됩니다."
+
+#: includes/class-client.php:167
+msgid "This service is also suspended for an unpaid payment request on the account it belongs to, so releasing your own hold would not bring it back. It comes back on its own once that invoice is paid."
+msgstr "이 서비스는 해당 계정의 미결제 결제 요청으로 인해 일시 중지되기도 했으므로, 회원님의 보류를 해제하더라도 복구되지 않습니다. 해당 청구서가 결제되면 자동으로 복구됩니다."
+
+#: includes/class-client.php:169
+msgid "This service is not on a hold you placed, so it cannot be released here. If it is suspended, it was suspended by our abuse team and only they can return it to service."
+msgstr "이 서비스는 고객님이 설정한 보류 상태가 아니므로 여기에서 해제할 수 없습니다. 서비스가 정지된 경우 당사의 남용 대응 팀에 의해 정지된 것이며 해당 팀만이 다시 서비스로 복구할 수 있습니다."
+
+#. translators: %d: number of days the reseller plan has been over its fair use.
+#: includes/class-client.php:176
+#, php-format
+msgid "Your reseller plan has been over its fair-use storage or visits for more than %d days, so new sites cannot be added. Existing sites stay online. Move up a tier to add sites again."
+msgstr "리셀러 플랜의 공정 사용 저장 공간 또는 방문자 수가 %d일 이상 초과되어 새 사이트를 추가할 수 없습니다. 기존 사이트는 온라인 상태로 유지됩니다. 사이트를 다시 추가하려면 상위 등급으로 변경하세요."
+
+#: includes/class-client.php:180
+msgid "The organisation that manages this hosting cannot add new sites at the moment. Ask them to add capacity."
+msgstr "이 호스팅을 관리하는 조직은 현재 새 사이트를 추가할 수 없습니다. 용량을 추가하도록 요청하세요."
+
+#: includes/class-client.php:182
+msgid "You have used every client account your reseller plan includes. Move to a larger reseller plan under Billing to add more."
+msgstr "리셀러 플랜에 포함된 모든 클라이언트 계정을 사용하셨습니다. 더 추가하려면 결제 및 청구에서 더 큰 리셀러 플랜으로 변경하세요."
+
+#: includes/class-client.php:184
+msgid "Your reseller trial includes one client account. Choose a reseller plan under Billing to add more."
+msgstr "귀하의 리셀러 평가판에는 1개의 클라이언트 계정이 포함되어 있습니다. 더 추가하려면 결제 및 청구에서 리셀러 플랜을 선택하세요."
+
+#: includes/class-client.php:186
+msgid "Your reseller trial has ended, so no new client accounts can be added. Your existing client accounts are kept. Choose a reseller plan under Billing to add more."
+msgstr "리셀러 체험 기간이 종료되어 새로운 클라이언트 계정을 추가할 수 없습니다. 기존 클라이언트 계정은 유지됩니다. 더 추가하려면 결제 및 청구에서 리셀러 플랜을 선택하세요."
+
+#: includes/class-client.php:188
+msgid "Client accounts come with the agency and reseller plans, and your plan does not include them. Choose an agency plan, or apply to resell, to add client accounts. Nothing has been created."
+msgstr "클라이언트 계정은 대행사 및 리셀러 요금제와 함께 제공되며, 현재 플랜에는 포함되어 있지 않습니다. 클라이언트 계정을 추가하려면 대행사 플랜을 선택하거나 리셀러 신청을 하세요. 아무것도 생성되지 않았습니다."
+
+#: includes/class-client.php:190
+msgid "This needs a paid reseller plan. Your trial includes the reseller panel, branding and one client account. Choose a reseller plan under Billing."
+msgstr "이 기능을 사용하려면 유료 리셀러 플랜이 필요합니다. 평가판에는 리셀러 패널, 브랜딩 및 클라이언트 계정 1개가 포함됩니다. 결제 및 청구에서 리셀러 플랜을 선택하세요."
+
 #. translators: %d: HTTP status code returned by the hosting API.
-#: includes/class-client.php:179
+#: includes/class-client.php:271
 #, php-format
 msgid "The hosting platform answered with status %d."
 msgstr "호스팅 플랫폼에서 %d 상태로 응답했습니다."
@@ -540,101 +626,101 @@ msgstr "새 제품에 Zinn® 패키지가 없으므로 Zinn®에서 플랜이 �
 msgid "Hosting plan changed on Zinn® to %s."
 msgstr "Zinn®의 호스팅 플랜이 %s(으)로 변경되었습니다."
 
-#: includes/class-woocommerce-provisioning.php:126
+#: includes/class-woocommerce-provisioning.php:140
 msgid "No Zinn® API key is configured, so nothing was provisioned."
 msgstr "Zinn® API 키가 구성되지 않았으므로 아무것도 프로비저닝되지 않았습니다."
 
-#: includes/class-woocommerce-provisioning.php:143
-msgid "This order did not include a domain name, so there was nothing to provision."
-msgstr "이 주문에는 도메인 이름이 포함되지 않아 프로비저닝할 항목이 없습니다."
-
 #. translators: 1: domain name, 2: hosting service id.
-#: includes/class-woocommerce-provisioning.php:171
+#: includes/class-woocommerce-provisioning.php:181
 #, php-format
 msgid "Zinn® hosting provisioned for %1$s (service %2$s)."
 msgstr "%1$s에 대한 Zinn® 호스팅이 프로비저닝되었습니다(서비스 %2$s)."
 
+#: includes/class-woocommerce-provisioning.php:252
+msgid "This order did not include a domain name, so there was nothing to provision."
+msgstr "이 주문에는 도메인 이름이 포함되지 않아 프로비저닝할 항목이 없습니다."
+
 #. translators: %s: the package (plan code) set on the product.
-#: includes/class-woocommerce-provisioning.php:229
+#: includes/class-woocommerce-provisioning.php:374
 #, php-format
 msgid "The hosting platform did not put the client on package \"%s\", so no site was created."
 msgstr "호스팅 플랫폼이 클라이언트를 \"%s\" 패키지에 배치하지 않아 사이트가 생성되지 않았습니다."
 
-#: includes/class-woocommerce-provisioning.php:244
+#: includes/class-woocommerce-provisioning.php:389
 msgid "The hosting platform did not return a site."
 msgstr "호스팅 플랫폼에서 사이트를 반환하지 않았습니다."
 
-#: includes/class-woocommerce-provisioning.php:295
+#: includes/class-woocommerce-provisioning.php:440
 msgid "This hosting product has no Zinn® package, so nothing was provisioned and no client account was created. Choose a package in the product's Inventory tab, then set the order back to Processing."
 msgstr "이 호스팅 제품에는 Zinn® 패키지가 없으므로 아무것도 프로비저닝되지 않았으며 클라이언트 계정도 생성되지 않았습니다. 제품의 재고 탭에서 패키지를 선택한 다음 주문을 다시 처리 중으로 설정하십시오."
 
-#: includes/class-woocommerce-provisioning.php:347
+#: includes/class-woocommerce-provisioning.php:492
 msgid "The hosting platform did not return a client account."
 msgstr "호스팅 플랫폼에서 클라이언트 계정을 반환하지 않았습니다."
 
 #. translators: %s: the reason provisioning failed.
-#: includes/class-woocommerce-provisioning.php:452
+#: includes/class-woocommerce-provisioning.php:601
 #, php-format
 msgid "Zinn® hosting was NOT provisioned: %s"
 msgstr "Zinn® 호스팅이 프로비저닝되지 않았습니다: %s"
 
-#: includes/class-woocommerce-provisioning.php:468
+#: includes/class-woocommerce-provisioning.php:617
 msgid "Zinn® product line"
 msgstr "Zinn® 제품군"
 
-#: includes/class-woocommerce-provisioning.php:469
+#: includes/class-woocommerce-provisioning.php:618
 msgid "The Zinn® product line to provision when this product is bought. Leave blank to use the default from the plugin settings."
 msgstr "이 제품을 구매할 때 프로비저닝할 Zinn® 제품 라인입니다. 플러그인 설정의 기본값을 사용하려면 비워 두세요."
 
-#: includes/class-woocommerce-provisioning.php:481
+#: includes/class-woocommerce-provisioning.php:630
 msgid "Zinn® stack"
 msgstr "Zinn® 스택"
 
-#: includes/class-woocommerce-provisioning.php:482
+#: includes/class-woocommerce-provisioning.php:631
 msgid "What the site is built on. WordPress unless you choose otherwise."
 msgstr "사이트가 구축된 기반입니다. 달리 선택하지 않는 한 WordPress입니다."
 
-#: includes/class-woocommerce-provisioning.php:489
+#: includes/class-woocommerce-provisioning.php:638
 msgid "Required for hosting: the package your client is put on. It sets their allowances and the line on your wholesale statement. An order for a product with no package is not provisioned."
 msgstr "호스팅에 필수 항목: 고객이 할당된 패키지입니다. 이는 고객의 할당량 및 귀하의 도매 내역서 항목을 설정합니다. 패키지가 없는 제품에 대한 주문은 프로비저닝되지 않습니다."
 
-#: includes/class-woocommerce-provisioning.php:496
+#: includes/class-woocommerce-provisioning.php:645
 msgid "Zinn® package (plan code)"
 msgstr "Zinn® 패키지(요금제 코드)"
 
-#: includes/class-woocommerce-provisioning.php:505
+#: includes/class-woocommerce-provisioning.php:654
 msgid "Zinn® package"
 msgstr "Zinn® 패키지"
 
-#: includes/class-woocommerce-provisioning.php:508
+#: includes/class-woocommerce-provisioning.php:657
 msgid "Choose a package"
 msgstr "패키지 선택"
 
-#: includes/class-woocommerce-provisioning.php:516
+#: includes/class-woocommerce-provisioning.php:665
 msgid "Zinn® billing interval"
 msgstr "Zinn® 청구 주기"
 
-#: includes/class-woocommerce-provisioning.php:517
+#: includes/class-woocommerce-provisioning.php:666
 msgid "How often the client's line appears on your wholesale statement."
 msgstr "도매 명세서에 클라이언트 행이 표시되는 빈도입니다."
 
-#: includes/class-woocommerce-provisioning.php:520
+#: includes/class-woocommerce-provisioning.php:669
 msgid "Monthly"
 msgstr "월간"
 
-#: includes/class-woocommerce-provisioning.php:521
+#: includes/class-woocommerce-provisioning.php:670
 msgid "Annual"
 msgstr "연간"
 
-#: includes/class-woocommerce-provisioning.php:586
+#: includes/class-woocommerce-provisioning.php:735
 msgid "Zinn® hosting"
 msgstr "Zinn® 호스팅"
 
-#: includes/class-woocommerce-provisioning.php:610
+#: includes/class-woocommerce-provisioning.php:759
 msgid "Service id"
 msgstr "서비스 ID"
 
-#: includes/class-woocommerce-provisioning.php:617
+#: includes/class-woocommerce-provisioning.php:767
 msgid "Nothing provisioned for this order."
 msgstr "이 주문에 프로비저닝된 항목이 없습니다."
 

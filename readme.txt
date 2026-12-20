@@ -7,7 +7,7 @@ Tags: hosting, reseller, domains, woocommerce, api
 Requires at least: 6.6
 Tested up to: 7.2
 Requires PHP: 8.2
-Stable tag: 1.7.46
+Stable tag: 1.7.47
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -218,6 +218,9 @@ Yes. Settings are per site, and uninstalling clears them on every site in the ne
 3. A WooCommerce order: the Zinn® hosting panel shows what provisioning did, or why it did not.
 
 == Changelog ==
+
+= 1.7.47 =
+* Hosting products ask for the customer's domain on the product page and carry it onto the order, so a shop sells hosting out of the box. Platform refusals in order notes are written in the shop's language. My hosting shows the new state at once after a suspend, unsuspend, plan change or deletion. An order with several hosting products now provisions one site for each, from each line's own domain (before, only the first was provisioned); suspend, cancel and package changes act on the right site of each line.
 
 = 1.7.46 =
 * Three new AI agent (MCP) tools: list the SEO and AI products you can resell with your prices and margins, order one for a client (billed to you by default, never twice for the same reference), and stop one you bill yourself.

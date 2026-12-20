@@ -88,7 +88,7 @@ class Client {
 		if ( '' !== $idempotency_key ) {
 			$args['headers']['Idempotency-Key'] = $idempotency_key;
 		}
-		return self::decode( wp_remote_post( self::url( $path ), $args ) );
+		return self::forget_after_write( $path, self::decode( wp_remote_post( self::url( $path ), $args ) ) );
 	}
 
 	/**
@@ -104,7 +104,92 @@ class Client {
 		$args['method']                  = 'DELETE';
 		$args['body']                    = wp_json_encode( $body );
 		$args['headers']['Content-Type'] = 'application/json';
-		return self::decode( wp_remote_request( self::url( $path ), $args ) );
+		return self::forget_after_write( $path, self::decode( wp_remote_request( self::url( $path ), $args ) ) );
+	}
+
+	/**
+	 * The transient key a cached GET of this path is stored under.
+	 *
+	 * @param string               $path  API path beginning with `/v1/`.
+	 * @param array<string,scalar> $query Query parameters.
+	 * @return string
+	 */
+	public static function cache_key( string $path, array $query = array() ): string {
+		return 'zinn_res_' . md5( self::url( $path, $query ) );
+	}
+
+	/**
+	 * After a write to one hosting service, drop the cached read of that service.
+	 *
+	 * ⛔ P7-213: My hosting reads `GET /v1/reseller/services/{id}` through the five-minute
+	 * cache, so for up to five minutes after a suspend, an unsuspend, a plan change or a
+	 * deletion the customer saw the OLD state ("Being set up", the old plan). Any write to
+	 * `/v1/reseller/services/{id}/…` or `/v1/sites/{id}` now forgets that read, whether it
+	 * succeeded or not (a refused write may still mean the state moved under us).
+	 *
+	 * @param string $path   The path that was written to.
+	 * @param mixed  $result The decoded answer, passed through unchanged.
+	 * @return mixed
+	 */
+	public static function forget_after_write( string $path, $result ) {
+		if ( preg_match( '#^/v1/(?:reseller/services|sites)/([^/?]+)#', $path, $m ) ) {
+			delete_transient( self::cache_key( '/v1/reseller/services/' . $m[1] ) );
+		}
+		return $result;
+	}
+
+	/**
+	 * The shop's own wording for a platform refusal it knows, or '' for one it does not.
+	 *
+	 * ⛔ P7-213 build defect 2: the platform's message is English, so an Arabic shop wrote
+	 * English order notes. A refusal carries a stable key (`error.refusal.key`) and its
+	 * parameters; the keys the Toolkit can meet are listed here in the platform's exact
+	 * English (engine/engine/refusals.py), so they translate with the plugin. An unknown
+	 * key keeps the API's own message.
+	 *
+	 * @param string              $key    Refusal key, e.g. `refusal.reseller.clientAccountCap`.
+	 * @param array<string,mixed> $params Refusal parameters.
+	 * @return string
+	 */
+	public static function refusal_message( string $key, array $params = array() ): string {
+		switch ( $key ) {
+			case 'refusal.reseller.serviceCannotReturnedUse':
+				return __( 'This service cannot be returned to use from its current state.', 'zinn-reseller' );
+			case 'refusal.reseller.serviceCannotSuspendedCurrent':
+				return __( 'This service cannot be suspended from its current state. It may already be suspended, still being set up, or held by our abuse team.', 'zinn-reseller' );
+			case 'refusal.reseller.serviceHeldAbuseTeam':
+				return __( 'This service is also being held by our abuse team, so releasing your own hold would not bring it back. Please contact support to have that reviewed.', 'zinn-reseller' );
+			case 'refusal.reseller.serviceHeldAccountRestricted':
+				return __( 'The account this service belongs to is also restricted by our team, so releasing your own hold would not bring it back. Please contact support to have that reviewed.', 'zinn-reseller' );
+			case 'refusal.reseller.serviceHeldHtaccessLimit':
+				return __( 'This service is also suspended because its .htaccess file grew over the size limit, so releasing your own hold would not bring it back. It comes back on its own once that file is brought under the limit.', 'zinn-reseller' );
+			case 'refusal.reseller.serviceHeldUnpaidInvoice':
+				return __( 'This service is also suspended for an unpaid payment request on the account it belongs to, so releasing your own hold would not bring it back. It comes back on its own once that invoice is paid.', 'zinn-reseller' );
+			case 'refusal.reseller.serviceHoldPlacedCannot':
+				return __( 'This service is not on a hold you placed, so it cannot be released here. If it is suspended, it was suspended by our abuse team and only they can return it to service.', 'zinn-reseller' );
+			case 'refusal.reseller.fairUseOverGrace':
+				if ( ! isset( $params['days'] ) || ! is_numeric( $params['days'] ) ) {
+					return '';
+				}
+				return sprintf(
+					/* translators: %d: number of days the reseller plan has been over its fair use. */
+					__( 'Your reseller plan has been over its fair-use storage or visits for more than %d days, so new sites cannot be added. Existing sites stay online. Move up a tier to add sites again.', 'zinn-reseller' ),
+					(int) $params['days']
+				);
+			case 'refusal.reseller.fairUseOverGraceClient':
+				return __( 'The organisation that manages this hosting cannot add new sites at the moment. Ask them to add capacity.', 'zinn-reseller' );
+			case 'refusal.reseller.clientAccountCap':
+				return __( 'You have used every client account your reseller plan includes. Move to a larger reseller plan under Billing to add more.', 'zinn-reseller' );
+			case 'refusal.reseller.trialClientAccountCap':
+				return __( 'Your reseller trial includes one client account. Choose a reseller plan under Billing to add more.', 'zinn-reseller' );
+			case 'refusal.reseller.trialEndedClientAccount':
+				return __( 'Your reseller trial has ended, so no new client accounts can be added. Your existing client accounts are kept. Choose a reseller plan under Billing to add more.', 'zinn-reseller' );
+			case 'refusal.reseller.clientManagementNotIncluded':
+				return __( 'Client accounts come with the agency and reseller plans, and your plan does not include them. Choose an agency plan, or apply to resell, to add client accounts. Nothing has been created.', 'zinn-reseller' );
+			case 'refusal.reseller.paidPlanRequired':
+				return __( 'This needs a paid reseller plan. Your trial includes the reseller panel, branding and one client account. Choose a reseller plan under Billing.', 'zinn-reseller' );
+		}
+		return '';
 	}
 
 	/**
@@ -170,7 +255,14 @@ class Client {
 			return is_array( $body ) ? $body : array();
 		}
 		$message = '';
-		if ( is_array( $body ) && isset( $body['error']['message'] ) ) {
+		$data    = array( 'status' => $code );
+		if ( is_array( $body ) && isset( $body['error']['refusal']['key'] ) && is_string( $body['error']['refusal']['key'] ) ) {
+			$params              = isset( $body['error']['refusal']['params'] ) && is_array( $body['error']['refusal']['params'] ) ? $body['error']['refusal']['params'] : array();
+			$data['refusal_key'] = $body['error']['refusal']['key'];
+			$data['params']      = $params;
+			$message             = self::refusal_message( $body['error']['refusal']['key'], $params );
+		}
+		if ( '' === $message && is_array( $body ) && isset( $body['error']['message'] ) ) {
 			$message = (string) $body['error']['message'];
 		}
 		if ( '' === $message ) {
@@ -180,6 +272,6 @@ class Client {
 				$code
 			);
 		}
-		return new \WP_Error( 'zinn_reseller_api', $message, array( 'status' => $code ) );
+		return new \WP_Error( 'zinn_reseller_api', $message, $data );
 	}
 }

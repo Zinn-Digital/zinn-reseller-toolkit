@@ -34,8 +34,94 @@ msgstr "Neil Lock — CEO, Zinn Digital® Ltd"
 msgid "https://zinndigital.com"
 msgstr "https://zinndigital.com"
 
+#: includes/class-checkout-domain.php:130
+msgid "Domain for this hosting"
+msgstr "Domain na wannan hosting"
+
+#: includes/class-checkout-domain.php:131
+msgid "required"
+msgstr "ake buƙata"
+
+#: includes/class-checkout-domain.php:134
+msgid "example.com"
+msgstr "example.com"
+
+#: includes/class-checkout-domain.php:135
+msgid "The website address this hosting is for. You can point the domain at us after you order."
+msgstr "Adireshin gidan yanar gizo wanda aka yi wannan hosting dominsa. Za ku iya nuna domain ɗin zuwa gare mu bayan kun yi oda."
+
+#: includes/class-checkout-domain.php:162
+msgid "Please enter the domain this hosting is for, such as example.com."
+msgstr "Da fatan za a shigar da domain ɗin da aka yi wannan hosting ɗin dominsa, kamar example.com."
+
+#: includes/class-checkout-domain.php:197
+msgid "Domain"
+msgstr "Domain"
+
+#: includes/class-checkout-domain.php:241
+msgid "Choose domain"
+msgstr "Zaɓi domain"
+
+#: includes/class-client.php:157
+msgid "This service cannot be returned to use from its current state."
+msgstr "Ba za a iya mayar da wannan sabis ɗin ya ci gaba da aiki daga halin da yake ciki a yanzu ba."
+
+#: includes/class-client.php:159
+msgid "This service cannot be suspended from its current state. It may already be suspended, still being set up, or held by our abuse team."
+msgstr "Ba za a iya dakatar da wannan sabis daga halin da yake ciki a yanzu ba. Yana iya zama an riga an dakatar da shi, ana ci gaba da saitawa, ko kuma tawagar mu ta cin zarafi ta riƙe shi."
+
+#: includes/class-client.php:161
+msgid "This service is also being held by our abuse team, so releasing your own hold would not bring it back. Please contact support to have that reviewed."
+msgstr "Wannan sabis ɗin kuma ƙungiyarmu mai yaƙi da cin zarafi ta riƙe shi, saboda haka sakin riƙewar da kanka ba zai mayar da shi ba. Da fatan za a tuntuɓi taimako domin a duba batun."
+
+#: includes/class-client.php:163
+msgid "The account this service belongs to is also restricted by our team, so releasing your own hold would not bring it back. Please contact support to have that reviewed."
+msgstr "Asusun da wannan sabis ɗin yake ciki shi ma tawagarmu ta takaita shi, don haka sakin naku riƙon ba zai dawo da shi ba. Da fatan za a tuntuɓi taimako domin a sake dubawa."
+
+#: includes/class-client.php:165
+msgid "This service is also suspended because its .htaccess file grew over the size limit, so releasing your own hold would not bring it back. It comes back on its own once that file is brought under the limit."
+msgstr "Wannan sabis an kuma dakatar da shi saboda fayil ɗin .htaccess ɗinsa ya zarce ƙa'idar girma, saboda haka sakin takunkuminku ba zai dawo da shi ba. Zai dawo da kansa da zarar an rage girman fayil ɗin zuwa ƙasa da ƙa'idar."
+
+#: includes/class-client.php:167
+msgid "This service is also suspended for an unpaid payment request on the account it belongs to, so releasing your own hold would not bring it back. It comes back on its own once that invoice is paid."
+msgstr "An dakatar da wannan sabis ɗin kuma saboda buƙatar biya da ba a biya ba a asusun da yake ciki, don haka janye riƙonku ba zai dawo da shi ba. Zai dawo da kansa da zarar an biya wannan rasiti."
+
+#: includes/class-client.php:169
+msgid "This service is not on a hold you placed, so it cannot be released here. If it is suspended, it was suspended by our abuse team and only they can return it to service."
+msgstr "Wannan sabis ba ya ƙarƙashin tsayarwar da kuka sanya, don haka ba za a iya sakin shi a nan ba. Idan an dakatar da shi, ƙungiyarmu ta kula da zamba ce ta dakatar da shi kuma su kaɗai ne za su iya mayar da shi sabis."
+
+#. translators: %d: number of days the reseller plan has been over its fair use.
+#: includes/class-client.php:176
+#, php-format
+msgid "Your reseller plan has been over its fair-use storage or visits for more than %d days, so new sites cannot be added. Existing sites stay online. Move up a tier to add sites again."
+msgstr "Tsarin mai sake sayarwa naka ya wuce wurin ajiya na amfani mai adalci ko ziyara fiye da kwanaki %d, don haka ba za a iya ƙara sababbin shafuka ba. Shafukan da ke akwai za su ci gaba da kasancewa a kan layi. Matsa zuwa mataki na gaba don sake ƙara shafuka."
+
+#: includes/class-client.php:180
+msgid "The organisation that manages this hosting cannot add new sites at the moment. Ask them to add capacity."
+msgstr "Ƙungiyar da ke kula da wannan hosting ɗin ba za ta iya ƙara sababbin shafuka ba a halin yanzu. Nemi su ƙara ƙarfin aiki."
+
+#: includes/class-client.php:182
+msgid "You have used every client account your reseller plan includes. Move to a larger reseller plan under Billing to add more."
+msgstr "Kun yi amfani da kowane asusun abokin ciniki da tsarin mai sake sayarwa naku ya ƙunsa. Koma zuwa wani babban tsarin mai sake sayarwa a ƙarƙashin Biyan Kuɗi don ƙara wasu."
+
+#: includes/class-client.php:184
+msgid "Your reseller trial includes one client account. Choose a reseller plan under Billing to add more."
+msgstr "Gwajin mai sake sayarwa naka ya haɗa da asusun abokin ciniki guda ɗaya. Zaɓi tsarin mai sake sayarwa a ƙarƙashin Billing don ƙara ƙari."
+
+#: includes/class-client.php:186
+msgid "Your reseller trial has ended, so no new client accounts can be added. Your existing client accounts are kept. Choose a reseller plan under Billing to add more."
+msgstr "Gwajin mai sake sayarwa naka ya ƙare, don haka ba za a iya ƙara sababbin asusun abokin ciniki ba. Ana adana asusun abokin ciniki na yanzu. Zaɓi tsari na mai sake sayarwa a ƙarƙashin Biyan kuɗi don ƙara ƙari."
+
+#: includes/class-client.php:188
+msgid "Client accounts come with the agency and reseller plans, and your plan does not include them. Choose an agency plan, or apply to resell, to add client accounts. Nothing has been created."
+msgstr "Asusun abokin ciniki na zuwa ne tare da tsarurruka na hukuma da na mai sake sayarwa, kuma tsarin ku bai haɗa da su ba. Zaɓi tsarin hukuma, ko nemi zama mai sake sayarwa, don ƙara asusun abokin ciniki. Ba a ƙirƙiri komai ba."
+
+#: includes/class-client.php:190
+msgid "This needs a paid reseller plan. Your trial includes the reseller panel, branding and one client account. Choose a reseller plan under Billing."
+msgstr "Wannan yana buƙatar tsari mai sake sayarwa na biyan kuɗi. Gwajin ku ya ƙunshi allon mai sake sayarwa, sanya alama da kuma asusu na abokin ciniki guda ɗaya. Zaɓi tsari mai sake sayarwa a ƙarƙashin Biyan kuɗi."
+
 #. translators: %d: HTTP status code returned by the hosting API.
-#: includes/class-client.php:179
+#: includes/class-client.php:271
 #, php-format
 msgid "The hosting platform answered with status %d."
 msgstr "Dandalin karɓar baƙuncin ya ba da amsa da matsayin %d."
@@ -543,101 +629,101 @@ msgstr "Sabuwar samfuri ba ta da kunshin Zinn®, don haka ba a canza tsari a Zin
 msgid "Hosting plan changed on Zinn® to %s."
 msgstr "An canza tsarin hosting a Zinn® zuwa %s."
 
-#: includes/class-woocommerce-provisioning.php:126
+#: includes/class-woocommerce-provisioning.php:140
 msgid "No Zinn® API key is configured, so nothing was provisioned."
 msgstr "Ba a saita maɓallin API na Zinn® ba, don haka ba a samar da komai ba."
 
-#: includes/class-woocommerce-provisioning.php:143
-msgid "This order did not include a domain name, so there was nothing to provision."
-msgstr "Wannan oda ba ta haɗa da sunan yanki ba, don haka babu abin da za a tanada."
-
 #. translators: 1: domain name, 2: hosting service id.
-#: includes/class-woocommerce-provisioning.php:171
+#: includes/class-woocommerce-provisioning.php:181
 #, php-format
 msgid "Zinn® hosting provisioned for %1$s (service %2$s)."
 msgstr "An samar da bakuncin Zinn® don %1$s (sabis %2$s)."
 
+#: includes/class-woocommerce-provisioning.php:252
+msgid "This order did not include a domain name, so there was nothing to provision."
+msgstr "Wannan oda ba ta haɗa da sunan yanki ba, don haka babu abin da za a tanada."
+
 #. translators: %s: the package (plan code) set on the product.
-#: includes/class-woocommerce-provisioning.php:229
+#: includes/class-woocommerce-provisioning.php:374
 #, php-format
 msgid "The hosting platform did not put the client on package \"%s\", so no site was created."
 msgstr "Dandalin karɓar baƙuncin bai saka abokin ciniki a kan kunshin \"%s\" ba, don haka ba a ƙirƙiri wani shafi ba."
 
-#: includes/class-woocommerce-provisioning.php:244
+#: includes/class-woocommerce-provisioning.php:389
 msgid "The hosting platform did not return a site."
 msgstr "Dandalin karɓar baƙuncin bai dawo da shafi ba."
 
-#: includes/class-woocommerce-provisioning.php:295
+#: includes/class-woocommerce-provisioning.php:440
 msgid "This hosting product has no Zinn® package, so nothing was provisioned and no client account was created. Choose a package in the product's Inventory tab, then set the order back to Processing."
 msgstr "Wannan samfurin karɓar baƙuncin ba shi da kunshin Zinn®, don haka ba a samar da komai ba kuma ba a ƙirƙiri asusun abokin ciniki ba. Zaɓi kunshi a shafin Samfura na Ƙididdiga, sannan mayar da odar zuwa Ana Aiki."
 
-#: includes/class-woocommerce-provisioning.php:347
+#: includes/class-woocommerce-provisioning.php:492
 msgid "The hosting platform did not return a client account."
 msgstr "Dandalin karɓar baƙuncin bai dawo da asusun abokin ciniki ba."
 
 #. translators: %s: the reason provisioning failed.
-#: includes/class-woocommerce-provisioning.php:452
+#: includes/class-woocommerce-provisioning.php:601
 #, php-format
 msgid "Zinn® hosting was NOT provisioned: %s"
 msgstr "Ba a samar da bakuncin Zinn® ba: %s"
 
-#: includes/class-woocommerce-provisioning.php:468
+#: includes/class-woocommerce-provisioning.php:617
 msgid "Zinn® product line"
 msgstr "Layin samfur na Zinn®"
 
-#: includes/class-woocommerce-provisioning.php:469
+#: includes/class-woocommerce-provisioning.php:618
 msgid "The Zinn® product line to provision when this product is bought. Leave blank to use the default from the plugin settings."
 msgstr "Layin samfur na Zinn® da za a samar yayin da aka sayi wannan samfurin. Bar shi a sarari don amfani da wanda aka saba amfani da shi daga saitunan manhajar plugin."
 
-#: includes/class-woocommerce-provisioning.php:481
+#: includes/class-woocommerce-provisioning.php:630
 msgid "Zinn® stack"
 msgstr "Tarin Zinn®"
 
-#: includes/class-woocommerce-provisioning.php:482
+#: includes/class-woocommerce-provisioning.php:631
 msgid "What the site is built on. WordPress unless you choose otherwise."
 msgstr "Abin da aka gina rukunin yanar gizon a kai. WordPress sai dai idan ka zaɓi wani abu na daban."
 
-#: includes/class-woocommerce-provisioning.php:489
+#: includes/class-woocommerce-provisioning.php:638
 msgid "Required for hosting: the package your client is put on. It sets their allowances and the line on your wholesale statement. An order for a product with no package is not provisioned."
 msgstr "Ana buƙata don hosting: kunshin da aka sanya abokin cinikinku a kai. Yana saita abubuwan da aka ba su da kuma layi a cikin bayanin kuɗin sari na ku. Ba a samar da oda don kayan da ba su da kunshi ba."
 
-#: includes/class-woocommerce-provisioning.php:496
+#: includes/class-woocommerce-provisioning.php:645
 msgid "Zinn® package (plan code)"
 msgstr "Kunshin Zinn® (lambar tsari)"
 
-#: includes/class-woocommerce-provisioning.php:505
+#: includes/class-woocommerce-provisioning.php:654
 msgid "Zinn® package"
 msgstr "Kunshin Zinn®"
 
-#: includes/class-woocommerce-provisioning.php:508
+#: includes/class-woocommerce-provisioning.php:657
 msgid "Choose a package"
 msgstr "Zaɓi kunshin"
 
-#: includes/class-woocommerce-provisioning.php:516
+#: includes/class-woocommerce-provisioning.php:665
 msgid "Zinn® billing interval"
 msgstr "Tazarar biyan kuɗi ta Zinn®"
 
-#: includes/class-woocommerce-provisioning.php:517
+#: includes/class-woocommerce-provisioning.php:666
 msgid "How often the client's line appears on your wholesale statement."
 msgstr "Sau nawa layin abokin ciniki ke bayyana a cikin bayanin ku na sari."
 
-#: includes/class-woocommerce-provisioning.php:520
+#: includes/class-woocommerce-provisioning.php:669
 msgid "Monthly"
 msgstr "Kowane wata"
 
-#: includes/class-woocommerce-provisioning.php:521
+#: includes/class-woocommerce-provisioning.php:670
 msgid "Annual"
 msgstr "Na shekara"
 
-#: includes/class-woocommerce-provisioning.php:586
+#: includes/class-woocommerce-provisioning.php:735
 msgid "Zinn® hosting"
 msgstr "Bakuncin Zinn®"
 
-#: includes/class-woocommerce-provisioning.php:610
+#: includes/class-woocommerce-provisioning.php:759
 msgid "Service id"
 msgstr "ID na sabis"
 
-#: includes/class-woocommerce-provisioning.php:617
+#: includes/class-woocommerce-provisioning.php:767
 msgid "Nothing provisioned for this order."
 msgstr "Ba a samar da komai ba don wannan odar."
 

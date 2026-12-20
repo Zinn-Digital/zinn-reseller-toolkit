@@ -34,8 +34,94 @@ msgstr "Neil Lock — CEO, Zinn Digital® Ltd"
 msgid "https://zinndigital.com"
 msgstr "https://zinndigital.com"
 
+#: includes/class-checkout-domain.php:130
+msgid "Domain for this hosting"
+msgstr "用于此网站托管的域名"
+
+#: includes/class-checkout-domain.php:131
+msgid "required"
+msgstr "必填"
+
+#: includes/class-checkout-domain.php:134
+msgid "example.com"
+msgstr "example.com"
+
+#: includes/class-checkout-domain.php:135
+msgid "The website address this hosting is for. You can point the domain at us after you order."
+msgstr "此网站托管所适用的网站地址。您可以在订购后将域名指向我们。"
+
+#: includes/class-checkout-domain.php:162
+msgid "Please enter the domain this hosting is for, such as example.com."
+msgstr "请输入此网站托管适用的域名，例如 example.com。"
+
+#: includes/class-checkout-domain.php:197
+msgid "Domain"
+msgstr "域名"
+
+#: includes/class-checkout-domain.php:241
+msgid "Choose domain"
+msgstr "选择域名"
+
+#: includes/class-client.php:157
+msgid "This service cannot be returned to use from its current state."
+msgstr "此服务无法从其当前状态恢复使用。"
+
+#: includes/class-client.php:159
+msgid "This service cannot be suspended from its current state. It may already be suspended, still being set up, or held by our abuse team."
+msgstr "无法从当前状态暂停此服务。它可能已被暂停、仍在设置中，或被我们的反滥用团队扣留。"
+
+#: includes/class-client.php:161
+msgid "This service is also being held by our abuse team, so releasing your own hold would not bring it back. Please contact support to have that reviewed."
+msgstr "我们的滥用处理团队也暂停了此服务，因此仅解除您自己的暂停并不能使其恢复。请联系支持以进行审核。"
+
+#: includes/class-client.php:163
+msgid "The account this service belongs to is also restricted by our team, so releasing your own hold would not bring it back. Please contact support to have that reviewed."
+msgstr "此服务所属的账户也受到了我们团队的限制，因此即使您解除自己的冻结也无法恢复它。请联系支持以对此进行复审。"
+
+#: includes/class-client.php:165
+msgid "This service is also suspended because its .htaccess file grew over the size limit, so releasing your own hold would not bring it back. It comes back on its own once that file is brought under the limit."
+msgstr "此服务也已被暂停，因为其 .htaccess 文件超出了大小限制，因此解除您自己的保留状态并不会恢复它。一旦该文件的大小降至限制以下，它就会自动恢复。"
+
+#: includes/class-client.php:167
+msgid "This service is also suspended for an unpaid payment request on the account it belongs to, so releasing your own hold would not bring it back. It comes back on its own once that invoice is paid."
+msgstr "此服务还因其所属账户上有一笔未付款的付款请求而被暂停，因此解除您自己的暂停并不能使其恢复。一旦该发票付清，它就会自行恢复。"
+
+#: includes/class-client.php:169
+msgid "This service is not on a hold you placed, so it cannot be released here. If it is suspended, it was suspended by our abuse team and only they can return it to service."
+msgstr "此服务并非处于您设置的保留状态，因此无法在此处释放。如果它已被暂停，则是由我们的反滥用团队暂停的，且只有他们才能将其恢复服务。"
+
+#. translators: %d: number of days the reseller plan has been over its fair use.
+#: includes/class-client.php:176
+#, php-format
+msgid "Your reseller plan has been over its fair-use storage or visits for more than %d days, so new sites cannot be added. Existing sites stay online. Move up a tier to add sites again."
+msgstr "您的分销商方案超出合理使用存储或访问次数已超过 %d 天，因此无法添加新站点。现有站点仍保持在线。请升级至更高层级以重新添加站点。"
+
+#: includes/class-client.php:180
+msgid "The organisation that manages this hosting cannot add new sites at the moment. Ask them to add capacity."
+msgstr "管理此网站托管的组织目前无法添加新站点。请联系他们以扩充容量。"
+
+#: includes/class-client.php:182
+msgid "You have used every client account your reseller plan includes. Move to a larger reseller plan under Billing to add more."
+msgstr "您已用完您的分销商方案所包含的每个客户账户。请在账单下升级到更大的分销商方案以添加更多。"
+
+#: includes/class-client.php:184
+msgid "Your reseller trial includes one client account. Choose a reseller plan under Billing to add more."
+msgstr "您的分销商试用包含一个客户账户。请在账单下选择分销商方案以添加更多。"
+
+#: includes/class-client.php:186
+msgid "Your reseller trial has ended, so no new client accounts can be added. Your existing client accounts are kept. Choose a reseller plan under Billing to add more."
+msgstr "您的分销商试用期已结束，因此无法添加新的客户账户。您现有的客户账户已被保留。请在账单下选择一个分销商方案以添加更多。"
+
+#: includes/class-client.php:188
+msgid "Client accounts come with the agency and reseller plans, and your plan does not include them. Choose an agency plan, or apply to resell, to add client accounts. Nothing has been created."
+msgstr "客户账户包含在机构和分销商方案中，而您的方案不包含这些账户。请选择机构方案，或申请成为分销商，以添加客户账户。未创建任何内容。"
+
+#: includes/class-client.php:190
+msgid "This needs a paid reseller plan. Your trial includes the reseller panel, branding and one client account. Choose a reseller plan under Billing."
+msgstr "这需要付费的分销商方案。您的试用包含分销商面板、品牌定制以及一个客户账户。请在“账单”下选择分销商方案。"
+
 #. translators: %d: HTTP status code returned by the hosting API.
-#: includes/class-client.php:179
+#: includes/class-client.php:271
 #, php-format
 msgid "The hosting platform answered with status %d."
 msgstr "托管平台返回了状态 %d。"
@@ -540,101 +626,101 @@ msgstr "新产品没有 Zinn® 软件包，因此 Zinn® 上的方案未作更�
 msgid "Hosting plan changed on Zinn® to %s."
 msgstr "Zinn® 上的主机托管方案已更改为 %s。"
 
-#: includes/class-woocommerce-provisioning.php:126
+#: includes/class-woocommerce-provisioning.php:140
 msgid "No Zinn® API key is configured, so nothing was provisioned."
 msgstr "未配置 Zinn® API 密钥，因此未配置任何资源。"
 
-#: includes/class-woocommerce-provisioning.php:143
-msgid "This order did not include a domain name, so there was nothing to provision."
-msgstr "此訂單未包含網域名稱，因此沒有需要佈建的項目。"
-
 #. translators: 1: domain name, 2: hosting service id.
-#: includes/class-woocommerce-provisioning.php:171
+#: includes/class-woocommerce-provisioning.php:181
 #, php-format
 msgid "Zinn® hosting provisioned for %1$s (service %2$s)."
 msgstr "已为 %1$s 配置 Zinn® 主机服务（服务 %2$s）。"
 
+#: includes/class-woocommerce-provisioning.php:252
+msgid "This order did not include a domain name, so there was nothing to provision."
+msgstr "此訂單未包含網域名稱，因此沒有需要佈建的項目。"
+
 #. translators: %s: the package (plan code) set on the product.
-#: includes/class-woocommerce-provisioning.php:229
+#: includes/class-woocommerce-provisioning.php:374
 #, php-format
 msgid "The hosting platform did not put the client on package \"%s\", so no site was created."
 msgstr "托管平台未将客户放入“%s”套餐，因此未创建任何站点。"
 
-#: includes/class-woocommerce-provisioning.php:244
+#: includes/class-woocommerce-provisioning.php:389
 msgid "The hosting platform did not return a site."
 msgstr "托管平台未返回站点。"
 
-#: includes/class-woocommerce-provisioning.php:295
+#: includes/class-woocommerce-provisioning.php:440
 msgid "This hosting product has no Zinn® package, so nothing was provisioned and no client account was created. Choose a package in the product's Inventory tab, then set the order back to Processing."
 msgstr "该主机产品没有 Zinn® 方案，因此未配置任何内容，也未创建客户账户。请在产品的“库存”选项卡中选择一个方案，然后将订单状态重新设置为“处理中”。"
 
-#: includes/class-woocommerce-provisioning.php:347
+#: includes/class-woocommerce-provisioning.php:492
 msgid "The hosting platform did not return a client account."
 msgstr "托管平台未返回客户账户。"
 
 #. translators: %s: the reason provisioning failed.
-#: includes/class-woocommerce-provisioning.php:452
+#: includes/class-woocommerce-provisioning.php:601
 #, php-format
 msgid "Zinn® hosting was NOT provisioned: %s"
 msgstr "Zinn® 托管未成功配置：%s"
 
-#: includes/class-woocommerce-provisioning.php:468
+#: includes/class-woocommerce-provisioning.php:617
 msgid "Zinn® product line"
 msgstr "Zinn® 产品系列"
 
-#: includes/class-woocommerce-provisioning.php:469
+#: includes/class-woocommerce-provisioning.php:618
 msgid "The Zinn® product line to provision when this product is bought. Leave blank to use the default from the plugin settings."
 msgstr "购买此产品时要置备的 Zinn® 产品线。留空以使用插件设置中的默认值。"
 
-#: includes/class-woocommerce-provisioning.php:481
+#: includes/class-woocommerce-provisioning.php:630
 msgid "Zinn® stack"
 msgstr "Zinn® 技术栈"
 
-#: includes/class-woocommerce-provisioning.php:482
+#: includes/class-woocommerce-provisioning.php:631
 msgid "What the site is built on. WordPress unless you choose otherwise."
 msgstr "网站构建所基于的平台。除非您另行选择，否则为 WordPress。"
 
-#: includes/class-woocommerce-provisioning.php:489
+#: includes/class-woocommerce-provisioning.php:638
 msgid "Required for hosting: the package your client is put on. It sets their allowances and the line on your wholesale statement. An order for a product with no package is not provisioned."
 msgstr "托管所需：您的客户所分配的套餐。它设置了他们的配额以及您批发对账单上的明细。未指定套餐的产品订单将无法开通。"
 
-#: includes/class-woocommerce-provisioning.php:496
+#: includes/class-woocommerce-provisioning.php:645
 msgid "Zinn® package (plan code)"
 msgstr "Zinn® 套餐（方案代码）"
 
-#: includes/class-woocommerce-provisioning.php:505
+#: includes/class-woocommerce-provisioning.php:654
 msgid "Zinn® package"
 msgstr "Zinn® 套餐"
 
-#: includes/class-woocommerce-provisioning.php:508
+#: includes/class-woocommerce-provisioning.php:657
 msgid "Choose a package"
 msgstr "选择套餐"
 
-#: includes/class-woocommerce-provisioning.php:516
+#: includes/class-woocommerce-provisioning.php:665
 msgid "Zinn® billing interval"
 msgstr "Zinn® 结算周期"
 
-#: includes/class-woocommerce-provisioning.php:517
+#: includes/class-woocommerce-provisioning.php:666
 msgid "How often the client's line appears on your wholesale statement."
 msgstr "客户行在您的批发对账单上出现的频率。"
 
-#: includes/class-woocommerce-provisioning.php:520
+#: includes/class-woocommerce-provisioning.php:669
 msgid "Monthly"
 msgstr "按月"
 
-#: includes/class-woocommerce-provisioning.php:521
+#: includes/class-woocommerce-provisioning.php:670
 msgid "Annual"
 msgstr "按年"
 
-#: includes/class-woocommerce-provisioning.php:586
+#: includes/class-woocommerce-provisioning.php:735
 msgid "Zinn® hosting"
 msgstr "Zinn® 托管"
 
-#: includes/class-woocommerce-provisioning.php:610
+#: includes/class-woocommerce-provisioning.php:759
 msgid "Service id"
 msgstr "服务 ID"
 
-#: includes/class-woocommerce-provisioning.php:617
+#: includes/class-woocommerce-provisioning.php:767
 msgid "Nothing provisioned for this order."
 msgstr "未为此订单配置任何内容。"
 

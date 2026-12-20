@@ -34,8 +34,94 @@ msgstr "Neil Lock — CEO, Zinn Digital® Ltd"
 msgid "https://zinndigital.com"
 msgstr "https://zinndigital.com"
 
+#: includes/class-checkout-domain.php:130
+msgid "Domain for this hosting"
+msgstr "د دې کوربه توب لپاره ډومین"
+
+#: includes/class-checkout-domain.php:131
+msgid "required"
+msgstr "اړین"
+
+#: includes/class-checkout-domain.php:134
+msgid "example.com"
+msgstr "example.com"
+
+#: includes/class-checkout-domain.php:135
+msgid "The website address this hosting is for. You can point the domain at us after you order."
+msgstr "د ویبپاڼې پته چې دا کوربه توب یې لپاره دی. تاسو کولی شئ د امر کولو وروسته ډومین زموږ لوري ته وښایئ."
+
+#: includes/class-checkout-domain.php:162
+msgid "Please enter the domain this hosting is for, such as example.com."
+msgstr "مهرباني وکړئ هغه ډومین دننه کړئ چې دا کوربه توب یې لپاره دی، لکه example.com."
+
+#: includes/class-checkout-domain.php:197
+msgid "Domain"
+msgstr "ډومین"
+
+#: includes/class-checkout-domain.php:241
+msgid "Choose domain"
+msgstr "ډومین وټاکئ"
+
+#: includes/class-client.php:157
+msgid "This service cannot be returned to use from its current state."
+msgstr "دا خدمت له خپل اوسني حالت څخه بیرته کارولو ته نشي ګرځیدلی."
+
+#: includes/class-client.php:159
+msgid "This service cannot be suspended from its current state. It may already be suspended, still being set up, or held by our abuse team."
+msgstr "دا خدمت د خپل اوسني حالت څخه نشي ځنډول کیدی. ممکن دا دمخه ځنډول شوی وي، لاهم تنظیم کیږي، یا زموږ د ناوړه ګټې اخیستنې ټیم لخوا ساتل شوی وي."
+
+#: includes/class-client.php:161
+msgid "This service is also being held by our abuse team, so releasing your own hold would not bring it back. Please contact support to have that reviewed."
+msgstr "دا خدمت زموږ د ناوړه ګټې اخیستنې د ډلې لخوا هم ساتل شوی دی، نو ستاسو د خپل ځنډ لغوه کول به دا بېرته فعال نه کړي. مهرباني وکړئ د دې بیاکتنې لپاره د ملاتړ سره اړیکه ونیسئ."
+
+#: includes/class-client.php:163
+msgid "The account this service belongs to is also restricted by our team, so releasing your own hold would not bring it back. Please contact support to have that reviewed."
+msgstr "هغه حساب چې دا خدمت ورسره تړاو لري زموږ د ټیم لخوا هم محدود شوی دی، نو ستاسو د خپل ځنډ لیرې کول به هغه بېرته را نه ولي. مهرباني وکړئ د دې بیاکتنې لپاره له ملاتړ سره اړیکه ونیسئ."
+
+#: includes/class-client.php:165
+msgid "This service is also suspended because its .htaccess file grew over the size limit, so releasing your own hold would not bring it back. It comes back on its own once that file is brought under the limit."
+msgstr "دا خدمت هم ځنډول شوی دی ځکه چې د دې .htaccess دوتنه د اندازې له حده زیاته شوې ده، نو ستاسو د خپل ځنډ لیرې کول به دا بېرته فعال نه کړي. کله چې دا دوتنه د حد څخه کمه شي، دا په خپله بېرته فعالېږي."
+
+#: includes/class-client.php:167
+msgid "This service is also suspended for an unpaid payment request on the account it belongs to, so releasing your own hold would not bring it back. It comes back on its own once that invoice is paid."
+msgstr "دا خدمت په هغه حساب کې د نا ادا شوې تادیې غوښتنې له امله هم ځنډول شوی چې ورسره تړاو لري، نو ستاسو د خپل ځنډ لیرې کول به دا بېرته فعال نه کړي. کله چې هغه رسید تادیه شي نو دا به پخپله بېرته فعال شي."
+
+#: includes/class-client.php:169
+msgid "This service is not on a hold you placed, so it cannot be released here. If it is suspended, it was suspended by our abuse team and only they can return it to service."
+msgstr "دا خدمت ستاسو لخوا په لګول شوي ځنډ کې نه دی، نو دلته نشي خوشې کیدی. که دا وځنډول شي، دا زموږ د ناوړه ګټې اخیستنې ټیم لخوا ځنډول شوی او یوازې دوی کولی شي دا بیرته خدمت ته راولي."
+
+#. translators: %d: number of days the reseller plan has been over its fair use.
+#: includes/class-client.php:176
+#, php-format
+msgid "Your reseller plan has been over its fair-use storage or visits for more than %d days, so new sites cannot be added. Existing sites stay online. Move up a tier to add sites again."
+msgstr "ستاسو د بیا پلورونکي پلان له %d ورځو څخه ډیر د خپل عادلانه کارونې زېرمتون یا لیدنو څخه زیات شوی، نو نوي سایټونه نشي اضافه کیدی. شته سایټونه آنلاین پاتې کیږي. د سایټونو بیا اضافه کولو لپاره لوړې کچې ته لاړ شئ."
+
+#: includes/class-client.php:180
+msgid "The organisation that manages this hosting cannot add new sites at the moment. Ask them to add capacity."
+msgstr "هغه سازمان چې دا کوربه توب اداره کوي دا مهال نوي سایټونه نشي اضافه کولی. له هغوی څخه وغواړئ چې ظرفیت لوړ کړي."
+
+#: includes/class-client.php:182
+msgid "You have used every client account your reseller plan includes. Move to a larger reseller plan under Billing to add more."
+msgstr "تاسو د پیرودونکي هر حساب کارولی دی چې ستاسو د بیا پلورونکي پلان کې شامل دی. د نورو اضافه کولو لپاره تر بلینګ لاندې لوی بیا پلورونکي پلان ته لاړ شئ."
+
+#: includes/class-client.php:184
+msgid "Your reseller trial includes one client account. Choose a reseller plan under Billing to add more."
+msgstr "ستاسو د بیا پلورونکي ازمایښت کې د پیرودونکي یو حساب شامل دی. د نورو اضافه کولو لپاره تر بلینګ لاندې د بیا پلورونکي پلان وټاکئ."
+
+#: includes/class-client.php:186
+msgid "Your reseller trial has ended, so no new client accounts can be added. Your existing client accounts are kept. Choose a reseller plan under Billing to add more."
+msgstr "ستاسو د بیا پلورونکي ازمایښتي موده پای ته رسېدلې، نو د نوي پېرودونکي حسابونه نه شي اضافه کېدای. ستاسو د پېرودونکي شته حسابونه ساتل کېږي. د نورو اضافه کولو لپاره د بلینګ لاندې د بیا پلورونکي پلان وټاکئ."
+
+#: includes/class-client.php:188
+msgid "Client accounts come with the agency and reseller plans, and your plan does not include them. Choose an agency plan, or apply to resell, to add client accounts. Nothing has been created."
+msgstr "د پېرودونکي حسابونه د استازولۍ او بیا پلورونکي له پلانونو سره راځي، او ستاسو په پلان کې شامل نه دي. د پېرودونکي حسابونو اضافه کولو لپاره د استازولۍ پلان وټاکئ، یا د بیا پلورلو غوښتنه وکړئ. هیڅ نه دي جوړ شوي."
+
+#: includes/class-client.php:190
+msgid "This needs a paid reseller plan. Your trial includes the reseller panel, branding and one client account. Choose a reseller plan under Billing."
+msgstr "دا یو تادیه شوي د بیا پلورونکي پلان ته اړتیا لري. ستاسو په ازمایښت کې د بیا پلورونکي پینل، برانډینګ او د یوه پېرودونکي حساب شامل دي. د بلینګ لاندې د بیا پلورونکي پلان وټاکئ."
+
 #. translators: %d: HTTP status code returned by the hosting API.
-#: includes/class-client.php:179
+#: includes/class-client.php:271
 #, php-format
 msgid "The hosting platform answered with status %d."
 msgstr "د کوربه توب پلاتفورم د %d حالت سره ځواب ورکړ."
@@ -543,101 +629,101 @@ msgstr "نوی محصول د Zinn® بسته نه لري، نو پلان په Zi
 msgid "Hosting plan changed on Zinn® to %s."
 msgstr "په Zinn® کې د کوربه توب پلان %s ته بدل شو."
 
-#: includes/class-woocommerce-provisioning.php:126
+#: includes/class-woocommerce-provisioning.php:140
 msgid "No Zinn® API key is configured, so nothing was provisioned."
 msgstr "د Zinn® API هیڅ کلیمه نه ده تنظیم شوې، نو هیڅ شی چمتو نه شو."
 
-#: includes/class-woocommerce-provisioning.php:143
-msgid "This order did not include a domain name, so there was nothing to provision."
-msgstr "په دې سپارښتنه کې د ډومین نوم شامل نه و، نو د چمتو کولو لپاره څه نه وو."
-
 #. translators: 1: domain name, 2: hosting service id.
-#: includes/class-woocommerce-provisioning.php:171
+#: includes/class-woocommerce-provisioning.php:181
 #, php-format
 msgid "Zinn® hosting provisioned for %1$s (service %2$s)."
 msgstr "د %1$s لپاره Zinn® کوربه توب چمتو شو (خدمت %2$s)."
 
+#: includes/class-woocommerce-provisioning.php:252
+msgid "This order did not include a domain name, so there was nothing to provision."
+msgstr "په دې سپارښتنه کې د ډومین نوم شامل نه و، نو د چمتو کولو لپاره څه نه وو."
+
 #. translators: %s: the package (plan code) set on the product.
-#: includes/class-woocommerce-provisioning.php:229
+#: includes/class-woocommerce-provisioning.php:374
 #, php-format
 msgid "The hosting platform did not put the client on package \"%s\", so no site was created."
 msgstr "د کوربه توب پلاتفورم پیرودونکی په \"%s\" بسته کې ځای پرځای نه کړ، نو هیڅ سایټ جوړ نه شو."
 
-#: includes/class-woocommerce-provisioning.php:244
+#: includes/class-woocommerce-provisioning.php:389
 msgid "The hosting platform did not return a site."
 msgstr "د کوربه توب پلاتفورم هیڅ سایټ بیرته راستون نه کړ."
 
-#: includes/class-woocommerce-provisioning.php:295
+#: includes/class-woocommerce-provisioning.php:440
 msgid "This hosting product has no Zinn® package, so nothing was provisioned and no client account was created. Choose a package in the product's Inventory tab, then set the order back to Processing."
 msgstr "دغه کوربه‌توب محصول هېڅ Zinn® کڅوړه نه لري، نو ځکه هېڅ شی نه دي چمتو شوي او د پېرودونکي هېڅ حساب نه دی جوړ شوی. د محصول په د موجودي په ټب کې یوه کڅوړه وټاکئ، بیا فرمایش بېرته تر پروسس لاندې ته وټاکئ."
 
-#: includes/class-woocommerce-provisioning.php:347
+#: includes/class-woocommerce-provisioning.php:492
 msgid "The hosting platform did not return a client account."
 msgstr "د کوربه توب پلاتفورم د پیرودونکي کوم حساب بیرته نه کړ."
 
 #. translators: %s: the reason provisioning failed.
-#: includes/class-woocommerce-provisioning.php:452
+#: includes/class-woocommerce-provisioning.php:601
 #, php-format
 msgid "Zinn® hosting was NOT provisioned: %s"
 msgstr "د Zinn® کوربه توب چمتو نه شو: %s"
 
-#: includes/class-woocommerce-provisioning.php:468
+#: includes/class-woocommerce-provisioning.php:617
 msgid "Zinn® product line"
 msgstr "د Zinn® د تولیداتو لړۍ"
 
-#: includes/class-woocommerce-provisioning.php:469
+#: includes/class-woocommerce-provisioning.php:618
 msgid "The Zinn® product line to provision when this product is bought. Leave blank to use the default from the plugin settings."
 msgstr "د Zinn® د تولید لړۍ چې کله دا محصول وپېرل شي چمتو کېږي. د پلګ ان د تنظیماتو څخه د ډیفالټ کارولو لپاره یې خالي پرېږدئ."
 
-#: includes/class-woocommerce-provisioning.php:481
+#: includes/class-woocommerce-provisioning.php:630
 msgid "Zinn® stack"
 msgstr "د Zinn® سټیک"
 
-#: includes/class-woocommerce-provisioning.php:482
+#: includes/class-woocommerce-provisioning.php:631
 msgid "What the site is built on. WordPress unless you choose otherwise."
 msgstr "هغه څه چې سایټ پرې جوړ شوی دی. WordPress تر هغه چې تاسو بل څه غوره نه کړئ."
 
-#: includes/class-woocommerce-provisioning.php:489
+#: includes/class-woocommerce-provisioning.php:638
 msgid "Required for hosting: the package your client is put on. It sets their allowances and the line on your wholesale statement. An order for a product with no package is not provisioned."
 msgstr "د کوربه توب لپاره اړین: هغه بسته چې ستاسو پېرودونکی ورته ټاکل شوی دی. دا د هغوی تخصیصات او ستاسو د عمده پلور په صورت حساب کې کرښه ټاکي. د هغې محصول لپاره امر چې بسته ونه لري نه چمتو کېږي."
 
-#: includes/class-woocommerce-provisioning.php:496
+#: includes/class-woocommerce-provisioning.php:645
 msgid "Zinn® package (plan code)"
 msgstr "د Zinn® کڅوړه (د پلان کوډ)"
 
-#: includes/class-woocommerce-provisioning.php:505
+#: includes/class-woocommerce-provisioning.php:654
 msgid "Zinn® package"
 msgstr "د Zinn® کڅوړه"
 
-#: includes/class-woocommerce-provisioning.php:508
+#: includes/class-woocommerce-provisioning.php:657
 msgid "Choose a package"
 msgstr "یوه بسته وټاکئ"
 
-#: includes/class-woocommerce-provisioning.php:516
+#: includes/class-woocommerce-provisioning.php:665
 msgid "Zinn® billing interval"
 msgstr "د Zinn® د بلینګ وقفه"
 
-#: includes/class-woocommerce-provisioning.php:517
+#: includes/class-woocommerce-provisioning.php:666
 msgid "How often the client's line appears on your wholesale statement."
 msgstr "د پیرودونکي کرښه څو ځله ستاسو د عمده پلور په بیان کې څرګندیږي."
 
-#: includes/class-woocommerce-provisioning.php:520
+#: includes/class-woocommerce-provisioning.php:669
 msgid "Monthly"
 msgstr "میاشتنی"
 
-#: includes/class-woocommerce-provisioning.php:521
+#: includes/class-woocommerce-provisioning.php:670
 msgid "Annual"
 msgstr "کلنی"
 
-#: includes/class-woocommerce-provisioning.php:586
+#: includes/class-woocommerce-provisioning.php:735
 msgid "Zinn® hosting"
 msgstr "د Zinn® کوربه توب"
 
-#: includes/class-woocommerce-provisioning.php:610
+#: includes/class-woocommerce-provisioning.php:759
 msgid "Service id"
 msgstr "د خدمت پېژند"
 
-#: includes/class-woocommerce-provisioning.php:617
+#: includes/class-woocommerce-provisioning.php:767
 msgid "Nothing provisioned for this order."
 msgstr "د دې فرمایش لپاره هیڅ شی نه دي چمتو شوي."
 

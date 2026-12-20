@@ -34,8 +34,94 @@ msgstr "Neil Lock — CEO, Zinn Digital® Ltd"
 msgid "https://zinndigital.com"
 msgstr "https://zinndigital.com"
 
+#: includes/class-checkout-domain.php:130
+msgid "Domain for this hosting"
+msgstr "Domaine pour cet hébergement"
+
+#: includes/class-checkout-domain.php:131
+msgid "required"
+msgstr "obligatoire"
+
+#: includes/class-checkout-domain.php:134
+msgid "example.com"
+msgstr "example.com"
+
+#: includes/class-checkout-domain.php:135
+msgid "The website address this hosting is for. You can point the domain at us after you order."
+msgstr "L’adresse du site web auquel cet hébergement est destiné. Vous pouvez faire pointer le domaine vers nous après votre commande."
+
+#: includes/class-checkout-domain.php:162
+msgid "Please enter the domain this hosting is for, such as example.com."
+msgstr "Veuillez saisir le domaine auquel cet hébergement est destiné, par exemple example.com."
+
+#: includes/class-checkout-domain.php:197
+msgid "Domain"
+msgstr "Domaine"
+
+#: includes/class-checkout-domain.php:241
+msgid "Choose domain"
+msgstr "Choisir un domaine"
+
+#: includes/class-client.php:157
+msgid "This service cannot be returned to use from its current state."
+msgstr "Ce service ne peut pas être remis en service depuis son état actuel."
+
+#: includes/class-client.php:159
+msgid "This service cannot be suspended from its current state. It may already be suspended, still being set up, or held by our abuse team."
+msgstr "Ce service ne peut pas être suspendu depuis son état actuel. Il est peut-être déjà suspendu, en cours de configuration ou retenu par notre équipe chargée des abus."
+
+#: includes/class-client.php:161
+msgid "This service is also being held by our abuse team, so releasing your own hold would not bring it back. Please contact support to have that reviewed."
+msgstr "Ce service est également suspendu par notre équipe chargée des abus, donc la levée de votre propre suspension ne le rétablira pas. Veuillez contacter l’assistance pour demander un examen."
+
+#: includes/class-client.php:163
+msgid "The account this service belongs to is also restricted by our team, so releasing your own hold would not bring it back. Please contact support to have that reviewed."
+msgstr "Le compte auquel ce service appartient est également restreint par notre équipe, donc lever votre propre blocage ne le rétablira pas. Veuillez contacter l’assistance pour demander un réexamen."
+
+#: includes/class-client.php:165
+msgid "This service is also suspended because its .htaccess file grew over the size limit, so releasing your own hold would not bring it back. It comes back on its own once that file is brought under the limit."
+msgstr "Ce service est également suspendu car son fichier .htaccess a dépassé la limite de taille, par conséquent la levée de votre propre suspension ne le rétablira pas. Il se rétablit de lui-même dès que ce fichier repasse sous la limite."
+
+#: includes/class-client.php:167
+msgid "This service is also suspended for an unpaid payment request on the account it belongs to, so releasing your own hold would not bring it back. It comes back on its own once that invoice is paid."
+msgstr "Ce service est également suspendu en raison d’une demande de paiement impayée sur le compte auquel il appartient, par conséquent, lever votre propre suspension ne le rétablira pas. Il sera automatiquement rétabli une fois cette facture payée."
+
+#: includes/class-client.php:169
+msgid "This service is not on a hold you placed, so it cannot be released here. If it is suspended, it was suspended by our abuse team and only they can return it to service."
+msgstr "Ce service ne fait pas l’objet d’une suspension que vous avez appliquée, il ne peut donc pas être libéré ici. S’il est suspendu, il a été suspendu par notre équipe chargée des abus et elle seule peut le remettre en service."
+
+#. translators: %d: number of days the reseller plan has been over its fair use.
+#: includes/class-client.php:176
+#, php-format
+msgid "Your reseller plan has been over its fair-use storage or visits for more than %d days, so new sites cannot be added. Existing sites stay online. Move up a tier to add sites again."
+msgstr "Votre formule revendeur a dépassé son stockage ou ses visites d’utilisation équitable depuis plus de %d jours, de sorte que de nouveaux sites ne peuvent pas être ajoutés. Les sites existants restent en ligne. Passez au niveau supérieur pour ajouter à nouveau des sites."
+
+#: includes/class-client.php:180
+msgid "The organisation that manages this hosting cannot add new sites at the moment. Ask them to add capacity."
+msgstr "L’organisation qui gère cet hébergement ne peut pas ajouter de nouveaux sites pour le moment. Demandez-lui d’ajouter de la capacité."
+
+#: includes/class-client.php:182
+msgid "You have used every client account your reseller plan includes. Move to a larger reseller plan under Billing to add more."
+msgstr "Vous avez utilisé chaque compte client inclus dans votre formule revendeur. Passez à une formule revendeur supérieure sous Facturation pour en ajouter d’autres."
+
+#: includes/class-client.php:184
+msgid "Your reseller trial includes one client account. Choose a reseller plan under Billing to add more."
+msgstr "Votre période d’essai revendeur comprend un compte client. Choisissez une formule revendeur sous Facturation pour en ajouter davantage."
+
+#: includes/class-client.php:186
+msgid "Your reseller trial has ended, so no new client accounts can be added. Your existing client accounts are kept. Choose a reseller plan under Billing to add more."
+msgstr "Votre période d’essai de revendeur a pris fin, aucun nouveau compte de client ne peut donc être ajouté. Vos comptes de client existants sont conservés. Choisissez une formule de revendeur sous Facturation pour en ajouter davantage."
+
+#: includes/class-client.php:188
+msgid "Client accounts come with the agency and reseller plans, and your plan does not include them. Choose an agency plan, or apply to resell, to add client accounts. Nothing has been created."
+msgstr "Les comptes de client sont inclus dans les formules agence et revendeur, et votre formule ne les inclut pas. Choisissez une formule agence ou postulez pour devenir revendeur afin d’ajouter des comptes de client. Rien n’a été créé."
+
+#: includes/class-client.php:190
+msgid "This needs a paid reseller plan. Your trial includes the reseller panel, branding and one client account. Choose a reseller plan under Billing."
+msgstr "Cela nécessite une formule revendeur payante. Votre essai comprend le panneau revendeur, l’image de marque et un compte client. Choisissez une formule revendeur sous Facturation."
+
 #. translators: %d: HTTP status code returned by the hosting API.
-#: includes/class-client.php:179
+#: includes/class-client.php:271
 #, php-format
 msgid "The hosting platform answered with status %d."
 msgstr "La plateforme d’hébergement a répondu avec le statut %d."
@@ -546,101 +632,101 @@ msgstr "Le nouveau produit n’a pas de paquet Zinn®, la formule n’a donc pas
 msgid "Hosting plan changed on Zinn® to %s."
 msgstr "La formule d’hébergement sur Zinn® a été modifiée pour %s."
 
-#: includes/class-woocommerce-provisioning.php:126
+#: includes/class-woocommerce-provisioning.php:140
 msgid "No Zinn® API key is configured, so nothing was provisioned."
 msgstr "Aucune clé d’API Zinn® n’est configurée, rien n’a donc été provisionné."
 
-#: includes/class-woocommerce-provisioning.php:143
-msgid "This order did not include a domain name, so there was nothing to provision."
-msgstr "Cette commande n’incluait aucun nom de domaine, il n’y avait donc rien à provisionner."
-
 #. translators: 1: domain name, 2: hosting service id.
-#: includes/class-woocommerce-provisioning.php:171
+#: includes/class-woocommerce-provisioning.php:181
 #, php-format
 msgid "Zinn® hosting provisioned for %1$s (service %2$s)."
 msgstr "Hébergement Zinn® provisionné pour %1$s (service %2$s)."
 
+#: includes/class-woocommerce-provisioning.php:252
+msgid "This order did not include a domain name, so there was nothing to provision."
+msgstr "Cette commande n’incluait aucun nom de domaine, il n’y avait donc rien à provisionner."
+
 #. translators: %s: the package (plan code) set on the product.
-#: includes/class-woocommerce-provisioning.php:229
+#: includes/class-woocommerce-provisioning.php:374
 #, php-format
 msgid "The hosting platform did not put the client on package \"%s\", so no site was created."
 msgstr "La plateforme d’hébergement n’a pas placé le client sur le pack « %s », aucun site n’a donc été créé."
 
-#: includes/class-woocommerce-provisioning.php:244
+#: includes/class-woocommerce-provisioning.php:389
 msgid "The hosting platform did not return a site."
 msgstr "La plateforme d’hébergement n’a renvoyé aucun site."
 
-#: includes/class-woocommerce-provisioning.php:295
+#: includes/class-woocommerce-provisioning.php:440
 msgid "This hosting product has no Zinn® package, so nothing was provisioned and no client account was created. Choose a package in the product's Inventory tab, then set the order back to Processing."
 msgstr "Ce produit d’hébergement ne comporte aucun pack Zinn®, rien n’a donc été provisionné et aucun compte client n’a été créé. Choisissez un pack dans l’onglet Inventaire du produit, puis remettez la commande sur En cours."
 
-#: includes/class-woocommerce-provisioning.php:347
+#: includes/class-woocommerce-provisioning.php:492
 msgid "The hosting platform did not return a client account."
 msgstr "La plateforme d’hébergement n’a renvoyé aucun compte client."
 
 #. translators: %s: the reason provisioning failed.
-#: includes/class-woocommerce-provisioning.php:452
+#: includes/class-woocommerce-provisioning.php:601
 #, php-format
 msgid "Zinn® hosting was NOT provisioned: %s"
 msgstr "L’hébergement Zinn® n’a PAS été provisionné : %s"
 
-#: includes/class-woocommerce-provisioning.php:468
+#: includes/class-woocommerce-provisioning.php:617
 msgid "Zinn® product line"
 msgstr "Gamme de produits Zinn®"
 
-#: includes/class-woocommerce-provisioning.php:469
+#: includes/class-woocommerce-provisioning.php:618
 msgid "The Zinn® product line to provision when this product is bought. Leave blank to use the default from the plugin settings."
 msgstr "La gamme de produits Zinn® à provisionner lorsque ce produit est acheté. Laissez vide pour utiliser la valeur par défaut des réglages de l’extension."
 
-#: includes/class-woocommerce-provisioning.php:481
+#: includes/class-woocommerce-provisioning.php:630
 msgid "Zinn® stack"
 msgstr "Pile Zinn®"
 
-#: includes/class-woocommerce-provisioning.php:482
+#: includes/class-woocommerce-provisioning.php:631
 msgid "What the site is built on. WordPress unless you choose otherwise."
 msgstr "Ce sur quoi le site est conçu. WordPress, sauf si vous choisissez une autre option."
 
-#: includes/class-woocommerce-provisioning.php:489
+#: includes/class-woocommerce-provisioning.php:638
 msgid "Required for hosting: the package your client is put on. It sets their allowances and the line on your wholesale statement. An order for a product with no package is not provisioned."
 msgstr "Requis pour l’hébergement : le pack attribué à votre client. Il définit ses quotas et la ligne sur votre relevé de vente en gros. Une commande pour un produit sans pack n’est pas provisionnée."
 
-#: includes/class-woocommerce-provisioning.php:496
+#: includes/class-woocommerce-provisioning.php:645
 msgid "Zinn® package (plan code)"
 msgstr "Pack Zinn® (code du forfait)"
 
-#: includes/class-woocommerce-provisioning.php:505
+#: includes/class-woocommerce-provisioning.php:654
 msgid "Zinn® package"
 msgstr "Pack Zinn®"
 
-#: includes/class-woocommerce-provisioning.php:508
+#: includes/class-woocommerce-provisioning.php:657
 msgid "Choose a package"
 msgstr "Choisissez un forfait"
 
-#: includes/class-woocommerce-provisioning.php:516
+#: includes/class-woocommerce-provisioning.php:665
 msgid "Zinn® billing interval"
 msgstr "Intervalle de facturation Zinn®"
 
-#: includes/class-woocommerce-provisioning.php:517
+#: includes/class-woocommerce-provisioning.php:666
 msgid "How often the client's line appears on your wholesale statement."
 msgstr "La fréquence à laquelle la ligne du client apparaît sur votre relevé de vente en gros."
 
-#: includes/class-woocommerce-provisioning.php:520
+#: includes/class-woocommerce-provisioning.php:669
 msgid "Monthly"
 msgstr "Mensuel"
 
-#: includes/class-woocommerce-provisioning.php:521
+#: includes/class-woocommerce-provisioning.php:670
 msgid "Annual"
 msgstr "Annuel"
 
-#: includes/class-woocommerce-provisioning.php:586
+#: includes/class-woocommerce-provisioning.php:735
 msgid "Zinn® hosting"
 msgstr "Hébergement Zinn®"
 
-#: includes/class-woocommerce-provisioning.php:610
+#: includes/class-woocommerce-provisioning.php:759
 msgid "Service id"
 msgstr "Identifiant du service"
 
-#: includes/class-woocommerce-provisioning.php:617
+#: includes/class-woocommerce-provisioning.php:767
 msgid "Nothing provisioned for this order."
 msgstr "Rien n’a été provisionné pour cette commande."
 

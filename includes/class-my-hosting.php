@@ -372,8 +372,8 @@ class My_Hosting {
 		if ( 0 !== strcasecmp( trim( (string) $order->get_billing_email() ), trim( $email ) ) ) {
 			return false;
 		}
-		$site = (string) $order->get_meta( WooCommerce_Provisioning::ORDER_SITE_META );
-		return '' !== $site && ! in_array( $site, $owned, true );
+		// Any one of the order's sites (one per hosting line) not yet in the account.
+		return array() !== array_diff( WooCommerce_Provisioning::order_site_ids( $order ), $owned );
 	}
 
 	/**
@@ -482,12 +482,14 @@ class My_Hosting {
 			if ( ! $order || ! self::order_is_claimable( $order, $email, Panel_Link::services_for( $user_id ) ) ) {
 				continue;
 			}
-			$site = (string) $order->get_meta( WooCommerce_Provisioning::ORDER_SITE_META );
-			$org  = (string) $order->get_meta( WooCommerce_Provisioning::ORDER_ORG_META );
+			$sites = WooCommerce_Provisioning::order_site_ids( $order );
+			$org   = (string) $order->get_meta( WooCommerce_Provisioning::ORDER_ORG_META );
 			$order->set_customer_id( $user_id );
 			$order->add_order_note( __( 'The customer confirmed by email that this guest order is theirs; it is now in their account.', 'zinn-reseller' ) );
 			$order->save();
-			Panel_Link::link( $user_id, $site );
+			foreach ( $sites as $site ) {
+				Panel_Link::link( $user_id, $site );
+			}
 			// Later orders from this account reuse the client account the first claimed order
 			// made, so the customer stays ONE client on the platform from here on.
 			if ( '' !== $org && '' === (string) get_user_meta( $user_id, WooCommerce_Provisioning::USER_ORG_META, true ) ) {

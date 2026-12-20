@@ -11,6 +11,7 @@ defined( 'ABSPATH' ) || exit;
 
 // phpcs:disable WordPress.Arrays.ArrayDeclarationSpacing,WordPress.Arrays.MultipleStatementAlignment -- generated data.
 return array(
+	'Zinn\\Reseller\\Checkout_Domain' => 'includes/class-checkout-domain.php',
 	'Zinn\\Reseller\\Client' => 'includes/class-client.php',
 	'Zinn\\Reseller\\Domain_Search' => 'includes/class-domain-search.php',
 	'Zinn\\Reseller\\Mcp\\Abilities' => 'includes/mcp/class-abilities.php',

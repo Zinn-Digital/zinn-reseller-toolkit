@@ -34,8 +34,94 @@ msgstr "Neil Lock — CEO, Zinn Digital® Ltd"
 msgid "https://zinndigital.com"
 msgstr "https://zinndigital.com"
 
+#: includes/class-checkout-domain.php:130
+msgid "Domain for this hosting"
+msgstr "Kikoa kwa ajili ya upangishaji huu"
+
+#: includes/class-checkout-domain.php:131
+msgid "required"
+msgstr "inahitajika"
+
+#: includes/class-checkout-domain.php:134
+msgid "example.com"
+msgstr "example.com"
+
+#: includes/class-checkout-domain.php:135
+msgid "The website address this hosting is for. You can point the domain at us after you order."
+msgstr "Anwani ya tovuti ambayo upangishaji huu umekusudiwa. Unaweza kuelekeza kikoa kwetu baada ya kuagiza."
+
+#: includes/class-checkout-domain.php:162
+msgid "Please enter the domain this hosting is for, such as example.com."
+msgstr "Tafadhali weka kikoa ambacho upangishaji huu unakilenga, kama vile example.com."
+
+#: includes/class-checkout-domain.php:197
+msgid "Domain"
+msgstr "Kikoa"
+
+#: includes/class-checkout-domain.php:241
+msgid "Choose domain"
+msgstr "Chagua kikoa"
+
+#: includes/class-client.php:157
+msgid "This service cannot be returned to use from its current state."
+msgstr "Huduma hii haiwezi kurejeshwa katika matumizi kutoka hali yake ya sasa."
+
+#: includes/class-client.php:159
+msgid "This service cannot be suspended from its current state. It may already be suspended, still being set up, or held by our abuse team."
+msgstr "Huduma hii haiwezi kusimamishwa kutoka kwa hali yake ya sasa. Huenda tayari imesimamishwa, bado inawekwa, au imeshikiliwa na timu yetu ya unyanyasaji."
+
+#: includes/class-client.php:161
+msgid "This service is also being held by our abuse team, so releasing your own hold would not bring it back. Please contact support to have that reviewed."
+msgstr "Huduma hii pia imezuiliwa na timu yetu ya unyanyasaji, kwa hivyo kuondoa kizuizi chako mwenyewe hakutairudisha. Tafadhali wasiliana na usaidizi ili hilo likaguliwe."
+
+#: includes/class-client.php:163
+msgid "The account this service belongs to is also restricted by our team, so releasing your own hold would not bring it back. Please contact support to have that reviewed."
+msgstr "Akaunti ambayo huduma hii inamiliki pia imewekewa vikwazo na timu yetu, kwa hivyo kuondoa kizuizi chako hakutairudisha. Tafadhali wasiliana na usaidizi ili hilo likaguliwe."
+
+#: includes/class-client.php:165
+msgid "This service is also suspended because its .htaccess file grew over the size limit, so releasing your own hold would not bring it back. It comes back on its own once that file is brought under the limit."
+msgstr "Huduma hii pia imesimamishwa kwa sababu faili yake ya .htaccess ilizidi kikomo cha ukubwa, kwa hivyo kuondoa kizuizi chako mwenyewe hakutairudisha. Inarudi yenyewe pindi faili hilo linapopunguzwa chini ya kikomo."
+
+#: includes/class-client.php:167
+msgid "This service is also suspended for an unpaid payment request on the account it belongs to, so releasing your own hold would not bring it back. It comes back on its own once that invoice is paid."
+msgstr "Huduma hii pia imesimamishwa kwa sababu ya ombi la malipo ambalo halijalipwa kwenye akaunti inakomilikiwa, kwa hivyo kuondoa kizuizi chako hakutairudisha. Inarudi yenyewe pindi ankara hiyo itakapolipwa."
+
+#: includes/class-client.php:169
+msgid "This service is not on a hold you placed, so it cannot be released here. If it is suspended, it was suspended by our abuse team and only they can return it to service."
+msgstr "Huduma hii haiko kwenye kizuizi ulichoweka wewe, kwa hivyo haiwezi kuachiliwa hapa. Ikiwa imesimamishwa, ilisimamishwa na timu yetu ya unyanyasaji na ni wao pekee wanaoweza kuirejesha kwenye huduma."
+
+#. translators: %d: number of days the reseller plan has been over its fair use.
+#: includes/class-client.php:176
+#, php-format
+msgid "Your reseller plan has been over its fair-use storage or visits for more than %d days, so new sites cannot be added. Existing sites stay online. Move up a tier to add sites again."
+msgstr "Mpango wako wa muuzaji tena umezidi hifadhi ya matumizi ya haki au matembezi kwa zaidi ya siku %d, kwa hivyo tovuti mpya haziwezi kuongezwa. Tovuti zilizopo zitaendelea kupatikana mtandaoni. Pandisha daraja ili kuongeza tovuti tena."
+
+#: includes/class-client.php:180
+msgid "The organisation that manages this hosting cannot add new sites at the moment. Ask them to add capacity."
+msgstr "Shirika linalosimamia upangishaji huu haliwezi kuongeza tovuti mpya kwa sasa. Waombe waongeze uwezo."
+
+#: includes/class-client.php:182
+msgid "You have used every client account your reseller plan includes. Move to a larger reseller plan under Billing to add more."
+msgstr "Umetumia kila akaunti ya mteja inayojumuishwa na mpango wako wa muuzaji tena. Hamia kwenye mpango mkubwa zaidi wa muuzaji tena chini ya Malipo ili kuongeza zaidi."
+
+#: includes/class-client.php:184
+msgid "Your reseller trial includes one client account. Choose a reseller plan under Billing to add more."
+msgstr "Jaribio lako la muuzaji tena linajumuisha akaunti moja ya mteja. Chagua mpango wa muuzaji tena chini ya Malipo ili kuongeza zaidi."
+
+#: includes/class-client.php:186
+msgid "Your reseller trial has ended, so no new client accounts can be added. Your existing client accounts are kept. Choose a reseller plan under Billing to add more."
+msgstr "Jaribio lako la muuzaji tena limekwisha, kwa hivyo akaunti mpya za mteja haziwezi kuongezwa. Akaunti zako zilizopo za mteja zimehifadhiwa. Chagua mpango wa muuzaji tena chini ya Malipo ili kuongeza zaidi."
+
+#: includes/class-client.php:188
+msgid "Client accounts come with the agency and reseller plans, and your plan does not include them. Choose an agency plan, or apply to resell, to add client accounts. Nothing has been created."
+msgstr "Akaunti za wateja huja na vifurushi vya wakala na muuzaji tena, na mpango wako huzijumuishi. Chagua mpango wa wakala, au tuma ombi la kuuza tena, ili kuongeza akaunti za wateja. Hakuna kilichoundwa."
+
+#: includes/class-client.php:190
+msgid "This needs a paid reseller plan. Your trial includes the reseller panel, branding and one client account. Choose a reseller plan under Billing."
+msgstr "Hii inahitaji mpango wa muuzaji tena unaolipiwa. Jaribio lako linajumuisha paneli ya muuzaji tena, chapa na akaunti moja ya mteja. Chagua mpango wa muuzaji tena chini ya Malipo."
+
 #. translators: %d: HTTP status code returned by the hosting API.
-#: includes/class-client.php:179
+#: includes/class-client.php:271
 #, php-format
 msgid "The hosting platform answered with status %d."
 msgstr "Jukwaa la upangishaji lilijibu kwa hali ya %d."
@@ -543,101 +629,101 @@ msgstr "Bidhaa mpya haina kifurushi cha Zinn®, kwa hivyo mpango haukubadilishwa
 msgid "Hosting plan changed on Zinn® to %s."
 msgstr "Mpango wa upangishaji kwenye Zinn® umebadilishwa kuwa %s."
 
-#: includes/class-woocommerce-provisioning.php:126
+#: includes/class-woocommerce-provisioning.php:140
 msgid "No Zinn® API key is configured, so nothing was provisioned."
 msgstr "Hakuna ufunguo wa API wa Zinn® uliosanidiwa, kwa hivyo hakuna kilichoandaliwa."
 
-#: includes/class-woocommerce-provisioning.php:143
-msgid "This order did not include a domain name, so there was nothing to provision."
-msgstr "Agizo hili halikujumuisha jina la kikoa, kwa hivyo hapakuwa na chochote cha kuandaa."
-
 #. translators: 1: domain name, 2: hosting service id.
-#: includes/class-woocommerce-provisioning.php:171
+#: includes/class-woocommerce-provisioning.php:181
 #, php-format
 msgid "Zinn® hosting provisioned for %1$s (service %2$s)."
 msgstr "Upangishaji wa Zinn® umetolewa kwa ajili ya %1$s (huduma %2$s)."
 
+#: includes/class-woocommerce-provisioning.php:252
+msgid "This order did not include a domain name, so there was nothing to provision."
+msgstr "Agizo hili halikujumuisha jina la kikoa, kwa hivyo hapakuwa na chochote cha kuandaa."
+
 #. translators: %s: the package (plan code) set on the product.
-#: includes/class-woocommerce-provisioning.php:229
+#: includes/class-woocommerce-provisioning.php:374
 #, php-format
 msgid "The hosting platform did not put the client on package \"%s\", so no site was created."
 msgstr "Jukwaa la upangishaji halikumweka mteja kwenye kifurushi \"%s\", kwa hivyo hakuna tovuti iliyoundwa."
 
-#: includes/class-woocommerce-provisioning.php:244
+#: includes/class-woocommerce-provisioning.php:389
 msgid "The hosting platform did not return a site."
 msgstr "Jukwaa la upangishaji halikurudisha tovuti."
 
-#: includes/class-woocommerce-provisioning.php:295
+#: includes/class-woocommerce-provisioning.php:440
 msgid "This hosting product has no Zinn® package, so nothing was provisioned and no client account was created. Choose a package in the product's Inventory tab, then set the order back to Processing."
 msgstr "Bidhaa hii ya upangishaji haina kifurushi cha Zinn®, kwa hivyo hakuna kilichoandaliwa na hakuna akaunti ya mteja iliyoundwa. Chagua kifurushi katika kichupo cha Bidhaa cha Orodha, kisha uweke agizo tena liwe Linachakatwa."
 
-#: includes/class-woocommerce-provisioning.php:347
+#: includes/class-woocommerce-provisioning.php:492
 msgid "The hosting platform did not return a client account."
 msgstr "Jukwaa la upangishaji halikurudisha akaunti ya mteja."
 
 #. translators: %s: the reason provisioning failed.
-#: includes/class-woocommerce-provisioning.php:452
+#: includes/class-woocommerce-provisioning.php:601
 #, php-format
 msgid "Zinn® hosting was NOT provisioned: %s"
 msgstr "Upangishaji wa Zinn® HAUJATAYARISHWA: %s"
 
-#: includes/class-woocommerce-provisioning.php:468
+#: includes/class-woocommerce-provisioning.php:617
 msgid "Zinn® product line"
 msgstr "Mfululizo wa bidhaa za Zinn®"
 
-#: includes/class-woocommerce-provisioning.php:469
+#: includes/class-woocommerce-provisioning.php:618
 msgid "The Zinn® product line to provision when this product is bought. Leave blank to use the default from the plugin settings."
 msgstr "Msururu wa bidhaa za Zinn® utakaotolewa bidhaa hii itakaponunuliwa. Acha wazi ili kutumia chaguomsingi kutoka kwa mipangilio ya programu-jalizi."
 
-#: includes/class-woocommerce-provisioning.php:481
+#: includes/class-woocommerce-provisioning.php:630
 msgid "Zinn® stack"
 msgstr "Rafu ya Zinn®"
 
-#: includes/class-woocommerce-provisioning.php:482
+#: includes/class-woocommerce-provisioning.php:631
 msgid "What the site is built on. WordPress unless you choose otherwise."
 msgstr "Kile tovuti ilivyojengwa juu yake. WordPress isipokuwa ukichagua vinginevyo."
 
-#: includes/class-woocommerce-provisioning.php:489
+#: includes/class-woocommerce-provisioning.php:638
 msgid "Required for hosting: the package your client is put on. It sets their allowances and the line on your wholesale statement. An order for a product with no package is not provisioned."
 msgstr "Inahitajika kwa upangishaji: kifurushi ambacho mteja wako anawekwa. Huweka posho zao na mstari kwenye taarifa yako ya jumla. Agizo la bidhaa isiyo na kifurushi halitekelezwi."
 
-#: includes/class-woocommerce-provisioning.php:496
+#: includes/class-woocommerce-provisioning.php:645
 msgid "Zinn® package (plan code)"
 msgstr "Kifurushi cha Zinn® (msimbo wa mpango)"
 
-#: includes/class-woocommerce-provisioning.php:505
+#: includes/class-woocommerce-provisioning.php:654
 msgid "Zinn® package"
 msgstr "Kifurushi cha Zinn®"
 
-#: includes/class-woocommerce-provisioning.php:508
+#: includes/class-woocommerce-provisioning.php:657
 msgid "Choose a package"
 msgstr "Chagua kifurushi"
 
-#: includes/class-woocommerce-provisioning.php:516
+#: includes/class-woocommerce-provisioning.php:665
 msgid "Zinn® billing interval"
 msgstr "Muda wa kutoa bili wa Zinn®"
 
-#: includes/class-woocommerce-provisioning.php:517
+#: includes/class-woocommerce-provisioning.php:666
 msgid "How often the client's line appears on your wholesale statement."
 msgstr "Ni mara ngapi mstari wa mteja huonekana kwenye taarifa yako ya jumla."
 
-#: includes/class-woocommerce-provisioning.php:520
+#: includes/class-woocommerce-provisioning.php:669
 msgid "Monthly"
 msgstr "Kila mwezi"
 
-#: includes/class-woocommerce-provisioning.php:521
+#: includes/class-woocommerce-provisioning.php:670
 msgid "Annual"
 msgstr "Kila mwaka"
 
-#: includes/class-woocommerce-provisioning.php:586
+#: includes/class-woocommerce-provisioning.php:735
 msgid "Zinn® hosting"
 msgstr "Ukaribishaji wa Zinn®"
 
-#: includes/class-woocommerce-provisioning.php:610
+#: includes/class-woocommerce-provisioning.php:759
 msgid "Service id"
 msgstr "Kitambulisho cha huduma"
 
-#: includes/class-woocommerce-provisioning.php:617
+#: includes/class-woocommerce-provisioning.php:767
 msgid "Nothing provisioned for this order."
 msgstr "Hakuna kilichoandaliwa kwa agizo hili."
 

@@ -34,8 +34,94 @@ msgstr "Neil Lock — CEO, Zinn Digital® Ltd"
 msgid "https://zinndigital.com"
 msgstr "https://zinndigital.com"
 
+#: includes/class-checkout-domain.php:130
+msgid "Domain for this hosting"
+msgstr "Ààyè fún alejo yìí"
+
+#: includes/class-checkout-domain.php:131
+msgid "required"
+msgstr "a nilo"
+
+#: includes/class-checkout-domain.php:134
+msgid "example.com"
+msgstr "example.com"
+
+#: includes/class-checkout-domain.php:135
+msgid "The website address this hosting is for. You can point the domain at us after you order."
+msgstr "Adirẹsi oju opo wẹẹbu ti alejo yii wa fun. O le tọka ààyè si wa lẹhin ti o ba paṣẹ."
+
+#: includes/class-checkout-domain.php:162
+msgid "Please enter the domain this hosting is for, such as example.com."
+msgstr "Jọ̀wọ́ tẹ ààyè tí alejo yìí wà fún wọlé, bíi example.com."
+
+#: includes/class-checkout-domain.php:197
+msgid "Domain"
+msgstr "Ààyè"
+
+#: includes/class-checkout-domain.php:241
+msgid "Choose domain"
+msgstr "Yan ààyè"
+
+#: includes/class-client.php:157
+msgid "This service cannot be returned to use from its current state."
+msgstr "A ko le da iṣẹ́ yìí pada sí lílò lati ipo rẹ̀ lọwọlọwọ."
+
+#: includes/class-client.php:159
+msgid "This service cannot be suspended from its current state. It may already be suspended, still being set up, or held by our abuse team."
+msgstr "A ko le da iṣẹ́ yìí dúró lati ipò rẹ̀ lọ́wọ́lọ́wọ́. Ó lè ti jẹ́ dídádúró tẹ́lẹ̀, ó ṣì ń ṣe àgbékalẹ̀ rẹ̀, tàbí kí àwọn ẹgbẹ́ tó ń rí sí ìlòkulò wa di mú."
+
+#: includes/class-client.php:161
+msgid "This service is also being held by our abuse team, so releasing your own hold would not bring it back. Please contact support to have that reviewed."
+msgstr "Ẹgbẹ́ tó ń bójútó ìlòkulò wa tún ti dádúró iṣẹ́ yìí, nítorí náà mímú ìdádúró tìrẹ kúrò kò ní mú un padà wá. Ẹ jọ̀wọ́ kàn sí ìtìlẹ́yìn kí wọ́n lè ṣàyẹ̀wò rẹ̀."
+
+#: includes/class-client.php:163
+msgid "The account this service belongs to is also restricted by our team, so releasing your own hold would not bring it back. Please contact support to have that reviewed."
+msgstr "Àkánsílẹ̀ tí iṣẹ́ yìí jẹ́ tirẹ̀ náà ni a ti fòfin de láti ọwọ́ ẹgbẹ́ wa, nítorí náà yíyọ ìdúró tirẹ̀ kò ní mú un padà wá. Jọ̀wọ́ kàn sí ìtìlẹ́yìn kí a lè ṣe àtúnyẹ̀wò rẹ̀."
+
+#: includes/class-client.php:165
+msgid "This service is also suspended because its .htaccess file grew over the size limit, so releasing your own hold would not bring it back. It comes back on its own once that file is brought under the limit."
+msgstr "Iṣẹ́ yìí tún ti di dídúró nítorí pé fáìlì .htaccess rẹ̀ ti kọjá ààlà ìwọ̀n, nítorí náà mímú ìdádúró tìrẹ kúrò kò ní mú un padà wá. Yóò padà wá fúnrarẹ̀ ní kété tí a bá mú fáìlì náà wá sí abẹ́ ààlà náà."
+
+#: includes/class-client.php:167
+msgid "This service is also suspended for an unpaid payment request on the account it belongs to, so releasing your own hold would not bring it back. It comes back on its own once that invoice is paid."
+msgstr "A tún ti da iṣẹ́ yìí dúró fún ìbéèrè isanwo tí a kò san lórí àkánsílẹ̀ tí ó jẹ́ ti rẹ̀, nítorí náà yíyọ ìdádúró tirẹ̀ kò ní mú un padà wá. Yóò padà wá fúnra rẹ̀ ní kété tí a bá san iwe-owo yẹn."
+
+#: includes/class-client.php:169
+msgid "This service is not on a hold you placed, so it cannot be released here. If it is suspended, it was suspended by our abuse team and only they can return it to service."
+msgstr "Iṣẹ́ yìí kò sí lábẹ́ ìdádúró tí ẹ fi sí i, nítorí náà a kò lè tú u sílẹ̀ níbí. Tí a bá ti dá a dúró, ẹgbẹ́ tó ń rí sí ìlòkulò wa ló dá a dúró, àwọn nìkan ló sì lè dá a padà sí iṣẹ́."
+
+#. translators: %d: number of days the reseller plan has been over its fair use.
+#: includes/class-client.php:176
+#, php-format
+msgid "Your reseller plan has been over its fair-use storage or visits for more than %d days, so new sites cannot be added. Existing sites stay online. Move up a tier to add sites again."
+msgstr "Ètò olùtúntà yín ti kọjá ibùdó-ìfipamọ́ tàbí àwọn ìbẹ̀wò lílò-ododo rẹ̀ fún ohun tí ó ju %d ọjọ́ lọ, nítorí náà a kò lè fi àwọn ojúlé wẹ́ẹ̀bù tuntun kún un. Àwọn ojúlé wẹ́ẹ̀bù tó wà tẹ́lẹ̀ yóò wà lórí ayélujára. Gbe lọ sí ipele tí ó ga jù bẹ́ẹ̀ lọ láti fi àwọn ojúlé wẹ́ẹ̀bù kún un lẹ́ẹ̀kan síi."
+
+#: includes/class-client.php:180
+msgid "The organisation that manages this hosting cannot add new sites at the moment. Ask them to add capacity."
+msgstr "Àjọ tó ń ṣàkóso alejo yìí kò lè fi àwọn ojúlé wẹ́ẹ̀bù tuntun kún un ní báyìí. Bèèrè lọ́wọ́ wọn láti fi àyè kún un."
+
+#: includes/class-client.php:182
+msgid "You have used every client account your reseller plan includes. Move to a larger reseller plan under Billing to add more."
+msgstr "O ti lo gbogbo àkánsílẹ̀ oníbàárà tí ètò olùtúntà rẹ ní nínú. Yípadà sí ètò olùtúntà tó tóbi síi lábẹ́ Ìsanwó láti fi kún un."
+
+#: includes/class-client.php:184
+msgid "Your reseller trial includes one client account. Choose a reseller plan under Billing to add more."
+msgstr "Ìdánwò olùtúntà rẹ pẹ̀lú àkánsílẹ̀ oníbàárà kan. Yan ètò olùtúntà lábẹ́ Ìsanwó láti fi kún un síi."
+
+#: includes/class-client.php:186
+msgid "Your reseller trial has ended, so no new client accounts can be added. Your existing client accounts are kept. Choose a reseller plan under Billing to add more."
+msgstr "Àkókò ìdánwò olùtúntà yín ti parí, nítorí náà a kò lè fi àwọn àkópọ̀ oníbàárà tuntun kún un. A tọ́jú àwọn àkópọ̀ oníbàárà yín tó wà tẹ́lẹ̀. Yan ètò olùtúntà lábẹ́ Ìsanwó láti fi kún un sí i."
+
+#: includes/class-client.php:188
+msgid "Client accounts come with the agency and reseller plans, and your plan does not include them. Choose an agency plan, or apply to resell, to add client accounts. Nothing has been created."
+msgstr "Àwọn àkópọ̀ oníbàárà ń wá pẹ̀lú àwọn ètò ile-iṣẹ àti olùtúntà, ètò rẹ kò sì pẹ̀lú wọn. Yan ètò ile-iṣẹ kan, tàbí béèrè láti tún tà, láti fi àwọn àkópọ̀ oníbàárà kún un. Kò sí ohun tí a dá."
+
+#: includes/class-client.php:190
+msgid "This needs a paid reseller plan. Your trial includes the reseller panel, branding and one client account. Choose a reseller plan under Billing."
+msgstr "Èyí nílò ètò olùtúntà sísanwó. Àkókò ìdánwò rẹ pẹ̀lú pánẹ́ẹ̀lì olùtúntà, àmì ìdámọ̀ àti àkánsílẹ̀ oníbàárà kan. Yan ètò olùtúntà kan lábẹ́ Ìsanwó."
+
 #. translators: %d: HTTP status code returned by the hosting API.
-#: includes/class-client.php:179
+#: includes/class-client.php:271
 #, php-format
 msgid "The hosting platform answered with status %d."
 msgstr "Pẹpẹ ìgbàlejò náà fèsì pẹ̀lú ipò %d."
@@ -540,101 +626,101 @@ msgstr "Ọja tuntun kò ní àkójọpọ̀ Zinn®, nítorí náà a kò yí è
 msgid "Hosting plan changed on Zinn® to %s."
 msgstr "Ètò alejo lori Zinn® ti yí padà sí %s."
 
-#: includes/class-woocommerce-provisioning.php:126
+#: includes/class-woocommerce-provisioning.php:140
 msgid "No Zinn® API key is configured, so nothing was provisioned."
 msgstr "Kò sí bọ́tìnì API Zinn® tí a ṣètò, nítorí náà a kò pèsè ohunkóhun."
 
-#: includes/class-woocommerce-provisioning.php:143
-msgid "This order did not include a domain name, so there was nothing to provision."
-msgstr "Àṣẹ yìí kò ní orúkọ domain nínú, nítorí náà kò sí ohun tí a lè pèsè."
-
 #. translators: 1: domain name, 2: hosting service id.
-#: includes/class-woocommerce-provisioning.php:171
+#: includes/class-woocommerce-provisioning.php:181
 #, php-format
 msgid "Zinn® hosting provisioned for %1$s (service %2$s)."
 msgstr "Alejo Zinn® ti pese silẹ fun %1$s (iṣẹ %2$s)."
 
+#: includes/class-woocommerce-provisioning.php:252
+msgid "This order did not include a domain name, so there was nothing to provision."
+msgstr "Àṣẹ yìí kò ní orúkọ domain nínú, nítorí náà kò sí ohun tí a lè pèsè."
+
 #. translators: %s: the package (plan code) set on the product.
-#: includes/class-woocommerce-provisioning.php:229
+#: includes/class-woocommerce-provisioning.php:374
 #, php-format
 msgid "The hosting platform did not put the client on package \"%s\", so no site was created."
 msgstr "Pẹpẹ igbalejo ko gbe alabara si ori package \"%s\", nitorinaa ko si aaye ti a ṣẹda."
 
-#: includes/class-woocommerce-provisioning.php:244
+#: includes/class-woocommerce-provisioning.php:389
 msgid "The hosting platform did not return a site."
 msgstr "Pẹpẹ igbalejo ko da aaye pada."
 
-#: includes/class-woocommerce-provisioning.php:295
+#: includes/class-woocommerce-provisioning.php:440
 msgid "This hosting product has no Zinn® package, so nothing was provisioned and no client account was created. Choose a package in the product's Inventory tab, then set the order back to Processing."
 msgstr "Ọja alejo gbigba yii ko ni package Zinn®, nitorinaa ko si ohun ti a pese ati pe ko si akọọlẹ alabara ti a ṣẹda. Yan package kan ninu taabu Oja ti ọja naa, lẹhinna da aṣẹ naa pada si Ṣiṣe lọwọ."
 
-#: includes/class-woocommerce-provisioning.php:347
+#: includes/class-woocommerce-provisioning.php:492
 msgid "The hosting platform did not return a client account."
 msgstr "Pẹpẹ igbalejo ko da akọọlẹ alabara pada."
 
 #. translators: %s: the reason provisioning failed.
-#: includes/class-woocommerce-provisioning.php:452
+#: includes/class-woocommerce-provisioning.php:601
 #, php-format
 msgid "Zinn® hosting was NOT provisioned: %s"
 msgstr "A KO pèsè alejo gbigba Zinn®: %s"
 
-#: includes/class-woocommerce-provisioning.php:468
+#: includes/class-woocommerce-provisioning.php:617
 msgid "Zinn® product line"
 msgstr "Ìlànà ọjà Zinn®"
 
-#: includes/class-woocommerce-provisioning.php:469
+#: includes/class-woocommerce-provisioning.php:618
 msgid "The Zinn® product line to provision when this product is bought. Leave blank to use the default from the plugin settings."
 msgstr "Laini ọja Zinn® lati pese nigbati a ba ra ọja yii. Fi silẹ ni ofifo lati lo aiyipada lati awọn eto itanna."
 
-#: includes/class-woocommerce-provisioning.php:481
+#: includes/class-woocommerce-provisioning.php:630
 msgid "Zinn® stack"
 msgstr "Ìkójọpọ̀ Zinn®"
 
-#: includes/class-woocommerce-provisioning.php:482
+#: includes/class-woocommerce-provisioning.php:631
 msgid "What the site is built on. WordPress unless you choose otherwise."
 msgstr "Ohun ti a kọ aaye ayelujara naa lori. WordPress ayafi ti o ba yan bibẹkọ."
 
-#: includes/class-woocommerce-provisioning.php:489
+#: includes/class-woocommerce-provisioning.php:638
 msgid "Required for hosting: the package your client is put on. It sets their allowances and the line on your wholesale statement. An order for a product with no package is not provisioned."
 msgstr "A nilo fun igbalejo: package ti a fi onibara re si. O n se eto awon ifunni won ati ila lori alaye osunwon re. A ko ni pese aṣẹ fun ọja ti ko ni package."
 
-#: includes/class-woocommerce-provisioning.php:496
+#: includes/class-woocommerce-provisioning.php:645
 msgid "Zinn® package (plan code)"
 msgstr "Pọ́n-ún Zinn® (koodu ètò)"
 
-#: includes/class-woocommerce-provisioning.php:505
+#: includes/class-woocommerce-provisioning.php:654
 msgid "Zinn® package"
 msgstr "Àkójọpọ̀ Zinn®"
 
-#: includes/class-woocommerce-provisioning.php:508
+#: includes/class-woocommerce-provisioning.php:657
 msgid "Choose a package"
 msgstr "Yan àkójọpọ̀"
 
-#: includes/class-woocommerce-provisioning.php:516
+#: includes/class-woocommerce-provisioning.php:665
 msgid "Zinn® billing interval"
 msgstr "Àkókò ìgbà ìsanwó Zinn®"
 
-#: includes/class-woocommerce-provisioning.php:517
+#: includes/class-woocommerce-provisioning.php:666
 msgid "How often the client's line appears on your wholesale statement."
 msgstr "Bí ìlà oníbàárà ṣe ń hàn lórí àkọsílẹ̀ àpapọ̀ rẹ déédéé."
 
-#: includes/class-woocommerce-provisioning.php:520
+#: includes/class-woocommerce-provisioning.php:669
 msgid "Monthly"
 msgstr "Oṣooṣù"
 
-#: includes/class-woocommerce-provisioning.php:521
+#: includes/class-woocommerce-provisioning.php:670
 msgid "Annual"
 msgstr "Ọdọọdún"
 
-#: includes/class-woocommerce-provisioning.php:586
+#: includes/class-woocommerce-provisioning.php:735
 msgid "Zinn® hosting"
 msgstr "Alejo Zinn®"
 
-#: includes/class-woocommerce-provisioning.php:610
+#: includes/class-woocommerce-provisioning.php:759
 msgid "Service id"
 msgstr "ID iṣẹ́"
 
-#: includes/class-woocommerce-provisioning.php:617
+#: includes/class-woocommerce-provisioning.php:767
 msgid "Nothing provisioned for this order."
 msgstr "A kò pèsè ohunkóhun fún àṣẹ yìí."
 

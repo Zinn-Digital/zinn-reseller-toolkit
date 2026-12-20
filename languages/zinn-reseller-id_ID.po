@@ -34,8 +34,94 @@ msgstr "Neil Lock — CEO, Zinn Digital® Ltd"
 msgid "https://zinndigital.com"
 msgstr "https://zinndigital.com"
 
+#: includes/class-checkout-domain.php:130
+msgid "Domain for this hosting"
+msgstr "Domain untuk hosting ini"
+
+#: includes/class-checkout-domain.php:131
+msgid "required"
+msgstr "diperlukan"
+
+#: includes/class-checkout-domain.php:134
+msgid "example.com"
+msgstr "example.com"
+
+#: includes/class-checkout-domain.php:135
+msgid "The website address this hosting is for. You can point the domain at us after you order."
+msgstr "Alamat situs Web tujuan hosting ini. Anda dapat mengarahkan domain ke kami setelah Anda memesan."
+
+#: includes/class-checkout-domain.php:162
+msgid "Please enter the domain this hosting is for, such as example.com."
+msgstr "Silakan masukkan domain tujuan hosting ini, seperti example.com."
+
+#: includes/class-checkout-domain.php:197
+msgid "Domain"
+msgstr "Domain"
+
+#: includes/class-checkout-domain.php:241
+msgid "Choose domain"
+msgstr "Pilih domain"
+
+#: includes/class-client.php:157
+msgid "This service cannot be returned to use from its current state."
+msgstr "Layanan ini tidak dapat dikembalikan untuk digunakan dari statusnya saat ini."
+
+#: includes/class-client.php:159
+msgid "This service cannot be suspended from its current state. It may already be suspended, still being set up, or held by our abuse team."
+msgstr "Layanan ini tidak dapat ditangguhkan dari statusnya saat ini. Layanan mungkin sudah ditangguhkan, masih disiapkan, atau ditahan oleh tim penyalahgunaan kami."
+
+#: includes/class-client.php:161
+msgid "This service is also being held by our abuse team, so releasing your own hold would not bring it back. Please contact support to have that reviewed."
+msgstr "Layanan ini juga ditangguhkan oleh tim penyalahgunaan kami, sehingga melepaskan penangguhan Anda sendiri tidak akan memulihkannya. Silakan hubungi dukungan untuk meninjau hal tersebut."
+
+#: includes/class-client.php:163
+msgid "The account this service belongs to is also restricted by our team, so releasing your own hold would not bring it back. Please contact support to have that reviewed."
+msgstr "Akun tempat layanan ini bernaung juga dibatasi oleh tim kami, sehingga melepaskan penangguhan Anda sendiri tidak akan memulihkannya. Silakan hubungi dukungan untuk meninjau hal tersebut."
+
+#: includes/class-client.php:165
+msgid "This service is also suspended because its .htaccess file grew over the size limit, so releasing your own hold would not bring it back. It comes back on its own once that file is brought under the limit."
+msgstr "Layanan ini juga ditangguhkan karena file .htaccess miliknya melebihi batas ukuran, sehingga melepaskan penangguhan Anda sendiri tidak akan memulihkannya. Layanan akan kembali aktif dengan sendirinya setelah file tersebut berada di bawah batas."
+
+#: includes/class-client.php:167
+msgid "This service is also suspended for an unpaid payment request on the account it belongs to, so releasing your own hold would not bring it back. It comes back on its own once that invoice is paid."
+msgstr "Layanan ini juga ditangguhkan karena permintaan pembayaran yang belum dibayar pada akun tempatnya bernaung, sehingga melepaskan penangguhan Anda sendiri tidak akan memulihkannya. Layanan akan pulih dengan sendirinya setelah faktur tersebut dibayar."
+
+#: includes/class-client.php:169
+msgid "This service is not on a hold you placed, so it cannot be released here. If it is suspended, it was suspended by our abuse team and only they can return it to service."
+msgstr "Layanan ini tidak sedang ditahan oleh Anda, sehingga tidak dapat dilepaskan di sini. Jika ditangguhkan, layanan ini ditangguhkan oleh tim penanganan penyalahgunaan kami dan hanya mereka yang dapat mengembalikannya ke layanan."
+
+#. translators: %d: number of days the reseller plan has been over its fair use.
+#: includes/class-client.php:176
+#, php-format
+msgid "Your reseller plan has been over its fair-use storage or visits for more than %d days, so new sites cannot be added. Existing sites stay online. Move up a tier to add sites again."
+msgstr "Paket reseller Anda telah melebihi batas wajar penyimpanan atau kunjungan selama lebih dari %d hari, sehingga situs baru tidak dapat ditambahkan. Situs yang ada tetap online. Tingkatkan ke tingkat yang lebih tinggi untuk menambahkan situs lagi."
+
+#: includes/class-client.php:180
+msgid "The organisation that manages this hosting cannot add new sites at the moment. Ask them to add capacity."
+msgstr "Organisasi yang mengelola hosting ini tidak dapat menambahkan situs baru saat ini. Mintalah mereka untuk menambah kapasitas."
+
+#: includes/class-client.php:182
+msgid "You have used every client account your reseller plan includes. Move to a larger reseller plan under Billing to add more."
+msgstr "Anda telah menggunakan setiap akun klien yang disertakan dalam paket reseller Anda. Beralihlah ke paket reseller yang lebih besar di bawah Penagihan untuk menambahkan lebih banyak."
+
+#: includes/class-client.php:184
+msgid "Your reseller trial includes one client account. Choose a reseller plan under Billing to add more."
+msgstr "Uji coba reseller Anda mencakup satu akun klien. Pilih paket reseller di bagian Penagihan untuk menambahkan lebih banyak."
+
+#: includes/class-client.php:186
+msgid "Your reseller trial has ended, so no new client accounts can be added. Your existing client accounts are kept. Choose a reseller plan under Billing to add more."
+msgstr "Masa uji coba reseller Anda telah berakhir, sehingga tidak ada akun klien baru yang dapat ditambahkan. Akun klien yang ada tetap disimpan. Pilih paket reseller di bawah Penagihan untuk menambahkan lebih banyak."
+
+#: includes/class-client.php:188
+msgid "Client accounts come with the agency and reseller plans, and your plan does not include them. Choose an agency plan, or apply to resell, to add client accounts. Nothing has been created."
+msgstr "Akun klien disertakan dengan paket agensi dan reseller, dan paket Anda tidak menyertakannya. Pilih paket agensi, atau ajukan permohonan untuk menjadi reseller, untuk menambahkan akun klien. Tidak ada yang dibuat."
+
+#: includes/class-client.php:190
+msgid "This needs a paid reseller plan. Your trial includes the reseller panel, branding and one client account. Choose a reseller plan under Billing."
+msgstr "Ini memerlukan paket reseller berbayar. Uji coba Anda mencakup panel reseller, penjenamaan, dan satu akun klien. Pilih paket reseller di bagian Penagihan."
+
 #. translators: %d: HTTP status code returned by the hosting API.
-#: includes/class-client.php:179
+#: includes/class-client.php:271
 #, php-format
 msgid "The hosting platform answered with status %d."
 msgstr "Platform hosting merespons dengan status %d."
@@ -540,101 +626,101 @@ msgstr "Produk baru tidak memiliki paket Zinn®, sehingga paket tidak diubah di 
 msgid "Hosting plan changed on Zinn® to %s."
 msgstr "Paket hosting di Zinn® diubah menjadi %s."
 
-#: includes/class-woocommerce-provisioning.php:126
+#: includes/class-woocommerce-provisioning.php:140
 msgid "No Zinn® API key is configured, so nothing was provisioned."
 msgstr "Tidak ada kunci API Zinn® yang dikonfigurasi, sehingga tidak ada yang disediakan."
 
-#: includes/class-woocommerce-provisioning.php:143
-msgid "This order did not include a domain name, so there was nothing to provision."
-msgstr "Pesanan ini tidak menyertakan nama domain, sehingga tidak ada yang perlu disediakan."
-
 #. translators: 1: domain name, 2: hosting service id.
-#: includes/class-woocommerce-provisioning.php:171
+#: includes/class-woocommerce-provisioning.php:181
 #, php-format
 msgid "Zinn® hosting provisioned for %1$s (service %2$s)."
 msgstr "Hosting Zinn® telah disediakan untuk %1$s (layanan %2$s)."
 
+#: includes/class-woocommerce-provisioning.php:252
+msgid "This order did not include a domain name, so there was nothing to provision."
+msgstr "Pesanan ini tidak menyertakan nama domain, sehingga tidak ada yang perlu disediakan."
+
 #. translators: %s: the package (plan code) set on the product.
-#: includes/class-woocommerce-provisioning.php:229
+#: includes/class-woocommerce-provisioning.php:374
 #, php-format
 msgid "The hosting platform did not put the client on package \"%s\", so no site was created."
 msgstr "Platform hosting tidak menempatkan klien pada paket \"%s\", sehingga tidak ada situs yang dibuat."
 
-#: includes/class-woocommerce-provisioning.php:244
+#: includes/class-woocommerce-provisioning.php:389
 msgid "The hosting platform did not return a site."
 msgstr "Platform hosting tidak mengembalikan situs."
 
-#: includes/class-woocommerce-provisioning.php:295
+#: includes/class-woocommerce-provisioning.php:440
 msgid "This hosting product has no Zinn® package, so nothing was provisioned and no client account was created. Choose a package in the product's Inventory tab, then set the order back to Processing."
 msgstr "Produk hosting ini tidak memiliki paket Zinn®, sehingga tidak ada yang disiapkan dan tidak ada akun klien yang dibuat. Pilih paket di tab Inventaris produk, lalu kembalikan pesanan ke Sedang Diproses."
 
-#: includes/class-woocommerce-provisioning.php:347
+#: includes/class-woocommerce-provisioning.php:492
 msgid "The hosting platform did not return a client account."
 msgstr "Platform hosting tidak mengembalikan akun klien."
 
 #. translators: %s: the reason provisioning failed.
-#: includes/class-woocommerce-provisioning.php:452
+#: includes/class-woocommerce-provisioning.php:601
 #, php-format
 msgid "Zinn® hosting was NOT provisioned: %s"
 msgstr "Hosting Zinn® TIDAK disediakan: %s"
 
-#: includes/class-woocommerce-provisioning.php:468
+#: includes/class-woocommerce-provisioning.php:617
 msgid "Zinn® product line"
 msgstr "Lini produk Zinn®"
 
-#: includes/class-woocommerce-provisioning.php:469
+#: includes/class-woocommerce-provisioning.php:618
 msgid "The Zinn® product line to provision when this product is bought. Leave blank to use the default from the plugin settings."
 msgstr "Lini produk Zinn® yang akan disediakan saat produk ini dibeli. Biarkan kosong untuk menggunakan nilai bawaan dari pengaturan plugin."
 
-#: includes/class-woocommerce-provisioning.php:481
+#: includes/class-woocommerce-provisioning.php:630
 msgid "Zinn® stack"
 msgstr "Tumpukan Zinn®"
 
-#: includes/class-woocommerce-provisioning.php:482
+#: includes/class-woocommerce-provisioning.php:631
 msgid "What the site is built on. WordPress unless you choose otherwise."
 msgstr "Platform dasar situs ini. WordPress, kecuali Anda memilih yang lain."
 
-#: includes/class-woocommerce-provisioning.php:489
+#: includes/class-woocommerce-provisioning.php:638
 msgid "Required for hosting: the package your client is put on. It sets their allowances and the line on your wholesale statement. An order for a product with no package is not provisioned."
 msgstr "Diperlukan untuk hosting: paket tempat klien Anda ditempatkan. Ini menetapkan batas kuota mereka dan baris pada laporan grosir Anda. Pesanan untuk produk tanpa paket tidak akan diproses."
 
-#: includes/class-woocommerce-provisioning.php:496
+#: includes/class-woocommerce-provisioning.php:645
 msgid "Zinn® package (plan code)"
 msgstr "Paket Zinn® (kode paket)"
 
-#: includes/class-woocommerce-provisioning.php:505
+#: includes/class-woocommerce-provisioning.php:654
 msgid "Zinn® package"
 msgstr "Paket Zinn®"
 
-#: includes/class-woocommerce-provisioning.php:508
+#: includes/class-woocommerce-provisioning.php:657
 msgid "Choose a package"
 msgstr "Pilih paket"
 
-#: includes/class-woocommerce-provisioning.php:516
+#: includes/class-woocommerce-provisioning.php:665
 msgid "Zinn® billing interval"
 msgstr "Interval penagihan Zinn®"
 
-#: includes/class-woocommerce-provisioning.php:517
+#: includes/class-woocommerce-provisioning.php:666
 msgid "How often the client's line appears on your wholesale statement."
 msgstr "Seberapa sering baris klien muncul di laporan grosir Anda."
 
-#: includes/class-woocommerce-provisioning.php:520
+#: includes/class-woocommerce-provisioning.php:669
 msgid "Monthly"
 msgstr "Bulanan"
 
-#: includes/class-woocommerce-provisioning.php:521
+#: includes/class-woocommerce-provisioning.php:670
 msgid "Annual"
 msgstr "Tahunan"
 
-#: includes/class-woocommerce-provisioning.php:586
+#: includes/class-woocommerce-provisioning.php:735
 msgid "Zinn® hosting"
 msgstr "Hosting Zinn®"
 
-#: includes/class-woocommerce-provisioning.php:610
+#: includes/class-woocommerce-provisioning.php:759
 msgid "Service id"
 msgstr "ID Layanan"
 
-#: includes/class-woocommerce-provisioning.php:617
+#: includes/class-woocommerce-provisioning.php:767
 msgid "Nothing provisioned for this order."
 msgstr "Tidak ada yang disediakan untuk pesanan ini."
 

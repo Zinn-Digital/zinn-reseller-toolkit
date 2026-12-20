@@ -34,8 +34,94 @@ msgstr "Neil Lock — CEO, Zinn Digital® Ltd"
 msgid "https://zinndigital.com"
 msgstr "https://zinndigital.com"
 
+#: includes/class-checkout-domain.php:130
+msgid "Domain for this hosting"
+msgstr "Domain-ka martigelintan"
+
+#: includes/class-checkout-domain.php:131
+msgid "required"
+msgstr "loo baahan yahay"
+
+#: includes/class-checkout-domain.php:134
+msgid "example.com"
+msgstr "example.com"
+
+#: includes/class-checkout-domain.php:135
+msgid "The website address this hosting is for. You can point the domain at us after you order."
+msgstr "Cinwaanka websayt-ka ay martigelinta-kani khusayso. Waxaad domain-ka noo soo tilmaami kartaa ka dib markaad dalbato."
+
+#: includes/class-checkout-domain.php:162
+msgid "Please enter the domain this hosting is for, such as example.com."
+msgstr "Fadlan geli domain-ka martigelintan loogu talagalay, sida example.com."
+
+#: includes/class-checkout-domain.php:197
+msgid "Domain"
+msgstr "Domain"
+
+#: includes/class-checkout-domain.php:241
+msgid "Choose domain"
+msgstr "Dooro domain"
+
+#: includes/class-client.php:157
+msgid "This service cannot be returned to use from its current state."
+msgstr "Adeegan dib looguma soo celin karo isticmaalka xaaladdiisa hadda."
+
+#: includes/class-client.php:159
+msgid "This service cannot be suspended from its current state. It may already be suspended, still being set up, or held by our abuse team."
+msgstr "Adeegan lagama joojin karo xaaladdiisa hadda. Waxaa laga yaabaa in horey loo hakiyay, wali la dejinayo, ama ay haysato kooxdayada waxyeellada."
+
+#: includes/class-client.php:161
+msgid "This service is also being held by our abuse team, so releasing your own hold would not bring it back. Please contact support to have that reviewed."
+msgstr "Adeeg-gan waxa kale oo haysta kooxdayada xadgudubka, markaa siideynta haysashadaada dib uma soo celin doonto. Fadlan la xidhiidh taageero si dib loogu eego taas."
+
+#: includes/class-client.php:163
+msgid "The account this service belongs to is also restricted by our team, so releasing your own hold would not bring it back. Please contact support to have that reviewed."
+msgstr "Koontada uu adeeggan ka tirsan yahay waxaa sidoo kale xaddiday kooxdeenna, sidaas darteed joojintaada aad qaaddaa dib uma soo celin doonto. Fadlan la xiriir taageero si dib loogu eego."
+
+#: includes/class-client.php:165
+msgid "This service is also suspended because its .htaccess file grew over the size limit, so releasing your own hold would not bring it back. It comes back on its own once that file is brought under the limit."
+msgstr "Adeeggan sidoo kale waa la hakiyay sababtoo ah faylkiisa .htaccess ayaa dhaafay xadka cabbirka, markaa sii deynta xayiraaddaada dib uma soo celin doonto. Isaga ayaa dib u soo laabanaya marka faylkaas laga dhigo mid ka hooseeya xadka."
+
+#: includes/class-client.php:167
+msgid "This service is also suspended for an unpaid payment request on the account it belongs to, so releasing your own hold would not bring it back. It comes back on its own once that invoice is paid."
+msgstr "Adeeggan waxa kale oo loo hakiyay codsi lacag bixin oo aan la bixin oo ku saabsan koontada uu ka tirsan yahay, markaa sii deynta hayntaada dib uma soo celin doonto. Waxay ku soo noqonaysaa si toos ah marka qaansheegtaas la bixiyo."
+
+#: includes/class-client.php:169
+msgid "This service is not on a hold you placed, so it cannot be released here. If it is suspended, it was suspended by our abuse team and only they can return it to service."
+msgstr "Adeeggan kuma jiro hakad aad adigu saartay, sidaas darteed halkan lagama sii deyn karo. Haddii la hakiyay, waxaa hakiyay kooxdayada xadgudubyada oo iyaga keliya ayaa dib ugu soo celin kara adeeg."
+
+#. translators: %d: number of days the reseller plan has been over its fair use.
+#: includes/class-client.php:176
+#, php-format
+msgid "Your reseller plan has been over its fair-use storage or visits for more than %d days, so new sites cannot be added. Existing sites stay online. Move up a tier to add sites again."
+msgstr "Qorshahaaga dib-u-iibiye waxa uu dhaafay kaydinta isticmaalka cadaaladda ah ama booqashooyinka in ka badan %d maalmood, sidaa darteed lama dari karo goobo cusub. Goobaha jira waxay ahaanayaan khadka tooska ah. U gudub heer sare si aad mar kale goobo ugu darto."
+
+#: includes/class-client.php:180
+msgid "The organisation that manages this hosting cannot add new sites at the moment. Ask them to add capacity."
+msgstr "Ururka maamula martigelinta ma ku dari karo shafuka cusub xilligan. Weydiiso inay kordhiyaan awoodda."
+
+#: includes/class-client.php:182
+msgid "You have used every client account your reseller plan includes. Move to a larger reseller plan under Billing to add more."
+msgstr "Waxaad isticmaashay koonto kasta oo macaamiil ah oo uu qorshahaaga dib-u-iibiye ka kooban yahay. U guur qorshe dib-u-iibiye oo ka weyn qeybta Biilasha si aad wax badan ugu darto."
+
+#: includes/class-client.php:184
+msgid "Your reseller trial includes one client account. Choose a reseller plan under Billing to add more."
+msgstr "Tijaabadaada dib-u-iibiye waxay ka kooban tahay hal koonto macaamiil ah. Dooro qorshe dib-u-iibiye oo ku yaal Biilasha hoostooda si aad wax badan ugu darto."
+
+#: includes/class-client.php:186
+msgid "Your reseller trial has ended, so no new client accounts can be added. Your existing client accounts are kept. Choose a reseller plan under Billing to add more."
+msgstr "Muddadaadii tijaabada dib-u-iibiye way dhammaatay, markaa lama dari karo koontooyin macaamiil oo cusub. Koontooyinkaada macaamiil ee hadda jira waa la hayaa. Dooro qorshe dib-u-iibiye oo ku yaal Biilasha si aad wax badan ugu darto."
+
+#: includes/class-client.php:188
+msgid "Client accounts come with the agency and reseller plans, and your plan does not include them. Choose an agency plan, or apply to resell, to add client accounts. Nothing has been created."
+msgstr "Koontooyinka macaamiil waxay la socdaan qorshayaasha wakaalad iyo dib-u-iibiye, qorshe gaaguna kuma jiraan. Dooro qorshe wakaalad, ama codso inaad dib-u-iibiso, si aad ugu darto koontooyinka macaamiil. Waxba lama abuurin."
+
+#: includes/class-client.php:190
+msgid "This needs a paid reseller plan. Your trial includes the reseller panel, branding and one client account. Choose a reseller plan under Billing."
+msgstr "Tani waxay u baahan tahay qorshe dib-u-iibiye oo lacag ah. Tijaabadaadu waxay ka kooban tahay muraayadda dib-u-iibiyaha, sumadaynta iyo hal koonto oo macaamiil ah. Ka dooro qorshe dib-u-iibiye qeybta Biilasha."
+
 #. translators: %d: HTTP status code returned by the hosting API.
-#: includes/class-client.php:179
+#: includes/class-client.php:271
 #, php-format
 msgid "The hosting platform answered with status %d."
 msgstr "Madasha martigelintu waxay ku jawaabtay xaaladda %d."
@@ -543,101 +629,101 @@ msgstr "Badeecada cusub ma laha xirmo Zinn®, markaa qorshaha lagama beddelin Zi
 msgid "Hosting plan changed on Zinn® to %s."
 msgstr "Qorshaha martigelinta ee Zinn® waxaa loo beddelay %s."
 
-#: includes/class-woocommerce-provisioning.php:126
+#: includes/class-woocommerce-provisioning.php:140
 msgid "No Zinn® API key is configured, so nothing was provisioned."
 msgstr "Ma jiro fure Zinn® API ah oo la habeeyay, marka waxba lama diyaarin."
 
-#: includes/class-woocommerce-provisioning.php:143
-msgid "This order did not include a domain name, so there was nothing to provision."
-msgstr "Dalabkan kuma jirin magac domain, markaa ma jirin wax la diyaariyo."
-
 #. translators: 1: domain name, 2: hosting service id.
-#: includes/class-woocommerce-provisioning.php:171
+#: includes/class-woocommerce-provisioning.php:181
 #, php-format
 msgid "Zinn® hosting provisioned for %1$s (service %2$s)."
 msgstr "Martigelinta Zinn® waxaa loo diyaariyay %1$s (adeegga %2$s)."
 
+#: includes/class-woocommerce-provisioning.php:252
+msgid "This order did not include a domain name, so there was nothing to provision."
+msgstr "Dalabkan kuma jirin magac domain, markaa ma jirin wax la diyaariyo."
+
 #. translators: %s: the package (plan code) set on the product.
-#: includes/class-woocommerce-provisioning.php:229
+#: includes/class-woocommerce-provisioning.php:374
 #, php-format
 msgid "The hosting platform did not put the client on package \"%s\", so no site was created."
 msgstr "Madasha martigelintu ma gelin macmiilka xirmada \"%s\", sidaa darteed ma jiro goob la sameeyay."
 
-#: includes/class-woocommerce-provisioning.php:244
+#: includes/class-woocommerce-provisioning.php:389
 msgid "The hosting platform did not return a site."
 msgstr "Madal-martigelintu ma aysan soo celin degel."
 
-#: includes/class-woocommerce-provisioning.php:295
+#: includes/class-woocommerce-provisioning.php:440
 msgid "This hosting product has no Zinn® package, so nothing was provisioned and no client account was created. Choose a package in the product's Inventory tab, then set the order back to Processing."
 msgstr "Badeecadan martigelinta ma laha xirmo Zinn®, markaa waxba lama diyaarin lamana abuurin akoon macmiil. Ka dooro xirmo qaybta Alaabta badeecada, ka dibna dalabka dib ugu celi Xaaladda shaqaynta."
 
-#: includes/class-woocommerce-provisioning.php:347
+#: includes/class-woocommerce-provisioning.php:492
 msgid "The hosting platform did not return a client account."
 msgstr "Madal-martigelintu ma soo celin koonto macmiil."
 
 #. translators: %s: the reason provisioning failed.
-#: includes/class-woocommerce-provisioning.php:452
+#: includes/class-woocommerce-provisioning.php:601
 #, php-format
 msgid "Zinn® hosting was NOT provisioned: %s"
 msgstr "Martigelinta Zinn® LAMA diyaarin: %s"
 
-#: includes/class-woocommerce-provisioning.php:468
+#: includes/class-woocommerce-provisioning.php:617
 msgid "Zinn® product line"
 msgstr "Khadka alaabta Zinn®"
 
-#: includes/class-woocommerce-provisioning.php:469
+#: includes/class-woocommerce-provisioning.php:618
 msgid "The Zinn® product line to provision when this product is bought. Leave blank to use the default from the plugin settings."
 msgstr "Khadka badeecada Zinn® ee la bixinayo marka badeecadan la iibsado. Bannaan ka tag si aad u isticmaasho qiimaha caadiga ah ee habaynta fur-xiraha."
 
-#: includes/class-woocommerce-provisioning.php:481
+#: includes/class-woocommerce-provisioning.php:630
 msgid "Zinn® stack"
 msgstr "Xidhmada Zinn®"
 
-#: includes/class-woocommerce-provisioning.php:482
+#: includes/class-woocommerce-provisioning.php:631
 msgid "What the site is built on. WordPress unless you choose otherwise."
 msgstr "Waxa lagu dhisay degelka. WordPress ilaa aad doorato wax kale."
 
-#: includes/class-woocommerce-provisioning.php:489
+#: includes/class-woocommerce-provisioning.php:638
 msgid "Required for hosting: the package your client is put on. It sets their allowances and the line on your wholesale statement. An order for a product with no package is not provisioned."
 msgstr "Loo baahan yahay martigelinta: xirmada macmiilkaaga la gelinayo. Waxay go'aamisaa xaddidkooda iyo laynka ku yaal bayaankaaga jumladlaha. Dalabka badeecad aan xirmo lahayn lama bixiyo."
 
-#: includes/class-woocommerce-provisioning.php:496
+#: includes/class-woocommerce-provisioning.php:645
 msgid "Zinn® package (plan code)"
 msgstr "Xirmada Zinn® (koodhka qorshaha)"
 
-#: includes/class-woocommerce-provisioning.php:505
+#: includes/class-woocommerce-provisioning.php:654
 msgid "Zinn® package"
 msgstr "Xirmada Zinn®"
 
-#: includes/class-woocommerce-provisioning.php:508
+#: includes/class-woocommerce-provisioning.php:657
 msgid "Choose a package"
 msgstr "Dooro xirmo"
 
-#: includes/class-woocommerce-provisioning.php:516
+#: includes/class-woocommerce-provisioning.php:665
 msgid "Zinn® billing interval"
 msgstr "Muddada qaansheegta Zinn®"
 
-#: includes/class-woocommerce-provisioning.php:517
+#: includes/class-woocommerce-provisioning.php:666
 msgid "How often the client's line appears on your wholesale statement."
 msgstr "Inta jeer ee khadka macmiilku ka soo muuqdo bayaankaaga jumladlaha."
 
-#: includes/class-woocommerce-provisioning.php:520
+#: includes/class-woocommerce-provisioning.php:669
 msgid "Monthly"
 msgstr "Bille ah"
 
-#: includes/class-woocommerce-provisioning.php:521
+#: includes/class-woocommerce-provisioning.php:670
 msgid "Annual"
 msgstr "Sannadle"
 
-#: includes/class-woocommerce-provisioning.php:586
+#: includes/class-woocommerce-provisioning.php:735
 msgid "Zinn® hosting"
 msgstr "Martigelinta Zinn®"
 
-#: includes/class-woocommerce-provisioning.php:610
+#: includes/class-woocommerce-provisioning.php:759
 msgid "Service id"
 msgstr "Aqoonsiga adeegga"
 
-#: includes/class-woocommerce-provisioning.php:617
+#: includes/class-woocommerce-provisioning.php:767
 msgid "Nothing provisioned for this order."
 msgstr "Waxba looma diyaarin dalabkan."
 

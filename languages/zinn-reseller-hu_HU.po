@@ -34,8 +34,94 @@ msgstr "Neil Lock — CEO, Zinn Digital® Ltd"
 msgid "https://zinndigital.com"
 msgstr "https://zinndigital.com"
 
+#: includes/class-checkout-domain.php:130
+msgid "Domain for this hosting"
+msgstr "Domain ehhez a tárhelyhez"
+
+#: includes/class-checkout-domain.php:131
+msgid "required"
+msgstr "kötelező"
+
+#: includes/class-checkout-domain.php:134
+msgid "example.com"
+msgstr "example.com"
+
+#: includes/class-checkout-domain.php:135
+msgid "The website address this hosting is for. You can point the domain at us after you order."
+msgstr "A webhely címe, amelyhez ez a tárhely tartozik. A megrendelést követően a domain átirányítható ránk."
+
+#: includes/class-checkout-domain.php:162
+msgid "Please enter the domain this hosting is for, such as example.com."
+msgstr "Adja meg a domain nevét, amelyhez ez a tárhely tartozik, például example.com."
+
+#: includes/class-checkout-domain.php:197
+msgid "Domain"
+msgstr "Domain"
+
+#: includes/class-checkout-domain.php:241
+msgid "Choose domain"
+msgstr "Domain kiválasztása"
+
+#: includes/class-client.php:157
+msgid "This service cannot be returned to use from its current state."
+msgstr "Ez a szolgáltatás a jelenlegi állapotából nem állítható vissza használatra."
+
+#: includes/class-client.php:159
+msgid "This service cannot be suspended from its current state. It may already be suspended, still being set up, or held by our abuse team."
+msgstr "Ez a szolgáltatás a jelenlegi állapotában nem függeszthető fel. Előfordulhat, hogy már fel van függesztve, még a beállítása zajlik, vagy a visszaélésekkel foglalkozó csapatunk visszatartja."
+
+#: includes/class-client.php:161
+msgid "This service is also being held by our abuse team, so releasing your own hold would not bring it back. Please contact support to have that reviewed."
+msgstr "Ezt a szolgáltatást a visszaélésekkel foglalkozó csapatunk is zárolta, így a saját zárolás feloldása nem állítja azt helyre. Kérjük, vegye fel a kapcsolatot a támogatás részleggel a felülvizsgálat érdekében."
+
+#: includes/class-client.php:163
+msgid "The account this service belongs to is also restricted by our team, so releasing your own hold would not bring it back. Please contact support to have that reviewed."
+msgstr "A fiók, amelyhez ez a szolgáltatás tartozik, a csapatunk által is korlátozva van, így a saját visszatartás feloldása nem állítja azt vissza. Kérjük, vegye fel a kapcsolatot a támogatással ennek felülvizsgálata érdekében."
+
+#: includes/class-client.php:165
+msgid "This service is also suspended because its .htaccess file grew over the size limit, so releasing your own hold would not bring it back. It comes back on its own once that file is brought under the limit."
+msgstr "Ez a szolgáltatás is fel van függesztve, mert a .htaccess fájlja meghaladta a méretkorlátot, így a saját visszatartás feloldása nem állítja azt vissza. Magától helyreáll, amint ez a fájl a korlát alá kerül."
+
+#: includes/class-client.php:167
+msgid "This service is also suspended for an unpaid payment request on the account it belongs to, so releasing your own hold would not bring it back. It comes back on its own once that invoice is paid."
+msgstr "Ez a szolgáltatás a hozzá tartozó fiókban található kifizetetlen fizetési kérelem miatt is fel van függesztve, így a saját visszatartás feloldása nem állítja azt helyre. Automatikusan helyreáll, amint kifizetésre kerül az a számla."
+
+#: includes/class-client.php:169
+msgid "This service is not on a hold you placed, so it cannot be released here. If it is suspended, it was suspended by our abuse team and only they can return it to service."
+msgstr "Ez a szolgáltatás nem saját felfüggesztés alatt áll, így itt nem oldható fel. Ha fel van függesztve, azt a visszaélésekkel foglalkozó csapatunk függesztette fel, és csak ők állíthatják vissza szolgáltatásba."
+
+#. translators: %d: number of days the reseller plan has been over its fair use.
+#: includes/class-client.php:176
+#, php-format
+msgid "Your reseller plan has been over its fair-use storage or visits for more than %d days, so new sites cannot be added. Existing sites stay online. Move up a tier to add sites again."
+msgstr "A viszonteladói csomag már több mint %d napja túllépi a méltányos használatra vonatkozó korlátot vagy látogatásszámot, így új webhelyek nem adhatók hozzá. A meglévő webhelyek online maradnak. Váltson magasabb szintre a webhelyek ismételt hozzáadásához."
+
+#: includes/class-client.php:180
+msgid "The organisation that manages this hosting cannot add new sites at the moment. Ask them to add capacity."
+msgstr "A tárhelyet kezelő szervezet jelenleg nem tud új webhelyeket hozzáadni. Érdemes kapacitásbővítést kérni tőlük."
+
+#: includes/class-client.php:182
+msgid "You have used every client account your reseller plan includes. Move to a larger reseller plan under Billing to add more."
+msgstr "A viszonteladói csomagban foglalt összes ügyfélfiók felhasználásra került. Továbbiak hozzáadásához váltson nagyobb viszonteladói csomagra a Számlázás menüpontban."
+
+#: includes/class-client.php:184
+msgid "Your reseller trial includes one client account. Choose a reseller plan under Billing to add more."
+msgstr "A viszonteladói próbaidőszak egy ügyfélfiókot tartalmaz. Továbbiak hozzáadásához válasszon egy viszonteladói csomagot a Számlázás alatt."
+
+#: includes/class-client.php:186
+msgid "Your reseller trial has ended, so no new client accounts can be added. Your existing client accounts are kept. Choose a reseller plan under Billing to add more."
+msgstr "A viszonteladói próbaidőszak véget ért, így nem adhatók hozzá új ügyfélfiókok. A meglévő ügyfélfiókok megmaradnak. Továbbiak hozzáadásához válasszon viszonteladói csomagot a Számlázás menüpontban."
+
+#: includes/class-client.php:188
+msgid "Client accounts come with the agency and reseller plans, and your plan does not include them. Choose an agency plan, or apply to resell, to add client accounts. Nothing has been created."
+msgstr "Ügyfélfiókok az ügynökségi és viszonteladói csomagokhoz járnak, és a jelenlegi csomag nem tartalmazza őket. Ügyfélfiókok hozzáadásához válasszon ügynökségi csomagot, vagy jelentkezzen viszonteladónak. Semmi sem jött létre."
+
+#: includes/class-client.php:190
+msgid "This needs a paid reseller plan. Your trial includes the reseller panel, branding and one client account. Choose a reseller plan under Billing."
+msgstr "Ehhez fizetős viszonteladói csomag szükséges. A próbaverzió tartalmazza a viszonteladói felületet, a márkajelzést és egy ügyfélfiókot. Válasszunk egy viszonteladói csomagot a Számlázás menüpontban."
+
 #. translators: %d: HTTP status code returned by the hosting API.
-#: includes/class-client.php:179
+#: includes/class-client.php:271
 #, php-format
 msgid "The hosting platform answered with status %d."
 msgstr "A tárhelyplatform a következő állapottal válaszolt: %d."
@@ -543,101 +629,101 @@ msgstr "Az új termék nem rendelkezik Zinn®-csomaggal, így a csomag nem módo
 msgid "Hosting plan changed on Zinn® to %s."
 msgstr "A tárhelycsomag megváltozott a Zinn® oldalon a következőre: %s."
 
-#: includes/class-woocommerce-provisioning.php:126
+#: includes/class-woocommerce-provisioning.php:140
 msgid "No Zinn® API key is configured, so nothing was provisioned."
 msgstr "Nincs konfigurálva Zinn® API-kulcs, ezért semmi sem lett létesítve."
 
-#: includes/class-woocommerce-provisioning.php:143
-msgid "This order did not include a domain name, so there was nothing to provision."
-msgstr "Ez a rendelés nem tartalmazott domainnevet, így nem volt mit kiépíteni."
-
 #. translators: 1: domain name, 2: hosting service id.
-#: includes/class-woocommerce-provisioning.php:171
+#: includes/class-woocommerce-provisioning.php:181
 #, php-format
 msgid "Zinn® hosting provisioned for %1$s (service %2$s)."
 msgstr "A(z) Zinn® tárhely kiépítve a következőhöz: %1$s (szolgáltatás: %2$s)."
 
+#: includes/class-woocommerce-provisioning.php:252
+msgid "This order did not include a domain name, so there was nothing to provision."
+msgstr "Ez a rendelés nem tartalmazott domainnevet, így nem volt mit kiépíteni."
+
 #. translators: %s: the package (plan code) set on the product.
-#: includes/class-woocommerce-provisioning.php:229
+#: includes/class-woocommerce-provisioning.php:374
 #, php-format
 msgid "The hosting platform did not put the client on package \"%s\", so no site was created."
 msgstr "A tárhelyplatform nem helyezte át az ügyfelet a(z) „%s” csomagra, így nem jött létre webhely."
 
-#: includes/class-woocommerce-provisioning.php:244
+#: includes/class-woocommerce-provisioning.php:389
 msgid "The hosting platform did not return a site."
 msgstr "A tárhelyplatform nem adott vissza webhelyet."
 
-#: includes/class-woocommerce-provisioning.php:295
+#: includes/class-woocommerce-provisioning.php:440
 msgid "This hosting product has no Zinn® package, so nothing was provisioned and no client account was created. Choose a package in the product's Inventory tab, then set the order back to Processing."
 msgstr "Ez a tárhelytermék nem rendelkezik Zinn®-csomaggal, így semmi sem került kiosztásra, és nem jött létre ügyfélfiók. A termék Készlet lapján válasszunk ki egy csomagot, majd állítsuk vissza a rendelést Feldolgozás alatt állapotra."
 
-#: includes/class-woocommerce-provisioning.php:347
+#: includes/class-woocommerce-provisioning.php:492
 msgid "The hosting platform did not return a client account."
 msgstr "A tárhelyplatform nem adott vissza ügyfélfiókot."
 
 #. translators: %s: the reason provisioning failed.
-#: includes/class-woocommerce-provisioning.php:452
+#: includes/class-woocommerce-provisioning.php:601
 #, php-format
 msgid "Zinn® hosting was NOT provisioned: %s"
 msgstr "A Zinn® tárhely NEM lett kiépítve: %s"
 
-#: includes/class-woocommerce-provisioning.php:468
+#: includes/class-woocommerce-provisioning.php:617
 msgid "Zinn® product line"
 msgstr "Zinn® termékcsalád"
 
-#: includes/class-woocommerce-provisioning.php:469
+#: includes/class-woocommerce-provisioning.php:618
 msgid "The Zinn® product line to provision when this product is bought. Leave blank to use the default from the plugin settings."
 msgstr "A termék megvásárlásakor kiosztandó Zinn® termékcsalád. Hagyja üresen a bővítmény beállításaiban megadott alapértelmezett érték használatához."
 
-#: includes/class-woocommerce-provisioning.php:481
+#: includes/class-woocommerce-provisioning.php:630
 msgid "Zinn® stack"
 msgstr "Zinn® szoftvercsomag"
 
-#: includes/class-woocommerce-provisioning.php:482
+#: includes/class-woocommerce-provisioning.php:631
 msgid "What the site is built on. WordPress unless you choose otherwise."
 msgstr "Amire a webhely épül. Alapértelmezés szerint WordPress, hacsak nincs más kiválasztva."
 
-#: includes/class-woocommerce-provisioning.php:489
+#: includes/class-woocommerce-provisioning.php:638
 msgid "Required for hosting: the package your client is put on. It sets their allowances and the line on your wholesale statement. An order for a product with no package is not provisioned."
 msgstr "Tárhelyhez szükséges: a csomag, amelyhez az ügyfél hozzá van rendelve. Ez határozza meg a korlátokat és a nagykereskedelmi kimutatásban szereplő tételt. A csomag nélküli termékre leadott rendelés nem kerül kiosztásra."
 
-#: includes/class-woocommerce-provisioning.php:496
+#: includes/class-woocommerce-provisioning.php:645
 msgid "Zinn® package (plan code)"
 msgstr "Zinn®-csomag (díjcsomagkód)"
 
-#: includes/class-woocommerce-provisioning.php:505
+#: includes/class-woocommerce-provisioning.php:654
 msgid "Zinn® package"
 msgstr "Zinn®-csomag"
 
-#: includes/class-woocommerce-provisioning.php:508
+#: includes/class-woocommerce-provisioning.php:657
 msgid "Choose a package"
 msgstr "Csomag kiválasztása"
 
-#: includes/class-woocommerce-provisioning.php:516
+#: includes/class-woocommerce-provisioning.php:665
 msgid "Zinn® billing interval"
 msgstr "Zinn® számlázási időköz"
 
-#: includes/class-woocommerce-provisioning.php:517
+#: includes/class-woocommerce-provisioning.php:666
 msgid "How often the client's line appears on your wholesale statement."
 msgstr "Milyen gyakran jelenik meg az ügyfél sora a nagykereskedelmi kimutatáson."
 
-#: includes/class-woocommerce-provisioning.php:520
+#: includes/class-woocommerce-provisioning.php:669
 msgid "Monthly"
 msgstr "Havi"
 
-#: includes/class-woocommerce-provisioning.php:521
+#: includes/class-woocommerce-provisioning.php:670
 msgid "Annual"
 msgstr "Éves"
 
-#: includes/class-woocommerce-provisioning.php:586
+#: includes/class-woocommerce-provisioning.php:735
 msgid "Zinn® hosting"
 msgstr "Zinn® tárhely"
 
-#: includes/class-woocommerce-provisioning.php:610
+#: includes/class-woocommerce-provisioning.php:759
 msgid "Service id"
 msgstr "Szolgáltatás-azonosító"
 
-#: includes/class-woocommerce-provisioning.php:617
+#: includes/class-woocommerce-provisioning.php:767
 msgid "Nothing provisioned for this order."
 msgstr "Semmi sem került kiépítésre ehhez a rendeléshez."
 

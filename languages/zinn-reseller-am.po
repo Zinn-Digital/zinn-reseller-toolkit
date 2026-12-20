@@ -34,8 +34,94 @@ msgstr "Neil Lock — CEO, Zinn Digital® Ltd"
 msgid "https://zinndigital.com"
 msgstr "https://zinndigital.com"
 
+#: includes/class-checkout-domain.php:130
+msgid "Domain for this hosting"
+msgstr "ለዚህ ሆስቲንግ ዶሜን"
+
+#: includes/class-checkout-domain.php:131
+msgid "required"
+msgstr "አስፈላጊ"
+
+#: includes/class-checkout-domain.php:134
+msgid "example.com"
+msgstr "example.com"
+
+#: includes/class-checkout-domain.php:135
+msgid "The website address this hosting is for. You can point the domain at us after you order."
+msgstr "ይህ ሆስቲንግ የሚያገለግልበት የድህረ ገጽ አድራሻ። ካዘዙ በኋላ ዶሜኑን ወደ እኛ ማመልከት ይችላሉ።"
+
+#: includes/class-checkout-domain.php:162
+msgid "Please enter the domain this hosting is for, such as example.com."
+msgstr "እባክዎ ይህ ሆስቲንግ የሚሆንለትን ዶሜን ያስገቡ፣ ለምሳሌ example.com።"
+
+#: includes/class-checkout-domain.php:197
+msgid "Domain"
+msgstr "ዶሜን"
+
+#: includes/class-checkout-domain.php:241
+msgid "Choose domain"
+msgstr "ዶሜን ይምረጡ"
+
+#: includes/class-client.php:157
+msgid "This service cannot be returned to use from its current state."
+msgstr "ይህ አገልግሎት አሁን ካለበት ሁኔታ ወደ አገልግሎት መመለስ አይችልም።"
+
+#: includes/class-client.php:159
+msgid "This service cannot be suspended from its current state. It may already be suspended, still being set up, or held by our abuse team."
+msgstr "ይህ አገልግሎት ከአሁኑ ሁኔታው ሊታገድ አይችልም። አስቀድሞ የታገደ፣ አሁንም በመዋቀር ላይ ያለ፣ ወይም በደል መቆጣጠሪያ ቡድናችን የተያዘ ሊሆን ይችላል።"
+
+#: includes/class-client.php:161
+msgid "This service is also being held by our abuse team, so releasing your own hold would not bring it back. Please contact support to have that reviewed."
+msgstr "ይህ አገልግሎት በእኛ አላግባብ አጠቃቀም ቡድንም ታግዶ ይገኛል፣ ስለዚህ የእርስዎን እገዳ ማንሳት ብቻ መልሶ አያስጀምረውም። እባክዎ እንዲገመገም ድጋፍን ያነጋግሩ።"
+
+#: includes/class-client.php:163
+msgid "The account this service belongs to is also restricted by our team, so releasing your own hold would not bring it back. Please contact support to have that reviewed."
+msgstr "ይህ አገልግሎት የሚገኝበት መለያ በቡድናችንም የታገደ ስለሆነ፣ የእርስዎን እገዳ ማንሳት መልሶ አያመጣውም። እባክዎ እንዲገመገም ድጋፍን ያነጋግሩ።"
+
+#: includes/class-client.php:165
+msgid "This service is also suspended because its .htaccess file grew over the size limit, so releasing your own hold would not bring it back. It comes back on its own once that file is brought under the limit."
+msgstr "የእሱ .htaccess ፋይል ከመጠን ገደቡ በላይ ስለጨመረ ይህ አገልግሎት እንዲሁ ታግዷል፤ ስለዚህ የእርስዎን እገዳ ማንሳት መልሶ አያስጀምረውም። ያ ፋይል ከገደቡ በታች ሲሆን በራሱ ይመለሳል።"
+
+#: includes/class-client.php:167
+msgid "This service is also suspended for an unpaid payment request on the account it belongs to, so releasing your own hold would not bring it back. It comes back on its own once that invoice is paid."
+msgstr "ይህ አገልግሎት ባለቤት በሆነበት መለያ ላይ ባለመከፈለ የክፍያ ጥያቄ ምክንያት የታገደ ስለሆነ የእርስዎን እገዳ ማንሳት አገልግሎቱን መልሶ አያመጣውም። ያ ደረሰኝ አንዴ ከተከፈለ በኋላ በራሱ ይመለሳል።"
+
+#: includes/class-client.php:169
+msgid "This service is not on a hold you placed, so it cannot be released here. If it is suspended, it was suspended by our abuse team and only they can return it to service."
+msgstr "ይህ አገልግሎት እርስዎ ባደረጉት እገዳ ላይ አይደለም፣ ስለዚህ እዚህ መልቀቅ አይቻልም። ከታገደ፣ የታገደው በእኛ የአላግባብ አጠቃቀም ቡድን ነው እና ወደ አገልግሎት መመለስ የሚችሉት እነሱ ብቻ ናቸው።"
+
+#. translators: %d: number of days the reseller plan has been over its fair use.
+#: includes/class-client.php:176
+#, php-format
+msgid "Your reseller plan has been over its fair-use storage or visits for more than %d days, so new sites cannot be added. Existing sites stay online. Move up a tier to add sites again."
+msgstr "የእርስዎ የዳግም ሻጭ ዕቅድ ከተገቢው የአጠቃቀም ማከማቻ ወይም ጉብኝቶች በላይ ከ%d ቀናት በላይ ሆኖታል፣ ስለዚህ አዳዲስ ድህረ ገጾች ሊጨመሩ አይችሉም። ነባር ድህረ ገጾች በመስመር ላይ ይቆያሉ። እንደገና ድህረ ገጾች ለመጨመር ወደ ከፍተኛ ደረጃ ይሸጋገሩ።"
+
+#: includes/class-client.php:180
+msgid "The organisation that manages this hosting cannot add new sites at the moment. Ask them to add capacity."
+msgstr "ይህን ሆስቲንግ የሚያስተዳድረው ድርጅት በአሁኑ ጊዜ አዳዲስ ድህረ ገጾች ማከል አይችልም። አቅም እንዲጨምሩ ይጠይቋቸው።"
+
+#: includes/class-client.php:182
+msgid "You have used every client account your reseller plan includes. Move to a larger reseller plan under Billing to add more."
+msgstr "የእርስዎ ዳግም ሻጭ ዕቅድ የሚያካትታቸውን እያንዳንዱን የደንበኛ መለያ ተጠቅመዋል። ተጨማሪ ለመጨመር በክፍያ ስር ወደ ትልቅ የዳግም ሻጭ ዕቅድ ይሂዱ።"
+
+#: includes/class-client.php:184
+msgid "Your reseller trial includes one client account. Choose a reseller plan under Billing to add more."
+msgstr "የእርስዎ የዳግም ሻጭ የሙከራ ጊዜ አንድ የደንበኛ መለያ ያካትታል። ተጨማሪዎችን ለመጨመር በክፍያ ስር የዳግም ሻጭ ዕቅድ ይምረጡ።"
+
+#: includes/class-client.php:186
+msgid "Your reseller trial has ended, so no new client accounts can be added. Your existing client accounts are kept. Choose a reseller plan under Billing to add more."
+msgstr "የእርስዎ የዳግም ሻጭ የሙከራ ጊዜ አብቅቷል፣ ስለዚህ አዲስ የደንበኛ መለያዎችን ማከል አይቻልም። ነባር የደንበኛ መለያዎችዎ ተጠብቀው ይቆያሉ። ተጨማሪዎችን ለማከል በክፍያ ስር የዳግም ሻጭ ዕቅድ ይምረጡ።"
+
+#: includes/class-client.php:188
+msgid "Client accounts come with the agency and reseller plans, and your plan does not include them. Choose an agency plan, or apply to resell, to add client accounts. Nothing has been created."
+msgstr "የደንበኛ መለያዎች ከኤጀንሲ እና ከዳግም ሻጭ እቅዶች ጋር ይመጣሉ፣ እና የእርስዎ ዕቅድ አያካትታቸውም። የደንበኛ መለያዎችን ለማከል የኤጀንሲ ዕቅድ ይምረጡ፣ ወይም እንደገና ለመሸጥ ያመልክቱ። ምንም አልተፈጠረም።"
+
+#: includes/class-client.php:190
+msgid "This needs a paid reseller plan. Your trial includes the reseller panel, branding and one client account. Choose a reseller plan under Billing."
+msgstr "ይህ የሚከፈልበት የዳግም ሻጭ ዕቅድ ያስፈልገዋል። የእርስዎ የሙከራ ጊዜ የዳግም ሻጭ ፓነልን፣ የምርት ስም ማስተዋወቅን እና አንድ የደንበኛ መለያ ያካትታል። በክፍያ ስር የዳግም ሻጭ ዕቅድ ይምረጡ።"
+
 #. translators: %d: HTTP status code returned by the hosting API.
-#: includes/class-client.php:179
+#: includes/class-client.php:271
 #, php-format
 msgid "The hosting platform answered with status %d."
 msgstr "የማስተናገጃ መድረኩ በሁኔታ %d ምላሽ ሰጥቷል።"
@@ -543,101 +629,101 @@ msgstr "አዲሱ ምርት ምንም የ Zinn® ጥቅል የለውም፣ ስ�
 msgid "Hosting plan changed on Zinn® to %s."
 msgstr "በZinn® ላይ የሆስቲንግ ዕቅድ ወደ %s ተቀይሯል።"
 
-#: includes/class-woocommerce-provisioning.php:126
+#: includes/class-woocommerce-provisioning.php:140
 msgid "No Zinn® API key is configured, so nothing was provisioned."
 msgstr "ምንም የ Zinn® API ቁልፍ አልተዋቀረም፣ ስለዚህ ምንም አልተዘጋጀም።"
 
-#: includes/class-woocommerce-provisioning.php:143
-msgid "This order did not include a domain name, so there was nothing to provision."
-msgstr "ይህ ትዕዛዝ የጎራ ስም ስላላካተተ የሚዘጋጅ ምንም ነገር አልነበረም።"
-
 #. translators: 1: domain name, 2: hosting service id.
-#: includes/class-woocommerce-provisioning.php:171
+#: includes/class-woocommerce-provisioning.php:181
 #, php-format
 msgid "Zinn® hosting provisioned for %1$s (service %2$s)."
 msgstr "የZinn® ሆስቲንግ ለ%1$s ተዘጋጅቷል (አገልግሎት %2$s)።"
 
+#: includes/class-woocommerce-provisioning.php:252
+msgid "This order did not include a domain name, so there was nothing to provision."
+msgstr "ይህ ትዕዛዝ የጎራ ስም ስላላካተተ የሚዘጋጅ ምንም ነገር አልነበረም።"
+
 #. translators: %s: the package (plan code) set on the product.
-#: includes/class-woocommerce-provisioning.php:229
+#: includes/class-woocommerce-provisioning.php:374
 #, php-format
 msgid "The hosting platform did not put the client on package \"%s\", so no site was created."
 msgstr "የማስተናገጃ መድረኩ ደንበኛውን በ \"%s\" ጥቅል ላይ አላስቀመጠም፣ ስለዚህ ምንም ጣቢያ አልተፈጠረም።"
 
-#: includes/class-woocommerce-provisioning.php:244
+#: includes/class-woocommerce-provisioning.php:389
 msgid "The hosting platform did not return a site."
 msgstr "የማስተናገጃ መድረኩ ጣቢያ አልመለሰም።"
 
-#: includes/class-woocommerce-provisioning.php:295
+#: includes/class-woocommerce-provisioning.php:440
 msgid "This hosting product has no Zinn® package, so nothing was provisioned and no client account was created. Choose a package in the product's Inventory tab, then set the order back to Processing."
 msgstr "ይህ የማስተናገጃ ምርት ምንም የZinn® ጥቅል የለውም፣ ስለዚህ ምንም አልተዘጋጀም እና ምንም የደንበኛ መለያ አልተፈጠረም። በምርቱ የክምችት ትር ውስጥ ጥቅል ይምረጡ፣ ከዚያ ትዕዛዙን እንደገና ወደ በማስኬድ ላይ ይመልሱት።"
 
-#: includes/class-woocommerce-provisioning.php:347
+#: includes/class-woocommerce-provisioning.php:492
 msgid "The hosting platform did not return a client account."
 msgstr "የማስተናገጃ መድረኩ የደንበኛ መለያ አልመለሰም።"
 
 #. translators: %s: the reason provisioning failed.
-#: includes/class-woocommerce-provisioning.php:452
+#: includes/class-woocommerce-provisioning.php:601
 #, php-format
 msgid "Zinn® hosting was NOT provisioned: %s"
 msgstr "የZinn® ሆስቲንግ አልተዘጋጀም፦ %s"
 
-#: includes/class-woocommerce-provisioning.php:468
+#: includes/class-woocommerce-provisioning.php:617
 msgid "Zinn® product line"
 msgstr "የZinn® ምርት መስመር"
 
-#: includes/class-woocommerce-provisioning.php:469
+#: includes/class-woocommerce-provisioning.php:618
 msgid "The Zinn® product line to provision when this product is bought. Leave blank to use the default from the plugin settings."
 msgstr "ይህ ምርት ሲገዛ የሚዘጋጀው የZinn® ምርት መስመር። ከፕለጊኑ ቅንብሮች ነባሪውን ለመጠቀም ባዶ ይተዉት።"
 
-#: includes/class-woocommerce-provisioning.php:481
+#: includes/class-woocommerce-provisioning.php:630
 msgid "Zinn® stack"
 msgstr "የZinn® ቁልል"
 
-#: includes/class-woocommerce-provisioning.php:482
+#: includes/class-woocommerce-provisioning.php:631
 msgid "What the site is built on. WordPress unless you choose otherwise."
 msgstr "ድህረ ገጹ የተገነባበት። እርስዎ ሌላ ካልመረጡ በስተቀር WordPress።"
 
-#: includes/class-woocommerce-provisioning.php:489
+#: includes/class-woocommerce-provisioning.php:638
 msgid "Required for hosting: the package your client is put on. It sets their allowances and the line on your wholesale statement. An order for a product with no package is not provisioned."
 msgstr "ለማስተናገጃ የሚያስፈልግ፡ ደንበኛዎ የሚመደብበት ጥቅል ነው። አበላቸውን እና በጅምላ መግለጫዎ ላይ ያለውን መስመር ይወስናል። ጥቅል ለሌለው ምርት የተሰጠ ትዕዛዝ አይከናወንም።"
 
-#: includes/class-woocommerce-provisioning.php:496
+#: includes/class-woocommerce-provisioning.php:645
 msgid "Zinn® package (plan code)"
 msgstr "Zinn® ጥቅል (የእቅድ ኮድ)"
 
-#: includes/class-woocommerce-provisioning.php:505
+#: includes/class-woocommerce-provisioning.php:654
 msgid "Zinn® package"
 msgstr "የZinn® ጥቅል"
 
-#: includes/class-woocommerce-provisioning.php:508
+#: includes/class-woocommerce-provisioning.php:657
 msgid "Choose a package"
 msgstr "ጥቅል ይምረጡ"
 
-#: includes/class-woocommerce-provisioning.php:516
+#: includes/class-woocommerce-provisioning.php:665
 msgid "Zinn® billing interval"
 msgstr "የZinn® የክፍያ ክፍተት"
 
-#: includes/class-woocommerce-provisioning.php:517
+#: includes/class-woocommerce-provisioning.php:666
 msgid "How often the client's line appears on your wholesale statement."
 msgstr "የደንበኛው መስመር በእርስዎ የጅምላ ሽያጭ መግለጫ ላይ ምን ያህል ጊዜ እንደሚታይ።"
 
-#: includes/class-woocommerce-provisioning.php:520
+#: includes/class-woocommerce-provisioning.php:669
 msgid "Monthly"
 msgstr "ወርሃዊ"
 
-#: includes/class-woocommerce-provisioning.php:521
+#: includes/class-woocommerce-provisioning.php:670
 msgid "Annual"
 msgstr "ዓመታዊ"
 
-#: includes/class-woocommerce-provisioning.php:586
+#: includes/class-woocommerce-provisioning.php:735
 msgid "Zinn® hosting"
 msgstr "የZinn® ሆስቲንግ"
 
-#: includes/class-woocommerce-provisioning.php:610
+#: includes/class-woocommerce-provisioning.php:759
 msgid "Service id"
 msgstr "የአገልግሎት መለያ"
 
-#: includes/class-woocommerce-provisioning.php:617
+#: includes/class-woocommerce-provisioning.php:767
 msgid "Nothing provisioned for this order."
 msgstr "ለዚህ ትዕዛዝ የተዘጋጀ ምንም ነገር የለም።"
 

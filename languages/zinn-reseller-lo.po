@@ -34,8 +34,94 @@ msgstr "Neil Lock — CEO, Zinn Digital® Ltd"
 msgid "https://zinndigital.com"
 msgstr "https://zinndigital.com"
 
+#: includes/class-checkout-domain.php:130
+msgid "Domain for this hosting"
+msgstr "ໂດເມນສຳລັບໂຮສຕິ້ງນີ້"
+
+#: includes/class-checkout-domain.php:131
+msgid "required"
+msgstr "ຕ້ອງການ"
+
+#: includes/class-checkout-domain.php:134
+msgid "example.com"
+msgstr "example.com"
+
+#: includes/class-checkout-domain.php:135
+msgid "The website address this hosting is for. You can point the domain at us after you order."
+msgstr "ທີ່ຢູ່ເວັບໄຊທີ່ໂຮສຕິ້ງນີ້ໃຊ້ສຳລັບ. ທ່ານສາມາດຊີ້ໂດເມນມາຍັງພວກເຮົາໄດ້ຫຼັງຈາກທີ່ທ່ານສັ່ງຊື້."
+
+#: includes/class-checkout-domain.php:162
+msgid "Please enter the domain this hosting is for, such as example.com."
+msgstr "ກະລຸນາໃສ່ໂດເມນທີ່ໂຮສຕິ້ງນີ້ໃຊ້ສໍາລັບ, ເຊັ່ນ example.com."
+
+#: includes/class-checkout-domain.php:197
+msgid "Domain"
+msgstr "ໂດເມນ"
+
+#: includes/class-checkout-domain.php:241
+msgid "Choose domain"
+msgstr "ເລືອກໂດເມນ"
+
+#: includes/class-client.php:157
+msgid "This service cannot be returned to use from its current state."
+msgstr "ບໍລິການນີ້ບໍ່ສາມາດກັບຄືນມາໃຊ້ງານໄດ້ຈາກສະຖານະປັດຈຸບັນຂອງມັນ."
+
+#: includes/class-client.php:159
+msgid "This service cannot be suspended from its current state. It may already be suspended, still being set up, or held by our abuse team."
+msgstr "ບໍລິການນີ້ບໍ່ສາມາດຖືກລະງັບຈາກສະຖານະປັດຈຸບັນຂອງມັນໄດ້. ມັນອາດຈະຖືກລະງັບໄວ້ແລ້ວ, ຍັງຢູ່ໃນລະຫວ່າງການຕັ້ງຄ່າ, ຫຼື ຖືກກັກໄວ້ໂດຍທີມງານກວດສອບການລະເມີດຂອງພວກເຮົາ."
+
+#: includes/class-client.php:161
+msgid "This service is also being held by our abuse team, so releasing your own hold would not bring it back. Please contact support to have that reviewed."
+msgstr "ບໍລິການ ນີ້ຍັງຖືກລະງັບໄວ້ໂດຍທີມງານກວດສອບການລະເມີດຂອງພວກເຮົາ, ດັ່ງນັ້ນການຍົກເລີກການລະງັບຂອງທ່ານເອງຈະບໍ່ເຮັດໃຫ້ມັນກັບຄືນມາ. ກະລຸນາຕິດຕໍ່ ການຊ່ວຍເຫຼືອ ເພື່ອຮັບການກວດສອບຄືນໃໝ່."
+
+#: includes/class-client.php:163
+msgid "The account this service belongs to is also restricted by our team, so releasing your own hold would not bring it back. Please contact support to have that reviewed."
+msgstr "ບັນຊີທີ່ບໍລິການນີ້ຂຶ້ນກັບຍັງຖືກຈຳກັດໂດຍທີມງານຂອງພວກເຮົາ, ດັ່ງນັ້ນການຍົກເລີກການລະງັບຂອງທ່ານເອງຈະບໍ່ເຮັດໃຫ້ມັນກັບຄືນມາໄດ້. ກະລຸນາຕິດຕໍ່ການຊ່ວຍເຫຼືອເພື່ອໃຫ້ມີການກວດສອບຄືນ."
+
+#: includes/class-client.php:165
+msgid "This service is also suspended because its .htaccess file grew over the size limit, so releasing your own hold would not bring it back. It comes back on its own once that file is brought under the limit."
+msgstr "ບໍລິການນີ້ຖືກລະງັບໄວ້ຄືກັນ ເນື່ອງຈາກໄຟລ໌ .htaccess ຂອງມັນມີຂະໜາດເກີນຂີດຈຳກັດ, ສະນັ້ນ ການຍົກເລີກການລະງັບຂອງທ່ານເອງຈະບໍ່ສາມາດກູ້ຄືນມັນໄດ້. ມັນຈະກັບມາໃຊ້ງານໄດ້ເອງ ເມື່ອໄຟລ໌ນັ້ນຖືກຫຼຸດລົງມາຢູ່ພາຍໃຕ້ຂີດຈຳກັດ."
+
+#: includes/class-client.php:167
+msgid "This service is also suspended for an unpaid payment request on the account it belongs to, so releasing your own hold would not bring it back. It comes back on its own once that invoice is paid."
+msgstr "ບໍລິການນີ້ຍັງຖືກລະງັບໄວ້ເນື່ອງຈາກຄຳຮ້ອງຂໍການຊຳລະເງິນທີ່ຍັງບໍ່ທັນໄດ້ຊຳລະໃນບັນຊີທີ່ມັນຂຶ້ນກັບ, ດັ່ງນັ້ນການຍົກເລີກການລະງັບຂອງທ່ານເອງຈະບໍ່ເຮັດໃຫ້ມັນກັບມາໃຊ້ໄດ້. ມັນຈະກັບມາໃຊ້ໄດ້ເອງເມື່ອໃບແຈ້ງໜີ້ນັ້ນໄດ້ຮັບການຊຳລະແລ້ວ."
+
+#: includes/class-client.php:169
+msgid "This service is not on a hold you placed, so it cannot be released here. If it is suspended, it was suspended by our abuse team and only they can return it to service."
+msgstr "ບໍລິການນີ້ບໍ່ໄດ້ຢູ່ໃນການລະງັບທີ່ທ່ານວາງໄວ້, ດັ່ງນັ້ນຈຶ່ງບໍ່ສາມາດປົດປ່ອຍຢູ່ບ່ອນນີ້ໄດ້. ຖ້າມັນຖືກລະງັບ, ມັນຖືກລະງັບໂດຍທີມງານການລະເມີດຂອງພວກເຮົາ ແລະ ມີພຽງແຕ່ພວກເຂົາເທົ່ານັ້ນທີ່ສາມາດສົ່ງມັນກັບຄືນສູ່ບໍລິການໄດ້."
+
+#. translators: %d: number of days the reseller plan has been over its fair use.
+#: includes/class-client.php:176
+#, php-format
+msgid "Your reseller plan has been over its fair-use storage or visits for more than %d days, so new sites cannot be added. Existing sites stay online. Move up a tier to add sites again."
+msgstr "ແພັກເກດຕົວແທນຈຳໜ່າຍຂອງທ່ານໄດ້ເກີນພື້ນທີ່ຈັດເກັບຂໍ້ມູນ ຫຼື ຈຳນວນການເຂົ້າຊົມການນຳໃຊ້ທີ່ຍຸດຕິທຳເປັນເວລາຫຼາຍກວ່າ %d ມື້ແລ້ວ, ດັ່ງນັ້ນຈຶ່ງບໍ່ສາມາດເພີ່ມເວັບໄຊໃໝ່ໄດ້. ເວັບໄຊທີ່ມີຢູ່ແລ້ວຍັງຄົງອອນລາຍຢູ່. ຍ້າຍຂຶ້ນໄປລະດັບທີ່ສູງກວ່າເພື່ອເພີ່ມເວັບໄຊອີກຄັ້ງ."
+
+#: includes/class-client.php:180
+msgid "The organisation that manages this hosting cannot add new sites at the moment. Ask them to add capacity."
+msgstr "ອົງກອນທີ່ຈັດການໂຮສຕິ້ງນີ້ ບໍ່ສາມາດເພີ່ມເວັບໄຊໃໝ່ໄດ້ໃນເວລານີ້. ກະລຸນາຂໍໃຫ້ພວກເຂົາເພີ່ມຄວາມຈຸ."
+
+#: includes/class-client.php:182
+msgid "You have used every client account your reseller plan includes. Move to a larger reseller plan under Billing to add more."
+msgstr "ທ່ານໄດ້ນຳໃຊ້ທຸກໆ ບັນຊີລູກຄ້າ ທີ່ແພັກເກດຕົວແທນຈຳໜ່າຍຂອງທ່ານມີແລ້ວ. ຍ້າຍໄປໃຊ້ແພັກເກດຕົວແທນຈຳໜ່າຍທີ່ໃຫຍ່ກວ່າພາຍໃຕ້ ການຮຽກເກັບເງິນ ເພື່ອເພີ່ມເຕີມ."
+
+#: includes/class-client.php:184
+msgid "Your reseller trial includes one client account. Choose a reseller plan under Billing to add more."
+msgstr "ການທົດລອງໃຊ້ຕົວແທນຈຳໜ່າຍຂອງທ່ານຮວມມີບັນຊີລູກຄ້າໜຶ່ງບັນຊີ. ເລືອກແພັກເກດຕົວແທນຈຳໜ່າຍພາຍໃຕ້ ການຮຽກເກັບເງິນ ເພື່ອເພີ່ມຕື່ມ."
+
+#: includes/class-client.php:186
+msgid "Your reseller trial has ended, so no new client accounts can be added. Your existing client accounts are kept. Choose a reseller plan under Billing to add more."
+msgstr "ໄລຍະທົດລອງໃຊ້ຕົວແທນຈຳໜ່າຍຂອງທ່ານສິ້ນສຸດລົງແລ້ວ, ດັ່ງນັ້ນຈຶ່ງບໍ່ສາມາດເພີ່ມບັນຊີລູກຄ້າໃໝ່ໄດ້. ບັນຊີລູກຄ້າທີ່ມີຢູ່ແລ້ວຂອງທ່ານຈະຖືກຮັກສາໄວ້. ເລືອກແພັກເກດຕົວແທນຈຳໜ່າຍພາຍໃຕ້ ການຮຽກເກັບເງິນ ເພື່ອເພີ່ມຕື່ມ."
+
+#: includes/class-client.php:188
+msgid "Client accounts come with the agency and reseller plans, and your plan does not include them. Choose an agency plan, or apply to resell, to add client accounts. Nothing has been created."
+msgstr "ບັນຊີລູກຄ້າແມ່ນມາພ້ອມກັບແພັກເກດຕົວແທນ ແລະ ຕົວແທນຈຳໜ່າຍ, ແລະ ແພັກເກດຂອງທ່ານບໍ່ໄດ້ລວມເອົາພວກມັນ. ເລືອກແພັກເກດຕົວແທນ, ຫຼື ສະໝັກເປັນຕົວແທນຈຳໜ່າຍ, ເພື່ອເພີ່ມບັນຊີລູກຄ້າ. ບໍ່ມີຫຍັງຖືກສ້າງຂຶ້ນ."
+
+#: includes/class-client.php:190
+msgid "This needs a paid reseller plan. Your trial includes the reseller panel, branding and one client account. Choose a reseller plan under Billing."
+msgstr "ສິ່ງນີ້ຕ້ອງການແພັກເກດຕົວແທນຈຳໜ່າຍແບບເສຍເງິນ. ການທົດລອງໃຊ້ຂອງທ່ານລວມມີແຜງຕົວແທນຈຳໜ່າຍ, ການສ້າງແບຣນ ແລະ ບັນຊີລູກຄ້າໜຶ່ງບັນຊີ. ເລືອກແພັກເກດຕົວແທນຈຳໜ່າຍພາຍໃຕ້ ການຮຽກເກັບເງິນ."
+
 #. translators: %d: HTTP status code returned by the hosting API.
-#: includes/class-client.php:179
+#: includes/class-client.php:271
 #, php-format
 msgid "The hosting platform answered with status %d."
 msgstr "ແພລດຟອມໂຮດຕິ້ງໄດ້ຕອບກັບດ້ວຍສະຖານະ %d."
@@ -540,101 +626,101 @@ msgstr "ຜະລິດຕະພັນໃໝ່ບໍ່ມີແພັກເກ
 msgid "Hosting plan changed on Zinn® to %s."
 msgstr "ແພັກເກດໂຮສຕິ້ງໃນ Zinn® ຖືກປ່ຽນເປັນ %s ແລ້ວ."
 
-#: includes/class-woocommerce-provisioning.php:126
+#: includes/class-woocommerce-provisioning.php:140
 msgid "No Zinn® API key is configured, so nothing was provisioned."
 msgstr "ບໍ່ມີການກຳນົດຄ່າຄີ API ຂອງ Zinn®, ດັ່ງນັ້ນຈຶ່ງບໍ່ມີການຈັດສັນຫຍັງ."
 
-#: includes/class-woocommerce-provisioning.php:143
-msgid "This order did not include a domain name, so there was nothing to provision."
-msgstr "ຄຳສັ່ງຊື້ນີ້ບໍ່ໄດ້ລວມຊື່ໂດເມນ, ດັ່ງນັ້ນຈຶ່ງບໍ່ມີສິ່ງໃດທີ່ຕ້ອງຈັດສັນ."
-
 #. translators: 1: domain name, 2: hosting service id.
-#: includes/class-woocommerce-provisioning.php:171
+#: includes/class-woocommerce-provisioning.php:181
 #, php-format
 msgid "Zinn® hosting provisioned for %1$s (service %2$s)."
 msgstr "ໂຮດຕິ້ງ Zinn® ໄດ້ຖືກຈັດກຽມໄວ້ສຳລັບ %1$s (ບໍລິການ %2$s)."
 
+#: includes/class-woocommerce-provisioning.php:252
+msgid "This order did not include a domain name, so there was nothing to provision."
+msgstr "ຄຳສັ່ງຊື້ນີ້ບໍ່ໄດ້ລວມຊື່ໂດເມນ, ດັ່ງນັ້ນຈຶ່ງບໍ່ມີສິ່ງໃດທີ່ຕ້ອງຈັດສັນ."
+
 #. translators: %s: the package (plan code) set on the product.
-#: includes/class-woocommerce-provisioning.php:229
+#: includes/class-woocommerce-provisioning.php:374
 #, php-format
 msgid "The hosting platform did not put the client on package \"%s\", so no site was created."
 msgstr "ແພລດຟອມໂຮດຕິ້ງບໍ່ໄດ້ໃສ່ລູກຄ້າໄວ້ໃນແພັກເກດ \"%s\", ດັ່ງນັ້ນຈຶ່ງບໍ່ມີການສ້າງເວັບໄຊທ໌ໃດໆ."
 
-#: includes/class-woocommerce-provisioning.php:244
+#: includes/class-woocommerce-provisioning.php:389
 msgid "The hosting platform did not return a site."
 msgstr "ແພລດຟອມໂຮດຕິ້ງບໍ່ໄດ້ສົ່ງເວັບໄຊຄືນມາ."
 
-#: includes/class-woocommerce-provisioning.php:295
+#: includes/class-woocommerce-provisioning.php:440
 msgid "This hosting product has no Zinn® package, so nothing was provisioned and no client account was created. Choose a package in the product's Inventory tab, then set the order back to Processing."
 msgstr "ຜະລິດຕະພັນໂຮສຕິ້ງນີ້ບໍ່ມີແພັກເກດ Zinn®, ດັ່ງນັ້ນຈຶ່ງບໍ່ມີການຈັດສັນຫຍັງ ແລະ ບໍ່ມີການສ້າງບັນຊີລູກຄ້າ. ເລືອກແພັກເກດໃນແຖບ ສາງສິນຄ້າ ຂອງຜະລິດຕະພັນ, ຈາກນັ້ນຕັ້ງຄຳສັ່ງຊື້ກັບໄປເປັນ ກຳລັງດຳເນີນການ."
 
-#: includes/class-woocommerce-provisioning.php:347
+#: includes/class-woocommerce-provisioning.php:492
 msgid "The hosting platform did not return a client account."
 msgstr "ແພລດຟອມໂຮສຕິ້ງບໍ່ໄດ້ສົ່ງບັນຊີລູກຄ້າຄືນມາ."
 
 #. translators: %s: the reason provisioning failed.
-#: includes/class-woocommerce-provisioning.php:452
+#: includes/class-woocommerce-provisioning.php:601
 #, php-format
 msgid "Zinn® hosting was NOT provisioned: %s"
 msgstr "ໂຮສຕິ້ງ Zinn® ບໍ່ໄດ້ຖືກຈັດກຽມ: %s"
 
-#: includes/class-woocommerce-provisioning.php:468
+#: includes/class-woocommerce-provisioning.php:617
 msgid "Zinn® product line"
 msgstr "ສາຍຜະລິດຕະພັນ Zinn®"
 
-#: includes/class-woocommerce-provisioning.php:469
+#: includes/class-woocommerce-provisioning.php:618
 msgid "The Zinn® product line to provision when this product is bought. Leave blank to use the default from the plugin settings."
 msgstr "ສາຍຜະລິດຕະພັນ Zinn® ທີ່ຈະຈັດຫາໃຫ້ເມື່ອຊື້ຜະລິດຕະພັນນີ້. ປະຫວ່າງໄວ້ເພື່ອໃຊ້ຄ່າເລີ່ມຕົ້ນຈາກການຕັ້ງຄ່າປລັກອິນ."
 
-#: includes/class-woocommerce-provisioning.php:481
+#: includes/class-woocommerce-provisioning.php:630
 msgid "Zinn® stack"
 msgstr "ສະແຕັກ Zinn®"
 
-#: includes/class-woocommerce-provisioning.php:482
+#: includes/class-woocommerce-provisioning.php:631
 msgid "What the site is built on. WordPress unless you choose otherwise."
 msgstr "ສິ່ງທີ່ເວັບໄຊສ້າງຂຶ້ນເທິງນັ້ນ. WordPress ເວັ້ນເສຍແຕ່ທ່ານຈະເລືອກຢ່າງອື່ນ."
 
-#: includes/class-woocommerce-provisioning.php:489
+#: includes/class-woocommerce-provisioning.php:638
 msgid "Required for hosting: the package your client is put on. It sets their allowances and the line on your wholesale statement. An order for a product with no package is not provisioned."
 msgstr "ຈຳເປັນສຳລັບການໂຮສຕິ້ງ: ແພັກເກດທີ່ລູກຄ້າຂອງທ່ານຖືກຈັດໃສ່. ມັນກຳນົດໂຄຕ້າຂອງພວກເຂົາ ແລະ ລາຍການໃນໃບແຈ້ງຍອດຂາຍສົ່ງຂອງທ່ານ. ຄຳສັ່ງຊື້ສຳລັບສິນຄ້າທີ່ບໍ່ມີແພັກເກດຈະບໍ່ຖືກດຳເນີນການ."
 
-#: includes/class-woocommerce-provisioning.php:496
+#: includes/class-woocommerce-provisioning.php:645
 msgid "Zinn® package (plan code)"
 msgstr "ແພັກເກດ Zinn® (ລະຫັດແຜນ)"
 
-#: includes/class-woocommerce-provisioning.php:505
+#: includes/class-woocommerce-provisioning.php:654
 msgid "Zinn® package"
 msgstr "ແພັກເກດ Zinn®"
 
-#: includes/class-woocommerce-provisioning.php:508
+#: includes/class-woocommerce-provisioning.php:657
 msgid "Choose a package"
 msgstr "ເລືອກແພັກເກດ"
 
-#: includes/class-woocommerce-provisioning.php:516
+#: includes/class-woocommerce-provisioning.php:665
 msgid "Zinn® billing interval"
 msgstr "ໄລຍະເວລາຮອບບິນ Zinn®"
 
-#: includes/class-woocommerce-provisioning.php:517
+#: includes/class-woocommerce-provisioning.php:666
 msgid "How often the client's line appears on your wholesale statement."
 msgstr "ຄວາມຖີ່ທີ່ແຖວຂອງລູກຄ້າປະກົດຢູ່ໃນໃບແຈ້ງຍອດຂາຍສົ່ງຂອງທ່ານ."
 
-#: includes/class-woocommerce-provisioning.php:520
+#: includes/class-woocommerce-provisioning.php:669
 msgid "Monthly"
 msgstr "ລາຍເດືອນ"
 
-#: includes/class-woocommerce-provisioning.php:521
+#: includes/class-woocommerce-provisioning.php:670
 msgid "Annual"
 msgstr "ລາຍປີ"
 
-#: includes/class-woocommerce-provisioning.php:586
+#: includes/class-woocommerce-provisioning.php:735
 msgid "Zinn® hosting"
 msgstr "ໂຮດຕິ້ງ Zinn®"
 
-#: includes/class-woocommerce-provisioning.php:610
+#: includes/class-woocommerce-provisioning.php:759
 msgid "Service id"
 msgstr "ໄອດີການບໍລິການ"
 
-#: includes/class-woocommerce-provisioning.php:617
+#: includes/class-woocommerce-provisioning.php:767
 msgid "Nothing provisioned for this order."
 msgstr "ບໍ່ມີຫຍັງຖືກຈັດສັນສຳລັບຄຳສັ່ງຊື້ນີ້."
 

@@ -34,8 +34,94 @@ msgstr "Neil Lock — CEO, Zinn Digital® Ltd"
 msgid "https://zinndigital.com"
 msgstr "https://zinndigital.com"
 
+#: includes/class-checkout-domain.php:130
+msgid "Domain for this hosting"
+msgstr "இந்த ஹோஸ்டிங்கிற்கான டொமைன்"
+
+#: includes/class-checkout-domain.php:131
+msgid "required"
+msgstr "தேவை"
+
+#: includes/class-checkout-domain.php:134
+msgid "example.com"
+msgstr "example.com"
+
+#: includes/class-checkout-domain.php:135
+msgid "The website address this hosting is for. You can point the domain at us after you order."
+msgstr "இந்த ஹோஸ்டிங் எந்த இணையதளத்திற்கானதோ அதன் முகவரி. நீங்கள் ஆர்டர் செய்த பிறகு டொமைனை எங்களை நோக்கி திருப்பலாம்."
+
+#: includes/class-checkout-domain.php:162
+msgid "Please enter the domain this hosting is for, such as example.com."
+msgstr "இந்த ஹோஸ்டிங் எதற்கானதோ அந்த டொமைனை உள்ளிடவும், எடுத்துக்காட்டாக example.com."
+
+#: includes/class-checkout-domain.php:197
+msgid "Domain"
+msgstr "டொமைன்"
+
+#: includes/class-checkout-domain.php:241
+msgid "Choose domain"
+msgstr "டொமைனைத் தேர்ந்தெடுக்கவும்"
+
+#: includes/class-client.php:157
+msgid "This service cannot be returned to use from its current state."
+msgstr "இந்தச் சேவையை அதன் தற்போதைய நிலையிலிருந்து மீண்டும் பயன்பாட்டிற்கு கொண்டு வர முடியாது."
+
+#: includes/class-client.php:159
+msgid "This service cannot be suspended from its current state. It may already be suspended, still being set up, or held by our abuse team."
+msgstr "இந்த சேவையை அதன் தற்போதைய நிலையில் இருந்து இடைநிறுத்த முடியாது. இது ஏற்கனவே இடைநிறுத்தப்பட்டிருக்கலாம், இன்னும் அமைக்கப்பட்டுக்கொண்டிருக்கலாம், அல்லது எங்களது துஷ்பிரயோக தடுப்புக் குழுவால் நிறுத்தி வைக்கப்பட்டிருக்கலாம்."
+
+#: includes/class-client.php:161
+msgid "This service is also being held by our abuse team, so releasing your own hold would not bring it back. Please contact support to have that reviewed."
+msgstr "இந்தச் சேவை எங்களது முறைகேடு தடுப்புக் குழுவினராலும் நிறுத்தி வைக்கப்பட்டுள்ளது, எனவே உங்கள் சொந்த நிறுத்தலை நீக்குவது இதனை மீண்டும் கொண்டு வராது. அதை மறுபரிசீலனை செய்ய தயவுசெய்து ஆதரவைத் தொடர்பு கொள்ளவும்."
+
+#: includes/class-client.php:163
+msgid "The account this service belongs to is also restricted by our team, so releasing your own hold would not bring it back. Please contact support to have that reviewed."
+msgstr "இந்த சேவைக்குரிய கணக்கு எங்கள் குழுவாலும் கட்டுப்படுத்தப்பட்டுள்ளது, எனவே உங்கள் சொந்த நிறுத்திவைப்பை விடுவிப்பது இதை மீண்டும் கொண்டுவராது. இதை மறுபரிசீலனை செய்ய தயவுசெய்து ஆதரவைத் தொடர்பு கொள்ளவும்."
+
+#: includes/class-client.php:165
+msgid "This service is also suspended because its .htaccess file grew over the size limit, so releasing your own hold would not bring it back. It comes back on its own once that file is brought under the limit."
+msgstr "இந்தச் சேவையின் .htaccess கோப்பு அளவு வரம்பை மீறிவிட்டதால் இதுவும் இடைநிறுத்தப்பட்டுள்ளது, எனவே உங்களுடைய சொந்தப் பிடிப்பை விடுவிப்பது இதை மீண்டும் கொண்டு வராது. அந்தக் கோப்பு வரம்பிற்குள் கொண்டுவரப்பட்டவுடன் இது தானாகவே மீண்டும் செயல்படும்."
+
+#: includes/class-client.php:167
+msgid "This service is also suspended for an unpaid payment request on the account it belongs to, so releasing your own hold would not bring it back. It comes back on its own once that invoice is paid."
+msgstr "இந்தச் சேவை அது சொந்தமான கணக்கில் செலுத்தப்படாத பணம் செலுத்துதல் கோரிக்கைக்காக இடைநிறுத்தப்பட்டுள்ளது, எனவே உங்கள் சொந்த நிறுத்திவைப்பை விடுவிப்பது அதை மீண்டும் கொண்டுவராது. அந்த விலைப்பட்டியல் செலுத்தப்பட்டவுடன் அது தானாகவே மீண்டும் வரும்."
+
+#: includes/class-client.php:169
+msgid "This service is not on a hold you placed, so it cannot be released here. If it is suspended, it was suspended by our abuse team and only they can return it to service."
+msgstr "இந்தச் சேவை நீங்கள் வைத்த நிறுத்திவைப்பில் இல்லை, எனவே இதை இங்கே விடுவிக்க முடியாது. இது இடைநிறுத்தப்பட்டிருந்தால், அது எங்கள் முறைகேடு தடுப்புக் குழுவால் இடைநிறுத்தப்பட்டது மற்றும் அவர்கள் மட்டுமே இதை மீண்டும் சேவைக்குக் கொண்டுவர முடியும்."
+
+#. translators: %d: number of days the reseller plan has been over its fair use.
+#: includes/class-client.php:176
+#, php-format
+msgid "Your reseller plan has been over its fair-use storage or visits for more than %d days, so new sites cannot be added. Existing sites stay online. Move up a tier to add sites again."
+msgstr "தங்களின் மறுவிற்பனையாளர் திட்டம் நியாயமான பயன்பாட்டு சேமிப்பகம் அல்லது வருகைகளை விட %d நாட்களுக்கு மேல் அதிகமாக உள்ளது, எனவே புதிய தளங்களைச் சேர்க்க முடியாது. ஏற்கனவே உள்ள தளங்கள் ஆன்லைனில் இருக்கும். மீண்டும் தளங்களைச் சேர்க்க உயர் அடுக்குக்கு மாறவும்."
+
+#: includes/class-client.php:180
+msgid "The organisation that manages this hosting cannot add new sites at the moment. Ask them to add capacity."
+msgstr "இந்த ஹோஸ்டிங் நிர்வகிக்கும் நிறுவனம் தற்போது புதிய தளங்கள் சேர்க்க முடியாது. திறனை அதிகரிக்குமாறு அவர்களிடம் கேளுங்கள்."
+
+#: includes/class-client.php:182
+msgid "You have used every client account your reseller plan includes. Move to a larger reseller plan under Billing to add more."
+msgstr "உங்கள் மறுவிற்பனையாளர் திட்டம் கொண்டுள்ள ஒவ்வொரு கிளையன்ட் கணக்கையும் பயன்படுத்திவிட்டீர்கள். மேலும் சேர்க்க, பில்லிங் என்பதன் கீழ் பெரிய மறுவிற்பனையாளர் திட்டத்திற்கு மாறவும்."
+
+#: includes/class-client.php:184
+msgid "Your reseller trial includes one client account. Choose a reseller plan under Billing to add more."
+msgstr "உங்கள் மறுவிற்பனையாளர் சோதனைக் கணக்கில் ஒரு கிளையன்ட் கணக்கு அடங்கும். மேலும் சேர்க்க பில்லிங் என்பதன் கீழ் மறுவிற்பனையாளர் திட்டத்தைத் தேர்ந்தெடுக்கவும்."
+
+#: includes/class-client.php:186
+msgid "Your reseller trial has ended, so no new client accounts can be added. Your existing client accounts are kept. Choose a reseller plan under Billing to add more."
+msgstr "உங்கள் மறுவிற்பனையாளர் சோதனைக் காலம் முடிந்துவிட்டது, எனவே புதிய கிளையன்ட் கணக்குகளைச் சேர்க்க முடியாது. உங்களின் தற்போதைய கிளையன்ட் கணக்குகள் அப்படியே வைக்கப்படும். மேலும் சேர்க்க, பில்லிங் என்பதன் கீழ் ஒரு மறுவிற்பனையாளர் திட்டத்தைத் தேர்ந்தெடுக்கவும்."
+
+#: includes/class-client.php:188
+msgid "Client accounts come with the agency and reseller plans, and your plan does not include them. Choose an agency plan, or apply to resell, to add client accounts. Nothing has been created."
+msgstr "கிளையன்ட் கணக்குகள் முகமை மற்றும் மறுவிற்பனையாளர் திட்டங்களுடன் வருகின்றன, மேலும் உங்கள் திட்டம் அவற்றை உள்ளடக்கவில்லை. கிளையன்ட் கணக்குகளைச் சேர்க்க, ஒரு முகமைத் திட்டத்தைத் தேர்வுசெய்யவும் அல்லது மறுவிற்பனை செய்ய விண்ணப்பிக்கவும். எதுவும் உருவாக்கப்படவில்லை."
+
+#: includes/class-client.php:190
+msgid "This needs a paid reseller plan. Your trial includes the reseller panel, branding and one client account. Choose a reseller plan under Billing."
+msgstr "இதற்கு கட்டண மறுவிற்பனையாளர் திட்டம் தேவை. உங்கள் சோதனைக் காலத்தில் மறுவிற்பனையாளர் பேனல், பிராண்டிங் மற்றும் ஒரு கிளையன்ட் கணக்கு ஆகியவை அடங்கும். பில்லிங் என்பதன் கீழ் ஒரு மறுவிற்பனையாளர் திட்டத்தைத் தேர்ந்தெடுக்கவும்."
+
 #. translators: %d: HTTP status code returned by the hosting API.
-#: includes/class-client.php:179
+#: includes/class-client.php:271
 #, php-format
 msgid "The hosting platform answered with status %d."
 msgstr "ஹோஸ்டிங் தளம் %d எனும் நிலையுடன் பதிலளித்தது."
@@ -543,101 +629,101 @@ msgstr "புதிய தயாரிப்பில் Zinn® தொகுப
 msgid "Hosting plan changed on Zinn® to %s."
 msgstr "Zinn® இல் ஹோஸ்டிங் திட்டம் %s ஆக மாற்றப்பட்டது."
 
-#: includes/class-woocommerce-provisioning.php:126
+#: includes/class-woocommerce-provisioning.php:140
 msgid "No Zinn® API key is configured, so nothing was provisioned."
 msgstr "Zinn® API விசை எதுவும் உள்ளமைக்கப்படவில்லை, எனவே எதுவும் வழங்கப்படவில்லை."
 
-#: includes/class-woocommerce-provisioning.php:143
-msgid "This order did not include a domain name, so there was nothing to provision."
-msgstr "இந்த ஆர்டரில் டொமைன் பெயர் எதுவும் சேர்க்கப்படவில்லை, எனவே வழங்குவதற்கு எதுவும் இல்லை."
-
 #. translators: 1: domain name, 2: hosting service id.
-#: includes/class-woocommerce-provisioning.php:171
+#: includes/class-woocommerce-provisioning.php:181
 #, php-format
 msgid "Zinn® hosting provisioned for %1$s (service %2$s)."
 msgstr "%1$s க்கான Zinn® ஹோஸ்டிங் வழங்கப்பட்டது (சேவை %2$s)."
 
+#: includes/class-woocommerce-provisioning.php:252
+msgid "This order did not include a domain name, so there was nothing to provision."
+msgstr "இந்த ஆர்டரில் டொமைன் பெயர் எதுவும் சேர்க்கப்படவில்லை, எனவே வழங்குவதற்கு எதுவும் இல்லை."
+
 #. translators: %s: the package (plan code) set on the product.
-#: includes/class-woocommerce-provisioning.php:229
+#: includes/class-woocommerce-provisioning.php:374
 #, php-format
 msgid "The hosting platform did not put the client on package \"%s\", so no site was created."
 msgstr "ஹோஸ்டிங் தளம் கிளையண்ட்டை \"%s\" தொகுப்பில் சேர்க்கவில்லை, எனவே எந்த தளமும் உருவாக்கப்படவில்லை."
 
-#: includes/class-woocommerce-provisioning.php:244
+#: includes/class-woocommerce-provisioning.php:389
 msgid "The hosting platform did not return a site."
 msgstr "ஹோஸ்டிங் தளம் எந்த தளத்தையும் வழங்கவில்லை."
 
-#: includes/class-woocommerce-provisioning.php:295
+#: includes/class-woocommerce-provisioning.php:440
 msgid "This hosting product has no Zinn® package, so nothing was provisioned and no client account was created. Choose a package in the product's Inventory tab, then set the order back to Processing."
 msgstr "இந்த ஹோஸ்டிங் தயாரிப்பில் Zinn® தொகுப்பு எதுவும் இல்லை, எனவே எதுவும் வழங்கப்படவில்லை மற்றும் கிளையன்ட் கணக்கு எதுவும் உருவாக்கப்படவில்லை. தயாரிப்பின் இருப்புத் தாவலில் ஒரு தொகுப்பைத் தேர்வுசெய்து, பின்னர் ஆர்டரை மீண்டும் செயலாக்கத்தில் என அமைக்கவும்."
 
-#: includes/class-woocommerce-provisioning.php:347
+#: includes/class-woocommerce-provisioning.php:492
 msgid "The hosting platform did not return a client account."
 msgstr "ஹோஸ்டிங் தளம் வாடிக்கையாளர் கணக்கை வழங்கவில்லை."
 
 #. translators: %s: the reason provisioning failed.
-#: includes/class-woocommerce-provisioning.php:452
+#: includes/class-woocommerce-provisioning.php:601
 #, php-format
 msgid "Zinn® hosting was NOT provisioned: %s"
 msgstr "Zinn® ஹோஸ்டிங் வழங்கப்படவில்லை: %s"
 
-#: includes/class-woocommerce-provisioning.php:468
+#: includes/class-woocommerce-provisioning.php:617
 msgid "Zinn® product line"
 msgstr "Zinn® தயாரிப்பு வரிசை"
 
-#: includes/class-woocommerce-provisioning.php:469
+#: includes/class-woocommerce-provisioning.php:618
 msgid "The Zinn® product line to provision when this product is bought. Leave blank to use the default from the plugin settings."
 msgstr "இந்தத் தயாரிப்பு வாங்கப்படும்போது வழங்க வேண்டிய Zinn® தயாரிப்பு வரிசை. செருகுநிரல் அமைப்புகளில் இருந்து இயல்புநிலையைப் பயன்படுத்த காலியாக விடவும்."
 
-#: includes/class-woocommerce-provisioning.php:481
+#: includes/class-woocommerce-provisioning.php:630
 msgid "Zinn® stack"
 msgstr "Zinn® ஸ்டாக்"
 
-#: includes/class-woocommerce-provisioning.php:482
+#: includes/class-woocommerce-provisioning.php:631
 msgid "What the site is built on. WordPress unless you choose otherwise."
 msgstr "தளம் எதன் மீது கட்டமைக்கப்பட்டுள்ளது. நீங்கள் வேறுவிதமாக தேர்வு செய்யாவிட்டால் WordPress."
 
-#: includes/class-woocommerce-provisioning.php:489
+#: includes/class-woocommerce-provisioning.php:638
 msgid "Required for hosting: the package your client is put on. It sets their allowances and the line on your wholesale statement. An order for a product with no package is not provisioned."
 msgstr "ஹோஸ்டிங்கிற்குத் தேவை: உங்கள் வாடிக்கையாளர் சேர்க்கப்படும் தொகுப்பு. இது அவர்களின் ஒதுக்கீடுகளையும் உங்கள் மொத்த விற்பனை அறிக்கையிலுள்ள வரியையும் அமைக்கிறது. தொகுப்பு இல்லாத தயாரிப்புக்கான ஆர்டர் செயல்படுத்தப்படாது."
 
-#: includes/class-woocommerce-provisioning.php:496
+#: includes/class-woocommerce-provisioning.php:645
 msgid "Zinn® package (plan code)"
 msgstr "Zinn® தொகுப்பு (திட்டக் குறியீடு)"
 
-#: includes/class-woocommerce-provisioning.php:505
+#: includes/class-woocommerce-provisioning.php:654
 msgid "Zinn® package"
 msgstr "Zinn® தொகுப்பு"
 
-#: includes/class-woocommerce-provisioning.php:508
+#: includes/class-woocommerce-provisioning.php:657
 msgid "Choose a package"
 msgstr "ஒரு தொகுப்பைத் தேர்ந்தெடுக்கவும்"
 
-#: includes/class-woocommerce-provisioning.php:516
+#: includes/class-woocommerce-provisioning.php:665
 msgid "Zinn® billing interval"
 msgstr "Zinn® பில்லிங் இடைவெளி"
 
-#: includes/class-woocommerce-provisioning.php:517
+#: includes/class-woocommerce-provisioning.php:666
 msgid "How often the client's line appears on your wholesale statement."
 msgstr "உங்கள் மொத்த விற்பனை அறிக்கையில் வாடிக்கையாளரின் வரி எவ்வளவு அடிக்கடி தோன்றும்."
 
-#: includes/class-woocommerce-provisioning.php:520
+#: includes/class-woocommerce-provisioning.php:669
 msgid "Monthly"
 msgstr "மாதந்தோறும்"
 
-#: includes/class-woocommerce-provisioning.php:521
+#: includes/class-woocommerce-provisioning.php:670
 msgid "Annual"
 msgstr "ஆண்டுதோறும்"
 
-#: includes/class-woocommerce-provisioning.php:586
+#: includes/class-woocommerce-provisioning.php:735
 msgid "Zinn® hosting"
 msgstr "Zinn® ஹோஸ்டிங்"
 
-#: includes/class-woocommerce-provisioning.php:610
+#: includes/class-woocommerce-provisioning.php:759
 msgid "Service id"
 msgstr "சேவை ஐடி"
 
-#: includes/class-woocommerce-provisioning.php:617
+#: includes/class-woocommerce-provisioning.php:767
 msgid "Nothing provisioned for this order."
 msgstr "இந்த ஆர்டருக்கு எதுவும் ஒதுக்கப்படவில்லை."
 

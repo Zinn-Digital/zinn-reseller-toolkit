@@ -243,7 +243,14 @@ class WooCommerce_Lifecycle {
 		if ( ! $order instanceof \WC_Order ) {
 			return;
 		}
-		self::apply( $order, self::action_for( 'subscription', (string) $status, (string) $from ), (string) $subscription->get_id() );
+		// ⛔ Only the sites of THIS subscription's lines: one checkout can make two
+		// subscriptions (two billing schedules), and cancelling one must not cancel both.
+		self::apply(
+			$order,
+			self::action_for( 'subscription', (string) $status, (string) $from ),
+			(string) $subscription->get_id(),
+			self::product_ids( $subscription )
+		);
 	}
 
 	/**
@@ -252,11 +259,11 @@ class WooCommerce_Lifecycle {
 	 * @param mixed $order        Switch order.
 	 * @param mixed $subscription `WC_Subscription`.
 	 * @param mixed $add_item_id  New line item id.
-	 * @param mixed $remove_id    Old line item id (unused).
+	 * @param mixed $remove_id    Old line item id (picks which site, when the order has several).
 	 * @return void
 	 */
 	public static function on_switch( $order, $subscription, $add_item_id, $remove_id ): void {
-		unset( $order, $remove_id );
+		unset( $order );
 		if ( ! is_object( $subscription ) || ! method_exists( $subscription, 'get_parent' ) ) {
 			return;
 		}
@@ -264,9 +271,17 @@ class WooCommerce_Lifecycle {
 		if ( ! $parent instanceof \WC_Order ) {
 			return;
 		}
-		$site_id = (string) $parent->get_meta( WooCommerce_Provisioning::ORDER_SITE_META );
-		$item    = $subscription->get_item( (int) $add_item_id );
-		if ( '' === $site_id || ! $item instanceof \WC_Order_Item_Product ) {
+		$item = $subscription->get_item( (int) $add_item_id );
+		if ( ! $item instanceof \WC_Order_Item_Product ) {
+			return;
+		}
+		// ⛔ The site of the line being switched AWAY from: with two hosting lines on the
+		// parent order, re-packaging the wrong site would bill one plan and run another.
+		$old     = method_exists( $subscription, 'get_item' ) ? $subscription->get_item( (int) $remove_id ) : null;
+		$from    = is_object( $old ) && method_exists( $old, 'get_product_id' ) ? array( (int) $old->get_product_id() ) : array();
+		$sites   = WooCommerce_Provisioning::sites_for_products( $parent, $from );
+		$site_id = 1 === count( $sites ) ? $sites[0] : '';
+		if ( '' === $site_id ) {
 			return;
 		}
 		$product = $item->get_product();
@@ -276,27 +291,48 @@ class WooCommerce_Lifecycle {
 	}
 
 	/**
-	 * Apply an action to the site an order provisioned, and note the result on the order.
+	 * Apply an action to every site an order provisioned (one per hosting line), and note each result.
 	 *
-	 * @param \WC_Order $order  The order that holds the site id.
-	 * @param string    $action Action, or '' for none.
-	 * @param string    $reason Audit reference.
+	 * @param \WC_Order           $order       The order that holds the site ids.
+	 * @param string              $action      Action, or '' for none.
+	 * @param string              $reason      Audit reference.
+	 * @param array<int,int>|null $product_ids Only the lines selling these products (a subscription's), or null for all.
 	 * @return void
 	 */
-	private static function apply( \WC_Order $order, string $action, string $reason ): void {
-		$site_id = (string) $order->get_meta( WooCommerce_Provisioning::ORDER_SITE_META );
-		if ( '' === $action || '' === $site_id || ! Client::is_configured() ) {
+	private static function apply( \WC_Order $order, string $action, string $reason, ?array $product_ids = null ): void {
+		if ( '' === $action || ! Client::is_configured() ) {
 			return;
 		}
-		$result = self::run(
-			$action,
-			$site_id,
-			$reason,
-			array( Client::class, 'post' ),
-			array( Client::class, 'get' ),
-			array( Client::class, 'delete' )
-		);
-		$order->add_order_note( $result['note'] );
+		foreach ( WooCommerce_Provisioning::sites_for_products( $order, $product_ids ) as $site_id ) {
+			$result = self::run(
+				$action,
+				$site_id,
+				$reason,
+				array( Client::class, 'post' ),
+				array( Client::class, 'get' ),
+				array( Client::class, 'delete' )
+			);
+			$order->add_order_note( $result['note'] );
+		}
+	}
+
+	/**
+	 * The product ids a subscription sells.
+	 *
+	 * @param object $subscription `WC_Subscription`.
+	 * @return array<int,int>|null Null when the subscription cannot list its items.
+	 */
+	private static function product_ids( $subscription ): ?array {
+		if ( ! method_exists( $subscription, 'get_items' ) ) {
+			return null;
+		}
+		$ids = array();
+		foreach ( (array) $subscription->get_items() as $item ) {
+			if ( is_object( $item ) && method_exists( $item, 'get_product_id' ) ) {
+				$ids[] = (int) $item->get_product_id();
+			}
+		}
+		return $ids;
 	}
 
 	/**

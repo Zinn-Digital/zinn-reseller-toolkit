@@ -34,8 +34,94 @@ msgstr "Neil Lock — CEO, Zinn Digital® Ltd"
 msgid "https://zinndigital.com"
 msgstr "https://zinndigital.com"
 
+#: includes/class-checkout-domain.php:130
+msgid "Domain for this hosting"
+msgstr "Tên miền cho lưu trữ web này"
+
+#: includes/class-checkout-domain.php:131
+msgid "required"
+msgstr "bắt buộc"
+
+#: includes/class-checkout-domain.php:134
+msgid "example.com"
+msgstr "example.com"
+
+#: includes/class-checkout-domain.php:135
+msgid "The website address this hosting is for. You can point the domain at us after you order."
+msgstr "Địa chỉ trang web mà dịch vụ lưu trữ web này dành cho. Bạn có thể trỏ tên miền về chúng tôi sau khi đặt hàng."
+
+#: includes/class-checkout-domain.php:162
+msgid "Please enter the domain this hosting is for, such as example.com."
+msgstr "Vui lòng nhập tên miền mà dịch vụ lưu trữ web này dành cho, chẳng hạn như example.com."
+
+#: includes/class-checkout-domain.php:197
+msgid "Domain"
+msgstr "Tên miền"
+
+#: includes/class-checkout-domain.php:241
+msgid "Choose domain"
+msgstr "Chọn tên miền"
+
+#: includes/class-client.php:157
+msgid "This service cannot be returned to use from its current state."
+msgstr "Dịch vụ này không thể được đưa trở lại sử dụng từ trạng thái hiện tại."
+
+#: includes/class-client.php:159
+msgid "This service cannot be suspended from its current state. It may already be suspended, still being set up, or held by our abuse team."
+msgstr "Dịch vụ này không thể bị tạm ngưng từ trạng thái hiện tại. Dịch vụ có thể đã bị tạm ngưng, vẫn đang được thiết lập hoặc bị giữ bởi nhóm phòng chống lạm dụng của chúng tôi."
+
+#: includes/class-client.php:161
+msgid "This service is also being held by our abuse team, so releasing your own hold would not bring it back. Please contact support to have that reviewed."
+msgstr "Dịch vụ này cũng đang bị nhóm xử lý vi phạm của chúng tôi tạm ngưng, vì vậy việc quý khách tự mở khóa sẽ không kích hoạt lại được. Vui lòng liên hệ với bộ phận hỗ trợ để việc này được xem xét lại."
+
+#: includes/class-client.php:163
+msgid "The account this service belongs to is also restricted by our team, so releasing your own hold would not bring it back. Please contact support to have that reviewed."
+msgstr "Tài khoản của dịch vụ này cũng bị nhóm của chúng tôi giới hạn, vì vậy việc quý vị tự gỡ bỏ lệnh tạm giữ sẽ không khôi phục lại dịch vụ. Vui lòng liên hệ với hỗ trợ để được xem xét lại."
+
+#: includes/class-client.php:165
+msgid "This service is also suspended because its .htaccess file grew over the size limit, so releasing your own hold would not bring it back. It comes back on its own once that file is brought under the limit."
+msgstr "Dịch vụ này cũng bị tạm ngưng vì tệp .htaccess của nó đã vượt quá giới hạn kích thước, do đó việc bạn tự bỏ giữ sẽ không thể khôi phục lại dịch vụ. Dịch vụ sẽ tự hoạt động trở lại khi tệp đó được giảm xuống dưới mức giới hạn."
+
+#: includes/class-client.php:167
+msgid "This service is also suspended for an unpaid payment request on the account it belongs to, so releasing your own hold would not bring it back. It comes back on its own once that invoice is paid."
+msgstr "Dịch vụ này cũng bị tạm ngưng do có yêu cầu thanh toán chưa trả trên tài khoản mà nó trực thuộc, vì vậy việc giải tỏa lệnh giữ của riêng bạn sẽ không mang nó trở lại. Nó sẽ tự động hoạt động trở lại sau khi hóa đơn đó được thanh toán."
+
+#: includes/class-client.php:169
+msgid "This service is not on a hold you placed, so it cannot be released here. If it is suspended, it was suspended by our abuse team and only they can return it to service."
+msgstr "Dịch vụ này không nằm trong trạng thái tạm giữ do bạn đặt, vì vậy không thể mở lại tại đây. Nếu dịch vụ bị đình chỉ, điều đó được thực hiện bởi nhóm xử lý lạm dụng của chúng tôi và chỉ họ mới có thể khôi phục dịch vụ."
+
+#. translators: %d: number of days the reseller plan has been over its fair use.
+#: includes/class-client.php:176
+#, php-format
+msgid "Your reseller plan has been over its fair-use storage or visits for more than %d days, so new sites cannot be added. Existing sites stay online. Move up a tier to add sites again."
+msgstr "Gói dịch vụ đại lý bán lại của bạn đã vượt quá dung lượng lưu trữ hoặc số lượt truy cập sử dụng hợp lý trong hơn %d ngày, vì vậy không thể thêm trang web mới. Các trang web hiện tại vẫn trực tuyến. Hãy nâng lên cấp cao hơn để thêm trang web lại."
+
+#: includes/class-client.php:180
+msgid "The organisation that manages this hosting cannot add new sites at the moment. Ask them to add capacity."
+msgstr "Tổ chức quản lý dịch vụ lưu trữ web này hiện không thể thêm trang web mới. Hãy yêu cầu họ tăng dung lượng."
+
+#: includes/class-client.php:182
+msgid "You have used every client account your reseller plan includes. Move to a larger reseller plan under Billing to add more."
+msgstr "Bạn đã sử dụng tất cả tài khoản khách hàng có trong gói dịch vụ đại lý bán lại của mình. Hãy chuyển sang gói dịch vụ đại lý bán lại lớn hơn trong phần Thanh toán để thêm tài khoản mới."
+
+#: includes/class-client.php:184
+msgid "Your reseller trial includes one client account. Choose a reseller plan under Billing to add more."
+msgstr "Bản dùng thử đại lý bán lại của bạn bao gồm một tài khoản khách hàng. Hãy chọn một gói dịch vụ đại lý bán lại trong mục Thanh toán để thêm tiếp."
+
+#: includes/class-client.php:186
+msgid "Your reseller trial has ended, so no new client accounts can be added. Your existing client accounts are kept. Choose a reseller plan under Billing to add more."
+msgstr "Giai đoạn dùng thử đại lý bán lại của bạn đã kết thúc, do đó không thể thêm tài khoản khách hàng mới. Các tài khoản khách hàng hiện có của bạn vẫn được giữ lại. Hãy chọn một gói dịch vụ đại lý bán lại trong mục Thanh toán để thêm tiếp."
+
+#: includes/class-client.php:188
+msgid "Client accounts come with the agency and reseller plans, and your plan does not include them. Choose an agency plan, or apply to resell, to add client accounts. Nothing has been created."
+msgstr "Tài khoản khách hàng đi kèm với các gói cước đại lý và đại lý bán lại, và gói dịch vụ của bạn không bao gồm chúng. Hãy chọn một gói dịch vụ đại lý, hoặc đăng ký để bán lại, nhằm thêm tài khoản khách hàng. Chưa có gì được tạo."
+
+#: includes/class-client.php:190
+msgid "This needs a paid reseller plan. Your trial includes the reseller panel, branding and one client account. Choose a reseller plan under Billing."
+msgstr "Tính năng này cần có gói dịch vụ đại lý bán lại trả phí. Bản dùng thử của bạn bao gồm bảng điều khiển đại lý bán lại, thương hiệu và một tài khoản khách hàng. Hãy chọn một gói dịch vụ đại lý bán lại trong mục Thanh toán."
+
 #. translators: %d: HTTP status code returned by the hosting API.
-#: includes/class-client.php:179
+#: includes/class-client.php:271
 #, php-format
 msgid "The hosting platform answered with status %d."
 msgstr "Nền tảng lưu trữ đã phản hồi với trạng thái %d."
@@ -543,101 +629,101 @@ msgstr "Sản phẩm mới không có gói Zinn®, vì vậy gói dịch vụ đ
 msgid "Hosting plan changed on Zinn® to %s."
 msgstr "Gói dịch vụ lưu trữ web trên Zinn® đã đổi thành %s."
 
-#: includes/class-woocommerce-provisioning.php:126
+#: includes/class-woocommerce-provisioning.php:140
 msgid "No Zinn® API key is configured, so nothing was provisioned."
 msgstr "Chưa có khóa API Zinn® nào được định cấu hình, vì vậy không có gì được cấp phép."
 
-#: includes/class-woocommerce-provisioning.php:143
-msgid "This order did not include a domain name, so there was nothing to provision."
-msgstr "Đơn hàng này không bao gồm tên miền, vì vậy không có gì để khởi tạo."
-
 #. translators: 1: domain name, 2: hosting service id.
-#: includes/class-woocommerce-provisioning.php:171
+#: includes/class-woocommerce-provisioning.php:181
 #, php-format
 msgid "Zinn® hosting provisioned for %1$s (service %2$s)."
 msgstr "Dịch vụ lưu trữ Zinn® đã được phân bổ cho %1$s (dịch vụ %2$s)."
 
+#: includes/class-woocommerce-provisioning.php:252
+msgid "This order did not include a domain name, so there was nothing to provision."
+msgstr "Đơn hàng này không bao gồm tên miền, vì vậy không có gì để khởi tạo."
+
 #. translators: %s: the package (plan code) set on the product.
-#: includes/class-woocommerce-provisioning.php:229
+#: includes/class-woocommerce-provisioning.php:374
 #, php-format
 msgid "The hosting platform did not put the client on package \"%s\", so no site was created."
 msgstr "Nền tảng lưu trữ đã không đưa khách hàng vào gói \"%s\", vì vậy không có trang web nào được tạo."
 
-#: includes/class-woocommerce-provisioning.php:244
+#: includes/class-woocommerce-provisioning.php:389
 msgid "The hosting platform did not return a site."
 msgstr "Nền tảng lưu trữ không trả về trang web nào."
 
-#: includes/class-woocommerce-provisioning.php:295
+#: includes/class-woocommerce-provisioning.php:440
 msgid "This hosting product has no Zinn® package, so nothing was provisioned and no client account was created. Choose a package in the product's Inventory tab, then set the order back to Processing."
 msgstr "Sản phẩm lưu trữ này không có gói Zinn®, vì vậy không có gì được cung cấp và không có tài khoản khách hàng nào được tạo. Hãy chọn một gói trong thẻ Kho hàng của sản phẩm, sau đó đặt lại đơn hàng thành Đang xử lý."
 
-#: includes/class-woocommerce-provisioning.php:347
+#: includes/class-woocommerce-provisioning.php:492
 msgid "The hosting platform did not return a client account."
 msgstr "Nền tảng lưu trữ không trả về tài khoản khách hàng."
 
 #. translators: %s: the reason provisioning failed.
-#: includes/class-woocommerce-provisioning.php:452
+#: includes/class-woocommerce-provisioning.php:601
 #, php-format
 msgid "Zinn® hosting was NOT provisioned: %s"
 msgstr "Dịch vụ lưu trữ Zinn® ĐÃ KHÔNG được cấp phát: %s"
 
-#: includes/class-woocommerce-provisioning.php:468
+#: includes/class-woocommerce-provisioning.php:617
 msgid "Zinn® product line"
 msgstr "Dòng sản phẩm Zinn®"
 
-#: includes/class-woocommerce-provisioning.php:469
+#: includes/class-woocommerce-provisioning.php:618
 msgid "The Zinn® product line to provision when this product is bought. Leave blank to use the default from the plugin settings."
 msgstr "Dòng sản phẩm Zinn® sẽ được cung cấp khi sản phẩm này được mua. Để trống để sử dụng giá trị mặc định từ cài đặt plugin."
 
-#: includes/class-woocommerce-provisioning.php:481
+#: includes/class-woocommerce-provisioning.php:630
 msgid "Zinn® stack"
 msgstr "Ngăn xếp Zinn®"
 
-#: includes/class-woocommerce-provisioning.php:482
+#: includes/class-woocommerce-provisioning.php:631
 msgid "What the site is built on. WordPress unless you choose otherwise."
 msgstr "Nền tảng xây dựng trang web. WordPress trừ khi bạn chọn khác."
 
-#: includes/class-woocommerce-provisioning.php:489
+#: includes/class-woocommerce-provisioning.php:638
 msgid "Required for hosting: the package your client is put on. It sets their allowances and the line on your wholesale statement. An order for a product with no package is not provisioned."
 msgstr "Bắt buộc đối với dịch vụ lưu trữ: gói được chỉ định cho khách hàng của bạn. Gói này thiết lập hạn mức của họ và dòng trên bảng kê bán buôn của bạn. Đơn hàng cho sản phẩm không có gói sẽ không được cấp phát."
 
-#: includes/class-woocommerce-provisioning.php:496
+#: includes/class-woocommerce-provisioning.php:645
 msgid "Zinn® package (plan code)"
 msgstr "Gói Zinn® (mã gói)"
 
-#: includes/class-woocommerce-provisioning.php:505
+#: includes/class-woocommerce-provisioning.php:654
 msgid "Zinn® package"
 msgstr "Gói Zinn®"
 
-#: includes/class-woocommerce-provisioning.php:508
+#: includes/class-woocommerce-provisioning.php:657
 msgid "Choose a package"
 msgstr "Chọn gói"
 
-#: includes/class-woocommerce-provisioning.php:516
+#: includes/class-woocommerce-provisioning.php:665
 msgid "Zinn® billing interval"
 msgstr "Khoảng thời gian thanh toán Zinn®"
 
-#: includes/class-woocommerce-provisioning.php:517
+#: includes/class-woocommerce-provisioning.php:666
 msgid "How often the client's line appears on your wholesale statement."
 msgstr "Tần suất dòng của khách hàng xuất hiện trên bảng kê bán buôn của bạn."
 
-#: includes/class-woocommerce-provisioning.php:520
+#: includes/class-woocommerce-provisioning.php:669
 msgid "Monthly"
 msgstr "Hàng tháng"
 
-#: includes/class-woocommerce-provisioning.php:521
+#: includes/class-woocommerce-provisioning.php:670
 msgid "Annual"
 msgstr "Hàng năm"
 
-#: includes/class-woocommerce-provisioning.php:586
+#: includes/class-woocommerce-provisioning.php:735
 msgid "Zinn® hosting"
 msgstr "Lưu trữ Zinn®"
 
-#: includes/class-woocommerce-provisioning.php:610
+#: includes/class-woocommerce-provisioning.php:759
 msgid "Service id"
 msgstr "ID dịch vụ"
 
-#: includes/class-woocommerce-provisioning.php:617
+#: includes/class-woocommerce-provisioning.php:767
 msgid "Nothing provisioned for this order."
 msgstr "Không có gì được cấp phát cho đơn hàng này."
 

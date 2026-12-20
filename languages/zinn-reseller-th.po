@@ -34,8 +34,94 @@ msgstr "Neil Lock — CEO, Zinn Digital® Ltd"
 msgid "https://zinndigital.com"
 msgstr "https://zinndigital.com"
 
+#: includes/class-checkout-domain.php:130
+msgid "Domain for this hosting"
+msgstr "โดเมนสำหรับโฮสติ้งนี้"
+
+#: includes/class-checkout-domain.php:131
+msgid "required"
+msgstr "จำเป็น"
+
+#: includes/class-checkout-domain.php:134
+msgid "example.com"
+msgstr "example.com"
+
+#: includes/class-checkout-domain.php:135
+msgid "The website address this hosting is for. You can point the domain at us after you order."
+msgstr "ที่อยู่เว็บไซต์ที่โฮสติ้งนี้รองรับ คุณสามารถชี้โดเมนมาที่เราได้หลังจากสั่งซื้อ"
+
+#: includes/class-checkout-domain.php:162
+msgid "Please enter the domain this hosting is for, such as example.com."
+msgstr "โปรดป้อนโดเมนที่โฮสติ้งนี้รองรับ เช่น example.com"
+
+#: includes/class-checkout-domain.php:197
+msgid "Domain"
+msgstr "โดเมน"
+
+#: includes/class-checkout-domain.php:241
+msgid "Choose domain"
+msgstr "เลือกโดเมน"
+
+#: includes/class-client.php:157
+msgid "This service cannot be returned to use from its current state."
+msgstr "บริการนี้ไม่สามารถนำกลับมาใช้งานได้จากสถานะปัจจุบัน"
+
+#: includes/class-client.php:159
+msgid "This service cannot be suspended from its current state. It may already be suspended, still being set up, or held by our abuse team."
+msgstr "บริการนี้ไม่สามารถระงับจากสถานะปัจจุบันได้ บริการอาจถูกระงับอยู่แล้ว ยังอยู่ระหว่างการตั้งค่า หรือถูกระงับไว้โดยทีมตรวจสอบการใช้งานในทางที่ผิดของเรา"
+
+#: includes/class-client.php:161
+msgid "This service is also being held by our abuse team, so releasing your own hold would not bring it back. Please contact support to have that reviewed."
+msgstr "บริการ นี้ถูกระงับโดยทีมตรวจสอบการละเมิดของเราเช่นกัน ดังนั้นการยกเลิกการระงับของคุณเองจะไม่ทำให้ระบบกลับมาทำงานได้ โปรดติดต่อ ฝ่ายสนับสนุน เพื่อขอให้ตรวจสอบเรื่องนี้"
+
+#: includes/class-client.php:163
+msgid "The account this service belongs to is also restricted by our team, so releasing your own hold would not bring it back. Please contact support to have that reviewed."
+msgstr "บัญชีที่บริการนี้สังกัดอยู่ก็ถูกจำกัดโดยทีมงานของเราเช่นกัน ดังนั้นการยกเลิกการระงับของคุณเองจะไม่นำบริการนี้กลับมา โปรดติดต่อฝ่ายสนับสนุนเพื่อให้ตรวจสอบเรื่องดังกล่าว"
+
+#: includes/class-client.php:165
+msgid "This service is also suspended because its .htaccess file grew over the size limit, so releasing your own hold would not bring it back. It comes back on its own once that file is brought under the limit."
+msgstr "บริการนี้ถูกระงับเช่นกันเนื่องจากไฟล์ .htaccess มีขนาดเกินขีดจำกัด ดังนั้นการปลดการระงับของคุณเองจะไม่ทำให้ระบบกลับมาทำงาน บริการจะกลับมาทำงานได้เองเมื่อขนาดไฟล์ดังกล่าวลดลงต่ำกว่าขีดจำกัด"
+
+#: includes/class-client.php:167
+msgid "This service is also suspended for an unpaid payment request on the account it belongs to, so releasing your own hold would not bring it back. It comes back on its own once that invoice is paid."
+msgstr "บริการนี้ยังถูกระงับเนื่องจากมีคำขอการชำระเงินที่ยังไม่ได้ชำระในบัญชีที่เป็นเจ้าของ ดังนั้นการยกเลิกการระงับของคุณเองจะไม่ทำให้บริการกลับมา บริการจะกลับมาทำงานเองเมื่อใบแจ้งหนี้นั้นได้รับการชำระแล้ว"
+
+#: includes/class-client.php:169
+msgid "This service is not on a hold you placed, so it cannot be released here. If it is suspended, it was suspended by our abuse team and only they can return it to service."
+msgstr "บริการนี้ไม่ได้อยู่ในการระงับชั่วคราวที่คุณทำไว้ จึงไม่สามารถปลดระงับได้ที่นี่ หากถูกระงับการใช้งาน แสดงว่าถูกระงับโดยทีมตรวจสอบการละเมิดของเรา และมีเพียงพวกเขาเท่านั้นที่สามารถนำกลับมาให้บริการได้"
+
+#. translators: %d: number of days the reseller plan has been over its fair use.
+#: includes/class-client.php:176
+#, php-format
+msgid "Your reseller plan has been over its fair-use storage or visits for more than %d days, so new sites cannot be added. Existing sites stay online. Move up a tier to add sites again."
+msgstr "แพ็กเกจตัวแทนจำหน่ายของคุณใช้งานพื้นที่จัดเก็บข้อมูลหรือจำนวนการเข้าชมเกินเกณฑ์การใช้งานที่เหมาะสมมานานกว่า %d วันแล้ว จึงไม่สามารถเพิ่มไซต์ใหม่ได้ ทั้งนี้ ไซต์ที่มีอยู่จะยังคงออนไลน์อยู่ โปรดอัปเกรดเป็นระดับที่สูงขึ้นเพื่อเพิ่มไซต์ได้อีกครั้ง"
+
+#: includes/class-client.php:180
+msgid "The organisation that manages this hosting cannot add new sites at the moment. Ask them to add capacity."
+msgstr "องค์กรที่จัดการโฮสติ้งนี้ไม่สามารถเพิ่มไซต์ใหม่ได้ในขณะนี้ โปรดขอให้พวกเขาเพิ่มพื้นที่การใช้งาน"
+
+#: includes/class-client.php:182
+msgid "You have used every client account your reseller plan includes. Move to a larger reseller plan under Billing to add more."
+msgstr "คุณได้ใช้บัญชีไคลเอนต์ทั้งหมดที่แพ็กเกจตัวแทนจำหน่ายของคุณครอบคลุมแล้ว เปลี่ยนไปใช้แพ็กเกจตัวแทนจำหน่ายที่ใหญ่ขึ้นภายใต้ การเรียกเก็บเงิน เพื่อเพิ่มเพิ่มเติม"
+
+#: includes/class-client.php:184
+msgid "Your reseller trial includes one client account. Choose a reseller plan under Billing to add more."
+msgstr "ช่วงทดลองใช้ตัวแทนจำหน่ายของคุณมีบัญชีไคลเอนต์หนึ่งบัญชี เลือกแพ็กเกจตัวแทนจำหน่ายใต้ การเรียกเก็บเงิน เพื่อเพิ่มเพิ่มเติม"
+
+#: includes/class-client.php:186
+msgid "Your reseller trial has ended, so no new client accounts can be added. Your existing client accounts are kept. Choose a reseller plan under Billing to add more."
+msgstr "ระยะเวลาทดลองใช้ตัวแทนจำหน่ายของคุณสิ้นสุดลงแล้ว จึงไม่สามารถเพิ่มบัญชีไคลเอนต์ใหม่ได้ บัญชีไคลเอนต์เดิมของคุณยังคงอยู่ เลือกแพ็กเกจตัวแทนจำหน่ายภายใต้การเรียกเก็บเงินเพื่อเพิ่มเพิ่มเติม"
+
+#: includes/class-client.php:188
+msgid "Client accounts come with the agency and reseller plans, and your plan does not include them. Choose an agency plan, or apply to resell, to add client accounts. Nothing has been created."
+msgstr "บัญชีไคลเอนต์มาพร้อมกับแพ็กเกจเอเจนซีและตัวแทนจำหน่าย และแพ็กเกจของคุณไม่รวมบัญชีเหล่านี้ เลือกแพ็กเกจเอเจนซี หรือสมัครเพื่อเป็นตัวแทนจำหน่าย เพื่อเพิ่มบัญชีไคลเอนต์ ยังไม่มีการสร้างรายการใดๆ"
+
+#: includes/class-client.php:190
+msgid "This needs a paid reseller plan. Your trial includes the reseller panel, branding and one client account. Choose a reseller plan under Billing."
+msgstr "สิ่งนี้จำเป็นต้องใช้แพ็กเกจตัวแทนจำหน่ายแบบชำระเงิน ช่วงทดลองใช้ของคุณรวมถึงพาเนลตัวแทนจำหน่าย การสร้างแบรนด์ และบัญชีไคลเอนต์ 1 บัญชี เลือกแพ็กเกจตัวแทนจำหน่ายได้ที่ การเรียกเก็บเงิน"
+
 #. translators: %d: HTTP status code returned by the hosting API.
-#: includes/class-client.php:179
+#: includes/class-client.php:271
 #, php-format
 msgid "The hosting platform answered with status %d."
 msgstr "แพลตฟอร์มโฮสติ้งตอบกลับด้วยสถานะ %d"
@@ -540,101 +626,101 @@ msgstr "ผลิตภัณฑ์ใหม่ไม่มีแพ็กเก
 msgid "Hosting plan changed on Zinn® to %s."
 msgstr "เปลี่ยนแพ็กเกจโฮสติ้งบน Zinn® เป็น %s แล้ว"
 
-#: includes/class-woocommerce-provisioning.php:126
+#: includes/class-woocommerce-provisioning.php:140
 msgid "No Zinn® API key is configured, so nothing was provisioned."
 msgstr "ไม่ได้กำหนดค่าคีย์ API ของ Zinn® ไว้ จึงไม่มีการจัดสรรรายการใด"
 
-#: includes/class-woocommerce-provisioning.php:143
-msgid "This order did not include a domain name, so there was nothing to provision."
-msgstr "คำสั่งซื้อนี้ไม่ได้ระบุชื่อโดเมน ดังนั้นจึงไม่มีสิ่งใดที่ต้องจัดเตรียม"
-
 #. translators: 1: domain name, 2: hosting service id.
-#: includes/class-woocommerce-provisioning.php:171
+#: includes/class-woocommerce-provisioning.php:181
 #, php-format
 msgid "Zinn® hosting provisioned for %1$s (service %2$s)."
 msgstr "โฮสติ้ง Zinn® จัดเตรียมไว้สำหรับ %1$s (บริการ %2$s) แล้ว"
 
+#: includes/class-woocommerce-provisioning.php:252
+msgid "This order did not include a domain name, so there was nothing to provision."
+msgstr "คำสั่งซื้อนี้ไม่ได้ระบุชื่อโดเมน ดังนั้นจึงไม่มีสิ่งใดที่ต้องจัดเตรียม"
+
 #. translators: %s: the package (plan code) set on the product.
-#: includes/class-woocommerce-provisioning.php:229
+#: includes/class-woocommerce-provisioning.php:374
 #, php-format
 msgid "The hosting platform did not put the client on package \"%s\", so no site was created."
 msgstr "แพลตฟอร์มโฮสติ้งไม่ได้กำหนดลูกค้าไว้ในแพ็กเกจ \"%s\" จึงไม่มีการสร้างเว็บไซต์ใดๆ"
 
-#: includes/class-woocommerce-provisioning.php:244
+#: includes/class-woocommerce-provisioning.php:389
 msgid "The hosting platform did not return a site."
 msgstr "แพลตฟอร์มโฮสติ้งไม่ได้ส่งคืนเว็บไซต์กลับมา"
 
-#: includes/class-woocommerce-provisioning.php:295
+#: includes/class-woocommerce-provisioning.php:440
 msgid "This hosting product has no Zinn® package, so nothing was provisioned and no client account was created. Choose a package in the product's Inventory tab, then set the order back to Processing."
 msgstr "ผลิตภัณฑ์โฮสติ้งนี้ไม่มีแพ็กเกจ Zinn® จึงไม่มีการจัดสรรทรัพยากรและไม่มีการสร้างบัญชีลูกค้า โปรดเลือกแพ็กเกจในแท็บคลังสินค้าของผลิตภัณฑ์ จากนั้นตั้งค่าคำสั่งซื้อกลับเป็นกำลังดำเนินการ"
 
-#: includes/class-woocommerce-provisioning.php:347
+#: includes/class-woocommerce-provisioning.php:492
 msgid "The hosting platform did not return a client account."
 msgstr "แพลตฟอร์มโฮสติงไม่ได้ส่งคืนบัญชีลูกค้า"
 
 #. translators: %s: the reason provisioning failed.
-#: includes/class-woocommerce-provisioning.php:452
+#: includes/class-woocommerce-provisioning.php:601
 #, php-format
 msgid "Zinn® hosting was NOT provisioned: %s"
 msgstr "โฮสติ้ง Zinn® ไม่ได้รับการจัดสรร: %s"
 
-#: includes/class-woocommerce-provisioning.php:468
+#: includes/class-woocommerce-provisioning.php:617
 msgid "Zinn® product line"
 msgstr "สายผลิตภัณฑ์ Zinn®"
 
-#: includes/class-woocommerce-provisioning.php:469
+#: includes/class-woocommerce-provisioning.php:618
 msgid "The Zinn® product line to provision when this product is bought. Leave blank to use the default from the plugin settings."
 msgstr "สายผลิตภัณฑ์ Zinn® ที่จะจัดเตรียมเมื่อมีการซื้อผลิตภัณฑ์นี้ เว้นว่างไว้เพื่อใช้ค่าเริ่มต้นจากการตั้งค่าปลั๊กอิน"
 
-#: includes/class-woocommerce-provisioning.php:481
+#: includes/class-woocommerce-provisioning.php:630
 msgid "Zinn® stack"
 msgstr "สแต็ก Zinn®"
 
-#: includes/class-woocommerce-provisioning.php:482
+#: includes/class-woocommerce-provisioning.php:631
 msgid "What the site is built on. WordPress unless you choose otherwise."
 msgstr "สิ่งที่เว็บไซต์สร้างขึ้นมา WordPress เว้นแต่คุณจะเลือกอย่างอื่น"
 
-#: includes/class-woocommerce-provisioning.php:489
+#: includes/class-woocommerce-provisioning.php:638
 msgid "Required for hosting: the package your client is put on. It sets their allowances and the line on your wholesale statement. An order for a product with no package is not provisioned."
 msgstr "จำเป็นสำหรับโฮสติ้ง: แพ็กเกจที่ลูกค้าของคุณใช้งาน ซึ่งจะเป็นตัวกำหนดโควตาของพวกเขาและรายการในใบแจ้งยอดราคาส่งของคุณ คำสั่งซื้อสำหรับผลิตภัณฑ์ที่ไม่มีแพ็กเกจจะไม่ได้รับการจัดสรรระบบ"
 
-#: includes/class-woocommerce-provisioning.php:496
+#: includes/class-woocommerce-provisioning.php:645
 msgid "Zinn® package (plan code)"
 msgstr "แพ็กเกจ Zinn® (รหัสแผน)"
 
-#: includes/class-woocommerce-provisioning.php:505
+#: includes/class-woocommerce-provisioning.php:654
 msgid "Zinn® package"
 msgstr "แพ็กเกจ Zinn®"
 
-#: includes/class-woocommerce-provisioning.php:508
+#: includes/class-woocommerce-provisioning.php:657
 msgid "Choose a package"
 msgstr "เลือกแพ็กเกจ"
 
-#: includes/class-woocommerce-provisioning.php:516
+#: includes/class-woocommerce-provisioning.php:665
 msgid "Zinn® billing interval"
 msgstr "รอบการเรียกเก็บเงิน Zinn®"
 
-#: includes/class-woocommerce-provisioning.php:517
+#: includes/class-woocommerce-provisioning.php:666
 msgid "How often the client's line appears on your wholesale statement."
 msgstr "ความถี่ที่รายการของลูกค้าจะแสดงในใบแจ้งยอดการขายส่งของคุณ"
 
-#: includes/class-woocommerce-provisioning.php:520
+#: includes/class-woocommerce-provisioning.php:669
 msgid "Monthly"
 msgstr "รายเดือน"
 
-#: includes/class-woocommerce-provisioning.php:521
+#: includes/class-woocommerce-provisioning.php:670
 msgid "Annual"
 msgstr "รายปี"
 
-#: includes/class-woocommerce-provisioning.php:586
+#: includes/class-woocommerce-provisioning.php:735
 msgid "Zinn® hosting"
 msgstr "โฮสติ้ง Zinn®"
 
-#: includes/class-woocommerce-provisioning.php:610
+#: includes/class-woocommerce-provisioning.php:759
 msgid "Service id"
 msgstr "รหัสบริการ"
 
-#: includes/class-woocommerce-provisioning.php:617
+#: includes/class-woocommerce-provisioning.php:767
 msgid "Nothing provisioned for this order."
 msgstr "ไม่มีการจัดสรรรายการใดสำหรับคำสั่งซื้อนี้"
 

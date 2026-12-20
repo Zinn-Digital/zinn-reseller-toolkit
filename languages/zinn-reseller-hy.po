@@ -34,8 +34,94 @@ msgstr "Neil Lock — CEO, Zinn Digital® Ltd"
 msgid "https://zinndigital.com"
 msgstr "https://zinndigital.com"
 
+#: includes/class-checkout-domain.php:130
+msgid "Domain for this hosting"
+msgstr "Դոմեն այս հոսթինգի համար"
+
+#: includes/class-checkout-domain.php:131
+msgid "required"
+msgstr "պարտադիր"
+
+#: includes/class-checkout-domain.php:134
+msgid "example.com"
+msgstr "example.com"
+
+#: includes/class-checkout-domain.php:135
+msgid "The website address this hosting is for. You can point the domain at us after you order."
+msgstr "Այն կայքի հասցեն, որի համար նախատեսված է այս հոսթինգը: Պատվիրելուց հետո դուք կարող եք դոմենն ուղղորդել դեպի մեզ:"
+
+#: includes/class-checkout-domain.php:162
+msgid "Please enter the domain this hosting is for, such as example.com."
+msgstr "Խնդրում ենք մուտքագրել այն դոմենը, որի համար նախատեսված է այս հոսթինգը, օրինակ՝ example.com:"
+
+#: includes/class-checkout-domain.php:197
+msgid "Domain"
+msgstr "Դոմեն"
+
+#: includes/class-checkout-domain.php:241
+msgid "Choose domain"
+msgstr "Ընտրեք դոմենը"
+
+#: includes/class-client.php:157
+msgid "This service cannot be returned to use from its current state."
+msgstr "Այս ծառայությունը չի կարող վերադարձվել օգտագործման իր ներկայիս վիճակից։"
+
+#: includes/class-client.php:159
+msgid "This service cannot be suspended from its current state. It may already be suspended, still being set up, or held by our abuse team."
+msgstr "Այս ծառայությունը չի կարող կասեցվել իր ընթացիկ վիճակից։ Այն հնարավոր է արդեն կասեցված է, դեռ կարգավորվում է կամ պահվում է չարաշահումների դեմ պայքարի մեր թիմի կողմից։"
+
+#: includes/class-client.php:161
+msgid "This service is also being held by our abuse team, so releasing your own hold would not bring it back. Please contact support to have that reviewed."
+msgstr "Այս ծառայությունը կասեցված է նաև մեր չարաշահումների դեմ պայքարի թիմի կողմից, ուստի ձեր սեփական կասեցումը չեղարկելը չի վերականգնի այն: Խնդրում ենք կապ հաստատել աջակցություն-ի հետ՝ այն վերանայելու համար:"
+
+#: includes/class-client.php:163
+msgid "The account this service belongs to is also restricted by our team, so releasing your own hold would not bring it back. Please contact support to have that reviewed."
+msgstr "Այն հաշիվը, որին պատկանում է այս ծառայությունը, նույնպես սահմանափակված է մեր թիմի կողմից, ուստի Ձեր սեփական կասեցումը վերացնելը չի վերականգնի այն: Խնդրում ենք կապվել աջակցության հետ՝ այն վերանայելու համար:"
+
+#: includes/class-client.php:165
+msgid "This service is also suspended because its .htaccess file grew over the size limit, so releasing your own hold would not bring it back. It comes back on its own once that file is brought under the limit."
+msgstr "Այս ծառայությունը նույնպես կասեցված է, քանի որ դրա .htaccess ֆայլը գերազանցել է չափի սահմանաչափը, ուստի Ձեր սեփական կասեցումը հանելը չի վերականգնի այն: Այն ինքնուրույն վերականգնվում է, երբ այդ ֆայլը բերվում է սահմանաչափից ցածր մակարդակի:"
+
+#: includes/class-client.php:167
+msgid "This service is also suspended for an unpaid payment request on the account it belongs to, so releasing your own hold would not bring it back. It comes back on its own once that invoice is paid."
+msgstr "Այս ծառայությունը նույնպես կասեցված է այն հաշվի վրա առկա չվճարված վճարման պահանջի պատճառով, որին այն պատկանում է, ուստի ձեր սեփական կասեցումը չեղարկելը չի վերականգնի այն։ Այն ինքնուրույն կվերականգնվի, երբ այդ հաշիվ-ապրանքագիրը վճարվի։"
+
+#: includes/class-client.php:169
+msgid "This service is not on a hold you placed, so it cannot be released here. If it is suspended, it was suspended by our abuse team and only they can return it to service."
+msgstr "Այս ծառայությունը ձեր կողմից դրված կասեցման տակ չէ, ուստի այն չի կարող ազատվել այստեղ: Եթե այն կասեցված է, ապա կասեցվել է մեր չարաշահումների դեմ պայքարի թիմի կողմից, և միայն նրանք կարող են այն վերադարձնել ծառայության մեջ:"
+
+#. translators: %d: number of days the reseller plan has been over its fair use.
+#: includes/class-client.php:176
+#, php-format
+msgid "Your reseller plan has been over its fair-use storage or visits for more than %d days, so new sites cannot be added. Existing sites stay online. Move up a tier to add sites again."
+msgstr "Ձեր վերավաճառողի սակագնային պլանը գերազանցել է բարեխիղճ օգտագործման պահոցի կամ այցելությունների սահմանաչափը ավելի քան %d օր, ուստի նոր կայքեր չեն կարող ավելացվել: Գոյություն ունեցող կայքերը մնում են առցանց: Կայքեր կրկին ավելացնելու համար անցեք ավելի բարձր մակարդակի:"
+
+#: includes/class-client.php:180
+msgid "The organisation that manages this hosting cannot add new sites at the moment. Ask them to add capacity."
+msgstr "Այս հոսթինգը կառավարող կազմակերպությունը տվյալ պահին չի կարող ավելացնել նոր կայքեր: Խնդրեք նրանց ավելացնել հզորությունը:"
+
+#: includes/class-client.php:182
+msgid "You have used every client account your reseller plan includes. Move to a larger reseller plan under Billing to add more."
+msgstr "Դուք օգտագործել եք յուրաքանչյուր հաճախորդի հաշիվ, որը ներառում է ձեր վերավաճառողի սակագնային պլանը: Ավելին ավելացնելու համար Հաշվարկ բաժնում անցեք ավելի մեծ վերավաճառողի սակագնային պլանի:"
+
+#: includes/class-client.php:184
+msgid "Your reseller trial includes one client account. Choose a reseller plan under Billing to add more."
+msgstr "Ձեր վերավաճառողի փորձաշրջանը ներառում է մեկ հաճախորդի հաշիվ: Ավելացնելու համար ընտրեք վերավաճառողի սակագնային պլան Հաշվարկ բաժնում:"
+
+#: includes/class-client.php:186
+msgid "Your reseller trial has ended, so no new client accounts can be added. Your existing client accounts are kept. Choose a reseller plan under Billing to add more."
+msgstr "Ձեր վերավաճառողի փորձաշրջանն ավարտվել է, ուստի նոր հաճախորդի հաշիվներ ավելացնել հնարավոր չէ։ Ձեր գործող հաճախորդի հաշիվները պահպանվում են։ Ավելին ավելացնելու համար Հաշվարկ բաժնում ընտրեք վերավաճառողի սակագնային պլան։"
+
+#: includes/class-client.php:188
+msgid "Client accounts come with the agency and reseller plans, and your plan does not include them. Choose an agency plan, or apply to resell, to add client accounts. Nothing has been created."
+msgstr "Հաճախորդի հաշիվները տրամադրվում են գործակալության և վերավաճառողի սակագներով, իսկ ձեր սակագնային պլանը դրանք չի ներառում: Ընտրեք գործակալության սակագնային պլան կամ դիմեք վերավաճառող դառնալու համար՝ հաճախորդի հաշիվներ ավելացնելու նպատակով: Ոչինչ չի ստեղծվել:"
+
+#: includes/class-client.php:190
+msgid "This needs a paid reseller plan. Your trial includes the reseller panel, branding and one client account. Choose a reseller plan under Billing."
+msgstr "Սրա համար անհրաժեշտ է վճարովի սակագնային պլան վերավաճառողի համար: Ձեր փորձաշրջանը ներառում է վերավաճառողի վահանակը, բրենդավորումը և մեկ հաճախորդի հաշիվ: Ընտրեք սակագնային պլան վերավաճառողի համար «Հաշվարկ» բաժնում:"
+
 #. translators: %d: HTTP status code returned by the hosting API.
-#: includes/class-client.php:179
+#: includes/class-client.php:271
 #, php-format
 msgid "The hosting platform answered with status %d."
 msgstr "Հոսթինգի հարթակը պատասխանել է %d կարգավիճակով:"
@@ -543,101 +629,101 @@ msgstr "Նոր ապրանքը չունի Zinn® փաթեթ, ուստի սակա�
 msgid "Hosting plan changed on Zinn® to %s."
 msgstr "Zinn®-ում հոսթինգի սակագնային պլանը փոխվել է %s-ի:"
 
-#: includes/class-woocommerce-provisioning.php:126
+#: includes/class-woocommerce-provisioning.php:140
 msgid "No Zinn® API key is configured, so nothing was provisioned."
 msgstr "Zinn® API-ի բանալի կազմաձևված չէ, ուստի ոչինչ չի տրամադրվել:"
 
-#: includes/class-woocommerce-provisioning.php:143
-msgid "This order did not include a domain name, so there was nothing to provision."
-msgstr "Այս պատվերը չի ներառել տիրույթի անուն, ուստի տրամադրելու ոչինչ չկար:"
-
 #. translators: 1: domain name, 2: hosting service id.
-#: includes/class-woocommerce-provisioning.php:171
+#: includes/class-woocommerce-provisioning.php:181
 #, php-format
 msgid "Zinn® hosting provisioned for %1$s (service %2$s)."
 msgstr "Zinn® հոսթինգը տրամադրված է %1$s-ի համար (ծառայություն %2$s):"
 
+#: includes/class-woocommerce-provisioning.php:252
+msgid "This order did not include a domain name, so there was nothing to provision."
+msgstr "Այս պատվերը չի ներառել տիրույթի անուն, ուստի տրամադրելու ոչինչ չկար:"
+
 #. translators: %s: the package (plan code) set on the product.
-#: includes/class-woocommerce-provisioning.php:229
+#: includes/class-woocommerce-provisioning.php:374
 #, php-format
 msgid "The hosting platform did not put the client on package \"%s\", so no site was created."
 msgstr "Հոսթինգի հարթակը հաճախորդին չի հատկացրել «%s» փաթեթը, ուստի կայք չի ստեղծվել:"
 
-#: includes/class-woocommerce-provisioning.php:244
+#: includes/class-woocommerce-provisioning.php:389
 msgid "The hosting platform did not return a site."
 msgstr "Հոսթինգի հարթակը կայք չի վերադարձրել։"
 
-#: includes/class-woocommerce-provisioning.php:295
+#: includes/class-woocommerce-provisioning.php:440
 msgid "This hosting product has no Zinn® package, so nothing was provisioned and no client account was created. Choose a package in the product's Inventory tab, then set the order back to Processing."
 msgstr "Հոսթինգի այս ապրանքը չունի Zinn® փաթեթ, ուստի ոչինչ չի հատկացվել և հաճախորդի հաշիվ չի ստեղծվել: Ընտրեք փաթեթ ապրանքի Պահեստ ներդիրում, ապա պատվերը նորից կարգավորեք Մշակվում է:"
 
-#: includes/class-woocommerce-provisioning.php:347
+#: includes/class-woocommerce-provisioning.php:492
 msgid "The hosting platform did not return a client account."
 msgstr "Հոսթինգ հարթակը չի վերադարձրել հաճախորդի հաշիվ:"
 
 #. translators: %s: the reason provisioning failed.
-#: includes/class-woocommerce-provisioning.php:452
+#: includes/class-woocommerce-provisioning.php:601
 #, php-format
 msgid "Zinn® hosting was NOT provisioned: %s"
 msgstr "Zinn® հոսթինգը ՉԻ տրամադրվել․ %s"
 
-#: includes/class-woocommerce-provisioning.php:468
+#: includes/class-woocommerce-provisioning.php:617
 msgid "Zinn® product line"
 msgstr "Zinn® ապրանքային գիծ"
 
-#: includes/class-woocommerce-provisioning.php:469
+#: includes/class-woocommerce-provisioning.php:618
 msgid "The Zinn® product line to provision when this product is bought. Leave blank to use the default from the plugin settings."
 msgstr "Zinn® ապրանքագիծը, որը պետք է տրամադրվի այս ապրանքը գնելիս: Թողեք դատարկ՝ փլագինի կարգավորումներից լռելյայն արժեքն օգտագործելու համար:"
 
-#: includes/class-woocommerce-provisioning.php:481
+#: includes/class-woocommerce-provisioning.php:630
 msgid "Zinn® stack"
 msgstr "Zinn® ստեկ"
 
-#: includes/class-woocommerce-provisioning.php:482
+#: includes/class-woocommerce-provisioning.php:631
 msgid "What the site is built on. WordPress unless you choose otherwise."
 msgstr "Ինչի հիման վրա է կառուցված կայքը: WordPress, եթե այլ բան չեք ընտրում:"
 
-#: includes/class-woocommerce-provisioning.php:489
+#: includes/class-woocommerce-provisioning.php:638
 msgid "Required for hosting: the package your client is put on. It sets their allowances and the line on your wholesale statement. An order for a product with no package is not provisioned."
 msgstr "Պարտադիր է հոսթինգի համար. փաթեթը, որում ընդգրկված է ձեր հաճախորդը: Այն սահմանում է նրանց սահմանաչափերը և ձեր մեծածախ քաղվածքի տողը: Առանց փաթեթի ապրանքի պատվերը չի տրամադրվում:"
 
-#: includes/class-woocommerce-provisioning.php:496
+#: includes/class-woocommerce-provisioning.php:645
 msgid "Zinn® package (plan code)"
 msgstr "Zinn® փաթեթ (պլանի կոդ)"
 
-#: includes/class-woocommerce-provisioning.php:505
+#: includes/class-woocommerce-provisioning.php:654
 msgid "Zinn® package"
 msgstr "Zinn® փաթեթ"
 
-#: includes/class-woocommerce-provisioning.php:508
+#: includes/class-woocommerce-provisioning.php:657
 msgid "Choose a package"
 msgstr "Ընտրեք փաթեթ"
 
-#: includes/class-woocommerce-provisioning.php:516
+#: includes/class-woocommerce-provisioning.php:665
 msgid "Zinn® billing interval"
 msgstr "Zinn®-ի հաշվարկային պարբերականություն"
 
-#: includes/class-woocommerce-provisioning.php:517
+#: includes/class-woocommerce-provisioning.php:666
 msgid "How often the client's line appears on your wholesale statement."
 msgstr "Որքան հաճախ է հաճախորդի տողը հայտնվում ձեր մեծածախ քաղվածքում:"
 
-#: includes/class-woocommerce-provisioning.php:520
+#: includes/class-woocommerce-provisioning.php:669
 msgid "Monthly"
 msgstr "Ամսական"
 
-#: includes/class-woocommerce-provisioning.php:521
+#: includes/class-woocommerce-provisioning.php:670
 msgid "Annual"
 msgstr "Տարեկան"
 
-#: includes/class-woocommerce-provisioning.php:586
+#: includes/class-woocommerce-provisioning.php:735
 msgid "Zinn® hosting"
 msgstr "Zinn® հոսթինգ"
 
-#: includes/class-woocommerce-provisioning.php:610
+#: includes/class-woocommerce-provisioning.php:759
 msgid "Service id"
 msgstr "Ծառայության նույնացուցիչ"
 
-#: includes/class-woocommerce-provisioning.php:617
+#: includes/class-woocommerce-provisioning.php:767
 msgid "Nothing provisioned for this order."
 msgstr "Այս պատվերի համար ոչինչ չի հատկացվել:"
 

@@ -34,8 +34,94 @@ msgstr "Neil Lock — CEO, Zinn Digital® Ltd"
 msgid "https://zinndigital.com"
 msgstr "https://zinndigital.com"
 
+#: includes/class-checkout-domain.php:130
+msgid "Domain for this hosting"
+msgstr "ఈ హోస్టింగ్ కోసం డొమైన్"
+
+#: includes/class-checkout-domain.php:131
+msgid "required"
+msgstr "తప్పనిసరి"
+
+#: includes/class-checkout-domain.php:134
+msgid "example.com"
+msgstr "example.com"
+
+#: includes/class-checkout-domain.php:135
+msgid "The website address this hosting is for. You can point the domain at us after you order."
+msgstr "ఈ హోస్టింగ్ దేని కోసమో ఆ వెబ్‌సైట్ చిరునామా. మీరు ఆర్డర్ చేసిన తర్వాత డొమైన్‌ను మా వైపు మళ్లించవచ్చు."
+
+#: includes/class-checkout-domain.php:162
+msgid "Please enter the domain this hosting is for, such as example.com."
+msgstr "దయచేసి ఈ హోస్టింగ్ దేని కోసమో ఆ డొమైన్‌ను నమోదు చేయండి, ఉదాహరణకు example.com."
+
+#: includes/class-checkout-domain.php:197
+msgid "Domain"
+msgstr "డొమైన్"
+
+#: includes/class-checkout-domain.php:241
+msgid "Choose domain"
+msgstr "డొమైన్‌ను ఎంచుకోండి"
+
+#: includes/class-client.php:157
+msgid "This service cannot be returned to use from its current state."
+msgstr "ఈ సేవను దాని ప్రస్తుత స్థితి నుండి తిరిగి ఉపయోగంలోకి తీసుకురాలేము."
+
+#: includes/class-client.php:159
+msgid "This service cannot be suspended from its current state. It may already be suspended, still being set up, or held by our abuse team."
+msgstr "ఈ సేవను దాని ప్రస్తుత స్థితి నుండి నిలిపివేయడం సాధ్యం కాదు. ఇది ఇప్పటికే నిలిపివేయబడి ఉండవచ్చు, ఇంకా సెటప్ చేయబడుతూ ఉండవచ్చు లేదా మా దుర్వినియోగ నిరోధక బృందం ద్వారా నిలిపివేయబడి ఉండవచ్చు."
+
+#: includes/class-client.php:161
+msgid "This service is also being held by our abuse team, so releasing your own hold would not bring it back. Please contact support to have that reviewed."
+msgstr "ఈ సేవ మా దుర్వినియోగ బృందం ద్వారా కూడా నిలిపివేయబడింది, కాబట్టి మీ స్వంత నిలిపివేతను విడుదల చేయడం వలన ఇది తిరిగి రాదు. దయచేసి దీనిని సమీక్షించడానికి మద్దతు ను సంప్రదించండి."
+
+#: includes/class-client.php:163
+msgid "The account this service belongs to is also restricted by our team, so releasing your own hold would not bring it back. Please contact support to have that reviewed."
+msgstr "ఈ సేవ చెందిన ఖాతా కూడా మా బృందంచే పరిమితం చేయబడింది, కాబట్టి మీ స్వంత నిలిపివేతను తీసివేయడం వల్ల ఇది తిరిగి రాదు. దాన్ని సమీక్షించడానికి దయచేసి మద్దతును సంప్రదించండి."
+
+#: includes/class-client.php:165
+msgid "This service is also suspended because its .htaccess file grew over the size limit, so releasing your own hold would not bring it back. It comes back on its own once that file is brought under the limit."
+msgstr "ఈ సేవ యొక్క .htaccess ఫైల్ పరిమాణ పరిమితిని మించినందున ఇది కూడా తాత్కాలికంగా నిలిపివేయబడింది, కాబట్టి మీ స్వంత నిలిపివేతను విడుదల చేయడం వలన ఇది తిరిగి రాదు. ఆ ఫైల్ పరిమితికి లోబడి వచ్చిన తర్వాత ఇది స్వయంగా తిరిగి వస్తుంది."
+
+#: includes/class-client.php:167
+msgid "This service is also suspended for an unpaid payment request on the account it belongs to, so releasing your own hold would not bring it back. It comes back on its own once that invoice is paid."
+msgstr "ఈ సేవ చెందిన ఖాతాలో చెల్లించని చెల్లింపు అభ్యర్థన కారణంగా కూడా నిలిపివేయబడింది, కాబట్టి మీ స్వంత నిలిపివేతను విడుదల చేయడం వలన అది తిరిగి రాదు. ఆ ఇన్‌వాయిస్ చెల్లించిన తర్వాత అది దానంతట అదే తిరిగి వస్తుంది."
+
+#: includes/class-client.php:169
+msgid "This service is not on a hold you placed, so it cannot be released here. If it is suspended, it was suspended by our abuse team and only they can return it to service."
+msgstr "ఈ సేవ మీరు విధించిన నిలిపివేతలో లేదు, కాబట్టి దీనిని ఇక్కడ విడుదల చేయలేరు. ఇది సస్పెండ్ చేయబడి ఉంటే, అది మా దుర్వినియోగ బృందం ద్వారా సస్పెండ్ చేయబడింది మరియు వారు మాత్రమే దీనిని తిరిగి సేవలోకి తీసుకురాగలరు."
+
+#. translators: %d: number of days the reseller plan has been over its fair use.
+#: includes/class-client.php:176
+#, php-format
+msgid "Your reseller plan has been over its fair-use storage or visits for more than %d days, so new sites cannot be added. Existing sites stay online. Move up a tier to add sites again."
+msgstr "మీ రీసెల్లర్ ప్లాన్ %d రోజుల కంటే ఎక్కువగా దాని న్యాయమైన-వినియోగ స్టోరేజ్ లేదా సందర్శనల పరిమితిని మించిపోయింది, కాబట్టి కొత్త సైట్‌లు జోడించబడవు. ఇప్పటికే ఉన్న సైట్‌లు ఆన్‌లైన్‌లోనే ఉంటాయి. మళ్లీ సైట్‌లను జోడించడానికి ఉన్నత శ్రేణికి మారండి."
+
+#: includes/class-client.php:180
+msgid "The organisation that manages this hosting cannot add new sites at the moment. Ask them to add capacity."
+msgstr "ఈ హోస్టింగ్ను నిర్వహించే సంస్థ ప్రస్తుతం కొత్త సైట్‌లు జోడించలేదు. సామర్థ్యాన్ని పెంచమని వారిని అడగండి."
+
+#: includes/class-client.php:182
+msgid "You have used every client account your reseller plan includes. Move to a larger reseller plan under Billing to add more."
+msgstr "మీ రీసెల్లర్ ప్లాన్ పరిధిలోని ప్రతి క్లయింట్ ఖాతాను మీరు ఉపయోగించారు. మరిన్నింటిని జోడించడానికి బిల్లింగ్ కింద పెద్ద రీసెల్లర్ ప్లాన్‌కు మారండి."
+
+#: includes/class-client.php:184
+msgid "Your reseller trial includes one client account. Choose a reseller plan under Billing to add more."
+msgstr "మీ రీసెల్లర్ ట్రయల్ ఒక క్లయింట్ ఖాతాను కలిగి ఉంటుంది. మరిన్నింటిని జోడించడానికి బిల్లింగ్ కింద రీసెల్లర్ ప్లాన్‌ని ఎంచుకోండి."
+
+#: includes/class-client.php:186
+msgid "Your reseller trial has ended, so no new client accounts can be added. Your existing client accounts are kept. Choose a reseller plan under Billing to add more."
+msgstr "మీ రీసెల్లర్ ట్రయల్ ముగిసింది, కాబట్టి కొత్త క్లయింట్ ఖాతాలను జోడించడం సాధ్యం కాదు. మీ ప్రస్తుత క్లయింట్ ఖాతాలు అలాగే ఉంచబడతాయి. మరిన్ని జోడించడానికి బిల్లింగ్ కింద రీసెల్లర్ ప్లాన్ ఎంచుకోండి."
+
+#: includes/class-client.php:188
+msgid "Client accounts come with the agency and reseller plans, and your plan does not include them. Choose an agency plan, or apply to resell, to add client accounts. Nothing has been created."
+msgstr "క్లయింట్ ఖాతాలు ఏజెన్సీ మరియు రీసెల్లర్ ప్లాన్‌లతో వస్తాయి, మరియు మీ ప్లాన్ వాటిని చేర్చలేదు. క్లయింట్ ఖాతాలను జోడించడానికి ఏజెన్సీ ప్లాన్‌ను ఎంచుకోండి, లేదా రీసెల్ చేయడానికి దరఖాస్తు చేసుకోండి. ఏదీ సృష్టించబడలేదు."
+
+#: includes/class-client.php:190
+msgid "This needs a paid reseller plan. Your trial includes the reseller panel, branding and one client account. Choose a reseller plan under Billing."
+msgstr "దీనికి చెల్లింపు రీసెల్లర్ ప్లాన్ అవసరం. మీ ట్రయల్‌లో రీసెల్లర్ ప్యానెల్, బ్రాండింగ్ మరియు ఒక క్లయింట్ ఖాతా ఉన్నాయి. బిల్లింగ్ కింద రీసెల్లర్ ప్లాన్‌ను ఎంచుకోండి."
+
 #. translators: %d: HTTP status code returned by the hosting API.
-#: includes/class-client.php:179
+#: includes/class-client.php:271
 #, php-format
 msgid "The hosting platform answered with status %d."
 msgstr "హోస్టింగ్ ప్లాట్‌ఫామ్ %d స్థితితో ప్రతిస్పందించింది."
@@ -543,101 +629,101 @@ msgstr "కొత్త ఉత్పత్తికి ఎటువంటి Zin
 msgid "Hosting plan changed on Zinn® to %s."
 msgstr "Zinn® లో హోస్టింగ్ ప్లాన్ %s కి మార్చబడింది."
 
-#: includes/class-woocommerce-provisioning.php:126
+#: includes/class-woocommerce-provisioning.php:140
 msgid "No Zinn® API key is configured, so nothing was provisioned."
 msgstr "Zinn® API కీ ఏదీ కాన్ఫిగర్ చేయబడలేదు, కాబట్టి ఏదీ కేటాయించబడలేదు."
 
-#: includes/class-woocommerce-provisioning.php:143
-msgid "This order did not include a domain name, so there was nothing to provision."
-msgstr "ఈ ఆర్డర్‌లో డొమైన్ పేరు చేర్చబడలేదు, కాబట్టి సమకూర్చడానికి ఏమీ లేదు."
-
 #. translators: 1: domain name, 2: hosting service id.
-#: includes/class-woocommerce-provisioning.php:171
+#: includes/class-woocommerce-provisioning.php:181
 #, php-format
 msgid "Zinn® hosting provisioned for %1$s (service %2$s)."
 msgstr "%1$s కోసం Zinn® హోస్టింగ్ సమకూర్చబడింది (సేవ %2$s)."
 
+#: includes/class-woocommerce-provisioning.php:252
+msgid "This order did not include a domain name, so there was nothing to provision."
+msgstr "ఈ ఆర్డర్‌లో డొమైన్ పేరు చేర్చబడలేదు, కాబట్టి సమకూర్చడానికి ఏమీ లేదు."
+
 #. translators: %s: the package (plan code) set on the product.
-#: includes/class-woocommerce-provisioning.php:229
+#: includes/class-woocommerce-provisioning.php:374
 #, php-format
 msgid "The hosting platform did not put the client on package \"%s\", so no site was created."
 msgstr "హోస్టింగ్ ప్లాట్‌ఫారమ్ క్లయింట్‌ను \"%s\" ప్యాకేజీలో ఉంచలేదు, కాబట్టి ఏ సైట్ సృష్టించబడలేదు."
 
-#: includes/class-woocommerce-provisioning.php:244
+#: includes/class-woocommerce-provisioning.php:389
 msgid "The hosting platform did not return a site."
 msgstr "హోస్టింగ్ ప్లాట్‌ఫారమ్ ఏ సైట్‌ను తిరిగి ఇవ్వలేదు."
 
-#: includes/class-woocommerce-provisioning.php:295
+#: includes/class-woocommerce-provisioning.php:440
 msgid "This hosting product has no Zinn® package, so nothing was provisioned and no client account was created. Choose a package in the product's Inventory tab, then set the order back to Processing."
 msgstr "ఈ హోస్టింగ్ ప్రోడక్ట్‌కు Zinn® ప్యాకేజీ లేదు, కాబట్టి ఏదీ కేటాయించబడలేదు మరియు క్లయింట్ ఖాతా సృష్టించబడలేదు. ప్రోడక్ట్ యొక్క ఇన్వెంటరీ ట్యాబ్‌లో ప్యాకేజీని ఎంచుకోండి, ఆపై ఆర్డర్‌ను ప్రాసెసింగ్‌లో ఉందికి తిరిగి సెట్ చేయండి."
 
-#: includes/class-woocommerce-provisioning.php:347
+#: includes/class-woocommerce-provisioning.php:492
 msgid "The hosting platform did not return a client account."
 msgstr "హోస్టింగ్ ప్లాట్‌ఫామ్ క్లయింట్ ఖాతాను తిరిగి ఇవ్వలేదు."
 
 #. translators: %s: the reason provisioning failed.
-#: includes/class-woocommerce-provisioning.php:452
+#: includes/class-woocommerce-provisioning.php:601
 #, php-format
 msgid "Zinn® hosting was NOT provisioned: %s"
 msgstr "Zinn® హోస్టింగ్ సమకూర్చబడలేదు: %s"
 
-#: includes/class-woocommerce-provisioning.php:468
+#: includes/class-woocommerce-provisioning.php:617
 msgid "Zinn® product line"
 msgstr "Zinn® ఉత్పత్తుల శ్రేణి"
 
-#: includes/class-woocommerce-provisioning.php:469
+#: includes/class-woocommerce-provisioning.php:618
 msgid "The Zinn® product line to provision when this product is bought. Leave blank to use the default from the plugin settings."
 msgstr "ఈ ఉత్పత్తిని కొనుగోలు చేసినప్పుడు సమకూర్చాల్సిన Zinn® ఉత్పత్తి శ్రేణి. ప్లగిన్ సెట్టింగ్‌ల నుండి డిఫాల్ట్‌ని ఉపయోగించడానికి ఖాళీగా ఉంచండి."
 
-#: includes/class-woocommerce-provisioning.php:481
+#: includes/class-woocommerce-provisioning.php:630
 msgid "Zinn® stack"
 msgstr "Zinn® స్టాక్"
 
-#: includes/class-woocommerce-provisioning.php:482
+#: includes/class-woocommerce-provisioning.php:631
 msgid "What the site is built on. WordPress unless you choose otherwise."
 msgstr "సైట్ దేనిపై నిర్మించబడింది. మీరు వేరేగా ఎంచుకుంటే తప్ప WordPress."
 
-#: includes/class-woocommerce-provisioning.php:489
+#: includes/class-woocommerce-provisioning.php:638
 msgid "Required for hosting: the package your client is put on. It sets their allowances and the line on your wholesale statement. An order for a product with no package is not provisioned."
 msgstr "హోస్టింగ్ కోసం అవసరం: మీ క్లయింట్‌ను చేర్చే ప్యాకేజీ. ఇది వారి కేటాయింపులను మరియు మీ హోల్‌సేల్ స్టేట్‌మెంట్‌లోని లైన్‌ను నిర్దేశిస్తుంది. ప్యాకేజీ లేని ఉత్పత్తి కోసం చేసిన ఆర్డర్ అమలు చేయబడదు."
 
-#: includes/class-woocommerce-provisioning.php:496
+#: includes/class-woocommerce-provisioning.php:645
 msgid "Zinn® package (plan code)"
 msgstr "Zinn® ప్యాకేజీ (ప్లాన్ కోడ్)"
 
-#: includes/class-woocommerce-provisioning.php:505
+#: includes/class-woocommerce-provisioning.php:654
 msgid "Zinn® package"
 msgstr "Zinn® ప్యాకేజీ"
 
-#: includes/class-woocommerce-provisioning.php:508
+#: includes/class-woocommerce-provisioning.php:657
 msgid "Choose a package"
 msgstr "ప్యాకేజీని ఎంచుకోండి"
 
-#: includes/class-woocommerce-provisioning.php:516
+#: includes/class-woocommerce-provisioning.php:665
 msgid "Zinn® billing interval"
 msgstr "Zinn® బిల్లింగ్ విరామం"
 
-#: includes/class-woocommerce-provisioning.php:517
+#: includes/class-woocommerce-provisioning.php:666
 msgid "How often the client's line appears on your wholesale statement."
 msgstr "మీ హోల్‌సేల్ స్టేట్‌మెంట్‌లో క్లయింట్ యొక్క లైన్ ఎంత తరచుగా కనిపిస్తుంది."
 
-#: includes/class-woocommerce-provisioning.php:520
+#: includes/class-woocommerce-provisioning.php:669
 msgid "Monthly"
 msgstr "నెలవారీ"
 
-#: includes/class-woocommerce-provisioning.php:521
+#: includes/class-woocommerce-provisioning.php:670
 msgid "Annual"
 msgstr "వార్షిక"
 
-#: includes/class-woocommerce-provisioning.php:586
+#: includes/class-woocommerce-provisioning.php:735
 msgid "Zinn® hosting"
 msgstr "Zinn® హోస్టింగ్"
 
-#: includes/class-woocommerce-provisioning.php:610
+#: includes/class-woocommerce-provisioning.php:759
 msgid "Service id"
 msgstr "సేవ ఐడి"
 
-#: includes/class-woocommerce-provisioning.php:617
+#: includes/class-woocommerce-provisioning.php:767
 msgid "Nothing provisioned for this order."
 msgstr "ఈ ఆర్డర్ కోసం ఏదీ కేటాయించబడలేదు."
 

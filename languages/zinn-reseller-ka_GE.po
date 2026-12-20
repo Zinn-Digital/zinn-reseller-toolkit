@@ -34,8 +34,94 @@ msgstr "Neil Lock — CEO, Zinn Digital® Ltd"
 msgid "https://zinndigital.com"
 msgstr "https://zinndigital.com"
 
+#: includes/class-checkout-domain.php:130
+msgid "Domain for this hosting"
+msgstr "დომენი ამ ჰოსტინგისთვის"
+
+#: includes/class-checkout-domain.php:131
+msgid "required"
+msgstr "სავალდებულო"
+
+#: includes/class-checkout-domain.php:134
+msgid "example.com"
+msgstr "example.com"
+
+#: includes/class-checkout-domain.php:135
+msgid "The website address this hosting is for. You can point the domain at us after you order."
+msgstr "ვებსაიტის მისამართი, რომლისთვისაც განკუთვნილია ეს ჰოსტინგი. შეკვეთის შემდეგ შეგიძლიათ დომენი ჩვენკენ გადმოამისამართოთ."
+
+#: includes/class-checkout-domain.php:162
+msgid "Please enter the domain this hosting is for, such as example.com."
+msgstr "გთხოვთ შეიყვანოთ დომენი, რომლისთვისაც განკუთვნილია ეს ჰოსტინგი, მაგალითად example.com."
+
+#: includes/class-checkout-domain.php:197
+msgid "Domain"
+msgstr "დომენი"
+
+#: includes/class-checkout-domain.php:241
+msgid "Choose domain"
+msgstr "აირჩიეთ დომენი"
+
+#: includes/class-client.php:157
+msgid "This service cannot be returned to use from its current state."
+msgstr "ამ სერვისის დაბრუნება გამოყენებაში არსებული მდგომარეობიდან შეუძლებელია."
+
+#: includes/class-client.php:159
+msgid "This service cannot be suspended from its current state. It may already be suspended, still being set up, or held by our abuse team."
+msgstr "ამ სერვისის შეჩერება მისი ამჟამინდელი მდგომარეობიდან შეუძლებელია. ის შესაძლოა უკვე შეჩერებულია, ჯერ კიდევ ყენდება, ან შეჩერებულია ჩვენი ბოროტად გამოყენების პრევენციის გუნდის მიერ."
+
+#: includes/class-client.php:161
+msgid "This service is also being held by our abuse team, so releasing your own hold would not bring it back. Please contact support to have that reviewed."
+msgstr "ეს სერვისი ასევე შეჩერებულია ჩვენი ბოროტად გამოყენების აღკვეთის გუნდის მიერ, ამიტომ თქვენი საკუთარი შეჩერების მოხსნა მას უკან არ დააბრუნებს. გთხოვთ, დაუკავშირდით მხარდაჭერა-ს ამის გადასახედად."
+
+#: includes/class-client.php:163
+msgid "The account this service belongs to is also restricted by our team, so releasing your own hold would not bring it back. Please contact support to have that reviewed."
+msgstr "ანგარიში, რომელსაც ეს სერვისი ეკუთვნის, ასევე შეზღუდულია ჩვენი გუნდის მიერ, ამიტომ თქვენ მიერ შეზღუდვის მოხსნა მას ვერ აღადგენს. გთხოვთ, გადასახედად დაუკავშირდით მხარდაჭერას."
+
+#: includes/class-client.php:165
+msgid "This service is also suspended because its .htaccess file grew over the size limit, so releasing your own hold would not bring it back. It comes back on its own once that file is brought under the limit."
+msgstr "ეს სერვისი ასევე შეჩერებულია, რადგან მისი .htaccess ფაილი ზომის ლიმიტს გადასცდა, ამიტომ თქვენი შეჩერების მოხსნა მას ვერ აღადგენს. ის თავისით აღდგება, როგორც კი ეს ფაილი ლიმიტის ფარგლებში დაბრუნდება."
+
+#: includes/class-client.php:167
+msgid "This service is also suspended for an unpaid payment request on the account it belongs to, so releasing your own hold would not bring it back. It comes back on its own once that invoice is paid."
+msgstr "ეს სერვისი ასევე შეჩერებულია იმ ანგარიშზე არსებული გადაუხდელი გადახდის მოთხოვნის გამო, რომელსაც ის ეკუთვნის, ამიტომ თქვენი შეჩერების მოხსნა მას არ აღადგენს. ის თავისით აღდგება მას შემდეგ, რაც აღნიშნული ინვოისი გადაიხდება."
+
+#: includes/class-client.php:169
+msgid "This service is not on a hold you placed, so it cannot be released here. If it is suspended, it was suspended by our abuse team and only they can return it to service."
+msgstr "ეს სერვისი არ იმყოფება თქვენ მიერ დაწესებულ შეჩერებაზე, ამიტომ მისი აქ განბლოკვა შეუძლებელია. თუ ის შეჩერებულია, ის შეაჩერა ჩვენმა ბოროტად გამოყენების წინააღმდეგ ბრძოლის გუნდმა და მხოლოდ მათ შეუძლიათ მისი სერვისში დაბრუნება."
+
+#. translators: %d: number of days the reseller plan has been over its fair use.
+#: includes/class-client.php:176
+#, php-format
+msgid "Your reseller plan has been over its fair-use storage or visits for more than %d days, so new sites cannot be added. Existing sites stay online. Move up a tier to add sites again."
+msgstr "თქვენი რესელერის ტარიფი %d დღეზე მეტია აღემატება სამართლიანი გამოყენების საცავს ან ვიზიტებს, ამიტომ ახალი საიტები ვერ დაემატება. არსებული საიტები ონლაინ რჩება. კვლავ საიტების დასამატებლად გადადით უფრო მაღალ დონეზე."
+
+#: includes/class-client.php:180
+msgid "The organisation that manages this hosting cannot add new sites at the moment. Ask them to add capacity."
+msgstr "ორგანიზაციას, რომელიც მართავს ამ ჰოსტინგს, ამჟამად არ შეუძლია ახალი საიტები დამატება. სთხოვეთ მათ მოცულობის გაზრდა."
+
+#: includes/class-client.php:182
+msgid "You have used every client account your reseller plan includes. Move to a larger reseller plan under Billing to add more."
+msgstr "თქვენ გამოიყენეთ ყველა კლიენტის ანგარიში, რომელსაც თქვენი რესელერის ტარიფი მოიცავს. მეტის დასამატებლად გადადით უფრო დიდ რესელერის ტარიფზე განყოფილებაში ანგარიშსწორება."
+
+#: includes/class-client.php:184
+msgid "Your reseller trial includes one client account. Choose a reseller plan under Billing to add more."
+msgstr "თქვენი რესელერის საცდელი პერიოდი მოიცავს კლიენტის ერთ ანგარიშს. მეტის დასამატებლად აირჩიეთ რესელერის ტარიფი ანგარიშსწორების განყოფილებაში."
+
+#: includes/class-client.php:186
+msgid "Your reseller trial has ended, so no new client accounts can be added. Your existing client accounts are kept. Choose a reseller plan under Billing to add more."
+msgstr "თქვენი რესელერის საცდელი პერიოდი დასრულდა, ამიტომ კლიენტის ახალი ანგარიშები ვერ დაემატება. თქვენი კლიენტის არსებული ანგარიშები შენარჩუნებულია. მეტის დასამატებლად აირჩიეთ რესელერის ტარიფი ანგარიშსწორება განყოფილებაში."
+
+#: includes/class-client.php:188
+msgid "Client accounts come with the agency and reseller plans, and your plan does not include them. Choose an agency plan, or apply to resell, to add client accounts. Nothing has been created."
+msgstr "კლიენტის ანგარიშები მოყვება სააგენტოსა და რესელერის ტარიფებს, ხოლო თქვენი ტარიფი მათ არ მოიცავს. კლიენტის ანგარიშების დასამატებლად აირჩიეთ სააგენტოს ტარიფი ან განაცხადეთ რესელერობაზე. არაფერი შექმნილა."
+
+#: includes/class-client.php:190
+msgid "This needs a paid reseller plan. Your trial includes the reseller panel, branding and one client account. Choose a reseller plan under Billing."
+msgstr "ამისთვის საჭიროა რესელერის ფასიანი ტარიფი. თქვენი საცდელი პერიოდი მოიცავს რესელერის პანელს, ბრენდირებას და კლიენტის ერთ ანგარიშს. აირჩიეთ რესელერის ტარიფი განყოფილებაში „ანგარიშსწორება“."
+
 #. translators: %d: HTTP status code returned by the hosting API.
-#: includes/class-client.php:179
+#: includes/class-client.php:271
 #, php-format
 msgid "The hosting platform answered with status %d."
 msgstr "ჰოსტინგის პლატფორმის პასუხის სტატუსია %d."
@@ -543,101 +629,101 @@ msgstr "ახალ პროდუქტს არ აქვს Zinn®-ის 
 msgid "Hosting plan changed on Zinn® to %s."
 msgstr "ჰოსტინგის ტარიფი Zinn®-ზე შეიცვალა %s-ით."
 
-#: includes/class-woocommerce-provisioning.php:126
+#: includes/class-woocommerce-provisioning.php:140
 msgid "No Zinn® API key is configured, so nothing was provisioned."
 msgstr "Zinn® API-ის გასაღები არ არის კონფიგურირებული, ამიტომ არაფერი მომზადებულა."
 
-#: includes/class-woocommerce-provisioning.php:143
-msgid "This order did not include a domain name, so there was nothing to provision."
-msgstr "ეს შეკვეთა არ შეიცავდა დომენის სახელს, ამიტომ მოსამზადებელი არაფერი იყო."
-
 #. translators: 1: domain name, 2: hosting service id.
-#: includes/class-woocommerce-provisioning.php:171
+#: includes/class-woocommerce-provisioning.php:181
 #, php-format
 msgid "Zinn® hosting provisioned for %1$s (service %2$s)."
 msgstr "Zinn® ჰოსტინგი მომზადებულია %1$s-თვის (სერვისი %2$s)."
 
+#: includes/class-woocommerce-provisioning.php:252
+msgid "This order did not include a domain name, so there was nothing to provision."
+msgstr "ეს შეკვეთა არ შეიცავდა დომენის სახელს, ამიტომ მოსამზადებელი არაფერი იყო."
+
 #. translators: %s: the package (plan code) set on the product.
-#: includes/class-woocommerce-provisioning.php:229
+#: includes/class-woocommerce-provisioning.php:374
 #, php-format
 msgid "The hosting platform did not put the client on package \"%s\", so no site was created."
 msgstr "ჰოსტინგის პლატფორმამ კლიენტი არ განათავსა „%s“ პაკეტზე, ამიტომ საიტი არ შეიქმნა."
 
-#: includes/class-woocommerce-provisioning.php:244
+#: includes/class-woocommerce-provisioning.php:389
 msgid "The hosting platform did not return a site."
 msgstr "ჰოსტინგის პლატფორმამ საიტი არ დააბრუნა."
 
-#: includes/class-woocommerce-provisioning.php:295
+#: includes/class-woocommerce-provisioning.php:440
 msgid "This hosting product has no Zinn® package, so nothing was provisioned and no client account was created. Choose a package in the product's Inventory tab, then set the order back to Processing."
 msgstr "ამ ჰოსტინგის პროდუქტს არ გააჩნია Zinn® პაკეტი, ამიტომ არაფერი გააქტიურებულა და კლიენტის ანგარიში არ შექმნილა. აირჩიეთ პაკეტი პროდუქტის ჩანართში „მარაგი“, შემდეგ კი დააბრუნეთ შეკვეთა სტატუსზე „მუშავდება“."
 
-#: includes/class-woocommerce-provisioning.php:347
+#: includes/class-woocommerce-provisioning.php:492
 msgid "The hosting platform did not return a client account."
 msgstr "ჰოსტინგის პლატფორმამ არ დააბრუნა კლიენტის ანგარიში."
 
 #. translators: %s: the reason provisioning failed.
-#: includes/class-woocommerce-provisioning.php:452
+#: includes/class-woocommerce-provisioning.php:601
 #, php-format
 msgid "Zinn® hosting was NOT provisioned: %s"
 msgstr "Zinn® ჰოსტინგი არ მომზადდა: %s"
 
-#: includes/class-woocommerce-provisioning.php:468
+#: includes/class-woocommerce-provisioning.php:617
 msgid "Zinn® product line"
 msgstr "Zinn®-ის პროდუქციის ხაზი"
 
-#: includes/class-woocommerce-provisioning.php:469
+#: includes/class-woocommerce-provisioning.php:618
 msgid "The Zinn® product line to provision when this product is bought. Leave blank to use the default from the plugin settings."
 msgstr "Zinn®-ის პროდუქციის ხაზი, რომელიც უნდა გაიცეს ამ პროდუქტის შეძენისას. დატოვეთ ცარიელი, რათა გამოიყენოთ ნაგულისხმევი მნიშვნელობა მოდულის პარამეტრებიდან."
 
-#: includes/class-woocommerce-provisioning.php:481
+#: includes/class-woocommerce-provisioning.php:630
 msgid "Zinn® stack"
 msgstr "Zinn®-ის სტეკი"
 
-#: includes/class-woocommerce-provisioning.php:482
+#: includes/class-woocommerce-provisioning.php:631
 msgid "What the site is built on. WordPress unless you choose otherwise."
 msgstr "რაზეა აგებული საიტი. WordPress, თუ სხვა რამეს არ აირჩევთ."
 
-#: includes/class-woocommerce-provisioning.php:489
+#: includes/class-woocommerce-provisioning.php:638
 msgid "Required for hosting: the package your client is put on. It sets their allowances and the line on your wholesale statement. An order for a product with no package is not provisioned."
 msgstr "საჭიროა ჰოსტინგისთვის: პაკეტი, რომელზეც მიმაგრებულია თქვენი კლიენტი. ის განსაზღვრავს მათ ლიმიტებს და ხაზს თქვენს საბითუმო ამონაწერში. პაკეტის გარეშე პროდუქტის შეკვეთა არ მუშავდება."
 
-#: includes/class-woocommerce-provisioning.php:496
+#: includes/class-woocommerce-provisioning.php:645
 msgid "Zinn® package (plan code)"
 msgstr "Zinn® პაკეტი (გეგმის კოდი)"
 
-#: includes/class-woocommerce-provisioning.php:505
+#: includes/class-woocommerce-provisioning.php:654
 msgid "Zinn® package"
 msgstr "Zinn® პაკეტი"
 
-#: includes/class-woocommerce-provisioning.php:508
+#: includes/class-woocommerce-provisioning.php:657
 msgid "Choose a package"
 msgstr "აირჩიეთ პაკეტი"
 
-#: includes/class-woocommerce-provisioning.php:516
+#: includes/class-woocommerce-provisioning.php:665
 msgid "Zinn® billing interval"
 msgstr "Zinn®-ის ანგარიშსწორების ინტერვალი"
 
-#: includes/class-woocommerce-provisioning.php:517
+#: includes/class-woocommerce-provisioning.php:666
 msgid "How often the client's line appears on your wholesale statement."
 msgstr "რამდენად ხშირად ჩნდება კლიენტის ხაზი თქვენს საბითუმო ამონაწერში."
 
-#: includes/class-woocommerce-provisioning.php:520
+#: includes/class-woocommerce-provisioning.php:669
 msgid "Monthly"
 msgstr "ყოველთვიური"
 
-#: includes/class-woocommerce-provisioning.php:521
+#: includes/class-woocommerce-provisioning.php:670
 msgid "Annual"
 msgstr "ყოველწლიური"
 
-#: includes/class-woocommerce-provisioning.php:586
+#: includes/class-woocommerce-provisioning.php:735
 msgid "Zinn® hosting"
 msgstr "Zinn® ჰოსტინგი"
 
-#: includes/class-woocommerce-provisioning.php:610
+#: includes/class-woocommerce-provisioning.php:759
 msgid "Service id"
 msgstr "სერვისის ID"
 
-#: includes/class-woocommerce-provisioning.php:617
+#: includes/class-woocommerce-provisioning.php:767
 msgid "Nothing provisioned for this order."
 msgstr "ამ შეკვეთისთვის არაფერია მომზადებული."
 
