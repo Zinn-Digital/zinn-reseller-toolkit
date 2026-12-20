@@ -132,10 +132,83 @@ msgid "This needs a paid reseller plan. Your trial includes the reseller panel, 
 msgstr "Ehhez fizetős viszonteladói csomag szükséges. A próbaverzió tartalmazza a viszonteladói felületet, a márkajelzést és egy ügyfélfiókot. Válasszunk egy viszonteladói csomagot a Számlázás menüpontban."
 
 #. translators: %d: HTTP status code returned by the hosting API.
-#: includes/class-client.php:301
+#: includes/class-client.php:313
 #, php-format
 msgid "The hosting platform answered with status %d."
 msgstr "A tárhelyplatform a következő állapottal válaszolt: %d."
+
+#: includes/class-domain-product.php:198
+msgid "Zinn® domain product"
+msgstr "Zinn® domain termék"
+
+#: includes/class-domain-product.php:199
+msgid "Sell the names visitors find with the [zinn_domain_search] box through this product. Each paid order registers the name from your Zinn® credit at your wholesale price."
+msgstr "Értékesítse azokat a neveket ezen a terméken keresztül, amelyeket a látogatók a [zinn_domain_search] mezővel találnak meg. Minden kifizetett rendelés a nagykereskedelmi áron regisztrálja a nevet a Zinn®-egyenlegből."
+
+#: includes/class-domain-product.php:205
+msgid "Domain mark-up (%)"
+msgstr "Domain felár (%)"
+
+#: includes/class-domain-product.php:207
+msgid "Leave empty to charge this product's own price for every name. Set a percentage to charge the platform price for each extension plus that mark-up (shop currency must match)."
+msgstr "Hagyja üresen, ha minden névhez e termék saját árát kívánja felszámítani. Állítson be egy százalékot, ha az egyes bővítmények platformárát és ezt a felárat kívánja felszámítani (az áruházi pénznemnek egyeznie kell)."
+
+#: includes/class-domain-product.php:292
+msgid "Search for a domain name first, then choose \"Register it\"."
+msgstr "Először keressen egy domainnevet, majd válassza a „Regisztrálás” lehetőséget."
+
+#. translators: %s: domain name.
+#: includes/class-domain-product.php:298
+#, php-format
+msgid "%s cannot be registered here right now. Search again, or contact us."
+msgstr "A(z) %s jelenleg nem regisztrálható itt. Keressen újra, vagy vegye fel velünk a kapcsolatot."
+
+#: includes/class-domain-product.php:353
+#: includes/class-domain-product.php:384
+msgid "Domain name"
+msgstr "Domainnév"
+
+#: includes/class-domain-product.php:387
+msgid "Domain order ID"
+msgstr "Domainrendelés-azonosító"
+
+#. translators: %s: what was on the order line.
+#: includes/class-domain-product.php:430
+#, php-format
+msgid "\"%s\" is not a domain name we can register."
+msgstr "A(z) \"%s\" nem olyan domain név, amelyet regisztrálni tudunk."
+
+#. translators: 1: amount needed, 2: amount available, 3: currency code.
+#: includes/class-domain-product.php:466
+#, php-format
+msgid "Your Zinn® credit is short: this name needs %1$s %3$s and %2$s %3$s is available. Top up your credit, then set this order back to Processing to register it. Nothing was charged and the order was not refunded."
+msgstr "A Zinn®-egyenleg nem elegendő: ehhez a névhez %1$s %3$s szükséges, és %2$s %3$s érhető el. Töltse fel egyenlegét, majd állítsa vissza a rendelést Processing állapotra a regisztráláshoz. Nem történt terhelés, és a rendelés nem lett visszatérítve."
+
+#. translators: %s: the reason the platform gave.
+#: includes/class-domain-product.php:476
+#, php-format
+msgid "%s Fix this, then set this order back to Processing to try again. The order was not refunded."
+msgstr "%s Javítsa ezt, majd állítsa vissza a rendelést Feldolgozás alatt állapotba az újbóli próbálkozáshoz. A rendelés összege nem került visszatérítésre."
+
+#: includes/class-domain-product.php:483
+msgid "The platform did not confirm the domain order. Set this order back to Processing to try again."
+msgstr "A platform nem erősítette meg a domain rendelést. Állítsa vissza a rendelést Feldolgozás alatt állapotba az újbóli próbálkozáshoz."
+
+#: includes/class-domain-product.php:519
+msgid "The domain was NOT registered: no Zinn® API key is configured. Add one, then set this order back to Processing."
+msgstr "A domain NEM lett regisztrálva: nincs konfigurálva Zinn® API-kulcs. Adjon hozzá egyet, majd állítsa vissza a rendelést Processing állapotra."
+
+#. translators: 1: domain name, 2: platform order id.
+#: includes/class-domain-product.php:530
+#, php-format
+msgid "Domain %1$s registered on Zinn® (order %2$s), paid from your credit at wholesale."
+msgstr "%1$s domain regisztrálva a Zinn® felületén (%2$s rendelés), az egyenlegből nagykereskedelmi áron kifizetve."
+
+#. translators: 1: domain name, 2: the reason.
+#: includes/class-domain-product.php:534
+#, php-format
+msgid "Domain %1$s is ON HOLD and was not registered. %2$s"
+msgstr "A(z) %1$s domain VÁRAKOZIK, és nem lett regisztrálva. %2$s"
 
 #: includes/class-domain-search.php:76
 msgid "Find your domain name"
@@ -187,7 +260,8 @@ msgstr "Elérhető – kérjen árajánlatot tőlünk"
 msgid "Available — %1$s %2$s for the first year"
 msgstr "Elérhető — %1$s %2$s az első évben"
 
-#: includes/class-domain-search.php:353
+#: includes/class-domain-search.php:350
+#: includes/class-domain-search.php:363
 msgid "Register it"
 msgstr "Regisztrálás"
 

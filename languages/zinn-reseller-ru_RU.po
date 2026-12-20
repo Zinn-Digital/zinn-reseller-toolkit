@@ -132,10 +132,83 @@ msgid "This needs a paid reseller plan. Your trial includes the reseller panel, 
 msgstr "Для этого требуется платный тариф реселлера. Ваш пробный период включает панель реселлера, брендинг и один аккаунт клиента. Выберите тариф реселлера в разделе «Оплата»."
 
 #. translators: %d: HTTP status code returned by the hosting API.
-#: includes/class-client.php:301
+#: includes/class-client.php:313
 #, php-format
 msgid "The hosting platform answered with status %d."
 msgstr "Платформа хостинга вернула статус %d."
+
+#: includes/class-domain-product.php:198
+msgid "Zinn® domain product"
+msgstr "Доменный продукт Zinn®"
+
+#: includes/class-domain-product.php:199
+msgid "Sell the names visitors find with the [zinn_domain_search] box through this product. Each paid order registers the name from your Zinn® credit at your wholesale price."
+msgstr "Продавайте имена, которые посетители находят с помощью поля [zinn_domain_search], через этот продукт. Каждый оплаченный заказ регистрирует имя с вашего баланса Zinn® по вашей оптовой цене."
+
+#: includes/class-domain-product.php:205
+msgid "Domain mark-up (%)"
+msgstr "Наценка на домен (%)"
+
+#: includes/class-domain-product.php:207
+msgid "Leave empty to charge this product's own price for every name. Set a percentage to charge the platform price for each extension plus that mark-up (shop currency must match)."
+msgstr "Оставьте пустым, чтобы взимать собственную цену этого продукта за каждое имя. Задайте процент, чтобы взимать цену платформы за каждое расширение плюс эту наценку (валюта магазина должна совпадать)."
+
+#: includes/class-domain-product.php:292
+msgid "Search for a domain name first, then choose \"Register it\"."
+msgstr "Сначала выполните поиск имени домена, а затем выберите «Зарегистрировать его»."
+
+#. translators: %s: domain name.
+#: includes/class-domain-product.php:298
+#, php-format
+msgid "%s cannot be registered here right now. Search again, or contact us."
+msgstr "В данный момент невозможно зарегистрировать %s здесь. Повторите поиск или свяжитесь с нами."
+
+#: includes/class-domain-product.php:353
+#: includes/class-domain-product.php:384
+msgid "Domain name"
+msgstr "Имя домена"
+
+#: includes/class-domain-product.php:387
+msgid "Domain order ID"
+msgstr "ID заказа домена"
+
+#. translators: %s: what was on the order line.
+#: includes/class-domain-product.php:430
+#, php-format
+msgid "\"%s\" is not a domain name we can register."
+msgstr "«%s» не является именем домена, которое мы можем зарегистрировать."
+
+#. translators: 1: amount needed, 2: amount available, 3: currency code.
+#: includes/class-domain-product.php:466
+#, php-format
+msgid "Your Zinn® credit is short: this name needs %1$s %3$s and %2$s %3$s is available. Top up your credit, then set this order back to Processing to register it. Nothing was charged and the order was not refunded."
+msgstr "На вашем балансе Zinn® недостаточно средств: для этого имени требуется %1$s %3$s, а доступно %2$s %3$s. Пополните ваш баланс, затем верните этот заказ в статус «В обработке», чтобы зарегистрировать его. Средства списаны не были, и заказ не был возвращён."
+
+#. translators: %s: the reason the platform gave.
+#: includes/class-domain-product.php:476
+#, php-format
+msgid "%s Fix this, then set this order back to Processing to try again. The order was not refunded."
+msgstr "%s Исправьте это, затем верните этот заказ в статус «В обработке», чтобы повторить попытку. Заказ не был возмещен."
+
+#: includes/class-domain-product.php:483
+msgid "The platform did not confirm the domain order. Set this order back to Processing to try again."
+msgstr "Платформа не подтвердила заказ домена. Переведите этот заказ обратно в статус «В обработке», чтобы повторить попытку."
+
+#: includes/class-domain-product.php:519
+msgid "The domain was NOT registered: no Zinn® API key is configured. Add one, then set this order back to Processing."
+msgstr "Домен НЕ был зарегистрирован: ключ API Zinn® не настроен. Добавьте его, а затем верните этот заказ обратно в статус Processing."
+
+#. translators: 1: domain name, 2: platform order id.
+#: includes/class-domain-product.php:530
+#, php-format
+msgid "Domain %1$s registered on Zinn® (order %2$s), paid from your credit at wholesale."
+msgstr "Домен %1$s зарегистрирован на Zinn® (заказ %2$s), оплачен с вашего баланса по оптовой цене."
+
+#. translators: 1: domain name, 2: the reason.
+#: includes/class-domain-product.php:534
+#, php-format
+msgid "Domain %1$s is ON HOLD and was not registered. %2$s"
+msgstr "Домен %1$s ПРИОСТАНОВЛЕН и не был зарегистрирован. %2$s"
 
 #: includes/class-domain-search.php:76
 msgid "Find your domain name"
@@ -187,7 +260,8 @@ msgstr "Доступно — запросите цену у нас"
 msgid "Available — %1$s %2$s for the first year"
 msgstr "Доступно — %1$s %2$s за первый год"
 
-#: includes/class-domain-search.php:353
+#: includes/class-domain-search.php:350
+#: includes/class-domain-search.php:363
 msgid "Register it"
 msgstr "Зарегистрировать"
 

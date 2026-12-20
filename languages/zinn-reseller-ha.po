@@ -132,10 +132,83 @@ msgid "This needs a paid reseller plan. Your trial includes the reseller panel, 
 msgstr "Wannan yana buƙatar tsari mai sake sayarwa na biyan kuɗi. Gwajin ku ya ƙunshi allon mai sake sayarwa, sanya alama da kuma asusu na abokin ciniki guda ɗaya. Zaɓi tsari mai sake sayarwa a ƙarƙashin Biyan kuɗi."
 
 #. translators: %d: HTTP status code returned by the hosting API.
-#: includes/class-client.php:301
+#: includes/class-client.php:313
 #, php-format
 msgid "The hosting platform answered with status %d."
 msgstr "Dandalin karɓar baƙuncin ya ba da amsa da matsayin %d."
+
+#: includes/class-domain-product.php:198
+msgid "Zinn® domain product"
+msgstr "Samfurin domain na Zinn®"
+
+#: includes/class-domain-product.php:199
+msgid "Sell the names visitors find with the [zinn_domain_search] box through this product. Each paid order registers the name from your Zinn® credit at your wholesale price."
+msgstr "Sayar da sunayen da maziyarta suka samo da akwatin [zinn_domain_search] ta wannan samfuri. Kowane oda da aka biya tana yin rijistar sunan daga kudin Zinn® ɗinku a farashin sari."
+
+#: includes/class-domain-product.php:205
+msgid "Domain mark-up (%)"
+msgstr "Karin farashin domain (%)"
+
+#: includes/class-domain-product.php:207
+msgid "Leave empty to charge this product's own price for every name. Set a percentage to charge the platform price for each extension plus that mark-up (shop currency must match)."
+msgstr "Bar shi a wofi don cajin farashin wannan samfuri na kansa ga kowane suna. Saita kashi ɗari don cajin farashin dandamali ga kowane tsawo tare da wannan ƙarin kudin (kudin shagon dole ne ya dace)."
+
+#: includes/class-domain-product.php:292
+msgid "Search for a domain name first, then choose \"Register it\"."
+msgstr "Fara neman sunan domain tukunna, sannan zaɓi \"Yi rajistarsa\"."
+
+#. translators: %s: domain name.
+#: includes/class-domain-product.php:298
+#, php-format
+msgid "%s cannot be registered here right now. Search again, or contact us."
+msgstr "Ba za a iya yin rajistar %s a nan a yanzu ba. Sake bincike, ko tuntuɓe mu."
+
+#: includes/class-domain-product.php:353
+#: includes/class-domain-product.php:384
+msgid "Domain name"
+msgstr "Sunan domain"
+
+#: includes/class-domain-product.php:387
+msgid "Domain order ID"
+msgstr "ID ɗin oda ta domain"
+
+#. translators: %s: what was on the order line.
+#: includes/class-domain-product.php:430
+#, php-format
+msgid "\"%s\" is not a domain name we can register."
+msgstr "\"%s\" ba sunan domain ba ne da za mu iya yin rajista."
+
+#. translators: 1: amount needed, 2: amount available, 3: currency code.
+#: includes/class-domain-product.php:466
+#, php-format
+msgid "Your Zinn® credit is short: this name needs %1$s %3$s and %2$s %3$s is available. Top up your credit, then set this order back to Processing to register it. Nothing was charged and the order was not refunded."
+msgstr "Kudin asusunka na Zinn® ba su isa ba: wannan sunan yana buƙatar %1$s %3$s kuma %2$s %3$s ne kawai ake da su. Cika asusunka, sannan ka mai da wannan odar zuwa Processing domin yin rajistarta. Ba a cire komai ba kuma ba a mayar da kuɗin odar ba."
+
+#. translators: %s: the reason the platform gave.
+#: includes/class-domain-product.php:476
+#, php-format
+msgid "%s Fix this, then set this order back to Processing to try again. The order was not refunded."
+msgstr "%s Gyara wannan, sannan ka mayar da wannan oda zuwa Ana Aiki Don sake gwadawa. Ba a mayar da kudin odar ba."
+
+#: includes/class-domain-product.php:483
+msgid "The platform did not confirm the domain order. Set this order back to Processing to try again."
+msgstr "Dandalin bai tabbatar da odar domain ɗin ba. Mayar da wannan odar zuwa Ana sarrafawa don sake gwadawa."
+
+#: includes/class-domain-product.php:519
+msgid "The domain was NOT registered: no Zinn® API key is configured. Add one, then set this order back to Processing."
+msgstr "Ba a yi rijistar domain ɗin BA: ba a saita makullin API na Zinn® ba. Ƙara ɗaya, sannan mayar da wannan oda zuwa Processing."
+
+#. translators: 1: domain name, 2: platform order id.
+#: includes/class-domain-product.php:530
+#, php-format
+msgid "Domain %1$s registered on Zinn® (order %2$s), paid from your credit at wholesale."
+msgstr "An yi rajistar domain %1$s a Zinn® (oda %2$s), an biya daga ma'aunin kuɗin ku a farashin sari."
+
+#. translators: 1: domain name, 2: the reason.
+#: includes/class-domain-product.php:534
+#, php-format
+msgid "Domain %1$s is ON HOLD and was not registered. %2$s"
+msgstr "Domain %1$s yana JIRA kuma ba a yi rajistar sa ba. %2$s"
 
 #: includes/class-domain-search.php:76
 msgid "Find your domain name"
@@ -187,7 +260,8 @@ msgstr "Akwai shi — tambaye mu farashi"
 msgid "Available — %1$s %2$s for the first year"
 msgstr "Akwai shi — %1$s %2$s na shekarar farko"
 
-#: includes/class-domain-search.php:353
+#: includes/class-domain-search.php:350
+#: includes/class-domain-search.php:363
 msgid "Register it"
 msgstr "Yi rajistar shi"
 

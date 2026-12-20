@@ -132,10 +132,83 @@ msgid "This needs a paid reseller plan. Your trial includes the reseller panel, 
 msgstr "దీనికి చెల్లింపు రీసెల్లర్ ప్లాన్ అవసరం. మీ ట్రయల్‌లో రీసెల్లర్ ప్యానెల్, బ్రాండింగ్ మరియు ఒక క్లయింట్ ఖాతా ఉన్నాయి. బిల్లింగ్ కింద రీసెల్లర్ ప్లాన్‌ను ఎంచుకోండి."
 
 #. translators: %d: HTTP status code returned by the hosting API.
-#: includes/class-client.php:301
+#: includes/class-client.php:313
 #, php-format
 msgid "The hosting platform answered with status %d."
 msgstr "హోస్టింగ్ ప్లాట్‌ఫామ్ %d స్థితితో ప్రతిస్పందించింది."
+
+#: includes/class-domain-product.php:198
+msgid "Zinn® domain product"
+msgstr "Zinn® డొమైన్ ఉత్పత్తి"
+
+#: includes/class-domain-product.php:199
+msgid "Sell the names visitors find with the [zinn_domain_search] box through this product. Each paid order registers the name from your Zinn® credit at your wholesale price."
+msgstr "సందర్శకులు [zinn_domain_search] బాక్స్ ద్వారా కనుగొనే పేర్లను ఈ ఉత్పత్తి ద్వారా విక్రయించండి. చెల్లించిన ప్రతి ఆర్డర్ మీ హోల్‌సేల్ ధర వద్ద మీ Zinn® క్రెడిట్ నుండి పేరును నమోదు చేస్తుంది."
+
+#: includes/class-domain-product.php:205
+msgid "Domain mark-up (%)"
+msgstr "డొమైన్ మార్కప్ (%)"
+
+#: includes/class-domain-product.php:207
+msgid "Leave empty to charge this product's own price for every name. Set a percentage to charge the platform price for each extension plus that mark-up (shop currency must match)."
+msgstr "ప్రతి పేరుకు ఈ ఉత్పత్తి యొక్క స్వంత ధరను వసూలు చేయడానికి ఖాళీగా ఉంచండి. ప్రతి పొడిగింపు కోసం ప్లాట్‌ఫారమ్ ధరతో పాటు ఆ మార్కప్‌ను వసూలు చేయడానికి ఒక శాతాన్ని సెట్ చేయండి (షాప్ కరెన్సీ తప్పనిసరిగా సరిపోలాలి)."
+
+#: includes/class-domain-product.php:292
+msgid "Search for a domain name first, then choose \"Register it\"."
+msgstr "ముందుగా డొమైన్ పేరు కోసం శోధించండి, ఆపై \"దాన్ని నమోదు చేయండి\" ఎంచుకోండి."
+
+#. translators: %s: domain name.
+#: includes/class-domain-product.php:298
+#, php-format
+msgid "%s cannot be registered here right now. Search again, or contact us."
+msgstr "%s ప్రస్తుతం ఇక్కడ నమోదు చేయబడదు. మళ్లీ శోధించండి లేదా మమ్మల్ని సంప్రదించండి."
+
+#: includes/class-domain-product.php:353
+#: includes/class-domain-product.php:384
+msgid "Domain name"
+msgstr "డొమైన్ పేరు"
+
+#: includes/class-domain-product.php:387
+msgid "Domain order ID"
+msgstr "డొమైన్ ఆర్డర్ ID"
+
+#. translators: %s: what was on the order line.
+#: includes/class-domain-product.php:430
+#, php-format
+msgid "\"%s\" is not a domain name we can register."
+msgstr "\"%s\" అనేది మేము నమోదు చేయగల డొమైన్ పేరు కాదు."
+
+#. translators: 1: amount needed, 2: amount available, 3: currency code.
+#: includes/class-domain-product.php:466
+#, php-format
+msgid "Your Zinn® credit is short: this name needs %1$s %3$s and %2$s %3$s is available. Top up your credit, then set this order back to Processing to register it. Nothing was charged and the order was not refunded."
+msgstr "మీ Zinn® ఖాతా బ్యాలెన్స్ సరిపోదు: ఈ పేరుకు %1$s %3$s అవసరం మరియు %2$s %3$s అందుబాటులో ఉంది. మీ బ్యాలెన్స్‌ను టాప్ అప్ చేయండి, ఆపై దీన్ని నమోదు చేయడానికి ఈ ఆర్డర్‌ను ప్రాసెసింగ్‌లో ఉంది అనే స్థితికి మార్చండి. ఎలాంటి రుసుము తీసుకోబడలేదు మరియు ఆర్డర్ వాపసు చేయబడలేదు."
+
+#. translators: %s: the reason the platform gave.
+#: includes/class-domain-product.php:476
+#, php-format
+msgid "%s Fix this, then set this order back to Processing to try again. The order was not refunded."
+msgstr "%s దీన్ని సరిచేయండి, ఆపై మళ్లీ ప్రయత్నించడానికి ఈ ఆర్డర్‌ను ప్రాసెస్ చేస్తోంది కి తిరిగి సెట్ చేయండి. ఆర్డర్ వాపసు చేయబడలేదు."
+
+#: includes/class-domain-product.php:483
+msgid "The platform did not confirm the domain order. Set this order back to Processing to try again."
+msgstr "ప్లాట్‌ఫారమ్ డొమైన్ ఆర్డర్‌ను నిర్ధారించలేదు. మళ్లీ ప్రయత్నించడానికి ఈ ఆర్డర్‌ను తిరిగి ప్రాసెసింగ్ అవుతోందికి సెట్ చేయండి."
+
+#: includes/class-domain-product.php:519
+msgid "The domain was NOT registered: no Zinn® API key is configured. Add one, then set this order back to Processing."
+msgstr "డొమైన్ నమోదు కాలేదు: Zinn® API కీ ఏదీ కాన్ఫిగర్ చేయబడలేదు. ఒకదాన్ని జోడించండి, ఆపై ఈ ఆర్డర్‌ను తిరిగి Processingకు సెట్ చేయండి."
+
+#. translators: 1: domain name, 2: platform order id.
+#: includes/class-domain-product.php:530
+#, php-format
+msgid "Domain %1$s registered on Zinn® (order %2$s), paid from your credit at wholesale."
+msgstr "Zinn®లో డొమైన్ %1$s నమోదు చేయబడింది (ఆర్డర్ %2$s), మీ బ్యాలెన్స్ నుండి హోల్‌సేల్ ధరకు చెల్లించబడింది."
+
+#. translators: 1: domain name, 2: the reason.
+#: includes/class-domain-product.php:534
+#, php-format
+msgid "Domain %1$s is ON HOLD and was not registered. %2$s"
+msgstr "డొమైన్ %1$s హోల్డ్‌లో ఉంది మరియు నమోదు చేయబడలేదు. %2$s"
 
 #: includes/class-domain-search.php:76
 msgid "Find your domain name"
@@ -187,7 +260,8 @@ msgstr "అందుబాటులో ఉంది — ధర కోసం మ�
 msgid "Available — %1$s %2$s for the first year"
 msgstr "అందుబాటులో ఉంది — మొదటి సంవత్సరానికి %1$s %2$s"
 
-#: includes/class-domain-search.php:353
+#: includes/class-domain-search.php:350
+#: includes/class-domain-search.php:363
 msgid "Register it"
 msgstr "దీన్ని నమోదు చేయండి"
 

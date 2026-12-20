@@ -132,10 +132,83 @@ msgid "This needs a paid reseller plan. Your trial includes the reseller panel, 
 msgstr "Bunun için ücretli bir bayi planı gerekir. Deneme sürümünüz bayi paneli, markalama ve bir istemci hesabı içerir. Faturalandırma altından bir bayi planı seçin."
 
 #. translators: %d: HTTP status code returned by the hosting API.
-#: includes/class-client.php:301
+#: includes/class-client.php:313
 #, php-format
 msgid "The hosting platform answered with status %d."
 msgstr "Barındırma platformu %d durumuyla yanıt verdi."
+
+#: includes/class-domain-product.php:198
+msgid "Zinn® domain product"
+msgstr "Zinn® alan adı ürünü"
+
+#: includes/class-domain-product.php:199
+msgid "Sell the names visitors find with the [zinn_domain_search] box through this product. Each paid order registers the name from your Zinn® credit at your wholesale price."
+msgstr "Ziyaretçilerin [zinn_domain_search] kutusu ile bulduğu adları bu ürün aracılığıyla satın. Ödenen her sipariş, adı toptan satış fiyatınız üzerinden Zinn® bakiyenizden kaydeder."
+
+#: includes/class-domain-product.php:205
+msgid "Domain mark-up (%)"
+msgstr "Alan adı kâr marjı (%)"
+
+#: includes/class-domain-product.php:207
+msgid "Leave empty to charge this product's own price for every name. Set a percentage to charge the platform price for each extension plus that mark-up (shop currency must match)."
+msgstr "Her ad için bu ürünün kendi fiyatını tahsil etmek üzere boş bırakın. Her uzantı için platform fiyatını ve bu kâr marjını tahsil etmek üzere bir yüzde belirleyin (mağaza para birimi eşleşmelidir)."
+
+#: includes/class-domain-product.php:292
+msgid "Search for a domain name first, then choose \"Register it\"."
+msgstr "Önce bir alan adı arayın, ardından \"Kaydet\"i seçin."
+
+#. translators: %s: domain name.
+#: includes/class-domain-product.php:298
+#, php-format
+msgid "%s cannot be registered here right now. Search again, or contact us."
+msgstr "%s şu anda burada kaydedilemiyor. Tekrar arayın veya bizimle iletişime geçin."
+
+#: includes/class-domain-product.php:353
+#: includes/class-domain-product.php:384
+msgid "Domain name"
+msgstr "Alan adı"
+
+#: includes/class-domain-product.php:387
+msgid "Domain order ID"
+msgstr "Alan adı sipariş kimliği"
+
+#. translators: %s: what was on the order line.
+#: includes/class-domain-product.php:430
+#, php-format
+msgid "\"%s\" is not a domain name we can register."
+msgstr "\"%s\" kaydedebileceğimiz bir alan Adı değildir."
+
+#. translators: 1: amount needed, 2: amount available, 3: currency code.
+#: includes/class-domain-product.php:466
+#, php-format
+msgid "Your Zinn® credit is short: this name needs %1$s %3$s and %2$s %3$s is available. Top up your credit, then set this order back to Processing to register it. Nothing was charged and the order was not refunded."
+msgstr "Zinn® bakiyeniz yetersiz: Bu ad için %1$s %3$s gerekiyor ve %2$s %3$s mevcut. Bakiyenizi yükleyin, ardından kaydetmek için bu siparişi tekrar İşleniyor durumuna getirin. Hiçbir ücret tahsil edilmedi ve sipariş iade edilmedi."
+
+#. translators: %s: the reason the platform gave.
+#: includes/class-domain-product.php:476
+#, php-format
+msgid "%s Fix this, then set this order back to Processing to try again. The order was not refunded."
+msgstr "%s Bunu düzeltin, ardından tekrar denemek için bu siparişi Yeniden İşleniyor durumuna getirin. Sipariş iade edilmedi."
+
+#: includes/class-domain-product.php:483
+msgid "The platform did not confirm the domain order. Set this order back to Processing to try again."
+msgstr "Platform alan adı siparişini onaylamadı. Tekrar denemek için bu siparişi yeniden İşleniyor durumuna getirin."
+
+#: includes/class-domain-product.php:519
+msgid "The domain was NOT registered: no Zinn® API key is configured. Add one, then set this order back to Processing."
+msgstr "Alan adı KAYDEDİLMEDİ: hiçbir Zinn® API anahtarı yapılandırılmamış. Bir tane ekleyin, ardından bu siparişi tekrar Processing durumuna getirin."
+
+#. translators: 1: domain name, 2: platform order id.
+#: includes/class-domain-product.php:530
+#, php-format
+msgid "Domain %1$s registered on Zinn® (order %2$s), paid from your credit at wholesale."
+msgstr "%1$s alan adı Zinn® üzerinde kaydedildi (sipariş %2$s), toptan satış fiyatıyla bakiyenizden ödendi."
+
+#. translators: 1: domain name, 2: the reason.
+#: includes/class-domain-product.php:534
+#, php-format
+msgid "Domain %1$s is ON HOLD and was not registered. %2$s"
+msgstr "%1$s alan adı BEKLEMEDE ve kaydedilmedi. %2$s"
 
 #: includes/class-domain-search.php:76
 msgid "Find your domain name"
@@ -187,7 +260,8 @@ msgstr "Mevcut — fiyat için bize danışın"
 msgid "Available — %1$s %2$s for the first year"
 msgstr "Kullanılabilir — ilk yıl için %1$s %2$s"
 
-#: includes/class-domain-search.php:353
+#: includes/class-domain-search.php:350
+#: includes/class-domain-search.php:363
 msgid "Register it"
 msgstr "Kaydedin"
 

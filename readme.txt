@@ -7,7 +7,7 @@ Tags: hosting, reseller, domains, woocommerce, api
 Requires at least: 6.6
 Tested up to: 7.2
 Requires PHP: 8.2
-Stable tag: 1.7.49
+Stable tag: 1.7.50
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -218,6 +218,9 @@ Yes. Settings are per site, and uninstalling clears them on every site in the ne
 3. A WooCommerce order: the Zinn® hosting panel shows what provisioning did, or why it did not.
 
 == Changelog ==
+
+= 1.7.50 =
+* Sell domains in your own shop: mark one WooCommerce product as the domain product and the domain search puts "Register it" into your cart at your price (the product price, or the platform price plus your mark-up). When the order is paid the name is registered from your Zinn® credit at wholesale. If your credit is short, the order goes On hold with a note saying how much is needed; top up and set it back to Processing to register it exactly once. An order is never refunded or cancelled for this.
 
 = 1.7.49 =
 * An Arabic (or any translated) shop now shows a full hosting package's refusal in its own language, and the order screen labels the hosting site's id "Hosting site ID" instead of the raw meta key.

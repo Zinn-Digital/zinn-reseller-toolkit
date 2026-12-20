@@ -286,6 +286,18 @@ class Client {
 		}
 		$message = '';
 		$data    = array( 'status' => $code );
+		// The stable `error_code` and its `details` (field => message), so a caller can act on
+		// WHICH refusal it was: P7-214 holds an order with the shortfall on INSUFFICIENT_CREDIT.
+		if ( is_array( $body ) && isset( $body['error']['code'] ) && is_string( $body['error']['code'] ) ) {
+			$data['error_code'] = $body['error']['code'];
+			$data['details']    = array();
+			$rows               = isset( $body['error']['details'] ) && is_array( $body['error']['details'] ) ? $body['error']['details'] : array();
+			foreach ( $rows as $row ) {
+				if ( is_array( $row ) && isset( $row['field'], $row['message'] ) ) {
+					$data['details'][ (string) $row['field'] ] = (string) $row['message'];
+				}
+			}
+		}
 		if ( is_array( $body ) && isset( $body['error']['refusal']['key'] ) && is_string( $body['error']['refusal']['key'] ) ) {
 			$params              = isset( $body['error']['refusal']['params'] ) && is_array( $body['error']['refusal']['params'] ) ? $body['error']['refusal']['params'] : array();
 			$data['refusal_key'] = $body['error']['refusal']['key'];

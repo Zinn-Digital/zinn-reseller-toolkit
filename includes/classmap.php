@@ -13,6 +13,7 @@ defined( 'ABSPATH' ) || exit;
 return array(
 	'Zinn\\Reseller\\Checkout_Domain' => 'includes/class-checkout-domain.php',
 	'Zinn\\Reseller\\Client' => 'includes/class-client.php',
+	'Zinn\\Reseller\\Domain_Product' => 'includes/class-domain-product.php',
 	'Zinn\\Reseller\\Domain_Search' => 'includes/class-domain-search.php',
 	'Zinn\\Reseller\\Mcp\\Abilities' => 'includes/mcp/class-abilities.php',
 	'Zinn\\Reseller\\My_Hosting' => 'includes/class-my-hosting.php',

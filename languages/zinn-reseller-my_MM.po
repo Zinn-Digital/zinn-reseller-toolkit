@@ -132,10 +132,83 @@ msgid "This needs a paid reseller plan. Your trial includes the reseller panel, 
 msgstr "ဤအရာအတွက် အခပေး ပြန်လည်ရောင်းချသူ အစီအစဉ် လိုအပ်ပါသည်။ သင်၏ အစမ်းသုံးကာလတွင် ပြန်လည်ရောင်းချသူ အကန့်၊ အမှတ်တံဆိပ်ပြုလုပ်ခြင်းနှင့် သုံးစွဲသူ အကောင့်တစ်ခု ပါဝင်သည်။ ငွေတောင်းခံလွှာ အောက်တွင် ပြန်လည်ရောင်းချသူ အစီအစဉ်တစ်ခုကို ရွေးချယ်ပါ။"
 
 #. translators: %d: HTTP status code returned by the hosting API.
-#: includes/class-client.php:301
+#: includes/class-client.php:313
 #, php-format
 msgid "The hosting platform answered with status %d."
 msgstr "ဟို့စ်တင်းပလက်ဖောင်းသည် အခြေအနေပြကုဒ် %d ဖြင့် တုံ့ပြန်ခဲ့သည်။"
+
+#: includes/class-domain-product.php:198
+msgid "Zinn® domain product"
+msgstr "Zinn® ဒိုမိန်း ထုတ်ကုန်"
+
+#: includes/class-domain-product.php:199
+msgid "Sell the names visitors find with the [zinn_domain_search] box through this product. Each paid order registers the name from your Zinn® credit at your wholesale price."
+msgstr "ဧည့်သည်များ [zinn_domain_search] အကွက်ဖြင့် ရှာတွေ့သော အမည်များကို ဤထုတ်ကုန်မှတစ်ဆင့် ရောင်းချပါ။ ငွေပေးချေပြီးသော မှာယူမှုတစ်ခုစီသည် အမည်ကို သင်၏ လက်ကားစျေးနှုန်းဖြင့် သင်၏ Zinn® လက်ကျန်ငွေမှ မှတ်ပုံတင်ပေးပါသည်။"
+
+#: includes/class-domain-product.php:205
+msgid "Domain mark-up (%)"
+msgstr "ဒိုမိန်း အမြတ်တင်ငွေ (%)"
+
+#: includes/class-domain-product.php:207
+msgid "Leave empty to charge this product's own price for every name. Set a percentage to charge the platform price for each extension plus that mark-up (shop currency must match)."
+msgstr "အမည်တစ်ခုစီအတွက် ဤထုတ်ကုန်၏ ကိုယ်ပိုင်စျေးနှုန်းကို ကောက်ခံရန် ကွက်လပ်ထားပါ။ တိုးချဲ့မှုတစ်ခုစီအတွက် ပလက်ဖောင်းစျေးနှုန်းနှင့် ထိုအမြတ်တင်ငွေကို ပေါင်း၍ ကောက်ခံရန် ရာခိုင်နှုန်းတစ်ခု သတ်မှတ်ပါ (ဆိုင်သုံးငွေကြေး ကိုက်ညီရပါမည်)။"
+
+#: includes/class-domain-product.php:292
+msgid "Search for a domain name first, then choose \"Register it\"."
+msgstr "ပထမဦးစွာ ဒိုမိန်းအမည်တစ်ခုကို ရှာဖွေပါ၊ ထို့နောက် \"မှတ်ပုံတင်ရန်\" ကို ရွေးချယ်ပါ။"
+
+#. translators: %s: domain name.
+#: includes/class-domain-product.php:298
+#, php-format
+msgid "%s cannot be registered here right now. Search again, or contact us."
+msgstr "%s ကို ယခု ဤနေရာတွင် မှတ်ပုံတင်၍မရပါ။ နောက်တစ်ကြိမ် ထပ်ရှာပါ သို့မဟုတ် ကျွန်ုပ်တို့ကို ဆက်သွယ်ပါ။"
+
+#: includes/class-domain-product.php:353
+#: includes/class-domain-product.php:384
+msgid "Domain name"
+msgstr "ဒိုမိန်းအမည်"
+
+#: includes/class-domain-product.php:387
+msgid "Domain order ID"
+msgstr "ဒိုမိန်း အော်ဒါ ID"
+
+#. translators: %s: what was on the order line.
+#: includes/class-domain-product.php:430
+#, php-format
+msgid "\"%s\" is not a domain name we can register."
+msgstr "\"%s\" သည် ကျွန်ုပ်တို့ မှတ်ပုံတင်နိုင်သော ဒိုမိန်း အမည် မဟုတ်ပါ။"
+
+#. translators: 1: amount needed, 2: amount available, 3: currency code.
+#: includes/class-domain-product.php:466
+#, php-format
+msgid "Your Zinn® credit is short: this name needs %1$s %3$s and %2$s %3$s is available. Top up your credit, then set this order back to Processing to register it. Nothing was charged and the order was not refunded."
+msgstr "သင်၏ Zinn® လက်ကျန်ငွေ မလုံလောက်ပါ- ဤအမည်အတွက် %1$s %3$s လိုအပ်ပြီး %2$s %3$s သာ ရရှိနိုင်ပါသည်။ သင်၏ လက်ကျန်ငွေကို ဖြည့်သွင်းပါ၊ ထို့နောက် ၎င်းကို မှတ်ပုံတင်ရန် ဤအမှာစာကို Processing သို့ ပြန်လည်သတ်မှတ်ပါ။ မည်သည့်ငွေပမာဏမျှ ဖြတ်တောက်ထားခြင်း မရှိသလို အမှာစာကိုလည်း ငွေပြန်အမ်းထားခြင်း မရှိပါ။"
+
+#. translators: %s: the reason the platform gave.
+#: includes/class-domain-product.php:476
+#, php-format
+msgid "%s Fix this, then set this order back to Processing to try again. The order was not refunded."
+msgstr "%s ဤအရာကို ပြင်ဆင်ပါ၊ ထို့နောက် ထပ်မံကြိုးစားရန် ဤအော်ဒါကို လုပ်ဆောင်နေဆဲ သို့ ပြန်လည်သတ်မှတ်ပါ။ အော်ဒါကို ငွေပြန်မအမ်းခဲ့ပါ။"
+
+#: includes/class-domain-product.php:483
+msgid "The platform did not confirm the domain order. Set this order back to Processing to try again."
+msgstr "ပလက်ဖောင်းသည် ဒိုမိန်းအော်ဒါကို အတည်မပြုခဲ့ပါ။ ထပ်မံကြိုးစားရန် ဤအော်ဒါကို လုပ်ဆောင်နေသည် သို့ ပြန်လည်သတ်မှတ်ပါ။"
+
+#: includes/class-domain-product.php:519
+msgid "The domain was NOT registered: no Zinn® API key is configured. Add one, then set this order back to Processing."
+msgstr "ဒိုမိန်းကို မှတ်ပုံမတင်ခဲ့ပါ- Zinn® API သော့ကို ပြင်ဆင်သတ်မှတ်ထားခြင်း မရှိပါ။ တစ်ခုထည့်ပါ၊ ထို့နောက် ဤအမှာစာကို Processing သို့ ပြန်လည်သတ်မှတ်ပါ။"
+
+#. translators: 1: domain name, 2: platform order id.
+#: includes/class-domain-product.php:530
+#, php-format
+msgid "Domain %1$s registered on Zinn® (order %2$s), paid from your credit at wholesale."
+msgstr "ဒိုမိန်း %1$s ကို Zinn® တွင် မှတ်ပုံတင်ပြီးပါပြီ (အော်ဒါ %2$s)၊ သင့်လက်ကျန်ငွေထဲမှ လက်ကားဈေးဖြင့် ပေးချေထားသည်။"
+
+#. translators: 1: domain name, 2: the reason.
+#: includes/class-domain-product.php:534
+#, php-format
+msgid "Domain %1$s is ON HOLD and was not registered. %2$s"
+msgstr "ဒိုမိန်း %1$s ကို ဆိုင်းငံ့ထားပြီး မှတ်ပုံမတင်ရသေးပါ။ %2$s"
 
 #: includes/class-domain-search.php:76
 msgid "Find your domain name"
@@ -187,7 +260,8 @@ msgstr "ရရှိနိုင်ပါသည် — စျေးနှုန�
 msgid "Available — %1$s %2$s for the first year"
 msgstr "ရရှိနိုင်သည် — ပထမနှစ်အတွက် %1$s %2$s"
 
-#: includes/class-domain-search.php:353
+#: includes/class-domain-search.php:350
+#: includes/class-domain-search.php:363
 msgid "Register it"
 msgstr "မှတ်ပုံတင်ပါ"
 

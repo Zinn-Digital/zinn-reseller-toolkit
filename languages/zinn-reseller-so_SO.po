@@ -132,10 +132,83 @@ msgid "This needs a paid reseller plan. Your trial includes the reseller panel, 
 msgstr "Tani waxay u baahan tahay qorshe dib-u-iibiye oo lacag ah. Tijaabadaadu waxay ka kooban tahay muraayadda dib-u-iibiyaha, sumadaynta iyo hal koonto oo macaamiil ah. Ka dooro qorshe dib-u-iibiye qeybta Biilasha."
 
 #. translators: %d: HTTP status code returned by the hosting API.
-#: includes/class-client.php:301
+#: includes/class-client.php:313
 #, php-format
 msgid "The hosting platform answered with status %d."
 msgstr "Madasha martigelintu waxay ku jawaabtay xaaladda %d."
+
+#: includes/class-domain-product.php:198
+msgid "Zinn® domain product"
+msgstr "Badeecada domain-ka ee Zinn®"
+
+#: includes/class-domain-product.php:199
+msgid "Sell the names visitors find with the [zinn_domain_search] box through this product. Each paid order registers the name from your Zinn® credit at your wholesale price."
+msgstr "Ku iibi magacyada ay booqdayaashu ka helaan sanduuqa [zinn_domain_search] badeecadan dhexdeeda. Dalab kasta oo la bixiyay wuxuu magaca ka diiwaangeliyaa haraagaaga Zinn® qiimahaaga jumlada ah."
+
+#: includes/class-domain-product.php:205
+msgid "Domain mark-up (%)"
+msgstr "Kordhinta qiimaha domain-ka (%)"
+
+#: includes/class-domain-product.php:207
+msgid "Leave empty to charge this product's own price for every name. Set a percentage to charge the platform price for each extension plus that mark-up (shop currency must match)."
+msgstr "U dhaaf faaruq si aad magac kasta ugu dalacdo badeecaddan qiimaheeda gaarka ah. Deji boqolkiiba si aad ugu dalacdo qiimaha madasha kordhin kasta oo lagu daray calaamadeyntaas (lacagta dukaanka waa inay iswaafaqaan)."
+
+#: includes/class-domain-product.php:292
+msgid "Search for a domain name first, then choose \"Register it\"."
+msgstr "Marka hore raadi magaca domain, ka dibna dooro \"Diiwaangeli\"."
+
+#. translators: %s: domain name.
+#: includes/class-domain-product.php:298
+#, php-format
+msgid "%s cannot be registered here right now. Search again, or contact us."
+msgstr "%s lama diiwaangelin karo halkan hadda. Mar kale raadi, ama nala soo xiriir."
+
+#: includes/class-domain-product.php:353
+#: includes/class-domain-product.php:384
+msgid "Domain name"
+msgstr "Magaca domain-ka"
+
+#: includes/class-domain-product.php:387
+msgid "Domain order ID"
+msgstr "Aqoonsiga dalabka domain-ka"
+
+#. translators: %s: what was on the order line.
+#: includes/class-domain-product.php:430
+#, php-format
+msgid "\"%s\" is not a domain name we can register."
+msgstr "\"%s\" ma aha magac domain oo aan diiwaangelin karno."
+
+#. translators: 1: amount needed, 2: amount available, 3: currency code.
+#: includes/class-domain-product.php:466
+#, php-format
+msgid "Your Zinn® credit is short: this name needs %1$s %3$s and %2$s %3$s is available. Top up your credit, then set this order back to Processing to register it. Nothing was charged and the order was not refunded."
+msgstr "Haraagaaga Zinn® kuma filna: magacan wuxuu u baahan yahay %1$s %3$s waxaana diyaar ah %2$s %3$s. Ku shubo haraagaaga, ka dibna dib ugu celi dalabkan Shaqada ku socota si aad u diiwaangeliso. Waxba lama qaadin dalabkana dib looma celin."
+
+#. translators: %s: the reason the platform gave.
+#: includes/class-domain-product.php:476
+#, php-format
+msgid "%s Fix this, then set this order back to Processing to try again. The order was not refunded."
+msgstr "%s Tan sax, ka dibna dalabkan dib ugu celi Hawsha ayaa ku socota si aad mar kale isku daydo. Dalabka lacagtiisa dib looma celin."
+
+#: includes/class-domain-product.php:483
+msgid "The platform did not confirm the domain order. Set this order back to Processing to try again."
+msgstr "Madalku ma xaqiijin dalabka domain-ka. Dib ugu celi dalabkan Xisaabinaya si aad mar kale u isku daydo."
+
+#: includes/class-domain-product.php:519
+msgid "The domain was NOT registered: no Zinn® API key is configured. Add one, then set this order back to Processing."
+msgstr "Domain-ka LAMA diiwaangelin: ma jiro furaha API ee Zinn® oo la habeeyay. Ku dar mid, ka dibna dib ugu celi dalabkan Processing."
+
+#. translators: 1: domain name, 2: platform order id.
+#: includes/class-domain-product.php:530
+#, php-format
+msgid "Domain %1$s registered on Zinn® (order %2$s), paid from your credit at wholesale."
+msgstr "Domain-ka %1$s waxaa laga diiwaangeliyay Zinn® (dalabka %2$s), waxaana lagaga bixiyay haraagaaga qiimaha jumladlaha."
+
+#. translators: 1: domain name, 2: the reason.
+#: includes/class-domain-product.php:534
+#, php-format
+msgid "Domain %1$s is ON HOLD and was not registered. %2$s"
+msgstr "Domain-ka %1$s waa LA HAKDIYAY lamana diiwaangelin. %2$s"
 
 #: includes/class-domain-search.php:76
 msgid "Find your domain name"
@@ -187,7 +260,8 @@ msgstr "Waa la heli karaa — na weydii qiimaha"
 msgid "Available — %1$s %2$s for the first year"
 msgstr "Waa la heli karaa — %1$s %2$s sanadka koowaad"
 
-#: includes/class-domain-search.php:353
+#: includes/class-domain-search.php:350
+#: includes/class-domain-search.php:363
 msgid "Register it"
 msgstr "Diiwaangeli"
 

@@ -132,10 +132,83 @@ msgid "This needs a paid reseller plan. Your trial includes the reseller panel, 
 msgstr "මේ සඳහා ගෙවන ලද නැවත විකුණුම්කරු සැලැස්මක් අවශ්‍ය වේ. ඔබගේ අත්හදා බැලීමට නැවත විකුණුම්කරු පුවරුව, සන්නාමකරණය සහ එක් සේවාලාභියාගේ ගිණුමක් ඇතුළත් වේ. බිල්පත් කිරීම යටතේ නැවත විකුණුම්කරු සැලැස්මක් තෝරන්න."
 
 #. translators: %d: HTTP status code returned by the hosting API.
-#: includes/class-client.php:301
+#: includes/class-client.php:313
 #, php-format
 msgid "The hosting platform answered with status %d."
 msgstr "සත්කාරක වේදිකාව %d තත්ත්වය සමඟ පිළිතුරු දුන්නේය."
+
+#: includes/class-domain-product.php:198
+msgid "Zinn® domain product"
+msgstr "Zinn® වසම් නිෂ්පාදනය"
+
+#: includes/class-domain-product.php:199
+msgid "Sell the names visitors find with the [zinn_domain_search] box through this product. Each paid order registers the name from your Zinn® credit at your wholesale price."
+msgstr "නරඹන්නන් [zinn_domain_search] කොටුව මඟින් සොයා ගන්නා නම් මෙම නිෂ්පාදනය හරහා විකුණන්න. ගෙවන ලද සෑම ඇණවුමක්ම ඔබගේ තොග මිලට ඔබගේ Zinn® ශේෂයෙන් නම ලියාපදිංචි කරයි."
+
+#: includes/class-domain-product.php:205
+msgid "Domain mark-up (%)"
+msgstr "වසම් මිල වැඩි කිරීම (%)"
+
+#: includes/class-domain-product.php:207
+msgid "Leave empty to charge this product's own price for every name. Set a percentage to charge the platform price for each extension plus that mark-up (shop currency must match)."
+msgstr "සෑම නමක් සඳහාම මෙම නිෂ්පාදනයේම මිල අය කිරීමට හිස්ව තබන්න. සෑම දිගුවක් සඳහාම වේදිකාවේ මිල සහ එම අතිරේක ලාභ ප්‍රතිශතය අය කිරීමට ප්‍රතිශතයක් සකසන්න (සාප්පුවේ මුදල් ඒකකය ගැළපිය යුතුය)."
+
+#: includes/class-domain-product.php:292
+msgid "Search for a domain name first, then choose \"Register it\"."
+msgstr "පළමුව වසම් නාමයක් සොයන්න, ඉන්පසු \"එය ලියාපදිංචි කරන්න\" තෝරන්න."
+
+#. translators: %s: domain name.
+#: includes/class-domain-product.php:298
+#, php-format
+msgid "%s cannot be registered here right now. Search again, or contact us."
+msgstr "%s මේ මොහොතේ මෙහි ලියාපදිංචි කළ නොහැක. නැවත සොයන්න, නැතහොත් අප හා සම්බන්ධ වන්න."
+
+#: includes/class-domain-product.php:353
+#: includes/class-domain-product.php:384
+msgid "Domain name"
+msgstr "වසම් නම"
+
+#: includes/class-domain-product.php:387
+msgid "Domain order ID"
+msgstr "වසම් ඇණවුම් හැඳුනුම්පත"
+
+#. translators: %s: what was on the order line.
+#: includes/class-domain-product.php:430
+#, php-format
+msgid "\"%s\" is not a domain name we can register."
+msgstr "\"%s\" අපට ලියාපදිංචි කළ හැකි වසම් නාමයක් නොවේ."
+
+#. translators: 1: amount needed, 2: amount available, 3: currency code.
+#: includes/class-domain-product.php:466
+#, php-format
+msgid "Your Zinn® credit is short: this name needs %1$s %3$s and %2$s %3$s is available. Top up your credit, then set this order back to Processing to register it. Nothing was charged and the order was not refunded."
+msgstr "ඔබගේ Zinn® ශේෂය ප්‍රමාණවත් නොවේ: මෙම නම සඳහා %1$s %3$s අවශ්‍ය වන අතර පවතින්නේ %2$s %3$s පමණි. ඔබගේ ශේෂය නැවත පුරවා, එය ලියාපදිංචි කිරීම සඳහා මෙම ඇණවුම නැවත සැකසෙමින් පවතී තත්ත්වයට සකසන්න. කිසිදු මුදලක් අය නොකළ අතර ඇණවුම ආපසු ගෙවා නැත."
+
+#. translators: %s: the reason the platform gave.
+#: includes/class-domain-product.php:476
+#, php-format
+msgid "%s Fix this, then set this order back to Processing to try again. The order was not refunded."
+msgstr "%s මෙය නිවැරදි කර, නැවත උත්සාහ කිරීමට මෙම ඇණවුම නැවත සැකසෙමින් පවතී වෙත සකසන්න. ඇණවුම ආපසු ගෙවා නැත."
+
+#: includes/class-domain-product.php:483
+msgid "The platform did not confirm the domain order. Set this order back to Processing to try again."
+msgstr "වේදිකාව මඟින් වසම ඇණවුම තහවුරු නොකළේය. නැවත උත්සාහ කිරීමට මෙම ඇණවුම නැවත සැකසෙමින් පවතී ලෙස සකසන්න."
+
+#: includes/class-domain-product.php:519
+msgid "The domain was NOT registered: no Zinn® API key is configured. Add one, then set this order back to Processing."
+msgstr "වසම ලියාපදිංචි කර නැත: Zinn® API යතුරක් වින්‍යාස කර නොමැත. එකක් එක් කරන්න, ඉන්පසු මෙම ඇණවුම නැවත Processing ලෙස සකසන්න."
+
+#. translators: 1: domain name, 2: platform order id.
+#: includes/class-domain-product.php:530
+#, php-format
+msgid "Domain %1$s registered on Zinn® (order %2$s), paid from your credit at wholesale."
+msgstr "%1$s වසම Zinn® හි ලියාපදිංචි කරන ලදී (ඇණවුම %2$s), තොග මිලට ඔබේ ශේෂයෙන් ගෙවන ලදී."
+
+#. translators: 1: domain name, 2: the reason.
+#: includes/class-domain-product.php:534
+#, php-format
+msgid "Domain %1$s is ON HOLD and was not registered. %2$s"
+msgstr "%1$s වසම අත්හිටුවා ඇති අතර ලියාපදිංචි කර නොමැත. %2$s"
 
 #: includes/class-domain-search.php:76
 msgid "Find your domain name"
@@ -187,7 +260,8 @@ msgstr "ලබා ගත හැක — මිල ගණන් අපෙන් �
 msgid "Available — %1$s %2$s for the first year"
 msgstr "ලබා ගත හැකිය — පළමු වසර සඳහා %1$s %2$s"
 
-#: includes/class-domain-search.php:353
+#: includes/class-domain-search.php:350
+#: includes/class-domain-search.php:363
 msgid "Register it"
 msgstr "එය ලියාපදිංචි කරන්න"
 

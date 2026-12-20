@@ -132,10 +132,83 @@ msgid "This needs a paid reseller plan. Your trial includes the reseller panel, 
 msgstr "Nangangailangan ito ng bayad na plano ng reseller. Kasama sa iyong pagsubok ang panel ng reseller, pagba-brand, at isang account ng kliyente. Pumili ng plano ng reseller sa ilalim ng Pagsingil."
 
 #. translators: %d: HTTP status code returned by the hosting API.
-#: includes/class-client.php:301
+#: includes/class-client.php:313
 #, php-format
 msgid "The hosting platform answered with status %d."
 msgstr "Sumagot ang hosting platform nang may status %d."
+
+#: includes/class-domain-product.php:198
+msgid "Zinn® domain product"
+msgstr "Produkto ng domain ng Zinn®"
+
+#: includes/class-domain-product.php:199
+msgid "Sell the names visitors find with the [zinn_domain_search] box through this product. Each paid order registers the name from your Zinn® credit at your wholesale price."
+msgstr "Ibenta ang mga pangalang nahanap ng mga bisita gamit ang [zinn_domain_search] box sa pamamagitan ng produktong ito. Ang bawat bayad na order ay nagrerehistro ng pangalan mula sa iyong Zinn® credit sa iyong presyong pakyawan."
+
+#: includes/class-domain-product.php:205
+msgid "Domain mark-up (%)"
+msgstr "Porsyento ng patong sa domain (%)"
+
+#: includes/class-domain-product.php:207
+msgid "Leave empty to charge this product's own price for every name. Set a percentage to charge the platform price for each extension plus that mark-up (shop currency must match)."
+msgstr "Iwanang blangko upang singilin ang sariling presyo ng produktong ito para sa bawat pangalan. Magtakda ng porsyento upang singilin ang presyo ng platform para sa bawat extension kasama ang patong na iyon (dapat magkatugma ang pera ng tindahan)."
+
+#: includes/class-domain-product.php:292
+msgid "Search for a domain name first, then choose \"Register it\"."
+msgstr "Maghanap muna ng pangalan ng domain, pagkatapos ay piliin ang \"Irehistro ito\"."
+
+#. translators: %s: domain name.
+#: includes/class-domain-product.php:298
+#, php-format
+msgid "%s cannot be registered here right now. Search again, or contact us."
+msgstr "Hindi maaaring marehistro ang %s dito sa ngayon. Maghanap muli, o makipag-ugnayan sa amin."
+
+#: includes/class-domain-product.php:353
+#: includes/class-domain-product.php:384
+msgid "Domain name"
+msgstr "Pangalan ng domain"
+
+#: includes/class-domain-product.php:387
+msgid "Domain order ID"
+msgstr "ID ng order ng domain"
+
+#. translators: %s: what was on the order line.
+#: includes/class-domain-product.php:430
+#, php-format
+msgid "\"%s\" is not a domain name we can register."
+msgstr "Ang \"%s\" ay hindi isang domain name na maaari naming irehistro."
+
+#. translators: 1: amount needed, 2: amount available, 3: currency code.
+#: includes/class-domain-product.php:466
+#, php-format
+msgid "Your Zinn® credit is short: this name needs %1$s %3$s and %2$s %3$s is available. Top up your credit, then set this order back to Processing to register it. Nothing was charged and the order was not refunded."
+msgstr "Kulang ang iyong Zinn® credit: kailangan ng pangalang ito ng %1$s %3$s at %2$s %3$s lang ang available. I-top up ang iyong credit, pagkatapos ay ibalik ang order na ito sa Processing para mairehistro ito. Walang siningil at hindi na-refund ang order."
+
+#. translators: %s: the reason the platform gave.
+#: includes/class-domain-product.php:476
+#, php-format
+msgid "%s Fix this, then set this order back to Processing to try again. The order was not refunded."
+msgstr "%s Ayusin ito, pagkatapos ay ibalik ang order na ito sa Pinoproseso upang subukan muli. Hindi na-refund ang order."
+
+#: includes/class-domain-product.php:483
+msgid "The platform did not confirm the domain order. Set this order back to Processing to try again."
+msgstr "Hindi kinumpirma ng platform ang order ng domain. Ibalik ang order na ito sa Pinoproseso para subukang muli."
+
+#: includes/class-domain-product.php:519
+msgid "The domain was NOT registered: no Zinn® API key is configured. Add one, then set this order back to Processing."
+msgstr "HINDI nairehistro ang domain: walang naka-configure na Zinn® API key. Magdagdag ng isa, pagkatapos ay ibalik ang order na ito sa Processing."
+
+#. translators: 1: domain name, 2: platform order id.
+#: includes/class-domain-product.php:530
+#, php-format
+msgid "Domain %1$s registered on Zinn® (order %2$s), paid from your credit at wholesale."
+msgstr "Nairehistro ang domain na %1$s sa Zinn® (order %2$s), binayaran mula sa iyong balance sa presyong pakyawan."
+
+#. translators: 1: domain name, 2: the reason.
+#: includes/class-domain-product.php:534
+#, php-format
+msgid "Domain %1$s is ON HOLD and was not registered. %2$s"
+msgstr "Naka-ON HOLD ang domain na %1$s at hindi nairehistro. %2$s"
 
 #: includes/class-domain-search.php:76
 msgid "Find your domain name"
@@ -187,7 +260,8 @@ msgstr "Available — itanong sa amin ang presyo"
 msgid "Available — %1$s %2$s for the first year"
 msgstr "Available — %1$s %2$s para sa unang taon"
 
-#: includes/class-domain-search.php:353
+#: includes/class-domain-search.php:350
+#: includes/class-domain-search.php:363
 msgid "Register it"
 msgstr "Irehistro ito"
 

@@ -340,6 +340,16 @@ class Domain_Search {
 	 * @return string
 	 */
 	private static function buy_link( string $fqdn ): string {
+		// P7-214: when the shop sells domains itself, the visitor goes into ITS cart and never
+		// leaves the shop. Our panel is only the fallback for a shop with no domain product.
+		$product = ! empty( Settings::get()['enable_woocommerce'] ) && class_exists( 'WooCommerce' ) ? Domain_Product::product_id() : 0;
+		if ( $product > 0 ) {
+			return sprintf(
+				' <a class="zdrt-domain-buy" href="%1$s" rel="nofollow">%2$s</a>',
+				esc_url( Domain_Product::add_to_cart_url( $product, $fqdn ) ),
+				esc_html__( 'Register it', 'zinn-reseller' )
+			);
+		}
 		$url = add_query_arg(
 			array(
 				'tab' => 'search',

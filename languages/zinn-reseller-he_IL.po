@@ -132,10 +132,83 @@ msgid "This needs a paid reseller plan. Your trial includes the reseller panel, 
 msgstr "פעולה זו דורשת תוכנית משווק מורשה בתשלום. תקופת הניסיון שלך כוללת את לוח המשווק המורשה, מיתוג וחשבון לקוח אחד. יש לבחור תוכנית משווק מורשה תחת חיוב."
 
 #. translators: %d: HTTP status code returned by the hosting API.
-#: includes/class-client.php:301
+#: includes/class-client.php:313
 #, php-format
 msgid "The hosting platform answered with status %d."
 msgstr "פלטפורמת האחסון הגיבה עם סטטוס %d."
+
+#: includes/class-domain-product.php:198
+msgid "Zinn® domain product"
+msgstr "מוצר דומיין של Zinn®"
+
+#: includes/class-domain-product.php:199
+msgid "Sell the names visitors find with the [zinn_domain_search] box through this product. Each paid order registers the name from your Zinn® credit at your wholesale price."
+msgstr "מכרו את השמות שמבקרים מוצאים באמצעות תיבת [zinn_domain_search] דרך מוצר זה. כל הזמנה ששולמה רושמת את השם מיתרת ה-Zinn® שלכם במחיר הסיטונאי שלכם."
+
+#: includes/class-domain-product.php:205
+msgid "Domain mark-up (%)"
+msgstr "מרווח דומיין (%)"
+
+#: includes/class-domain-product.php:207
+msgid "Leave empty to charge this product's own price for every name. Set a percentage to charge the platform price for each extension plus that mark-up (shop currency must match)."
+msgstr "השאר ריק כדי לגבות את המחיר של מוצר זה עבור כל שם. הגדר אחוז כדי לגבות את מחיר הפלטפורמה עבור כל הרחבה בתוספת מרווח זה (מטבע החנות חייב להתאים)."
+
+#: includes/class-domain-product.php:292
+msgid "Search for a domain name first, then choose \"Register it\"."
+msgstr "תחילה חפש שם דומיין, ולאחר מכן בחר ב-\"רשום אותו\"."
+
+#. translators: %s: domain name.
+#: includes/class-domain-product.php:298
+#, php-format
+msgid "%s cannot be registered here right now. Search again, or contact us."
+msgstr "לא ניתן לרשום את %s כאן כרגע. אפשר לחפש שוב או ליצור איתנו קשר."
+
+#: includes/class-domain-product.php:353
+#: includes/class-domain-product.php:384
+msgid "Domain name"
+msgstr "שם דומיין"
+
+#: includes/class-domain-product.php:387
+msgid "Domain order ID"
+msgstr "מזהה הזמנת דומיין"
+
+#. translators: %s: what was on the order line.
+#: includes/class-domain-product.php:430
+#, php-format
+msgid "\"%s\" is not a domain name we can register."
+msgstr "\"%s\" אינו שם דומיין שאנחנו יכולים לרשום."
+
+#. translators: 1: amount needed, 2: amount available, 3: currency code.
+#: includes/class-domain-product.php:466
+#, php-format
+msgid "Your Zinn® credit is short: this name needs %1$s %3$s and %2$s %3$s is available. Top up your credit, then set this order back to Processing to register it. Nothing was charged and the order was not refunded."
+msgstr "יתרת ה-Zinn® שלך אינה מספיקה: שם זה דורש %1$s %3$s וזמינים %2$s %3$s. יש לטעון את היתרה שלך, ולאחר מכן להחזיר הזמנה זו ל-Processing כדי לרשום אותו. דבר לא חויב וההזמנה לא זוכתה."
+
+#. translators: %s: the reason the platform gave.
+#: includes/class-domain-product.php:476
+#, php-format
+msgid "%s Fix this, then set this order back to Processing to try again. The order was not refunded."
+msgstr "%s יש לתקן זאת, ולאחר מכן להחזיר הזמנה זו למצב בטיפול כדי לנסות שוב. ההזמנה לא זוכתה."
+
+#: includes/class-domain-product.php:483
+msgid "The platform did not confirm the domain order. Set this order back to Processing to try again."
+msgstr "הפלטפורמה לא אישרה את הזמנת הדומיין. הגדר הזמנה זו בחזרה לסטטוס בעיבוד כדי לנסות שוב."
+
+#: includes/class-domain-product.php:519
+msgid "The domain was NOT registered: no Zinn® API key is configured. Add one, then set this order back to Processing."
+msgstr "הדומיין לא נרשם: לא הוגדר מפתח API של Zinn®. יש להוסיף מפתח, ולאחר מכן להחזיר את ההזמנה הזו למצב Processing."
+
+#. translators: 1: domain name, 2: platform order id.
+#: includes/class-domain-product.php:530
+#, php-format
+msgid "Domain %1$s registered on Zinn® (order %2$s), paid from your credit at wholesale."
+msgstr "הדומיין %1$s נרשם ב-Zinn® (הזמנה %2$s), שולם מיתרת החשבון שלך במחיר סיטונאי."
+
+#. translators: 1: domain name, 2: the reason.
+#: includes/class-domain-product.php:534
+#, php-format
+msgid "Domain %1$s is ON HOLD and was not registered. %2$s"
+msgstr "הדומיין %1$s בהמתנה ולא נרשם. %2$s"
 
 #: includes/class-domain-search.php:76
 msgid "Find your domain name"
@@ -187,7 +260,8 @@ msgstr "זמין — פנו אלינו לקבלת הצעת מחיר"
 msgid "Available — %1$s %2$s for the first year"
 msgstr "זמין — %1$s %2$s לשנה הראשונה"
 
-#: includes/class-domain-search.php:353
+#: includes/class-domain-search.php:350
+#: includes/class-domain-search.php:363
 msgid "Register it"
 msgstr "רשום אותו"
 

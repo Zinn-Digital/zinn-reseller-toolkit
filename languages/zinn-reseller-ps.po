@@ -132,10 +132,83 @@ msgid "This needs a paid reseller plan. Your trial includes the reseller panel, 
 msgstr "دا یو تادیه شوي د بیا پلورونکي پلان ته اړتیا لري. ستاسو په ازمایښت کې د بیا پلورونکي پینل، برانډینګ او د یوه پېرودونکي حساب شامل دي. د بلینګ لاندې د بیا پلورونکي پلان وټاکئ."
 
 #. translators: %d: HTTP status code returned by the hosting API.
-#: includes/class-client.php:301
+#: includes/class-client.php:313
 #, php-format
 msgid "The hosting platform answered with status %d."
 msgstr "د کوربه توب پلاتفورم د %d حالت سره ځواب ورکړ."
+
+#: includes/class-domain-product.php:198
+msgid "Zinn® domain product"
+msgstr "د Zinn® ډومین محصول"
+
+#: includes/class-domain-product.php:199
+msgid "Sell the names visitors find with the [zinn_domain_search] box through this product. Each paid order registers the name from your Zinn® credit at your wholesale price."
+msgstr "هغه نومونه چې لیدونکي یې د [zinn_domain_search] بکس له لارې مومي، د دې محصول له لارې وپلورئ. هر تادیه شوی فرمایش نوم ستاسو د عمده پلور په بیه ستاسو د Zinn® کریډیټ څخه ثبتوي."
+
+#: includes/class-domain-product.php:205
+msgid "Domain mark-up (%)"
+msgstr "د ډومین اضافه بیه (%)"
+
+#: includes/class-domain-product.php:207
+msgid "Leave empty to charge this product's own price for every name. Set a percentage to charge the platform price for each extension plus that mark-up (shop currency must match)."
+msgstr "د هر نوم لپاره د دې محصول خپل قیمت اخیستلو لپاره خالي پرېږدئ. د هر غځونې لپاره د پلیټفارم قیمت او د هغې اضافي سلنه اخیستلو لپاره یوه سلنه وټاکئ (د پلورنځي اسعار باید مطابقت ولري)."
+
+#: includes/class-domain-product.php:292
+msgid "Search for a domain name first, then choose \"Register it\"."
+msgstr "لومړی د ډومین نوم وپلټئ، بیا \"دا ثبت کړئ\" وټاکئ."
+
+#. translators: %s: domain name.
+#: includes/class-domain-product.php:298
+#, php-format
+msgid "%s cannot be registered here right now. Search again, or contact us."
+msgstr "%s اوس دلته نشي ثبت کیدی. بیا لټون وکړئ، یا موږ سره اړیکه ونیسئ."
+
+#: includes/class-domain-product.php:353
+#: includes/class-domain-product.php:384
+msgid "Domain name"
+msgstr "د ډومین نوم"
+
+#: includes/class-domain-product.php:387
+msgid "Domain order ID"
+msgstr "د ډومین فرمایش ID"
+
+#. translators: %s: what was on the order line.
+#: includes/class-domain-product.php:430
+#, php-format
+msgid "\"%s\" is not a domain name we can register."
+msgstr "\"%s\" د ډومین نوم نه دی چې موږ یې ثبت کړو."
+
+#. translators: 1: amount needed, 2: amount available, 3: currency code.
+#: includes/class-domain-product.php:466
+#, php-format
+msgid "Your Zinn® credit is short: this name needs %1$s %3$s and %2$s %3$s is available. Top up your credit, then set this order back to Processing to register it. Nothing was charged and the order was not refunded."
+msgstr "ستاسو د Zinn® بیلانس کم دی: دا نوم %1$s %3$s ته اړتیا لري او %2$s %3$s شتون لري. خپل بیلانس اضافه کړئ، بیا د ثبتولو لپاره دا فرمایش بېرته Processing ته وټاکئ. هیڅ فیس نه دی اخیستل شوی او د فرمایش پیسې نه دي بېرته ورکړل شوي."
+
+#. translators: %s: the reason the platform gave.
+#: includes/class-domain-product.php:476
+#, php-format
+msgid "%s Fix this, then set this order back to Processing to try again. The order was not refunded."
+msgstr "%s دا حل کړئ، بیا دا فرمایش بېرته تر کار لاندې ته وټاکئ ترڅو بیا هڅه وکړئ. د فرمایش پیسې بېرته نه دي ورکړل شوې."
+
+#: includes/class-domain-product.php:483
+msgid "The platform did not confirm the domain order. Set this order back to Processing to try again."
+msgstr "پلټفارم د ډومین فرمایش تایید نه کړ. د بیا هڅه کولو لپاره دا فرمایش بېرته تر کار لاندې ته وټاکئ."
+
+#: includes/class-domain-product.php:519
+msgid "The domain was NOT registered: no Zinn® API key is configured. Add one, then set this order back to Processing."
+msgstr "ډومین ونه ثبت شو: د Zinn® هیڅ د API کيلۍ نه ده تنظیم شوې. یو اضافه کړئ، بیا دا فرمایش بیرته Processing ته وټاکئ."
+
+#. translators: 1: domain name, 2: platform order id.
+#: includes/class-domain-product.php:530
+#, php-format
+msgid "Domain %1$s registered on Zinn® (order %2$s), paid from your credit at wholesale."
+msgstr "ډومین %1$s په Zinn® کې ثبت شو (فرمایش %2$s)، ستاسو له بیلانس څخه په عمده نرخ تادیه شو."
+
+#. translators: 1: domain name, 2: the reason.
+#: includes/class-domain-product.php:534
+#, php-format
+msgid "Domain %1$s is ON HOLD and was not registered. %2$s"
+msgstr "ډومین %1$s ځنډول شوی دی او ثبت نه شو. %2$s"
 
 #: includes/class-domain-search.php:76
 msgid "Find your domain name"
@@ -187,7 +260,8 @@ msgstr "شونی دی — د بیې لپاره له موږ څخه وپوښتئ"
 msgid "Available — %1$s %2$s for the first year"
 msgstr "شتون لري — د لومړي کال لپاره %1$s %2$s"
 
-#: includes/class-domain-search.php:353
+#: includes/class-domain-search.php:350
+#: includes/class-domain-search.php:363
 msgid "Register it"
 msgstr "دا ثبت کړئ"
 

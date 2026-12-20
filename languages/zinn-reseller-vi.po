@@ -132,10 +132,83 @@ msgid "This needs a paid reseller plan. Your trial includes the reseller panel, 
 msgstr "Tính năng này cần có gói dịch vụ đại lý bán lại trả phí. Bản dùng thử của bạn bao gồm bảng điều khiển đại lý bán lại, thương hiệu và một tài khoản khách hàng. Hãy chọn một gói dịch vụ đại lý bán lại trong mục Thanh toán."
 
 #. translators: %d: HTTP status code returned by the hosting API.
-#: includes/class-client.php:301
+#: includes/class-client.php:313
 #, php-format
 msgid "The hosting platform answered with status %d."
 msgstr "Nền tảng lưu trữ đã phản hồi với trạng thái %d."
+
+#: includes/class-domain-product.php:198
+msgid "Zinn® domain product"
+msgstr "Sản phẩm tên miền Zinn®"
+
+#: includes/class-domain-product.php:199
+msgid "Sell the names visitors find with the [zinn_domain_search] box through this product. Each paid order registers the name from your Zinn® credit at your wholesale price."
+msgstr "Bán các tên mà khách truy cập tìm thấy bằng hộp [zinn_domain_search] thông qua sản phẩm này. Mỗi đơn hàng đã thanh toán sẽ đăng ký tên đó từ số dư tín dụng Zinn® của bạn theo giá bán buôn của bạn."
+
+#: includes/class-domain-product.php:205
+msgid "Domain mark-up (%)"
+msgstr "Mức tăng giá tên miền (%)"
+
+#: includes/class-domain-product.php:207
+msgid "Leave empty to charge this product's own price for every name. Set a percentage to charge the platform price for each extension plus that mark-up (shop currency must match)."
+msgstr "Để trống để tính giá riêng của sản phẩm này cho mỗi tên. Đặt tỷ lệ phần trăm để tính giá của nền tảng cho mỗi phần mở rộng cộng với mức chênh lệch đó (tiền tệ của cửa hàng phải trùng khớp)."
+
+#: includes/class-domain-product.php:292
+msgid "Search for a domain name first, then choose \"Register it\"."
+msgstr "Trước tiên hãy tìm kiếm tên miền, sau đó chọn \"Đăng ký\"."
+
+#. translators: %s: domain name.
+#: includes/class-domain-product.php:298
+#, php-format
+msgid "%s cannot be registered here right now. Search again, or contact us."
+msgstr "Hiện không thể đăng ký %s tại đây. Vui lòng tìm kiếm lại hoặc liên hệ với chúng tôi."
+
+#: includes/class-domain-product.php:353
+#: includes/class-domain-product.php:384
+msgid "Domain name"
+msgstr "Tên miền"
+
+#: includes/class-domain-product.php:387
+msgid "Domain order ID"
+msgstr "ID đơn hàng tên miền"
+
+#. translators: %s: what was on the order line.
+#: includes/class-domain-product.php:430
+#, php-format
+msgid "\"%s\" is not a domain name we can register."
+msgstr "\"%s\" không phải là tên miền chúng tôi có thể đăng ký."
+
+#. translators: 1: amount needed, 2: amount available, 3: currency code.
+#: includes/class-domain-product.php:466
+#, php-format
+msgid "Your Zinn® credit is short: this name needs %1$s %3$s and %2$s %3$s is available. Top up your credit, then set this order back to Processing to register it. Nothing was charged and the order was not refunded."
+msgstr "Số dư Zinn® của bạn không đủ: tên này cần %1$s %3$s và hiện có %2$s %3$s. Hãy nạp tiền vào số dư của bạn, sau đó chuyển đơn hàng này trở lại Đang xử lý để đăng ký. Bạn không bị trừ tiền và đơn hàng không bị hoàn lại."
+
+#. translators: %s: the reason the platform gave.
+#: includes/class-domain-product.php:476
+#, php-format
+msgid "%s Fix this, then set this order back to Processing to try again. The order was not refunded."
+msgstr "%s Hãy khắc phục lỗi này, sau đó chuyển đơn hàng này về lại Đang xử lý để thử lại. Đơn hàng chưa được hoàn tiền."
+
+#: includes/class-domain-product.php:483
+msgid "The platform did not confirm the domain order. Set this order back to Processing to try again."
+msgstr "Nền tảng đã không xác nhận đơn hàng tên miền. Đặt lại đơn hàng này thành Đang xử lý để thử lại."
+
+#: includes/class-domain-product.php:519
+msgid "The domain was NOT registered: no Zinn® API key is configured. Add one, then set this order back to Processing."
+msgstr "Tên miền KHÔNG được đăng ký: chưa có khóa API Zinn® nào được định cấu hình. Hãy thêm một khóa, sau đó đặt lại đơn hàng này về Processing."
+
+#. translators: 1: domain name, 2: platform order id.
+#: includes/class-domain-product.php:530
+#, php-format
+msgid "Domain %1$s registered on Zinn® (order %2$s), paid from your credit at wholesale."
+msgstr "Tên miền %1$s đã đăng ký trên Zinn® (đơn hàng %2$s), được thanh toán từ số dư của bạn theo giá bán buôn."
+
+#. translators: 1: domain name, 2: the reason.
+#: includes/class-domain-product.php:534
+#, php-format
+msgid "Domain %1$s is ON HOLD and was not registered. %2$s"
+msgstr "Tên miền %1$s ĐANG TẠM GIỮ và chưa được đăng ký. %2$s"
 
 #: includes/class-domain-search.php:76
 msgid "Find your domain name"
@@ -187,7 +260,8 @@ msgstr "Có sẵn — liên hệ để biết giá"
 msgid "Available — %1$s %2$s for the first year"
 msgstr "Khả dụng — %1$s %2$s cho năm đầu tiên"
 
-#: includes/class-domain-search.php:353
+#: includes/class-domain-search.php:350
+#: includes/class-domain-search.php:363
 msgid "Register it"
 msgstr "Đăng ký ngay"
 

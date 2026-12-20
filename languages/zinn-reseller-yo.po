@@ -132,10 +132,83 @@ msgid "This needs a paid reseller plan. Your trial includes the reseller panel, 
 msgstr "Èyí nílò ètò olùtúntà sísanwó. Àkókò ìdánwò rẹ pẹ̀lú pánẹ́ẹ̀lì olùtúntà, àmì ìdámọ̀ àti àkánsílẹ̀ oníbàárà kan. Yan ètò olùtúntà kan lábẹ́ Ìsanwó."
 
 #. translators: %d: HTTP status code returned by the hosting API.
-#: includes/class-client.php:301
+#: includes/class-client.php:313
 #, php-format
 msgid "The hosting platform answered with status %d."
 msgstr "Pẹpẹ ìgbàlejò náà fèsì pẹ̀lú ipò %d."
+
+#: includes/class-domain-product.php:198
+msgid "Zinn® domain product"
+msgstr "Ọja ààyè Zinn®"
+
+#: includes/class-domain-product.php:199
+msgid "Sell the names visitors find with the [zinn_domain_search] box through this product. Each paid order registers the name from your Zinn® credit at your wholesale price."
+msgstr "Ta àwọn orúkọ tí àwọn àlejò rí pẹ̀lú àpótí [zinn_domain_search] nípasẹ̀ ọja yìí. Ìrànṣẹ́ kọ̀ọ̀kan tí a sanwó fún yóò forúkọsílẹ̀ orúkọ náà láti inú owó-ìfipamọ́ Zinn® rẹ ní iye osunwon rẹ."
+
+#: includes/class-domain-product.php:205
+msgid "Domain mark-up (%)"
+msgstr "Àfikún owó ààyè (%)"
+
+#: includes/class-domain-product.php:207
+msgid "Leave empty to charge this product's own price for every name. Set a percentage to charge the platform price for each extension plus that mark-up (shop currency must match)."
+msgstr "Fi silẹ ni ofo lati gba iye ti ọja yii fun orukọ kọọkan. Ṣeto ipin ogorun kan lati gba iye pẹpẹ fun afikun kọọkan pẹlu afikun iye yẹn (owo ile-itaja gbọdọ baamu)."
+
+#: includes/class-domain-product.php:292
+msgid "Search for a domain name first, then choose \"Register it\"."
+msgstr "Kọ́kọ́ wá orúkọ ààyè kan, lẹ́yìn náà yan \"Forúkọ rẹ̀ sílẹ̀\"."
+
+#. translators: %s: domain name.
+#: includes/class-domain-product.php:298
+#, php-format
+msgid "%s cannot be registered here right now. Search again, or contact us."
+msgstr "A ko le forúkọsilẹ %s si ibi ni akoko yii. Wa lẹẹkansi, tabi kan si wa."
+
+#: includes/class-domain-product.php:353
+#: includes/class-domain-product.php:384
+msgid "Domain name"
+msgstr "Orukọ ààyè"
+
+#: includes/class-domain-product.php:387
+msgid "Domain order ID"
+msgstr "ID àṣẹ ààyè"
+
+#. translators: %s: what was on the order line.
+#: includes/class-domain-product.php:430
+#, php-format
+msgid "\"%s\" is not a domain name we can register."
+msgstr "\"%s\" kii ṣe orukọ ààyè ti a le forukọsilẹ."
+
+#. translators: 1: amount needed, 2: amount available, 3: currency code.
+#: includes/class-domain-product.php:466
+#, php-format
+msgid "Your Zinn® credit is short: this name needs %1$s %3$s and %2$s %3$s is available. Top up your credit, then set this order back to Processing to register it. Nothing was charged and the order was not refunded."
+msgstr "Kirediti Zinn® rẹ ko to: orukọ yii nilo %1$s %3$s ati %2$s %3$s lo wa. Ṣe afikun kirediti rẹ, lẹhinna da aṣẹ yii pada si N ṣiṣẹ lọwọ lati forukọsilẹ rẹ. A ko gba owo kankan ati pe a ko san owo aṣẹ naa pada."
+
+#. translators: %s: the reason the platform gave.
+#: includes/class-domain-product.php:476
+#, php-format
+msgid "%s Fix this, then set this order back to Processing to try again. The order was not refunded."
+msgstr "%s Ṣe atunṣe eyi, lẹhinna da aṣẹ yii pada si N ṣe ilọsiwaju lati gbiyanju lẹẹkansi. A ko dapada owo aṣẹ naa."
+
+#: includes/class-domain-product.php:483
+msgid "The platform did not confirm the domain order. Set this order back to Processing to try again."
+msgstr "Pẹpẹ naa ko ṣe idaniloju aṣẹ ààyè naa. Tuntun aṣẹ yii pada si N ṣiṣẹ lọwọ lati tun gbiyanju lẹẹkansi."
+
+#: includes/class-domain-product.php:519
+msgid "The domain was NOT registered: no Zinn® API key is configured. Add one, then set this order back to Processing."
+msgstr "A kò forúkọ ààyè náà sílẹ̀: kò sí kọ́kọ́rọ́ API Zinn® kankan tí a ṣètò. Ṣe àfikún ọ̀kan, lẹ́yìn náà kí o dá àṣẹ yìí padà sí Processing."
+
+#. translators: 1: domain name, 2: platform order id.
+#: includes/class-domain-product.php:530
+#, php-format
+msgid "Domain %1$s registered on Zinn® (order %2$s), paid from your credit at wholesale."
+msgstr "A forúkọ ààyè %1$s sílẹ̀ lórí Zinn® (àṣẹ %2$s), a san án láti inú ìwọ̀ntúnwọ̀nsì rẹ ní iye owó àrànmọ́jú."
+
+#. translators: 1: domain name, 2: the reason.
+#: includes/class-domain-product.php:534
+#, php-format
+msgid "Domain %1$s is ON HOLD and was not registered. %2$s"
+msgstr "Ààyè %1$s WA LORI DÍDÚRÓ kò sì forúkọsílẹ̀. %2$s"
 
 #: includes/class-domain-search.php:76
 msgid "Find your domain name"
@@ -187,7 +260,8 @@ msgstr "Wà lárọ̀ọ́wọ́tó — béèrè iye rẹ̀ lọ́wọ́ wa"
 msgid "Available — %1$s %2$s for the first year"
 msgstr "Wà — %1$s %2$s fún ọdún àkọ́kọ́"
 
-#: includes/class-domain-search.php:353
+#: includes/class-domain-search.php:350
+#: includes/class-domain-search.php:363
 msgid "Register it"
 msgstr "Forukọsilẹ rẹ"
 

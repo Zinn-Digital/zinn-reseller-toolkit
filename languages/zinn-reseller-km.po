@@ -132,10 +132,83 @@ msgid "This needs a paid reseller plan. Your trial includes the reseller panel, 
 msgstr "នេះទាមទារគម្រោងអ្នកលក់បន្តដែលបង់ប្រាក់។ ការសាកល្បងរបស់អ្នករួមបញ្ចូលផ្ទាំងអ្នកលក់បន្ត ការកំណត់ម៉ាក និងគណនីអតិថិជនមួយ។ ជ្រើសរើសគម្រោងអ្នកលក់បន្តនៅក្រោម ការទូទាត់ប្រាក់។"
 
 #. translators: %d: HTTP status code returned by the hosting API.
-#: includes/class-client.php:301
+#: includes/class-client.php:313
 #, php-format
 msgid "The hosting platform answered with status %d."
 msgstr "ថ្នាលបង្ហោះគេហទំព័របានឆ្លើយតបជាមួយស្ថានភាព %d។"
+
+#: includes/class-domain-product.php:198
+msgid "Zinn® domain product"
+msgstr "ផលិតផលដូម៉ែន Zinn®"
+
+#: includes/class-domain-product.php:199
+msgid "Sell the names visitors find with the [zinn_domain_search] box through this product. Each paid order registers the name from your Zinn® credit at your wholesale price."
+msgstr "លក់ឈ្មោះដែលអ្នកចូលមើលរកឃើញតាមរយៈប្រអប់ [zinn_domain_search] តាមរយៈផលិតផលនេះ។ រាល់ការបញ្ជាទិញដែលបានបង់ប្រាក់រួច នឹងចុះឈ្មោះឈ្មោះនោះពីក្រេឌីត Zinn® របស់អ្នកតាមតម្លៃបោះដុំរបស់អ្នក។"
+
+#: includes/class-domain-product.php:205
+msgid "Domain mark-up (%)"
+msgstr "ការបន្ថែមតម្លៃដូម៉ែន (%)"
+
+#: includes/class-domain-product.php:207
+msgid "Leave empty to charge this product's own price for every name. Set a percentage to charge the platform price for each extension plus that mark-up (shop currency must match)."
+msgstr "ទុកឱ្យនៅទំនេរដើម្បីគិតថ្លៃតម្លៃផ្ទាល់របស់ផលិតផលនេះសម្រាប់ឈ្មោះនីមួយៗ។ កំណត់ភាគរយដើម្បីគិតថ្លៃតម្លៃវេទិកាសម្រាប់ផ្នែកបន្ថែមនីមួយៗបូកនឹងការបន្ថែមតម្លៃនោះ (រូបិយប័ណ្ណហាងត្រូវតែត្រូវគ្នា)។"
+
+#: includes/class-domain-product.php:292
+msgid "Search for a domain name first, then choose \"Register it\"."
+msgstr "ស្វែងរកឈ្មោះដូម៉ែនជាមុនសិន បន្ទាប់មកជ្រើសរើស \"ចុះឈ្មោះវា\"។"
+
+#. translators: %s: domain name.
+#: includes/class-domain-product.php:298
+#, php-format
+msgid "%s cannot be registered here right now. Search again, or contact us."
+msgstr "%s មិនអាចចុះឈ្មោះនៅទីនេះបានទេនៅពេលនេះ។ សូមស្វែងរកម្តងទៀត ឬទាក់ទងមកយើងខ្ញុំ។"
+
+#: includes/class-domain-product.php:353
+#: includes/class-domain-product.php:384
+msgid "Domain name"
+msgstr "ឈ្មោះដូម៉ែន"
+
+#: includes/class-domain-product.php:387
+msgid "Domain order ID"
+msgstr "លេខសម្គាល់ការបញ្ជាទិញដូម៉ែន"
+
+#. translators: %s: what was on the order line.
+#: includes/class-domain-product.php:430
+#, php-format
+msgid "\"%s\" is not a domain name we can register."
+msgstr "\"%s\" មិនមែនជាឈ្មោះដូម៉ែនដែលយើងអាចចុះឈ្មោះបានទេ។"
+
+#. translators: 1: amount needed, 2: amount available, 3: currency code.
+#: includes/class-domain-product.php:466
+#, php-format
+msgid "Your Zinn® credit is short: this name needs %1$s %3$s and %2$s %3$s is available. Top up your credit, then set this order back to Processing to register it. Nothing was charged and the order was not refunded."
+msgstr "សមតុល្យក្រេឌីត Zinn® របស់អ្នកមិនគ្រប់គ្រាន់ទេ៖ ឈ្មោះនេះត្រូវការ %1$s %3$s ហើយមាន %2$s %3$s ដែលអាចប្រើបាន។ សូមបញ្ចូលក្រេឌីតរបស់អ្នកបន្ថែម បន្ទាប់មកកំណត់ការបញ្ជាទិញនេះត្រឡប់ទៅជា Processing វិញដើម្បីចុះឈ្មោះវា។ មិនមានការគិតប្រាក់ទេ ហើយការបញ្ជាទិញក៏មិនត្រូវបានបង្វិលប្រាក់សងវិញដែរ។"
+
+#. translators: %s: the reason the platform gave.
+#: includes/class-domain-product.php:476
+#, php-format
+msgid "%s Fix this, then set this order back to Processing to try again. The order was not refunded."
+msgstr "%s សូមកែសម្រួលបញ្ហានេះ បន្ទាប់មកកំណត់ការបញ្ជាទិញនេះត្រឡប់ទៅ កំពុងដំណើរការ វិញដើម្បីព្យាយាមម្តងទៀត។ ការបញ្ជាទិញមិនត្រូវបានបង្វិលសងប្រាក់វិញទេ។"
+
+#: includes/class-domain-product.php:483
+msgid "The platform did not confirm the domain order. Set this order back to Processing to try again."
+msgstr "វេទិកាមិនបានបញ្ជាក់ការបញ្ជាទិញដូម៉ែនទេ។ កំណត់ការបញ្ជាទិញនេះត្រឡប់ទៅជា កំពុងដំណើរការ ដើម្បីព្យាយាមម្តងទៀត។"
+
+#: includes/class-domain-product.php:519
+msgid "The domain was NOT registered: no Zinn® API key is configured. Add one, then set this order back to Processing."
+msgstr "ដូម៉ែនមិនត្រូវបានចុះឈ្មោះទេ៖ មិនមានសោ API របស់ Zinn® ត្រូវបានកំណត់រចនាសម្ព័ន្ធទេ។ សូមបន្ថែមមួយ បន្ទាប់មកកំណត់ការបញ្ជាទិញនេះត្រឡប់ទៅជា Processing វិញ។"
+
+#. translators: 1: domain name, 2: platform order id.
+#: includes/class-domain-product.php:530
+#, php-format
+msgid "Domain %1$s registered on Zinn® (order %2$s), paid from your credit at wholesale."
+msgstr "ដូម៉ែន %1$s បានចុះឈ្មោះនៅលើ Zinn® (ការបញ្ជាទិញ %2$s) ដោយបានទូទាត់ពីក្រេឌីតរបស់អ្នកក្នុងតម្លៃបោះដុំ។"
+
+#. translators: 1: domain name, 2: the reason.
+#: includes/class-domain-product.php:534
+#, php-format
+msgid "Domain %1$s is ON HOLD and was not registered. %2$s"
+msgstr "ដូម៉ែន %1$s ត្រូវបានផ្អាកទុក ហើយមិនត្រូវបានចុះឈ្មោះទេ។ %2$s"
 
 #: includes/class-domain-search.php:76
 msgid "Find your domain name"
@@ -187,7 +260,8 @@ msgstr "មានទំនេរ — សូមទាក់ទងមកយើង�
 msgid "Available — %1$s %2$s for the first year"
 msgstr "អាចប្រើបាន — %1$s %2$s សម្រាប់ឆ្នាំដំបូង"
 
-#: includes/class-domain-search.php:353
+#: includes/class-domain-search.php:350
+#: includes/class-domain-search.php:363
 msgid "Register it"
 msgstr "ចុះឈ្មោះវា"
 

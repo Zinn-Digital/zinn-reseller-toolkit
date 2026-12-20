@@ -132,10 +132,83 @@ msgid "This needs a paid reseller plan. Your trial includes the reseller panel, 
 msgstr "这需要付费的分销商方案。您的试用包含分销商面板、品牌定制以及一个客户账户。请在“账单”下选择分销商方案。"
 
 #. translators: %d: HTTP status code returned by the hosting API.
-#: includes/class-client.php:301
+#: includes/class-client.php:313
 #, php-format
 msgid "The hosting platform answered with status %d."
 msgstr "托管平台返回了状态 %d。"
+
+#: includes/class-domain-product.php:198
+msgid "Zinn® domain product"
+msgstr "Zinn® 域名产品"
+
+#: includes/class-domain-product.php:199
+msgid "Sell the names visitors find with the [zinn_domain_search] box through this product. Each paid order registers the name from your Zinn® credit at your wholesale price."
+msgstr "通过此产品出售访客使用 [zinn_domain_search] 框找到的名称。每笔已付款的订单都会以您的批发价格从您的 Zinn® 余额中注册该名称。"
+
+#: includes/class-domain-product.php:205
+msgid "Domain mark-up (%)"
+msgstr "域名加价 (%)"
+
+#: includes/class-domain-product.php:207
+msgid "Leave empty to charge this product's own price for every name. Set a percentage to charge the platform price for each extension plus that mark-up (shop currency must match)."
+msgstr "留空以对每个名称收取此产品的自身价格。设置一个百分比，以按平台价格对每个扩展收费并加上该加价（商店货币必须一致）。"
+
+#: includes/class-domain-product.php:292
+msgid "Search for a domain name first, then choose \"Register it\"."
+msgstr "请先搜索域名，然后选择“注册”。"
+
+#. translators: %s: domain name.
+#: includes/class-domain-product.php:298
+#, php-format
+msgid "%s cannot be registered here right now. Search again, or contact us."
+msgstr "%s 目前无法在此注册。请重新搜索，或与我们联系。"
+
+#: includes/class-domain-product.php:353
+#: includes/class-domain-product.php:384
+msgid "Domain name"
+msgstr "域名"
+
+#: includes/class-domain-product.php:387
+msgid "Domain order ID"
+msgstr "域名订单 ID"
+
+#. translators: %s: what was on the order line.
+#: includes/class-domain-product.php:430
+#, php-format
+msgid "\"%s\" is not a domain name we can register."
+msgstr "\"%s\" 不是我们可以注册的域名。"
+
+#. translators: 1: amount needed, 2: amount available, 3: currency code.
+#: includes/class-domain-product.php:466
+#, php-format
+msgid "Your Zinn® credit is short: this name needs %1$s %3$s and %2$s %3$s is available. Top up your credit, then set this order back to Processing to register it. Nothing was charged and the order was not refunded."
+msgstr "您的 Zinn® 余额不足：此名称需要 %1$s %3$s，当前可用 %2$s %3$s。请充值您的余额，然后将此订单重新设置为“处理中”以进行注册。未收取任何费用，订单也未退款。"
+
+#. translators: %s: the reason the platform gave.
+#: includes/class-domain-product.php:476
+#, php-format
+msgid "%s Fix this, then set this order back to Processing to try again. The order was not refunded."
+msgstr "%s 请修复此问题，然后将此订单重新设为“处理中”以重试。订单未退款。"
+
+#: includes/class-domain-product.php:483
+msgid "The platform did not confirm the domain order. Set this order back to Processing to try again."
+msgstr "平台未确认域名订单。请将此订单重新设置为处理中以重试。"
+
+#: includes/class-domain-product.php:519
+msgid "The domain was NOT registered: no Zinn® API key is configured. Add one, then set this order back to Processing."
+msgstr "域名未注册：未配置 Zinn® API 密钥。请添加一个，然后将此订单重新设置为 Processing。"
+
+#. translators: 1: domain name, 2: platform order id.
+#: includes/class-domain-product.php:530
+#, php-format
+msgid "Domain %1$s registered on Zinn® (order %2$s), paid from your credit at wholesale."
+msgstr "域名 %1$s 已在 Zinn® 注册（订单 %2$s），已按批发价从您的余额中扣除。"
+
+#. translators: 1: domain name, 2: the reason.
+#: includes/class-domain-product.php:534
+#, php-format
+msgid "Domain %1$s is ON HOLD and was not registered. %2$s"
+msgstr "域名 %1$s 处于保留状态，未被注册。%2$s"
 
 #: includes/class-domain-search.php:76
 msgid "Find your domain name"
@@ -187,7 +260,8 @@ msgstr "可用——请向我们咨询价格"
 msgid "Available — %1$s %2$s for the first year"
 msgstr "可用 — 首年 %1$s %2$s"
 
-#: includes/class-domain-search.php:353
+#: includes/class-domain-search.php:350
+#: includes/class-domain-search.php:363
 msgid "Register it"
 msgstr "注册它"
 
