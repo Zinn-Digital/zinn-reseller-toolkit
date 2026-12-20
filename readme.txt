@@ -7,7 +7,7 @@ Tags: hosting, reseller, domains, woocommerce, api
 Requires at least: 6.6
 Tested up to: 7.2
 Requires PHP: 8.2
-Stable tag: 1.7.50
+Stable tag: 1.7.51
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -86,7 +86,7 @@ The complete source is public at https://github.com/Zinn-Digital/zinn-reseller-t
 == Installation ==
 
 1. Install and activate the plugin.
-2. In your Zinn® dashboard, go to **Developer → API keys** and create a key. Give it only the permissions you need: `sites.create`, `sites.view`, `sites.delete`, `org.create`, `reseller.view` and `reseller.provision` for WooCommerce provisioning (the package list and putting the client on a package), `reseller.view` and `reseller.provision` for the panel link.
+2. In your Zinn® dashboard, go to **Developer → API keys** and create a key. Give it only the permissions you need: `sites.create`, `sites.view`, `sites.delete`, `org.create`, `reseller.view` and `reseller.provision` for WooCommerce provisioning (the package list and putting the client on a package), `reseller.manage` to sell domains through your domain product, `reseller.view` and `reseller.provision` for the panel link.
 3. In WordPress, go to **Zinn Digital® → Reseller Toolkit**, paste the key on the **Account** tab, and save.
 4. The status panel at the top of that screen tells you whether a key is set and which features are switched on.
 5. Switch on the modules you want on the **Features** tab.
@@ -119,6 +119,13 @@ for the Zinn® reseller API and requires a reseller account.
   go to `/v1/sites` so the site itself can be provisioned. This is a
   transfer of your customer's personal data to Zinn Digital® as a processor, and you should
   reflect it in your own privacy policy.
+* **Domain registration (only when you mark a product as the domain product, and an order for a
+  domain is paid).** The domain name, the registration period and the customer's billing contact
+  (name, company, e-mail, phone and postal address, as the registrant the registry requires) go to
+  `/v1/reseller/domain-orders` with your reseller credential, and the name is registered from your
+  Zinn® credit. Adding a domain to the cart re-checks its availability and price with the domain
+  search above. This is a transfer of your customer's personal data to Zinn Digital® as a
+  processor (and on to the registry), and you should reflect it in your own privacy policy.
 * **Order lifecycle (only with the WooCommerce module on).** When an order is refunded,
   cancelled or fails, or a subscription goes on hold, its service is suspended through
   `/v1/reseller/services/<service-id>/suspend`, and unsuspended when it is paid again; a plan
@@ -218,6 +225,9 @@ Yes. Settings are per site, and uninstalling clears them on every site in the ne
 3. A WooCommerce order: the Zinn® hosting panel shows what provisioning did, or why it did not.
 
 == Changelog ==
+
+= 1.7.51 =
+* The readme now lists the domain-registration request (/v1/reseller/domain-orders) under External services: what is sent, when, and the registrant data passed on.
 
 = 1.7.50 =
 * Sell domains in your own shop: mark one WooCommerce product as the domain product and the domain search puts "Register it" into your cart at your price (the product price, or the platform price plus your mark-up). When the order is paid the name is registered from your Zinn® credit at wholesale. If your credit is short, the order goes On hold with a note saying how much is needed; top up and set it back to Processing to register it exactly once. An order is never refunded or cancelled for this.
