@@ -59,7 +59,11 @@ msgstr "ഈ ഹോസ്റ്റിംഗ് ഏതിനായുള്ളത�
 msgid "Domain"
 msgstr "ഡൊമെയ്ൻ"
 
-#: includes/class-checkout-domain.php:258
+#: includes/class-checkout-domain.php:235
+msgid "Hosting site ID"
+msgstr "ഹോസ്റ്റിംഗ് സൈറ്റ് ID"
+
+#: includes/class-checkout-domain.php:262
 msgid "Choose domain"
 msgstr "ഡൊമെയ്ൻ തിരഞ്ഞെടുക്കുക"
 
@@ -117,12 +121,18 @@ msgstr "നിങ്ങളുടെ റീസെല്ലർ ട്രയൽ അ
 msgid "Client accounts come with the agency and reseller plans, and your plan does not include them. Choose an agency plan, or apply to resell, to add client accounts. Nothing has been created."
 msgstr "ക്ലയന്റ് അക്കൗണ്ടുകൾ ഏജൻസി, റീസെല്ലർ പ്ലാനുകൾക്കൊപ്പമാണ് വരുന്നത്, നിങ്ങളുടെ പ്ലാനിൽ അവ ഉൾപ്പെടുന്നില്ല. ക്ലയന്റ് അക്കൗണ്ടുകൾ ചേർക്കുന്നതിന് ഒരു ഏജൻസി പ്ലാൻ തിരഞ്ഞെടുക്കുക, അല്ലെങ്കിൽ റീസെല്ലർ ആകാൻ അപേക്ഷിക്കുക. ഒന്നും സൃഷ്ടിച്ചിട്ടില്ല."
 
-#: includes/class-client.php:208
+#. translators: 1: hosting package (plan) name, 2: sites it holds now, 3: sites it can hold.
+#: includes/class-client.php:214
+#, php-format
+msgid "%1$s has no free site slots: it holds %2$d of %3$d sites. Choose another package, or add a site slot to this one."
+msgstr "%1$s-ൽ സൗജന്യ സൈറ്റ് സ്ലോട്ടുകൾ ഒന്നുമില്ല: ഇതിൽ %3$d സൈറ്റുകളിൽ %2$d എണ്ണം ഉൾക്കൊള്ളുന്നു. മറ്റൊരു പാക്കേജ് തിരഞ്ഞെടുക്കുക, അല്ലെങ്കിൽ ഇതിലേക്ക് ഒരു സൈറ്റ് സ്ലോട്ട് ചേർക്കുക."
+
+#: includes/class-client.php:220
 msgid "This needs a paid reseller plan. Your trial includes the reseller panel, branding and one client account. Choose a reseller plan under Billing."
 msgstr "ഇതിന് പണമടച്ചുള്ള ഒരു റീസെല്ലർ പ്ലാൻ ആവശ്യമാണ്. നിങ്ങളുടെ ട്രയലിൽ റീസെല്ലർ പാനൽ, ബ്രാൻഡിംഗ്, ഒരു ക്ലയന്റ് അക്കൗണ്ട് എന്നിവ ഉൾപ്പെടുന്നു. ബില്ലിംഗ് എന്നതിന് കീഴിൽ ഒരു റീസെല്ലർ പ്ലാൻ തിരഞ്ഞെടുക്കുക."
 
 #. translators: %d: HTTP status code returned by the hosting API.
-#: includes/class-client.php:289
+#: includes/class-client.php:301
 #, php-format
 msgid "The hosting platform answered with status %d."
 msgstr "ഹോസ്റ്റിംഗ് പ്ലാറ്റ്‌ഫോം നൽകിയ മറുപടി സ്റ്റാറ്റസ് %d ആണ്."

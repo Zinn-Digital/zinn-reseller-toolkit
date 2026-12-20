@@ -59,7 +59,11 @@ msgstr "Лутфан доменеро ворид кунед, ки ин хост�
 msgid "Domain"
 msgstr "Домен"
 
-#: includes/class-checkout-domain.php:258
+#: includes/class-checkout-domain.php:235
+msgid "Hosting site ID"
+msgstr "ID-и сомонаи хостинг"
+
+#: includes/class-checkout-domain.php:262
 msgid "Choose domain"
 msgstr "Доменро интихоб кунед"
 
@@ -117,12 +121,18 @@ msgstr "Давраи озмоишии бозфурӯшандаи шумо ба �
 msgid "Client accounts come with the agency and reseller plans, and your plan does not include them. Choose an agency plan, or apply to resell, to add client accounts. Nothing has been created."
 msgstr "Ҳисобҳои муштарӣ бо тарофаҳои агентӣ ва бозфурӯшанда пешниҳод мешаванд ва тарофаи Шумо онҳоро дар бар намегирад. Барои илова кардани ҳисобҳои муштарӣ тарофаи агентиро интихоб кунед ё барои бозфурӯшӣ дархост диҳед. Ҳеҷ чиз сохта нашудааст."
 
-#: includes/class-client.php:208
+#. translators: 1: hosting package (plan) name, 2: sites it holds now, 3: sites it can hold.
+#: includes/class-client.php:214
+#, php-format
+msgid "%1$s has no free site slots: it holds %2$d of %3$d sites. Choose another package, or add a site slot to this one."
+msgstr "%1$s ҷойҳои холии сомона надорад: он %2$d аз %3$d сомонаро дар бар мегирад. Маҷмӯи дигареро интихоб кунед ё ба ин маҷмӯъ ҷойи сомона илова намое."
+
+#: includes/class-client.php:220
 msgid "This needs a paid reseller plan. Your trial includes the reseller panel, branding and one client account. Choose a reseller plan under Billing."
 msgstr "Ин тарофаи пулакии бозфурӯшандаро талаб мекунад. Давраи озмоишии шумо панели бозфурӯшанда, брендинг ва як ҳисоби муштариро дар бар мегирад. Дар бахши Пардохтҳо тарофаи бозфурӯшандаро интихоб кунед."
 
 #. translators: %d: HTTP status code returned by the hosting API.
-#: includes/class-client.php:289
+#: includes/class-client.php:301
 #, php-format
 msgid "The hosting platform answered with status %d."
 msgstr "Платформаи хостинг бо ҳолати %d посух дод."

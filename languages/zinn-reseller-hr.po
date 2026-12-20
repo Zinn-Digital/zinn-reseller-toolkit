@@ -59,7 +59,11 @@ msgstr "Unesite domenu za koju je ovaj hosting namijenjen, primjerice example.co
 msgid "Domain"
 msgstr "Domena"
 
-#: includes/class-checkout-domain.php:258
+#: includes/class-checkout-domain.php:235
+msgid "Hosting site ID"
+msgstr "ID web-mjesta hostinga"
+
+#: includes/class-checkout-domain.php:262
 msgid "Choose domain"
 msgstr "Odaberite domenu"
 
@@ -117,12 +121,18 @@ msgstr "Vaše probno razdoblje za preprodavača je završilo, stoga se novi rač
 msgid "Client accounts come with the agency and reseller plans, and your plan does not include them. Choose an agency plan, or apply to resell, to add client accounts. Nothing has been created."
 msgstr "Korisnički računi za klijenta dolaze s paketima za agencije i preprodavače, a vaš paket ih ne uključuje. Odaberite paket za agenciju ili se prijavite za preprodaju kako biste dodali račune za klijenta. Ništa nije stvoreno."
 
-#: includes/class-client.php:208
+#. translators: 1: hosting package (plan) name, 2: sites it holds now, 3: sites it can hold.
+#: includes/class-client.php:214
+#, php-format
+msgid "%1$s has no free site slots: it holds %2$d of %3$d sites. Choose another package, or add a site slot to this one."
+msgstr "%1$s nema slobodnih mjesta za web-mjesto: sadrži %2$d od %3$d web-mjesta. Odaberite drugi paket ili dodajte mjesto za web-mjesto ovom paketu."
+
+#: includes/class-client.php:220
 msgid "This needs a paid reseller plan. Your trial includes the reseller panel, branding and one client account. Choose a reseller plan under Billing."
 msgstr "Za ovo je potreban plaćeni paket za preprodavače. Vaše probno razdoblje uključuje ploču za preprodavače, prilagođeni vizualni identitet i jedan račun klijenta. Odaberite paket za preprodavače pod Naplata."
 
 #. translators: %d: HTTP status code returned by the hosting API.
-#: includes/class-client.php:289
+#: includes/class-client.php:301
 #, php-format
 msgid "The hosting platform answered with status %d."
 msgstr "Platforma za hosting odgovorila je sa statusom %d."

@@ -59,7 +59,11 @@ msgstr "โปรดป้อนโดเมนที่โฮสติ้งน
 msgid "Domain"
 msgstr "โดเมน"
 
-#: includes/class-checkout-domain.php:258
+#: includes/class-checkout-domain.php:235
+msgid "Hosting site ID"
+msgstr "ID ไซต์โฮสติ้ง"
+
+#: includes/class-checkout-domain.php:262
 msgid "Choose domain"
 msgstr "เลือกโดเมน"
 
@@ -117,12 +121,18 @@ msgstr "ระยะเวลาทดลองใช้ตัวแทนจำ
 msgid "Client accounts come with the agency and reseller plans, and your plan does not include them. Choose an agency plan, or apply to resell, to add client accounts. Nothing has been created."
 msgstr "บัญชีไคลเอนต์มาพร้อมกับแพ็กเกจเอเจนซีและตัวแทนจำหน่าย และแพ็กเกจของคุณไม่รวมบัญชีเหล่านี้ เลือกแพ็กเกจเอเจนซี หรือสมัครเพื่อเป็นตัวแทนจำหน่าย เพื่อเพิ่มบัญชีไคลเอนต์ ยังไม่มีการสร้างรายการใดๆ"
 
-#: includes/class-client.php:208
+#. translators: 1: hosting package (plan) name, 2: sites it holds now, 3: sites it can hold.
+#: includes/class-client.php:214
+#, php-format
+msgid "%1$s has no free site slots: it holds %2$d of %3$d sites. Choose another package, or add a site slot to this one."
+msgstr "%1$s ไม่มีสล็อตไซต์ที่ว่าง: มี %2$d จาก %3$d ไซต์ เลือกแพ็กเกจอื่น หรือเพิ่มสล็อตไซต์ลงในแพ็กเกจนี้"
+
+#: includes/class-client.php:220
 msgid "This needs a paid reseller plan. Your trial includes the reseller panel, branding and one client account. Choose a reseller plan under Billing."
 msgstr "สิ่งนี้จำเป็นต้องใช้แพ็กเกจตัวแทนจำหน่ายแบบชำระเงิน ช่วงทดลองใช้ของคุณรวมถึงพาเนลตัวแทนจำหน่าย การสร้างแบรนด์ และบัญชีไคลเอนต์ 1 บัญชี เลือกแพ็กเกจตัวแทนจำหน่ายได้ที่ การเรียกเก็บเงิน"
 
 #. translators: %d: HTTP status code returned by the hosting API.
-#: includes/class-client.php:289
+#: includes/class-client.php:301
 #, php-format
 msgid "The hosting platform answered with status %d."
 msgstr "แพลตฟอร์มโฮสติ้งตอบกลับด้วยสถานะ %d"

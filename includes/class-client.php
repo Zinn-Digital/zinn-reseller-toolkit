@@ -204,6 +204,18 @@ class Client {
 				return __( 'Your reseller trial has ended, so no new client accounts can be added. Your existing client accounts are kept. Choose a reseller plan under Billing to add more.', 'zinn-reseller' );
 			case 'refusal.reseller.clientManagementNotIncluded':
 				return __( 'Client accounts come with the agency and reseller plans, and your plan does not include them. Choose an agency plan, or apply to resell, to add client accounts. Nothing has been created.', 'zinn-reseller' );
+			case 'refusal.hosting.packageFull':
+				// P7-213 r43: a full package was the one refusal an Arabic shop still wrote in English.
+				if ( ! isset( $params['plan'], $params['used'], $params['limit'] ) || ! is_scalar( $params['plan'] ) || ! is_numeric( $params['used'] ) || ! is_numeric( $params['limit'] ) ) {
+					return '';
+				}
+				return sprintf(
+					/* translators: 1: hosting package (plan) name, 2: sites it holds now, 3: sites it can hold. */
+					__( '%1$s has no free site slots: it holds %2$d of %3$d sites. Choose another package, or add a site slot to this one.', 'zinn-reseller' ),
+					(string) $params['plan'],
+					(int) $params['used'],
+					(int) $params['limit']
+				);
 			case 'refusal.reseller.paidPlanRequired':
 				return __( 'This needs a paid reseller plan. Your trial includes the reseller panel, branding and one client account. Choose a reseller plan under Billing.', 'zinn-reseller' );
 		}

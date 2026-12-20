@@ -59,7 +59,11 @@ msgstr "ກະລຸນາໃສ່ໂດເມນທີ່ໂຮສຕິ້ງ
 msgid "Domain"
 msgstr "ໂດເມນ"
 
-#: includes/class-checkout-domain.php:258
+#: includes/class-checkout-domain.php:235
+msgid "Hosting site ID"
+msgstr "ID ເວັບໄຊໂຮສຕິ້ງ"
+
+#: includes/class-checkout-domain.php:262
 msgid "Choose domain"
 msgstr "ເລືອກໂດເມນ"
 
@@ -117,12 +121,18 @@ msgstr "ໄລຍະທົດລອງໃຊ້ຕົວແທນຈຳໜ່າ
 msgid "Client accounts come with the agency and reseller plans, and your plan does not include them. Choose an agency plan, or apply to resell, to add client accounts. Nothing has been created."
 msgstr "ບັນຊີລູກຄ້າແມ່ນມາພ້ອມກັບແພັກເກດຕົວແທນ ແລະ ຕົວແທນຈຳໜ່າຍ, ແລະ ແພັກເກດຂອງທ່ານບໍ່ໄດ້ລວມເອົາພວກມັນ. ເລືອກແພັກເກດຕົວແທນ, ຫຼື ສະໝັກເປັນຕົວແທນຈຳໜ່າຍ, ເພື່ອເພີ່ມບັນຊີລູກຄ້າ. ບໍ່ມີຫຍັງຖືກສ້າງຂຶ້ນ."
 
-#: includes/class-client.php:208
+#. translators: 1: hosting package (plan) name, 2: sites it holds now, 3: sites it can hold.
+#: includes/class-client.php:214
+#, php-format
+msgid "%1$s has no free site slots: it holds %2$d of %3$d sites. Choose another package, or add a site slot to this one."
+msgstr "%1$s ບໍ່ມີຊ່ອງເວັບໄຊຫວ່າງ: ມັນບັນຈຸ %2$d ຈາກ %3$d ເວັບໄຊແລ້ວ. ກະລຸນາເລືອກແພັກເກດອື່ນ, ຫຼື ເພີ່ມຊ່ອງເວັບໄຊໃສ່ແພັກເກດນີ້."
+
+#: includes/class-client.php:220
 msgid "This needs a paid reseller plan. Your trial includes the reseller panel, branding and one client account. Choose a reseller plan under Billing."
 msgstr "ສິ່ງນີ້ຕ້ອງການແພັກເກດຕົວແທນຈຳໜ່າຍແບບເສຍເງິນ. ການທົດລອງໃຊ້ຂອງທ່ານລວມມີແຜງຕົວແທນຈຳໜ່າຍ, ການສ້າງແບຣນ ແລະ ບັນຊີລູກຄ້າໜຶ່ງບັນຊີ. ເລືອກແພັກເກດຕົວແທນຈຳໜ່າຍພາຍໃຕ້ ການຮຽກເກັບເງິນ."
 
 #. translators: %d: HTTP status code returned by the hosting API.
-#: includes/class-client.php:289
+#: includes/class-client.php:301
 #, php-format
 msgid "The hosting platform answered with status %d."
 msgstr "ແພລດຟອມໂຮດຕິ້ງໄດ້ຕອບກັບດ້ວຍສະຖານະ %d."

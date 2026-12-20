@@ -59,7 +59,11 @@ msgstr "Da fatan za a shigar da domain ɗin da aka yi wannan hosting ɗin domins
 msgid "Domain"
 msgstr "Domain"
 
-#: includes/class-checkout-domain.php:258
+#: includes/class-checkout-domain.php:235
+msgid "Hosting site ID"
+msgstr "ID ɗin shafin hosting"
+
+#: includes/class-checkout-domain.php:262
 msgid "Choose domain"
 msgstr "Zaɓi domain"
 
@@ -117,12 +121,18 @@ msgstr "Gwajin mai sake sayarwa naka ya ƙare, don haka ba za a iya ƙara sababb
 msgid "Client accounts come with the agency and reseller plans, and your plan does not include them. Choose an agency plan, or apply to resell, to add client accounts. Nothing has been created."
 msgstr "Asusun abokin ciniki na zuwa ne tare da tsarurruka na hukuma da na mai sake sayarwa, kuma tsarin ku bai haɗa da su ba. Zaɓi tsarin hukuma, ko nemi zama mai sake sayarwa, don ƙara asusun abokin ciniki. Ba a ƙirƙiri komai ba."
 
-#: includes/class-client.php:208
+#. translators: 1: hosting package (plan) name, 2: sites it holds now, 3: sites it can hold.
+#: includes/class-client.php:214
+#, php-format
+msgid "%1$s has no free site slots: it holds %2$d of %3$d sites. Choose another package, or add a site slot to this one."
+msgstr "%1$s ba shi da guraren shafi na kyauta: yana ɗauke da %2$d daga cikin %3$d shafuka. Zaɓi wani fakitin, ko ƙara gurbin shafi a wannan."
+
+#: includes/class-client.php:220
 msgid "This needs a paid reseller plan. Your trial includes the reseller panel, branding and one client account. Choose a reseller plan under Billing."
 msgstr "Wannan yana buƙatar tsari mai sake sayarwa na biyan kuɗi. Gwajin ku ya ƙunshi allon mai sake sayarwa, sanya alama da kuma asusu na abokin ciniki guda ɗaya. Zaɓi tsari mai sake sayarwa a ƙarƙashin Biyan kuɗi."
 
 #. translators: %d: HTTP status code returned by the hosting API.
-#: includes/class-client.php:289
+#: includes/class-client.php:301
 #, php-format
 msgid "The hosting platform answered with status %d."
 msgstr "Dandalin karɓar baƙuncin ya ba da amsa da matsayin %d."

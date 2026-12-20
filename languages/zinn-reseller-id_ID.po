@@ -59,7 +59,11 @@ msgstr "Silakan masukkan domain tujuan hosting ini, seperti example.com."
 msgid "Domain"
 msgstr "Domain"
 
-#: includes/class-checkout-domain.php:258
+#: includes/class-checkout-domain.php:235
+msgid "Hosting site ID"
+msgstr "ID situs hosting"
+
+#: includes/class-checkout-domain.php:262
 msgid "Choose domain"
 msgstr "Pilih domain"
 
@@ -117,12 +121,18 @@ msgstr "Masa uji coba reseller Anda telah berakhir, sehingga tidak ada akun klie
 msgid "Client accounts come with the agency and reseller plans, and your plan does not include them. Choose an agency plan, or apply to resell, to add client accounts. Nothing has been created."
 msgstr "Akun klien disertakan dengan paket agensi dan reseller, dan paket Anda tidak menyertakannya. Pilih paket agensi, atau ajukan permohonan untuk menjadi reseller, untuk menambahkan akun klien. Tidak ada yang dibuat."
 
-#: includes/class-client.php:208
+#. translators: 1: hosting package (plan) name, 2: sites it holds now, 3: sites it can hold.
+#: includes/class-client.php:214
+#, php-format
+msgid "%1$s has no free site slots: it holds %2$d of %3$d sites. Choose another package, or add a site slot to this one."
+msgstr "%1$s tidak memiliki slot situs yang kosong: ini menampung %2$d dari %3$d situs. Pilih paket lain, atau tambahkan slot situs ke paket ini."
+
+#: includes/class-client.php:220
 msgid "This needs a paid reseller plan. Your trial includes the reseller panel, branding and one client account. Choose a reseller plan under Billing."
 msgstr "Ini memerlukan paket reseller berbayar. Uji coba Anda mencakup panel reseller, penjenamaan, dan satu akun klien. Pilih paket reseller di bagian Penagihan."
 
 #. translators: %d: HTTP status code returned by the hosting API.
-#: includes/class-client.php:289
+#: includes/class-client.php:301
 #, php-format
 msgid "The hosting platform answered with status %d."
 msgstr "Platform hosting merespons dengan status %d."

@@ -59,7 +59,11 @@ msgstr "කරුණාකර මෙම සත්කාරකත්වය අද
 msgid "Domain"
 msgstr "වසම"
 
-#: includes/class-checkout-domain.php:258
+#: includes/class-checkout-domain.php:235
+msgid "Hosting site ID"
+msgstr "සත්කාරකත්ව අඩවි හැඳුනුම්පත"
+
+#: includes/class-checkout-domain.php:262
 msgid "Choose domain"
 msgstr "වසම තෝරන්න"
 
@@ -117,12 +121,18 @@ msgstr "ඔබගේ නැවත විකුණුම්කරු අත්හ
 msgid "Client accounts come with the agency and reseller plans, and your plan does not include them. Choose an agency plan, or apply to resell, to add client accounts. Nothing has been created."
 msgstr "සේවාලාභියා ගිණුම් නියෝජිතායතනය සහ නැවත විකුණුම්කරු ප්ලෑන සමඟ පැමිණෙන අතර, ඔබේ සැලැස්ම ඒවා ඇතුළත් නොකරයි. සේවාලාභියා ගිණුම් එක් කිරීමට නියෝජිතායතන සැලැස්ම තෝරන්න, නැතහොත් නැවත විකිණීමට අයදුම් කරන්න. කිසිවක් සාදා නැත."
 
-#: includes/class-client.php:208
+#. translators: 1: hosting package (plan) name, 2: sites it holds now, 3: sites it can hold.
+#: includes/class-client.php:214
+#, php-format
+msgid "%1$s has no free site slots: it holds %2$d of %3$d sites. Choose another package, or add a site slot to this one."
+msgstr "%1$s සතුව හිස් අඩවි තව් නොමැත: එය අඩවි %3$d කින් %2$d ක් දරයි. වෙනත් පැකේජයක් තෝරන්න, නැතහොත් මෙයට අඩවි තව්වක් එක් කරන්න."
+
+#: includes/class-client.php:220
 msgid "This needs a paid reseller plan. Your trial includes the reseller panel, branding and one client account. Choose a reseller plan under Billing."
 msgstr "මේ සඳහා ගෙවන ලද නැවත විකුණුම්කරු සැලැස්මක් අවශ්‍ය වේ. ඔබගේ අත්හදා බැලීමට නැවත විකුණුම්කරු පුවරුව, සන්නාමකරණය සහ එක් සේවාලාභියාගේ ගිණුමක් ඇතුළත් වේ. බිල්පත් කිරීම යටතේ නැවත විකුණුම්කරු සැලැස්මක් තෝරන්න."
 
 #. translators: %d: HTTP status code returned by the hosting API.
-#: includes/class-client.php:289
+#: includes/class-client.php:301
 #, php-format
 msgid "The hosting platform answered with status %d."
 msgstr "සත්කාරක වේදිකාව %d තත්ත්වය සමඟ පිළිතුරු දුන්නේය."

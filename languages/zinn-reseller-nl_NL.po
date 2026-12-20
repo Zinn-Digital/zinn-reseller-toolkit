@@ -59,7 +59,11 @@ msgstr "Voer het domein in waar deze hosting voor bedoeld is, zoals example.com.
 msgid "Domain"
 msgstr "Domein"
 
-#: includes/class-checkout-domain.php:258
+#: includes/class-checkout-domain.php:235
+msgid "Hosting site ID"
+msgstr "Hostingsite-ID"
+
+#: includes/class-checkout-domain.php:262
 msgid "Choose domain"
 msgstr "Domein kiezen"
 
@@ -117,12 +121,18 @@ msgstr "Je proefperiode voor reseller is afgelopen, dus er kunnen geen nieuwe kl
 msgid "Client accounts come with the agency and reseller plans, and your plan does not include them. Choose an agency plan, or apply to resell, to add client accounts. Nothing has been created."
 msgstr "Klantaccounts zijn inbegrepen bij de bureau- en reseller-abonnementen, en jouw pakket bevat ze niet. Kies een bureaupakket of meld je aan als reseller om klantaccounts toe te voegen. Er is niets aangemaakt."
 
-#: includes/class-client.php:208
+#. translators: 1: hosting package (plan) name, 2: sites it holds now, 3: sites it can hold.
+#: includes/class-client.php:214
+#, php-format
+msgid "%1$s has no free site slots: it holds %2$d of %3$d sites. Choose another package, or add a site slot to this one."
+msgstr "%1$s heeft geen vrije site-slots: het bevat %2$d van %3$d sites. Kies een ander pakket, of voeg een site-slot toe aan dit pakket."
+
+#: includes/class-client.php:220
 msgid "This needs a paid reseller plan. Your trial includes the reseller panel, branding and one client account. Choose a reseller plan under Billing."
 msgstr "Hier is een betaald reseller-pakket voor nodig. Je proefperiode bevat het reseller-paneel, branding en één account voor een klant. Kies een reseller-pakket onder Facturering."
 
 #. translators: %d: HTTP status code returned by the hosting API.
-#: includes/class-client.php:289
+#: includes/class-client.php:301
 #, php-format
 msgid "The hosting platform answered with status %d."
 msgstr "Het hostingplatform antwoordde met status %d."

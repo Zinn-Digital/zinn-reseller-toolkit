@@ -59,7 +59,11 @@ msgstr "براہ کرم وہ ڈومین درج کریں جس کے لیے یہ ہ
 msgid "Domain"
 msgstr "ڈومین"
 
-#: includes/class-checkout-domain.php:258
+#: includes/class-checkout-domain.php:235
+msgid "Hosting site ID"
+msgstr "ہوسٹنگ سائٹ کی شناخت"
+
+#: includes/class-checkout-domain.php:262
 msgid "Choose domain"
 msgstr "ڈومین منتخب کریں"
 
@@ -117,12 +121,18 @@ msgstr "آپ کی ری سیلر آزمائش ختم ہو چکی ہے، اس لی
 msgid "Client accounts come with the agency and reseller plans, and your plan does not include them. Choose an agency plan, or apply to resell, to add client accounts. Nothing has been created."
 msgstr "کلائنٹ اکاؤنٹس ایجنسی اور ری سیلر کے منصوبوں کے ساتھ آتے ہیں، اور آپ کے پلان میں یہ شامل نہیں ہیں۔ کلائنٹ اکاؤنٹس شامل کرنے کے لیے ایجنسی کا پلان منتخب کریں، یا ری سیل کرنے کے لیے درخواست دیں۔ کچھ بھی نہیں بنایا گیا ہے۔"
 
-#: includes/class-client.php:208
+#. translators: 1: hosting package (plan) name, 2: sites it holds now, 3: sites it can hold.
+#: includes/class-client.php:214
+#, php-format
+msgid "%1$s has no free site slots: it holds %2$d of %3$d sites. Choose another package, or add a site slot to this one."
+msgstr "%1$s میں سائٹ کے لیے کوئی خالی سلاٹ نہیں ہے: اس میں %3$d سائٹس میں سے %2$d موجود ہیں۔ دوسرا پیکیج منتخب کریں، یا اس میں سائٹ کا سلاٹ شامل کریں۔"
+
+#: includes/class-client.php:220
 msgid "This needs a paid reseller plan. Your trial includes the reseller panel, branding and one client account. Choose a reseller plan under Billing."
 msgstr "اس کے لیے ادائیگی شدہ ری سیلر پلان درکار ہے۔ آپ کی آزمائش میں ری سیلر پینل، برانڈنگ اور ایک کلائنٹ اکاؤنٹ شامل ہے۔ بلنگ کے تحت ایک ری سیلر پلان منتخب کریں۔"
 
 #. translators: %d: HTTP status code returned by the hosting API.
-#: includes/class-client.php:289
+#: includes/class-client.php:301
 #, php-format
 msgid "The hosting platform answered with status %d."
 msgstr "ہوسٹنگ پلیٹ فارم نے %d اسٹیٹس کے ساتھ جواب دیا۔"

@@ -59,7 +59,11 @@ msgstr "దయచేసి ఈ హోస్టింగ్ దేని కో�
 msgid "Domain"
 msgstr "డొమైన్"
 
-#: includes/class-checkout-domain.php:258
+#: includes/class-checkout-domain.php:235
+msgid "Hosting site ID"
+msgstr "హోస్టింగ్ సైట్ ID"
+
+#: includes/class-checkout-domain.php:262
 msgid "Choose domain"
 msgstr "డొమైన్‌ను ఎంచుకోండి"
 
@@ -117,12 +121,18 @@ msgstr "మీ రీసెల్లర్ ట్రయల్ ముగిసి
 msgid "Client accounts come with the agency and reseller plans, and your plan does not include them. Choose an agency plan, or apply to resell, to add client accounts. Nothing has been created."
 msgstr "క్లయింట్ ఖాతాలు ఏజెన్సీ మరియు రీసెల్లర్ ప్లాన్‌లతో వస్తాయి, మరియు మీ ప్లాన్ వాటిని చేర్చలేదు. క్లయింట్ ఖాతాలను జోడించడానికి ఏజెన్సీ ప్లాన్‌ను ఎంచుకోండి, లేదా రీసెల్ చేయడానికి దరఖాస్తు చేసుకోండి. ఏదీ సృష్టించబడలేదు."
 
-#: includes/class-client.php:208
+#. translators: 1: hosting package (plan) name, 2: sites it holds now, 3: sites it can hold.
+#: includes/class-client.php:214
+#, php-format
+msgid "%1$s has no free site slots: it holds %2$d of %3$d sites. Choose another package, or add a site slot to this one."
+msgstr "%1$s ఉచిత సైట్ స్లాట్‌లను కలిగి లేదు: ఇది %3$d సైట్‌లలో %2$d సైట్‌లను కలిగి ఉంది. మరొక ప్యాకేజీని ఎంచుకోండి, లేదా దీనికి సైట్ స్లాట్‌ను జోడించండి."
+
+#: includes/class-client.php:220
 msgid "This needs a paid reseller plan. Your trial includes the reseller panel, branding and one client account. Choose a reseller plan under Billing."
 msgstr "దీనికి చెల్లింపు రీసెల్లర్ ప్లాన్ అవసరం. మీ ట్రయల్‌లో రీసెల్లర్ ప్యానెల్, బ్రాండింగ్ మరియు ఒక క్లయింట్ ఖాతా ఉన్నాయి. బిల్లింగ్ కింద రీసెల్లర్ ప్లాన్‌ను ఎంచుకోండి."
 
 #. translators: %d: HTTP status code returned by the hosting API.
-#: includes/class-client.php:289
+#: includes/class-client.php:301
 #, php-format
 msgid "The hosting platform answered with status %d."
 msgstr "హోస్టింగ్ ప్లాట్‌ఫామ్ %d స్థితితో ప్రతిస్పందించింది."

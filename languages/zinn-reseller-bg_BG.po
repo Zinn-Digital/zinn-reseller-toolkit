@@ -59,7 +59,11 @@ msgstr "Моля, въведете домейна, за който е този �
 msgid "Domain"
 msgstr "Домейн"
 
-#: includes/class-checkout-domain.php:258
+#: includes/class-checkout-domain.php:235
+msgid "Hosting site ID"
+msgstr "ID на хостинг сайт"
+
+#: includes/class-checkout-domain.php:262
 msgid "Choose domain"
 msgstr "Изберете домейн"
 
@@ -117,12 +121,18 @@ msgstr "Вашият пробен период като дилър изтече,
 msgid "Client accounts come with the agency and reseller plans, and your plan does not include them. Choose an agency plan, or apply to resell, to add client accounts. Nothing has been created."
 msgstr "Акаунтите за клиент идват с плановете за агенция и дилър, а вашият план не ги включва. Изберете план за агенция или кандидатствайте като дилър, за да добавите акаунти за клиент. Нищо не беше създадено."
 
-#: includes/class-client.php:208
+#. translators: 1: hosting package (plan) name, 2: sites it holds now, 3: sites it can hold.
+#: includes/class-client.php:214
+#, php-format
+msgid "%1$s has no free site slots: it holds %2$d of %3$d sites. Choose another package, or add a site slot to this one."
+msgstr "%1$s няма свободни слотове за сайт: съдържа %2$d от %3$d сайта. Изберете друг пакет или добавете слот за сайт към този."
+
+#: includes/class-client.php:220
 msgid "This needs a paid reseller plan. Your trial includes the reseller panel, branding and one client account. Choose a reseller plan under Billing."
 msgstr "Това изисква платен план за дилър. Вашият пробен период включва панела за дилър, брандиране и един клиентски акаунт. Изберете план за дилър под Фактуриране."
 
 #. translators: %d: HTTP status code returned by the hosting API.
-#: includes/class-client.php:289
+#: includes/class-client.php:301
 #, php-format
 msgid "The hosting platform answered with status %d."
 msgstr "Хостинг платформата отговори със статус %d."

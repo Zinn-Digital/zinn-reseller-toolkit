@@ -59,7 +59,11 @@ msgstr "សូមបញ្ចូលដូម៉ែនដែលសេវាបង
 msgid "Domain"
 msgstr "ដូម៉ែន"
 
-#: includes/class-checkout-domain.php:258
+#: includes/class-checkout-domain.php:235
+msgid "Hosting site ID"
+msgstr "លេខសម្គាល់គេហទំព័រសេវាបង្ហោះ"
+
+#: includes/class-checkout-domain.php:262
 msgid "Choose domain"
 msgstr "ជ្រើសរើសដូម៉ែន"
 
@@ -117,12 +121,18 @@ msgstr "រយៈពេលសាកល្បងរបស់អ្នកលក់
 msgid "Client accounts come with the agency and reseller plans, and your plan does not include them. Choose an agency plan, or apply to resell, to add client accounts. Nothing has been created."
 msgstr "គណនីអតិថិជនមានភ្ជាប់មកជាមួយគម្រោងទីភ្នាក់ងារ និងអ្នកលក់បន្ត ហើយគម្រោងរបស់អ្នកមិនរាប់បញ្ចូលពួកវាទេ។ ជ្រើសរើសគម្រោងទីភ្នាក់ងារ ឬដាក់ពាក្យដើម្បីលក់បន្ត ដើម្បីបន្ថែមគណនីអតិថិជន។ គ្មានអ្វីត្រូវបានបង្កើតឡើយ។"
 
-#: includes/class-client.php:208
+#. translators: 1: hosting package (plan) name, 2: sites it holds now, 3: sites it can hold.
+#: includes/class-client.php:214
+#, php-format
+msgid "%1$s has no free site slots: it holds %2$d of %3$d sites. Choose another package, or add a site slot to this one."
+msgstr "%1$s គ្មានរន្ធគេហទំព័រទំនេរទេ៖ វាផ្ទុក %2$d នៃ %3$d គេហទំព័រ។ សូមជ្រើសរើសកញ្ចប់ផ្សេងទៀត ឬបន្ថែមរន្ធគេហទំព័រទៅកញ្ចប់នេះ។"
+
+#: includes/class-client.php:220
 msgid "This needs a paid reseller plan. Your trial includes the reseller panel, branding and one client account. Choose a reseller plan under Billing."
 msgstr "នេះទាមទារគម្រោងអ្នកលក់បន្តដែលបង់ប្រាក់។ ការសាកល្បងរបស់អ្នករួមបញ្ចូលផ្ទាំងអ្នកលក់បន្ត ការកំណត់ម៉ាក និងគណនីអតិថិជនមួយ។ ជ្រើសរើសគម្រោងអ្នកលក់បន្តនៅក្រោម ការទូទាត់ប្រាក់។"
 
 #. translators: %d: HTTP status code returned by the hosting API.
-#: includes/class-client.php:289
+#: includes/class-client.php:301
 #, php-format
 msgid "The hosting platform answered with status %d."
 msgstr "ថ្នាលបង្ហោះគេហទំព័របានឆ្លើយតបជាមួយស្ថានភាព %d។"

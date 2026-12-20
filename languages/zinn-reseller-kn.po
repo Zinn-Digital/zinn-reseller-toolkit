@@ -59,7 +59,11 @@ msgstr "ದಯವಿಟ್ಟು ಈ ಹೋಸ್ಟಿಂಗ್ ಯಾವುದ
 msgid "Domain"
 msgstr "ಡೊಮೇನ್"
 
-#: includes/class-checkout-domain.php:258
+#: includes/class-checkout-domain.php:235
+msgid "Hosting site ID"
+msgstr "ಹೋಸ್ಟಿಂಗ್ ಸೈಟ್ ID"
+
+#: includes/class-checkout-domain.php:262
 msgid "Choose domain"
 msgstr "ಡೊಮೇನ್ ಆಯ್ಕೆಮಾಡಿ"
 
@@ -117,12 +121,18 @@ msgstr "ನಿಮ್ಮ ರಿಸೆಲ್ಲರ್ ಪ್ರಾಯೋಗಿಕ 
 msgid "Client accounts come with the agency and reseller plans, and your plan does not include them. Choose an agency plan, or apply to resell, to add client accounts. Nothing has been created."
 msgstr "ಕ್ಲೈಂಟ್ ಖಾತೆಗಳು ಏಜೆನ್ಸಿ ಮತ್ತು ರಿಸೆಲ್ಲರ್ ಯೋಜನೆಗಳೊಂದಿಗೆ ಬರುತ್ತವೆ, ಮತ್ತು ನಿಮ್ಮ ಯೋಜನೆಯು ಅವುಗಳನ್ನು ಒಳಗೊಂಡಿಲ್ಲ. ಕ್ಲೈಂಟ್ ಖಾತೆಗಳನ್ನು ಸೇರಿಸಲು ಏಜೆನ್ಸಿ ಯೋಜನೆಯನ್ನು ಆಯ್ಕೆಮಾಡಿ, ಅಥವಾ ಮರುಮಾರಾಟ ಮಾಡಲು ಅರ್ಜಿ ಸಲ್ಲಿಸಿ. ಏನನ್ನೂ ರಚಿಸಲಾಗಿಲ್ಲ."
 
-#: includes/class-client.php:208
+#. translators: 1: hosting package (plan) name, 2: sites it holds now, 3: sites it can hold.
+#: includes/class-client.php:214
+#, php-format
+msgid "%1$s has no free site slots: it holds %2$d of %3$d sites. Choose another package, or add a site slot to this one."
+msgstr "%1$s ಯಾವುದೇ ಉಚಿತ ಸೈಟ್ ಸ್ಲಾಟ್‌ಗಳನ್ನು ಹೊಂದಿಲ್ಲ: ಇದು %3$d ಸೈಟ್‌ಗಳಲ್ಲಿ %2$d ಅನ್ನು ಹೊಂದಿದೆ. ಮತ್ತೊಂದು ಪ್ಯಾಕೇಜ್ ಅನ್ನು ಆಯ್ಕೆಮಾಡಿ, ಅಥವಾ ಇದಕ್ಕೆ ಸೈಟ್ ಸ್ಲಾಟ್ ಅನ್ನು ಸೇರಿಸಿ."
+
+#: includes/class-client.php:220
 msgid "This needs a paid reseller plan. Your trial includes the reseller panel, branding and one client account. Choose a reseller plan under Billing."
 msgstr "ಇದಕ್ಕೆ ಪಾವತಿಸಿದ ರಿಸೆಲ್ಲರ್ ಯೋಜನೆ ಅಗತ್ಯವಿದೆ. ನಿಮ್ಮ ಪ್ರಾಯೋಗಿಕ ಅವಧಿಯು ರಿಸೆಲ್ಲರ್ ಪ್ಯಾನೆಲ್, ಬ್ರ್ಯಾಂಡಿಂಗ್ ಮತ್ತು ಒಂದು ಕ್ಲೈಂಟ್ ಖಾತೆಯನ್ನು ಒಳಗೊಂಡಿರುತ್ತದೆ. ಬಿಲ್ಲಿಂಗ್ ಅಡಿಯಲ್ಲಿ ರಿಸೆಲ್ಲರ್ ಯೋಜನೆಯನ್ನು ಆಯ್ಕೆಮಾಡಿ."
 
 #. translators: %d: HTTP status code returned by the hosting API.
-#: includes/class-client.php:289
+#: includes/class-client.php:301
 #, php-format
 msgid "The hosting platform answered with status %d."
 msgstr "ಹೋಸ್ಟಿಂಗ್ ಪ್ಲಾಟ್‌ಫಾರ್ಮ್ %d ಸ್ಥಿತಿಯೊಂದಿಗೆ ಪ್ರತಿಕ್ರಿಯಿಸಿದೆ."

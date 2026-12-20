@@ -59,7 +59,11 @@ msgstr "Iltimos, ushbu xosting moʻljallangan domenni kiriting, masalan, example
 msgid "Domain"
 msgstr "Domen"
 
-#: includes/class-checkout-domain.php:258
+#: includes/class-checkout-domain.php:235
+msgid "Hosting site ID"
+msgstr "Xosting saytining ID-si"
+
+#: includes/class-checkout-domain.php:262
 msgid "Choose domain"
 msgstr "Domenni tanlang"
 
@@ -117,12 +121,18 @@ msgstr "Reseller sinov muddatingiz tugadi, shuning uchun yangi mijoz hisoblarini
 msgid "Client accounts come with the agency and reseller plans, and your plan does not include them. Choose an agency plan, or apply to resell, to add client accounts. Nothing has been created."
 msgstr "Mijoz hisoblari agentlik va reseller tariflarida mavjud, sizning tarifingiz esa ularni oʻz ichiga olmaydi. Mijoz hisoblarini qoʻshish uchun agentlik tarifini tanlang yoki qayta sotish uchun ariza topshiring. Hech narsa yaratilmadi."
 
-#: includes/class-client.php:208
+#. translators: 1: hosting package (plan) name, 2: sites it holds now, 3: sites it can hold.
+#: includes/class-client.php:214
+#, php-format
+msgid "%1$s has no free site slots: it holds %2$d of %3$d sites. Choose another package, or add a site slot to this one."
+msgstr "%1$s da boʻsh sayt oʻrinlari yoʻq: u %3$d saytdan %2$d tasini oʻz ichiga oladi. Boshqa paketni tanlang yoki bunga sayt oʻrnini qoʻshing."
+
+#: includes/class-client.php:220
 msgid "This needs a paid reseller plan. Your trial includes the reseller panel, branding and one client account. Choose a reseller plan under Billing."
 msgstr "Buning uchun pullik reseller tarifi talab qilinadi. Sinov muddatingiz reseller paneli, brending va bitta mijoz hisobini oʻz ichiga oladi. Hisob-kitob boʻlimida reseller tarifini tanlang."
 
 #. translators: %d: HTTP status code returned by the hosting API.
-#: includes/class-client.php:289
+#: includes/class-client.php:301
 #, php-format
 msgid "The hosting platform answered with status %d."
 msgstr "Xosting platformasi %d holati bilan javob berdi."

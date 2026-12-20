@@ -59,7 +59,11 @@ msgstr "Bitte gib die Domain ein, für die dieses Hosting bestimmt ist, z. B. ex
 msgid "Domain"
 msgstr "Domain"
 
-#: includes/class-checkout-domain.php:258
+#: includes/class-checkout-domain.php:235
+msgid "Hosting site ID"
+msgstr "Hosting-Website-ID"
+
+#: includes/class-checkout-domain.php:262
 msgid "Choose domain"
 msgstr "Domain auswählen"
 
@@ -117,12 +121,18 @@ msgstr "Deine Reseller-Testphase ist abgelaufen, daher können keine neuen Kunde
 msgid "Client accounts come with the agency and reseller plans, and your plan does not include them. Choose an agency plan, or apply to resell, to add client accounts. Nothing has been created."
 msgstr "Kunden-Konten sind in den Agentur- und Reseller-Tarifen enthalten, und dein Tarif enthält sie nicht. Wähle einen Agentur-Tarif oder bewirb dich als Reseller, um Kunden-Konten hinzuzufügen. Es wurde nichts erstellt."
 
-#: includes/class-client.php:208
+#. translators: 1: hosting package (plan) name, 2: sites it holds now, 3: sites it can hold.
+#: includes/class-client.php:214
+#, php-format
+msgid "%1$s has no free site slots: it holds %2$d of %3$d sites. Choose another package, or add a site slot to this one."
+msgstr "%1$s hat keine freien Website-Plätze: enthält %2$d von %3$d Websites. Wähle ein anderes Paket oder füge diesem einen Website-Platz hinzu."
+
+#: includes/class-client.php:220
 msgid "This needs a paid reseller plan. Your trial includes the reseller panel, branding and one client account. Choose a reseller plan under Billing."
 msgstr "Dafür ist ein kostenpflichtiger Reseller-Tarif erforderlich. Dein Testzeitraum umfasst das Reseller-Panel, Branding und ein Kunden-Konto. Wähle unter Abrechnung einen Reseller-Tarif aus."
 
 #. translators: %d: HTTP status code returned by the hosting API.
-#: includes/class-client.php:289
+#: includes/class-client.php:301
 #, php-format
 msgid "The hosting platform answered with status %d."
 msgstr "Die Hosting-Plattform hat mit dem Status %d geantwortet."

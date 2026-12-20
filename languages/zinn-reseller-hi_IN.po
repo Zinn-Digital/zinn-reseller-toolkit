@@ -59,7 +59,11 @@ msgstr "कृपया वह डोमेन दर्ज करें जि�
 msgid "Domain"
 msgstr "डोमेन"
 
-#: includes/class-checkout-domain.php:258
+#: includes/class-checkout-domain.php:235
+msgid "Hosting site ID"
+msgstr "होस्टिंग साइट आईडी"
+
+#: includes/class-checkout-domain.php:262
 msgid "Choose domain"
 msgstr "डोमेन चुनें"
 
@@ -117,12 +121,18 @@ msgstr "आपका पुनर्विक्रेता ट्रायल 
 msgid "Client accounts come with the agency and reseller plans, and your plan does not include them. Choose an agency plan, or apply to resell, to add client accounts. Nothing has been created."
 msgstr "क्लाइंट खाते एजेंसी और पुनर्विक्रेता प्लान के साथ आते हैं, और आपके प्लान में वे शामिल नहीं हैं। क्लाइंट खाते जोड़ने के लिए एजेंसी प्लान चुनें, या पुनर्विक्रेता बनने के लिए आवेदन करें। कुछ भी नहीं बनाया गया है।"
 
-#: includes/class-client.php:208
+#. translators: 1: hosting package (plan) name, 2: sites it holds now, 3: sites it can hold.
+#: includes/class-client.php:214
+#, php-format
+msgid "%1$s has no free site slots: it holds %2$d of %3$d sites. Choose another package, or add a site slot to this one."
+msgstr "%1$s में कोई निःशुल्क साइट स्लॉट नहीं है: इसमें %3$d साइटों में से %2$d शामिल हैं। दूसरा पैकेज चुनें, या इसमें एक साइट स्लॉट जोड़ें।"
+
+#: includes/class-client.php:220
 msgid "This needs a paid reseller plan. Your trial includes the reseller panel, branding and one client account. Choose a reseller plan under Billing."
 msgstr "इसके लिए एक सशुल्क पुनर्विक्रेता प्लान की आवश्यकता है। आपके ट्रायल में पुनर्विक्रेता पैनल, ब्रांडिंग और एक क्लाइंट खाता शामिल है। बिलिंग के अंतर्गत एक पुनर्विक्रेता प्लान चुनें।"
 
 #. translators: %d: HTTP status code returned by the hosting API.
-#: includes/class-client.php:289
+#: includes/class-client.php:301
 #, php-format
 msgid "The hosting platform answered with status %d."
 msgstr "होस्टिंग प्लेटफ़ॉर्म ने स्थिति %d के साथ उत्तर दिया।"

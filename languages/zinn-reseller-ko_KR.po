@@ -59,7 +59,11 @@ msgstr "이 호스팅이 사용될 도메인을 입력해 주세요(예: example
 msgid "Domain"
 msgstr "도메인"
 
-#: includes/class-checkout-domain.php:258
+#: includes/class-checkout-domain.php:235
+msgid "Hosting site ID"
+msgstr "호스팅 사이트 ID"
+
+#: includes/class-checkout-domain.php:262
 msgid "Choose domain"
 msgstr "도메인 선택"
 
@@ -117,12 +121,18 @@ msgstr "리셀러 체험 기간이 종료되어 새로운 클라이언트 계정
 msgid "Client accounts come with the agency and reseller plans, and your plan does not include them. Choose an agency plan, or apply to resell, to add client accounts. Nothing has been created."
 msgstr "클라이언트 계정은 대행사 및 리셀러 요금제와 함께 제공되며, 현재 플랜에는 포함되어 있지 않습니다. 클라이언트 계정을 추가하려면 대행사 플랜을 선택하거나 리셀러 신청을 하세요. 아무것도 생성되지 않았습니다."
 
-#: includes/class-client.php:208
+#. translators: 1: hosting package (plan) name, 2: sites it holds now, 3: sites it can hold.
+#: includes/class-client.php:214
+#, php-format
+msgid "%1$s has no free site slots: it holds %2$d of %3$d sites. Choose another package, or add a site slot to this one."
+msgstr "%1$s에 빈 사이트 슬롯이 없습니다: %3$d개 사이트 중 %2$d개를 포함하고 있습니다. 다른 패키지를 선택하거나 여기에 사이트 슬롯을 추가하세요."
+
+#: includes/class-client.php:220
 msgid "This needs a paid reseller plan. Your trial includes the reseller panel, branding and one client account. Choose a reseller plan under Billing."
 msgstr "이 기능을 사용하려면 유료 리셀러 플랜이 필요합니다. 평가판에는 리셀러 패널, 브랜딩 및 클라이언트 계정 1개가 포함됩니다. 결제 및 청구에서 리셀러 플랜을 선택하세요."
 
 #. translators: %d: HTTP status code returned by the hosting API.
-#: includes/class-client.php:289
+#: includes/class-client.php:301
 #, php-format
 msgid "The hosting platform answered with status %d."
 msgstr "호스팅 플랫폼에서 %d 상태로 응답했습니다."

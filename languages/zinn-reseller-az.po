@@ -59,7 +59,11 @@ msgstr "Zəhmət olmasa, bu hostinqin aid olduğu domeni daxil edin, məsələn 
 msgid "Domain"
 msgstr "Domen"
 
-#: includes/class-checkout-domain.php:258
+#: includes/class-checkout-domain.php:235
+msgid "Hosting site ID"
+msgstr "Hostinq saytının ID-si"
+
+#: includes/class-checkout-domain.php:262
 msgid "Choose domain"
 msgstr "Domen seçin"
 
@@ -117,12 +121,18 @@ msgstr "Resseller sınaq müddətiniz başa çatdı, buna görə yeni müştəri
 msgid "Client accounts come with the agency and reseller plans, and your plan does not include them. Choose an agency plan, or apply to resell, to add client accounts. Nothing has been created."
 msgstr "Müştəri hesabları agentlik və resseller planları ilə birlikdə gəlir və sizin planınız onları daxil etmir. Müştəri hesabları əlavə etmək üçün agentlik planı seçin və ya resseller olmaq üçün müraciət edin. Heç bir şey yaradılmadı."
 
-#: includes/class-client.php:208
+#. translators: 1: hosting package (plan) name, 2: sites it holds now, 3: sites it can hold.
+#: includes/class-client.php:214
+#, php-format
+msgid "%1$s has no free site slots: it holds %2$d of %3$d sites. Choose another package, or add a site slot to this one."
+msgstr "%1$s üçün boş sayt yeri yoxdur: %3$d saytdan %2$d saytı saxlayır. Başqa bir paket seçin və ya bu paketə bir sayt yeri əlavə edin."
+
+#: includes/class-client.php:220
 msgid "This needs a paid reseller plan. Your trial includes the reseller panel, branding and one client account. Choose a reseller plan under Billing."
 msgstr "Bunun üçün ödənişli resseller planı tələb olunur. Sınaq müddətinizə resseller paneli, brendinq və bir müştəri hesabı daxildir. Hesablaşma bölməsindən bir resseller planı seçin."
 
 #. translators: %d: HTTP status code returned by the hosting API.
-#: includes/class-client.php:289
+#: includes/class-client.php:301
 #, php-format
 msgid "The hosting platform answered with status %d."
 msgstr "Hostinq platforması %d statusu ilə cavab verdi."

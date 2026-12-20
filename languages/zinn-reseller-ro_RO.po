@@ -59,7 +59,11 @@ msgstr "Introdu domeniul pentru care este această găzduire, cum ar fi example.
 msgid "Domain"
 msgstr "Domeniu"
 
-#: includes/class-checkout-domain.php:258
+#: includes/class-checkout-domain.php:235
+msgid "Hosting site ID"
+msgstr "ID site de găzduire"
+
+#: includes/class-checkout-domain.php:262
 msgid "Choose domain"
 msgstr "Alege domeniul"
 
@@ -117,12 +121,18 @@ msgstr "Perioada ta de probă pentru revânzător s-a încheiat, așa că nu mai
 msgid "Client accounts come with the agency and reseller plans, and your plan does not include them. Choose an agency plan, or apply to resell, to add client accounts. Nothing has been created."
 msgstr "Conturile de client vin împreună cu planurile de agenție și revânzător, iar planul tău nu le include. Alege un plan de agenție sau aplică pentru a deveni revânzător pentru a adăuga conturi de client. Nu a fost creat nimic."
 
-#: includes/class-client.php:208
+#. translators: 1: hosting package (plan) name, 2: sites it holds now, 3: sites it can hold.
+#: includes/class-client.php:214
+#, php-format
+msgid "%1$s has no free site slots: it holds %2$d of %3$d sites. Choose another package, or add a site slot to this one."
+msgstr "%1$s nu are sloturi libere pentru site: conține %2$d din %3$d site-uri. Alege alt pachet sau adaugă un slot de site la acesta."
+
+#: includes/class-client.php:220
 msgid "This needs a paid reseller plan. Your trial includes the reseller panel, branding and one client account. Choose a reseller plan under Billing."
 msgstr "Pentru aceasta este nevoie de un plan plătit de revânzător. Perioada ta de probă include panoul de revânzător, personalizarea mărcii și un cont de client. Alege un plan de revânzător la Facturare."
 
 #. translators: %d: HTTP status code returned by the hosting API.
-#: includes/class-client.php:289
+#: includes/class-client.php:301
 #, php-format
 msgid "The hosting platform answered with status %d."
 msgstr "Platforma de găzduire a răspuns cu starea %d."

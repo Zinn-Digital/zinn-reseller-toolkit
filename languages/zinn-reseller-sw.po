@@ -59,7 +59,11 @@ msgstr "Tafadhali weka kikoa ambacho upangishaji huu unakilenga, kama vile examp
 msgid "Domain"
 msgstr "Kikoa"
 
-#: includes/class-checkout-domain.php:258
+#: includes/class-checkout-domain.php:235
+msgid "Hosting site ID"
+msgstr "Kitambulisho cha tovuti ya upangishaji"
+
+#: includes/class-checkout-domain.php:262
 msgid "Choose domain"
 msgstr "Chagua kikoa"
 
@@ -117,12 +121,18 @@ msgstr "Jaribio lako la muuzaji tena limekwisha, kwa hivyo akaunti mpya za mteja
 msgid "Client accounts come with the agency and reseller plans, and your plan does not include them. Choose an agency plan, or apply to resell, to add client accounts. Nothing has been created."
 msgstr "Akaunti za wateja huja na vifurushi vya wakala na muuzaji tena, na mpango wako huzijumuishi. Chagua mpango wa wakala, au tuma ombi la kuuza tena, ili kuongeza akaunti za wateja. Hakuna kilichoundwa."
 
-#: includes/class-client.php:208
+#. translators: 1: hosting package (plan) name, 2: sites it holds now, 3: sites it can hold.
+#: includes/class-client.php:214
+#, php-format
+msgid "%1$s has no free site slots: it holds %2$d of %3$d sites. Choose another package, or add a site slot to this one."
+msgstr "%1$s haina nafasi za bure za tovuti: ina tovuti %2$d kati ya %3$d. Chagua kifurushi kingine, au ongeza nafasi ya tovuti kwenye hiki."
+
+#: includes/class-client.php:220
 msgid "This needs a paid reseller plan. Your trial includes the reseller panel, branding and one client account. Choose a reseller plan under Billing."
 msgstr "Hii inahitaji mpango wa muuzaji tena unaolipiwa. Jaribio lako linajumuisha paneli ya muuzaji tena, chapa na akaunti moja ya mteja. Chagua mpango wa muuzaji tena chini ya Malipo."
 
 #. translators: %d: HTTP status code returned by the hosting API.
-#: includes/class-client.php:289
+#: includes/class-client.php:301
 #, php-format
 msgid "The hosting platform answered with status %d."
 msgstr "Jukwaa la upangishaji lilijibu kwa hali ya %d."

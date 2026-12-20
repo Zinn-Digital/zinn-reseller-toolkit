@@ -59,7 +59,11 @@ msgstr "இந்த ஹோஸ்டிங் எதற்கானதோ அந
 msgid "Domain"
 msgstr "டொமைன்"
 
-#: includes/class-checkout-domain.php:258
+#: includes/class-checkout-domain.php:235
+msgid "Hosting site ID"
+msgstr "ஹோஸ்டிங் தள ஐடி"
+
+#: includes/class-checkout-domain.php:262
 msgid "Choose domain"
 msgstr "டொமைனைத் தேர்ந்தெடுக்கவும்"
 
@@ -117,12 +121,18 @@ msgstr "உங்கள் மறுவிற்பனையாளர் சோ�
 msgid "Client accounts come with the agency and reseller plans, and your plan does not include them. Choose an agency plan, or apply to resell, to add client accounts. Nothing has been created."
 msgstr "கிளையன்ட் கணக்குகள் முகமை மற்றும் மறுவிற்பனையாளர் திட்டங்களுடன் வருகின்றன, மேலும் உங்கள் திட்டம் அவற்றை உள்ளடக்கவில்லை. கிளையன்ட் கணக்குகளைச் சேர்க்க, ஒரு முகமைத் திட்டத்தைத் தேர்வுசெய்யவும் அல்லது மறுவிற்பனை செய்ய விண்ணப்பிக்கவும். எதுவும் உருவாக்கப்படவில்லை."
 
-#: includes/class-client.php:208
+#. translators: 1: hosting package (plan) name, 2: sites it holds now, 3: sites it can hold.
+#: includes/class-client.php:214
+#, php-format
+msgid "%1$s has no free site slots: it holds %2$d of %3$d sites. Choose another package, or add a site slot to this one."
+msgstr "%1$s-இல் இலவச தளம் இடங்கள் இல்லை: இது %3$d தளங்களில் %2$d தளங்களைக் கொண்டுள்ளது. மற்றொரு தொகுப்பைத் தேர்வுசெய்யவும் அல்லது இதில் தளம் இடத்தை சேர்க்கவும்."
+
+#: includes/class-client.php:220
 msgid "This needs a paid reseller plan. Your trial includes the reseller panel, branding and one client account. Choose a reseller plan under Billing."
 msgstr "இதற்கு கட்டண மறுவிற்பனையாளர் திட்டம் தேவை. உங்கள் சோதனைக் காலத்தில் மறுவிற்பனையாளர் பேனல், பிராண்டிங் மற்றும் ஒரு கிளையன்ட் கணக்கு ஆகியவை அடங்கும். பில்லிங் என்பதன் கீழ் ஒரு மறுவிற்பனையாளர் திட்டத்தைத் தேர்ந்தெடுக்கவும்."
 
 #. translators: %d: HTTP status code returned by the hosting API.
-#: includes/class-client.php:289
+#: includes/class-client.php:301
 #, php-format
 msgid "The hosting platform answered with status %d."
 msgstr "ஹோஸ்டிங் தளம் %d எனும் நிலையுடன் பதிலளித்தது."

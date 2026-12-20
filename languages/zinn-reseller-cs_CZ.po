@@ -59,7 +59,11 @@ msgstr "Zadejte prosím doménu, pro kterou je tento hosting určen, například
 msgid "Domain"
 msgstr "Doména"
 
-#: includes/class-checkout-domain.php:258
+#: includes/class-checkout-domain.php:235
+msgid "Hosting site ID"
+msgstr "ID hostingu webu"
+
+#: includes/class-checkout-domain.php:262
 msgid "Choose domain"
 msgstr "Zvolte doménu"
 
@@ -117,12 +121,18 @@ msgstr "Vaše zkušební verze prodejce skončila, takže nelze přidávat nové
 msgid "Client accounts come with the agency and reseller plans, and your plan does not include them. Choose an agency plan, or apply to resell, to add client accounts. Nothing has been created."
 msgstr "Účty pro klienta jsou součástí tarifů pro agentury a prodejce, a váš plán je nezahrnuje. Chcete-li přidat účty pro klienta, vyberte plán pro agenturu nebo požádejte o možnost stát se prodejcem. Nic nebylo vytvořeno."
 
-#: includes/class-client.php:208
+#. translators: 1: hosting package (plan) name, 2: sites it holds now, 3: sites it can hold.
+#: includes/class-client.php:214
+#, php-format
+msgid "%1$s has no free site slots: it holds %2$d of %3$d sites. Choose another package, or add a site slot to this one."
+msgstr "%1$s nemá žádné volné pozice pro web: obsahuje %2$d z %3$d webů. Zvolte jiný balíček nebo přidejte pozici pro web k tomuto."
+
+#: includes/class-client.php:220
 msgid "This needs a paid reseller plan. Your trial includes the reseller panel, branding and one client account. Choose a reseller plan under Billing."
 msgstr "K tomu je potřeba placený plán prodejce. Vaše zkušební verze zahrnuje panel prodejce, branding a jeden účet klienta. Vyberte plán prodejce v sekci Fakturace."
 
 #. translators: %d: HTTP status code returned by the hosting API.
-#: includes/class-client.php:289
+#: includes/class-client.php:301
 #, php-format
 msgid "The hosting platform answered with status %d."
 msgstr "Hostingová platforma odpověděla se stavovým kódem %d."

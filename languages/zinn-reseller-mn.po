@@ -59,7 +59,11 @@ msgstr "Энэхүү хостинг зориулагдсан домэйнийг 
 msgid "Domain"
 msgstr "Домэйн"
 
-#: includes/class-checkout-domain.php:258
+#: includes/class-checkout-domain.php:235
+msgid "Hosting site ID"
+msgstr "Хостинг сайтын ID"
+
+#: includes/class-checkout-domain.php:262
 msgid "Choose domain"
 msgstr "Домэйн сонгох"
 
@@ -117,12 +121,18 @@ msgstr "Таны дахин борлуулагчийн туршилтын хуг
 msgid "Client accounts come with the agency and reseller plans, and your plan does not include them. Choose an agency plan, or apply to resell, to add client accounts. Nothing has been created."
 msgstr "Харилцагчийн бүртгэлүүд нь агентлаг болон дахин борлуулагчийн багцуудад дагалдаж ирдэг бөгөөд таны багцад эдгээр нь багтаагүй байна. Харилцагчийн бүртгэл нэмэхийн тулд агентлагийн багц сонгох эсвэл дахин борлуулагчаар бүртгүүлэх хүсэлт гаргана уу. Юу ч үүсгэгдээгүй байна."
 
-#: includes/class-client.php:208
+#. translators: 1: hosting package (plan) name, 2: sites it holds now, 3: sites it can hold.
+#: includes/class-client.php:214
+#, php-format
+msgid "%1$s has no free site slots: it holds %2$d of %3$d sites. Choose another package, or add a site slot to this one."
+msgstr "%1$s-д сул сайтын зай байхгүй байна: %3$d сайтаас %2$d сайтыг агуулж байна. Өөр багц сонгох эсвэл үүнд сайтын зай нэмнэ үү."
+
+#: includes/class-client.php:220
 msgid "This needs a paid reseller plan. Your trial includes the reseller panel, branding and one client account. Choose a reseller plan under Billing."
 msgstr "Үүнд төлбөртэй дахин борлуулагчийн багц шаардлагатай. Таны туршилтын хугацаанд дахин борлуулагчийн удирдлагын хэсэг, брэндинг болон нэг харилцагчийн бүртгэл багтана. Төлбөр тооцоо хэсгээс дахин борлуулагчийн багц сонгоно уу."
 
 #. translators: %d: HTTP status code returned by the hosting API.
-#: includes/class-client.php:289
+#: includes/class-client.php:301
 #, php-format
 msgid "The hosting platform answered with status %d."
 msgstr "Хостинг платформ нь %d төлөвтэйгөөр хариу өглөө."

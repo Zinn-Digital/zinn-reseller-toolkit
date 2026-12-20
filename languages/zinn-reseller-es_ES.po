@@ -59,7 +59,11 @@ msgstr "Introduce el dominio para el que es este alojamiento, como example.com."
 msgid "Domain"
 msgstr "Dominio"
 
-#: includes/class-checkout-domain.php:258
+#: includes/class-checkout-domain.php:235
+msgid "Hosting site ID"
+msgstr "ID del sitio de alojamiento"
+
+#: includes/class-checkout-domain.php:262
 msgid "Choose domain"
 msgstr "Elegir dominio"
 
@@ -117,12 +121,18 @@ msgstr "Tu prueba de distribuidor ha terminado, por lo que no se pueden añadir 
 msgid "Client accounts come with the agency and reseller plans, and your plan does not include them. Choose an agency plan, or apply to resell, to add client accounts. Nothing has been created."
 msgstr "Las cuentas de cliente vienen con los planes de agencia y distribuidor, y tu plan no las incluye. Elige un plan de agencia o solicita ser distribuidor para añadir cuentas de cliente. No se ha creado nada."
 
-#: includes/class-client.php:208
+#. translators: 1: hosting package (plan) name, 2: sites it holds now, 3: sites it can hold.
+#: includes/class-client.php:214
+#, php-format
+msgid "%1$s has no free site slots: it holds %2$d of %3$d sites. Choose another package, or add a site slot to this one."
+msgstr "%1$s no tiene huecos libres para sitio: contiene %2$d de %3$d sitios. Elige otro paquete o añade un hueco para sitio a este."
+
+#: includes/class-client.php:220
 msgid "This needs a paid reseller plan. Your trial includes the reseller panel, branding and one client account. Choose a reseller plan under Billing."
 msgstr "Esto requiere un plan de distribuidor de pago. Tu periodo de prueba incluye el panel de distribuidor, la marca y una cuenta de cliente. Elige un plan de distribuidor en Facturación."
 
 #. translators: %d: HTTP status code returned by the hosting API.
-#: includes/class-client.php:289
+#: includes/class-client.php:301
 #, php-format
 msgid "The hosting platform answered with status %d."
 msgstr "La plataforma de alojamiento respondió con el estado %d."

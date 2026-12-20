@@ -59,7 +59,11 @@ msgstr "请输入此网站托管适用的域名，例如 example.com。"
 msgid "Domain"
 msgstr "域名"
 
-#: includes/class-checkout-domain.php:258
+#: includes/class-checkout-domain.php:235
+msgid "Hosting site ID"
+msgstr "网站托管站点 ID"
+
+#: includes/class-checkout-domain.php:262
 msgid "Choose domain"
 msgstr "选择域名"
 
@@ -117,12 +121,18 @@ msgstr "您的分销商试用期已结束，因此无法添加新的客户账户
 msgid "Client accounts come with the agency and reseller plans, and your plan does not include them. Choose an agency plan, or apply to resell, to add client accounts. Nothing has been created."
 msgstr "客户账户包含在机构和分销商方案中，而您的方案不包含这些账户。请选择机构方案，或申请成为分销商，以添加客户账户。未创建任何内容。"
 
-#: includes/class-client.php:208
+#. translators: 1: hosting package (plan) name, 2: sites it holds now, 3: sites it can hold.
+#: includes/class-client.php:214
+#, php-format
+msgid "%1$s has no free site slots: it holds %2$d of %3$d sites. Choose another package, or add a site slot to this one."
+msgstr "%1$s 没有空闲的站点槽位：已占用 %3$d 个站点中的 %2$d 个。请选择其他套餐，或为此套餐添加站点槽位。"
+
+#: includes/class-client.php:220
 msgid "This needs a paid reseller plan. Your trial includes the reseller panel, branding and one client account. Choose a reseller plan under Billing."
 msgstr "这需要付费的分销商方案。您的试用包含分销商面板、品牌定制以及一个客户账户。请在“账单”下选择分销商方案。"
 
 #. translators: %d: HTTP status code returned by the hosting API.
-#: includes/class-client.php:289
+#: includes/class-client.php:301
 #, php-format
 msgid "The hosting platform answered with status %d."
 msgstr "托管平台返回了状态 %d。"

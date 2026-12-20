@@ -59,7 +59,11 @@ msgstr "অনুগ্রহ করে এই হোস্টিং যার �
 msgid "Domain"
 msgstr "ডোমেন"
 
-#: includes/class-checkout-domain.php:258
+#: includes/class-checkout-domain.php:235
+msgid "Hosting site ID"
+msgstr "হোস্টিং সাইট আইডি"
+
+#: includes/class-checkout-domain.php:262
 msgid "Choose domain"
 msgstr "ডোমেন বেছে নিন"
 
@@ -117,12 +121,18 @@ msgstr "আপনার রিসেলার ট্রায়াল শেষ
 msgid "Client accounts come with the agency and reseller plans, and your plan does not include them. Choose an agency plan, or apply to resell, to add client accounts. Nothing has been created."
 msgstr "ক্লায়েন্ট অ্যাকাউন্টগুলি এজেন্সি এবং রিসেলার প্ল্যানগুলির সাথে অন্তর্ভুক্ত থাকে, এবং আপনার প্ল্যান সেগুলিকে অন্তর্ভুক্ত করে না। ক্লায়েন্ট অ্যাকাউন্ট যোগ করতে একটি এজেন্সি প্ল্যান বেছে নিন, অথবা রিসেলার হওয়ার জন্য আবেদন করুন। কিছুই তৈরি করা হয়নি।"
 
-#: includes/class-client.php:208
+#. translators: 1: hosting package (plan) name, 2: sites it holds now, 3: sites it can hold.
+#: includes/class-client.php:214
+#, php-format
+msgid "%1$s has no free site slots: it holds %2$d of %3$d sites. Choose another package, or add a site slot to this one."
+msgstr "%1$s-এ কোনো খালি সাইট স্লট নেই: এতে %3$dটি সাইটের মধ্যে %2$dটি রয়েছে। অন্য একটি প্যাকেজ বেছে নিন, অথবা এতে একটি সাইট স্লট যোগ করুন।"
+
+#: includes/class-client.php:220
 msgid "This needs a paid reseller plan. Your trial includes the reseller panel, branding and one client account. Choose a reseller plan under Billing."
 msgstr "এর জন্য একটি অর্থপ্রদত্ত রিসেলার প্ল্যান প্রয়োজন। আপনার ট্রায়ালে রিসেলার প্যানেল, ব্র্যান্ডিং এবং একটি ক্লায়েন্ট অ্যাকাউন্ট অন্তর্ভুক্ত রয়েছে। বিলিং-এর অধীনে একটি রিসেলার প্ল্যান বেছে নিন।"
 
 #. translators: %d: HTTP status code returned by the hosting API.
-#: includes/class-client.php:289
+#: includes/class-client.php:301
 #, php-format
 msgid "The hosting platform answered with status %d."
 msgstr "হোস্টিং প্ল্যাটফর্মটি %d স্ট্যাটাস দিয়ে উত্তর দিয়েছে।"

@@ -230,6 +230,10 @@ class Checkout_Domain {
 		if ( WooCommerce_Provisioning::ITEM_DOMAIN_META === $key ) {
 			return __( 'Domain', 'zinn-reseller' );
 		}
+		// P7-213 r43: the order screen showed the raw `_zinn_reseller_site_id` key beside the site's id.
+		if ( WooCommerce_Provisioning::ITEM_SITE_META === $key ) {
+			return __( 'Hosting site ID', 'zinn-reseller' );
+		}
 		return is_scalar( $display_key ) ? (string) $display_key : '';
 	}
 

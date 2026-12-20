@@ -59,7 +59,11 @@ msgstr "Jọ̀wọ́ tẹ ààyè tí alejo yìí wà fún wọlé, bíi example
 msgid "Domain"
 msgstr "Ààyè"
 
-#: includes/class-checkout-domain.php:258
+#: includes/class-checkout-domain.php:235
+msgid "Hosting site ID"
+msgstr "ID ojú-òpó alejo"
+
+#: includes/class-checkout-domain.php:262
 msgid "Choose domain"
 msgstr "Yan ààyè"
 
@@ -117,12 +121,18 @@ msgstr "Àkókò ìdánwò olùtúntà yín ti parí, nítorí náà a kò lè f
 msgid "Client accounts come with the agency and reseller plans, and your plan does not include them. Choose an agency plan, or apply to resell, to add client accounts. Nothing has been created."
 msgstr "Àwọn àkópọ̀ oníbàárà ń wá pẹ̀lú àwọn ètò ile-iṣẹ àti olùtúntà, ètò rẹ kò sì pẹ̀lú wọn. Yan ètò ile-iṣẹ kan, tàbí béèrè láti tún tà, láti fi àwọn àkópọ̀ oníbàárà kún un. Kò sí ohun tí a dá."
 
-#: includes/class-client.php:208
+#. translators: 1: hosting package (plan) name, 2: sites it holds now, 3: sites it can hold.
+#: includes/class-client.php:214
+#, php-format
+msgid "%1$s has no free site slots: it holds %2$d of %3$d sites. Choose another package, or add a site slot to this one."
+msgstr "%1$s ko ni awọn ààyè ojú-òpó ofe: o mu %2$d ninu %3$d àwọn ojúlé wẹ́ẹ̀bù. Yan package miiran, tabi ṣafikun ààyè ojú-òpó si eyi."
+
+#: includes/class-client.php:220
 msgid "This needs a paid reseller plan. Your trial includes the reseller panel, branding and one client account. Choose a reseller plan under Billing."
 msgstr "Èyí nílò ètò olùtúntà sísanwó. Àkókò ìdánwò rẹ pẹ̀lú pánẹ́ẹ̀lì olùtúntà, àmì ìdámọ̀ àti àkánsílẹ̀ oníbàárà kan. Yan ètò olùtúntà kan lábẹ́ Ìsanwó."
 
 #. translators: %d: HTTP status code returned by the hosting API.
-#: includes/class-client.php:289
+#: includes/class-client.php:301
 #, php-format
 msgid "The hosting platform answered with status %d."
 msgstr "Pẹpẹ ìgbàlejò náà fèsì pẹ̀lú ipò %d."

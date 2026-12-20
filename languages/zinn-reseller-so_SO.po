@@ -59,7 +59,11 @@ msgstr "Fadlan geli domain-ka martigelintan loogu talagalay, sida example.com."
 msgid "Domain"
 msgstr "Domain"
 
-#: includes/class-checkout-domain.php:258
+#: includes/class-checkout-domain.php:235
+msgid "Hosting site ID"
+msgstr "Aqoonsiga bogga martigelinta"
+
+#: includes/class-checkout-domain.php:262
 msgid "Choose domain"
 msgstr "Dooro domain"
 
@@ -117,12 +121,18 @@ msgstr "Muddadaadii tijaabada dib-u-iibiye way dhammaatay, markaa lama dari karo
 msgid "Client accounts come with the agency and reseller plans, and your plan does not include them. Choose an agency plan, or apply to resell, to add client accounts. Nothing has been created."
 msgstr "Koontooyinka macaamiil waxay la socdaan qorshayaasha wakaalad iyo dib-u-iibiye, qorshe gaaguna kuma jiraan. Dooro qorshe wakaalad, ama codso inaad dib-u-iibiso, si aad ugu darto koontooyinka macaamiil. Waxba lama abuurin."
 
-#: includes/class-client.php:208
+#. translators: 1: hosting package (plan) name, 2: sites it holds now, 3: sites it can hold.
+#: includes/class-client.php:214
+#, php-format
+msgid "%1$s has no free site slots: it holds %2$d of %3$d sites. Choose another package, or add a site slot to this one."
+msgstr "%1$s ma laha boosaska bogga ee bilaashka ah: wuxuu hayaa %2$d ka mid ah %3$d goobaha. Dooro xirmo kale, ama ku dar booska bogga tan."
+
+#: includes/class-client.php:220
 msgid "This needs a paid reseller plan. Your trial includes the reseller panel, branding and one client account. Choose a reseller plan under Billing."
 msgstr "Tani waxay u baahan tahay qorshe dib-u-iibiye oo lacag ah. Tijaabadaadu waxay ka kooban tahay muraayadda dib-u-iibiyaha, sumadaynta iyo hal koonto oo macaamiil ah. Ka dooro qorshe dib-u-iibiye qeybta Biilasha."
 
 #. translators: %d: HTTP status code returned by the hosting API.
-#: includes/class-client.php:289
+#: includes/class-client.php:301
 #, php-format
 msgid "The hosting platform answered with status %d."
 msgstr "Madasha martigelintu waxay ku jawaabtay xaaladda %d."

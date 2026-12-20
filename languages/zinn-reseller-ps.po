@@ -59,7 +59,11 @@ msgstr "مهرباني وکړئ هغه ډومین دننه کړئ چې دا کو
 msgid "Domain"
 msgstr "ډومین"
 
-#: includes/class-checkout-domain.php:258
+#: includes/class-checkout-domain.php:235
+msgid "Hosting site ID"
+msgstr "د کوربه توب د سایټ پېژند"
+
+#: includes/class-checkout-domain.php:262
 msgid "Choose domain"
 msgstr "ډومین وټاکئ"
 
@@ -117,12 +121,18 @@ msgstr "ستاسو د بیا پلورونکي ازمایښتي موده پای �
 msgid "Client accounts come with the agency and reseller plans, and your plan does not include them. Choose an agency plan, or apply to resell, to add client accounts. Nothing has been created."
 msgstr "د پېرودونکي حسابونه د استازولۍ او بیا پلورونکي له پلانونو سره راځي، او ستاسو په پلان کې شامل نه دي. د پېرودونکي حسابونو اضافه کولو لپاره د استازولۍ پلان وټاکئ، یا د بیا پلورلو غوښتنه وکړئ. هیڅ نه دي جوړ شوي."
 
-#: includes/class-client.php:208
+#. translators: 1: hosting package (plan) name, 2: sites it holds now, 3: sites it can hold.
+#: includes/class-client.php:214
+#, php-format
+msgid "%1$s has no free site slots: it holds %2$d of %3$d sites. Choose another package, or add a site slot to this one."
+msgstr "%1$s د سایټ هیڅ خالي ځای نلري: دا له %3$d سایټونو څخه %2$d لري. بله بسته وټاکئ، یا دې ته د سایټ یو ځای ورزیات کړئ."
+
+#: includes/class-client.php:220
 msgid "This needs a paid reseller plan. Your trial includes the reseller panel, branding and one client account. Choose a reseller plan under Billing."
 msgstr "دا یو تادیه شوي د بیا پلورونکي پلان ته اړتیا لري. ستاسو په ازمایښت کې د بیا پلورونکي پینل، برانډینګ او د یوه پېرودونکي حساب شامل دي. د بلینګ لاندې د بیا پلورونکي پلان وټاکئ."
 
 #. translators: %d: HTTP status code returned by the hosting API.
-#: includes/class-client.php:289
+#: includes/class-client.php:301
 #, php-format
 msgid "The hosting platform answered with status %d."
 msgstr "د کوربه توب پلاتفورم د %d حالت سره ځواب ورکړ."

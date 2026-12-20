@@ -59,7 +59,11 @@ msgstr "ဤဟို့စ်တင်းအတွက် အသုံးပြ�
 msgid "Domain"
 msgstr "ဒိုမိန်း"
 
-#: includes/class-checkout-domain.php:258
+#: includes/class-checkout-domain.php:235
+msgid "Hosting site ID"
+msgstr "ဟို့စ်တင်းဆိုက် ID"
+
+#: includes/class-checkout-domain.php:262
 msgid "Choose domain"
 msgstr "ဒိုမိန်း ရွေးချယ်ပါ"
 
@@ -117,12 +121,18 @@ msgstr "သင်၏ ပြန်လည်ရောင်းချသူ စမ�
 msgid "Client accounts come with the agency and reseller plans, and your plan does not include them. Choose an agency plan, or apply to resell, to add client accounts. Nothing has been created."
 msgstr "သုံးစွဲသူ အကောင့်များသည် အေဂျင်စီ နှင့် ပြန်လည်ရောင်းချသူ အစီအစဉ်များတွင် ပါဝင်ပြီး၊ သင်၏ အစီအစဉ်တွင် ၎င်းတို့ မပါဝင်ပါ။ သုံးစွဲသူ အကောင့်များ ထည့်သွင်းရန် အေဂျင်စီ အစီအစဉ်တစ်ခုကို ရွေးချယ်ပါ သို့မဟုတ် ပြန်လည်ရောင်းချရန် လျှောက်ထားပါ။ မည်သည့်အရာမျှ ဖန်တီးထားခြင်း မရှိပါ။"
 
-#: includes/class-client.php:208
+#. translators: 1: hosting package (plan) name, 2: sites it holds now, 3: sites it can hold.
+#: includes/class-client.php:214
+#, php-format
+msgid "%1$s has no free site slots: it holds %2$d of %3$d sites. Choose another package, or add a site slot to this one."
+msgstr "%1$s တွင် လွတ်လပ်သော ဆိုက် နေရာများ မရှိပါ- ၎င်းတွင် ဝဘ်ဆိုက်များ %3$d ခုအနက် %2$d ခု ပါဝင်ပါသည်။ အခြား အစီအစဉ်တစ်ခုကို ရွေးချယ်ပါ၊ သို့မဟုတ် ဤတစ်ခုသို့ ဆိုက် နေရာတစ်ခု ထပ်ထည့်ပါ။"
+
+#: includes/class-client.php:220
 msgid "This needs a paid reseller plan. Your trial includes the reseller panel, branding and one client account. Choose a reseller plan under Billing."
 msgstr "ဤအရာအတွက် အခပေး ပြန်လည်ရောင်းချသူ အစီအစဉ် လိုအပ်ပါသည်။ သင်၏ အစမ်းသုံးကာလတွင် ပြန်လည်ရောင်းချသူ အကန့်၊ အမှတ်တံဆိပ်ပြုလုပ်ခြင်းနှင့် သုံးစွဲသူ အကောင့်တစ်ခု ပါဝင်သည်။ ငွေတောင်းခံလွှာ အောက်တွင် ပြန်လည်ရောင်းချသူ အစီအစဉ်တစ်ခုကို ရွေးချယ်ပါ။"
 
 #. translators: %d: HTTP status code returned by the hosting API.
-#: includes/class-client.php:289
+#: includes/class-client.php:301
 #, php-format
 msgid "The hosting platform answered with status %d."
 msgstr "ဟို့စ်တင်းပလက်ဖောင်းသည် အခြေအနေပြကုဒ် %d ဖြင့် တုံ့ပြန်ခဲ့သည်။"

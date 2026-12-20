@@ -59,7 +59,11 @@ msgstr "Ju lutemi, jepni domain-in për të cilin është kjo pritje, si për sh
 msgid "Domain"
 msgstr "Domain"
 
-#: includes/class-checkout-domain.php:258
+#: includes/class-checkout-domain.php:235
+msgid "Hosting site ID"
+msgstr "ID-ja e faqes së pritjes"
+
+#: includes/class-checkout-domain.php:262
 msgid "Choose domain"
 msgstr "Zgjidhni domain-in"
 
@@ -117,12 +121,18 @@ msgstr "Periudha juaj provuese e rishitësit ka përfunduar, prandaj nuk mund t�
 msgid "Client accounts come with the agency and reseller plans, and your plan does not include them. Choose an agency plan, or apply to resell, to add client accounts. Nothing has been created."
 msgstr "Llogaritë e klientëve vijnë me planet e agjencive dhe të rishitësve, dhe plani juaj nuk i përfshin ato. Zgjidhni një plan agjencie, ose aplikoni për të rishitur, që të shtoni llogari klientësh. Nuk u krijua asgjë."
 
-#: includes/class-client.php:208
+#. translators: 1: hosting package (plan) name, 2: sites it holds now, 3: sites it can hold.
+#: includes/class-client.php:214
+#, php-format
+msgid "%1$s has no free site slots: it holds %2$d of %3$d sites. Choose another package, or add a site slot to this one."
+msgstr "%1$s nuk ka vende të lira për faqe: mban %2$d nga %3$d faqe. Zgjidhni një paketë tjetër, ose shtoni një vend për faqe në këtë."
+
+#: includes/class-client.php:220
 msgid "This needs a paid reseller plan. Your trial includes the reseller panel, branding and one client account. Choose a reseller plan under Billing."
 msgstr "Kjo kërkon një plan të paguar rishitësi. Periudha juaj provë përfshin panelin e rishitësit, markimin dhe një llogari klienti. Zgjidhni një plan rishitësi nën Faturimi."
 
 #. translators: %d: HTTP status code returned by the hosting API.
-#: includes/class-client.php:289
+#: includes/class-client.php:301
 #, php-format
 msgid "The hosting platform answered with status %d."
 msgstr "Platforma e pritjes u përgjigj me statusin %d."

@@ -59,7 +59,11 @@ msgstr "このホスティングの対象となるドメインを入力してく
 msgid "Domain"
 msgstr "ドメイン"
 
-#: includes/class-checkout-domain.php:258
+#: includes/class-checkout-domain.php:235
+msgid "Hosting site ID"
+msgstr "ホスティングサイト ID"
+
+#: includes/class-checkout-domain.php:262
 msgid "Choose domain"
 msgstr "ドメインを選択"
 
@@ -117,12 +121,18 @@ msgstr "リセラーの試用期間が終了したため、新しいクライア
 msgid "Client accounts come with the agency and reseller plans, and your plan does not include them. Choose an agency plan, or apply to resell, to add client accounts. Nothing has been created."
 msgstr "クライアントアカウントは代理店およびリセラーのプランに含まれており、ご利用のプランには含まれていません。クライアントアカウントを追加するには、代理店プランを選択するか、リセラーへの登録を申請してください。何も作成されませんでした。"
 
-#: includes/class-client.php:208
+#. translators: 1: hosting package (plan) name, 2: sites it holds now, 3: sites it can hold.
+#: includes/class-client.php:214
+#, php-format
+msgid "%1$s has no free site slots: it holds %2$d of %3$d sites. Choose another package, or add a site slot to this one."
+msgstr "%1$s には空いているサイトスロットがありません: %3$d 個中 %2$d 個のサイトを保持しています。別のパッケージを選択するか、これにサイトスロットを追加してください。"
+
+#: includes/class-client.php:220
 msgid "This needs a paid reseller plan. Your trial includes the reseller panel, branding and one client account. Choose a reseller plan under Billing."
 msgstr "これには有料のリセラープランが必要です。トライアルにはリセラーパネル、ブランディング、および1つのクライアントアカウントが含まれています。「請求」でリセラープランを選択してください。"
 
 #. translators: %d: HTTP status code returned by the hosting API.
-#: includes/class-client.php:289
+#: includes/class-client.php:301
 #, php-format
 msgid "The hosting platform answered with status %d."
 msgstr "ホスティングプラットフォームからステータス %d が返されました。"
