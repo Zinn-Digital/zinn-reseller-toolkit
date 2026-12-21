@@ -435,252 +435,274 @@ msgstr "Αυτός ο λογαριασμός δεν έχει συνδεθεί α
 msgid "The hosting platform did not return a sign-in link."
 msgstr "Η πλατφόρμα φιλοξενίας δεν επέστρεψε σύνδεσμο σύνδεσης."
 
-#: includes/class-settings.php:123
+#: includes/class-settings.php:124
 #: includes/mcp/class-abilities.php:59
 msgid "Reseller Toolkit"
 msgstr "Εργαλειοθήκη μεταπωλητή"
 
-#: includes/class-settings.php:129
+#: includes/class-settings.php:130
 msgid "Account"
 msgstr "Λογαριασμός"
 
-#: includes/class-settings.php:133
+#: includes/class-settings.php:134
 msgid "Features"
 msgstr "Χαρακτηριστικά"
 
-#: includes/class-settings.php:137
+#: includes/class-settings.php:138
 msgid "Styling"
 msgstr "Στυλ"
 
-#: includes/class-settings.php:141
-#: includes/class-settings.php:159
+#: includes/class-settings.php:142
+#: includes/class-settings.php:160
 #: includes/mcp-kit/class-server.php:362
 msgid "AI agents (MCP)"
 msgstr "Πράκτορες τεχνητής νοημοσύνης (MCP)"
 
-#: includes/class-settings.php:160
+#: includes/class-settings.php:161
 #: includes/mcp-kit/class-server.php:371
 msgid "Allow AI agents (MCP)"
 msgstr "Να επιτρέπονται οι πράκτορες τεχνητής νοημοσύνης (MCP)"
 
-#: includes/class-settings.php:161
+#: includes/class-settings.php:162
 #: includes/mcp-kit/class-server.php:373
 msgid "Off: the tools below and their REST routes are not registered at all."
 msgstr "Ανενεργό: τα παρακάτω εργαλεία και οι διαδρομές REST τους δεν είναι καθόλου καταχωρημένα."
 
-#: includes/class-settings.php:180
+#: includes/class-settings.php:181
 msgid "Your Zinn Digital® reseller account"
 msgstr "Ο λογαριασμός μεταπωλητή σας στο Zinn Digital®"
 
-#: includes/class-settings.php:181
+#: includes/class-settings.php:182
 msgid "Create a reseller API key in your Zinn® dashboard under Developer → API keys, and paste it here."
 msgstr "Δημιουργήστε ένα κλειδί API μεταπωλητή στον πίνακα ελέγχου σας Zinn® στην ενότητα Προγραμματιστής → Κλειδιά API και επικολλήστε το εδώ."
 
-#: includes/class-settings.php:187
+#: includes/class-settings.php:188
 msgid "Reseller API key"
 msgstr "Κλειδί API μεταπωλητή"
 
-#: includes/class-settings.php:188
+#: includes/class-settings.php:189
 msgid "Held on this site only, and never included in an export or a diagnostics report."
 msgstr "Διατηρείται μόνο σε αυτόν τον ιστότοπο και δεν περιλαμβάνεται ποτέ σε εξαγωγή ή σε αναφορά διαγνωστικών."
 
-#: includes/class-settings.php:194
+#: includes/class-settings.php:196
+msgid "Webhook signing secret"
+msgstr "Μυστικό υπογραφής webhook"
+
+#. translators: %s: this shop's webhook address.
+#: includes/class-settings.php:198
+#, php-format
+msgid "To have suspensions, reactivations and deletions noted on the order that sold the site, add a webhook in your Zinn® dashboard with the address %s, and paste its signing secret here."
+msgstr "Για να σημειώνονται οι αναστολές, οι επανενεργοποιήσεις και οι διαγραφές στην παραγγελία που πούλησε τον ιστότοπο, προσθέστε ένα webhook στον πίνακα ελέγχου Zinn® σας με τη διεύθυνση %s, και επικολλήστε το μυστικό υπογραφής του εδώ."
+
+#: includes/class-settings.php:204
 msgid "Plan to provision"
 msgstr "Πλάνο προς παραχώρηση"
 
-#: includes/class-settings.php:195
+#: includes/class-settings.php:205
 msgid "The plan code new customers are put on. Leave blank to be asked each time."
 msgstr "Ο κωδικός πλάνου στον οποίο εντάσσονται οι νέοι πελάτες. Αφήστε το κενό για να ερωτάστε κάθε φορά."
 
-#: includes/class-settings.php:201
+#: includes/class-settings.php:211
 msgid "API address"
 msgstr "Διεύθυνση API"
 
-#: includes/class-settings.php:202
+#: includes/class-settings.php:212
 msgid "Leave this alone unless Zinn® support has asked you to change it."
 msgstr "Αφήστε το ως έχει, εκτός εάν η υποστήριξη της Zinn® σας έχει ζητήσει να το αλλάξετε."
 
-#: includes/class-settings.php:208
+#: includes/class-settings.php:218
 msgid "Control-panel address"
 msgstr "Διεύθυνση πίνακα ελέγχου"
 
-#: includes/class-settings.php:209
+#: includes/class-settings.php:219
 msgid "Where the “My hosting” link sends your customers."
 msgstr "Εκεί όπου ο σύνδεσμος «Η φιλοξενία μου» κατευθύνει τους πελάτες σας."
 
-#: includes/class-settings.php:225
+#: includes/class-settings.php:235
 msgid "Domain search"
 msgstr "Αναζήτηση domain"
 
-#: includes/class-settings.php:226
+#: includes/class-settings.php:236
 msgid "Provide the [zinn_domain_search] shortcode"
 msgstr "Δώστε το shortcode [zinn_domain_search]"
 
-#: includes/class-settings.php:227
+#: includes/class-settings.php:237
 msgid "Put the shortcode on any page to let visitors check a domain and buy it through you."
 msgstr "Τοποθετήστε το shortcode σε οποιαδήποτε σελίδα για να επιτρέψετε στους επισκέπτες να ελέγξουν ένα domain και να το αγοράσουν μέσω εσάς."
 
-#: includes/class-settings.php:233
+#: includes/class-settings.php:243
 msgid "Panel link"
 msgstr "Σύνδεσμος πίνακα"
 
-#: includes/class-settings.php:234
+#: includes/class-settings.php:244
 msgid "Show a “My hosting” link to signed-in customers"
 msgstr "Εμφάνιση συνδέσμου «Η φιλοξενία μου» σε συνδεδεμένους πελάτες"
 
-#: includes/class-settings.php:240
+#: includes/class-settings.php:250
 msgid "WooCommerce provisioning"
 msgstr "Παροχή WooCommerce"
 
-#: includes/class-settings.php:241
+#: includes/class-settings.php:251
 msgid "Provision hosting automatically when a WooCommerce order completes"
 msgstr "Αυτόματη παροχή φιλοξενίας όταν ολοκληρώνεται μια παραγγελία WooCommerce"
 
-#: includes/class-settings.php:242
+#: includes/class-settings.php:252
 msgid "Only takes effect on orders containing a product you have mapped to a Zinn® plan."
 msgstr "Ισχύει μόνο για παραγγελίες που περιέχουν ένα προϊόν το οποίο έχετε αντιστοιχίσει σε ένα πρόγραμμα Zinn®."
 
-#: includes/class-settings.php:258
+#: includes/class-settings.php:268
 msgid "Domain search appearance"
 msgstr "Εμφάνιση αναζήτησης τομέα"
 
-#: includes/class-settings.php:259
+#: includes/class-settings.php:269
 msgid "This widget renders inside your own theme. Pick a preset, or set your own colours — either way nothing is added to your pages that a visitor can see as ours."
 msgstr "Αυτό το widget εμφανίζεται μέσα στο δικό σας θέμα. Επιλέξτε μια προεπιλογή ή ορίστε τα δικά σας χρώματα — σε κάθε περίπτωση, δεν προστίθεται τίποτα στις σελίδες σας που ένας επισκέπτης θα μπορούσε να αναγνωρίσει ως δικό μας."
 
-#: includes/class-settings.php:267
+#: includes/class-settings.php:277
 msgid "Every class the widget uses is listed in the plugin’s readme, so a developer can override anything a preset does not cover."
 msgstr "Κάθε κλάση που χρησιμοποιεί το γραφικό στοιχείο παρατίθεται στο αρχείο readme του πρόσθετου, ώστε ένας προγραμματιστής να μπορεί να παρακάμψει οτιδήποτε δεν καλύπτει μια προεπιλογή."
 
-#: includes/class-settings.php:284
+#: includes/class-settings.php:294
 msgid "Follow my theme"
 msgstr "Ακολουθήστε το θέμα μου"
 
-#: includes/class-settings.php:300
+#: includes/class-settings.php:310
 msgid "Soft"
 msgstr "Μαλακό"
 
-#: includes/class-settings.php:316
+#: includes/class-settings.php:326
 msgid "High contrast"
 msgstr "Υψηλή αντίθεση"
 
-#: includes/class-settings.php:332
+#: includes/class-settings.php:342
 msgid "Compact"
 msgstr "Συμπαγές"
 
-#: includes/class-settings.php:351
+#: includes/class-settings.php:361
 msgid "Buy-link colour"
 msgstr "Χρώμα συνδέσμου αγοράς"
 
-#: includes/class-settings.php:355
+#: includes/class-settings.php:365
 msgid "“Available” colour"
 msgstr "Χρώμα για «Διαθέσιμο»"
 
-#: includes/class-settings.php:359
+#: includes/class-settings.php:369
 msgid "“Could not check” colour"
 msgstr "Χρώμα για «Δεν ήταν δυνατός ο έλεγχος»"
 
-#: includes/class-settings.php:363
+#: includes/class-settings.php:373
 msgid "Error colour"
 msgstr "Χρώμα σφάλματος"
 
-#: includes/class-settings.php:367
+#: includes/class-settings.php:377
 msgid "Corner rounding"
 msgstr "Στρογγυλοποίηση γωνιών"
 
-#: includes/class-settings.php:371
+#: includes/class-settings.php:381
 msgid "Space inside each row"
 msgstr "Διάστημα μέσα σε κάθε γραμμή"
 
-#: includes/class-settings.php:375
+#: includes/class-settings.php:385
 msgid "Text size"
 msgstr "Μέγεθος κειμένου"
 
-#: includes/class-settings.php:379
+#: includes/class-settings.php:389
 msgid "Domain-name weight"
 msgstr "Βαρύτητα ονόματος τομέα"
 
-#: includes/class-settings.php:400
+#: includes/class-settings.php:410
 msgid "No reseller API key yet."
 msgstr "Δεν υπάρχει κλειδί API μεταπωλητή ακόμα."
 
-#: includes/class-settings.php:401
+#: includes/class-settings.php:411
 msgid "Domain search already works without one, at the public prices. The panel link and WooCommerce provisioning need a key: create one in your Zinn® dashboard under Developer → API keys."
 msgstr "Η αναζήτηση τομέα λειτουργεί ήδη χωρίς κλειδί, στις δημόσιες τιμές. Ο σύνδεσμος του πίνακα και η παροχή WooCommerce χρειάζονται κλειδί: δημιουργήστε ένα στον πίνακα ελέγχου Zinn® σας στην ενότητα Developer → API keys."
 
-#: includes/class-settings.php:403
+#: includes/class-settings.php:413
 msgid "Open my Zinn® dashboard"
 msgstr "Ανοίξτε τον πίνακα ελέγχου Zinn® μου"
 
-#: includes/class-settings.php:421
+#: includes/class-settings.php:431
 msgid "A key is set, but nothing is switched on."
 msgstr "Έχει οριστεί ένα κλειδί, αλλά τίποτα δεν είναι ενεργοποιημένο."
 
-#: includes/class-settings.php:422
+#: includes/class-settings.php:432
 msgid "None of the three features is enabled, so this plugin is doing nothing on your site. Turn on what you need under Features."
 msgstr "Καμία από τις τρεις λειτουργίες δεν είναι ενεργοποιημένη, επομένως αυτό το πρόσθετο δεν κάνει τίποτα στον ιστότοπό σας. Ενεργοποιήστε ό,τι χρειάζεστε στην ενότητα «Λειτουργίες»."
 
-#: includes/class-settings.php:424
+#: includes/class-settings.php:434
 msgid "Open Features"
 msgstr "Άνοιγμα δυνατοτήτων"
 
 #. translators: %d: how many toolkit features are switched on.
-#: includes/class-settings.php:434
+#: includes/class-settings.php:444
 #, php-format
 msgid "Ready — %d feature switched on."
 msgid_plural "Ready — %d features switched on."
 msgstr[0] "Έτοιμο — %d δυνατότητα ενεργοποιήθηκε."
 msgstr[1] "Έτοιμο — %d λειτουργίες ενεργοποιήθηκαν."
 
-#: includes/class-settings.php:439
+#: includes/class-settings.php:449
 msgid "Selling from"
 msgstr "Πώληση από"
 
-#: includes/class-settings.php:473
+#: includes/class-settings.php:483
 msgid "Settings"
 msgstr "Ρυθμίσεις"
 
 #. translators: %s: the reseller programme status, e.g. "pending".
-#: includes/class-settings.php:567
+#: includes/class-settings.php:578
 #, php-format
 msgid "Your reseller programme is \"%s\", so it cannot sell yet. Check your Zinn® dashboard."
 msgstr "Το πρόγραμμα μεταπωλητή σας είναι «%s», επομένως δεν μπορεί ακόμη να πουλήσει. Ελέγξτε τον πίνακα ελέγχου σας στο Zinn®."
 
-#: includes/class-settings.php:574
+#: includes/class-settings.php:585
 msgid "You have no reseller plan yet, so your first order will be refused (\"This organization has no hosting plan\"). Choose a reseller plan in your Zinn® dashboard, then test again."
 msgstr "Δεν έχετε ακόμα πρόγραμμα μεταπωλητή, επομένως η πρώτη σας παραγγελία θα απορριφθεί («This organization has no hosting plan»). Επιλέξτε ένα πρόγραμμα μεταπωλητή στον πίνακα ελέγχου σας Zinn® και, στη συνέχεια, δοκιμάστε ξανά."
 
-#: includes/class-settings.php:577
+#: includes/class-settings.php:588
 msgid "The plugin's permission list (api-permissions.json) is missing, so the key's permissions could not be checked. Reinstall the plugin."
 msgstr "Η λίστα δικαιωμάτων του προσθέτου (api-permissions.json) λείπει, επομένως δεν ήταν δυνατός ο έλεγχος των δικαιωμάτων του κλειδιού. Επανεγκαταστήστε το πρόσθετο."
 
 #. translators: 1: how many permissions are missing, 2: their names, comma separated.
-#: includes/class-settings.php:584
+#: includes/class-settings.php:595
 #, php-format
 msgid "This API key is missing %1$d permission the plugin uses: %2$s. Create a key that has it in your Zinn® dashboard (Settings, API keys)."
 msgid_plural "This API key is missing %1$d permissions the plugin uses: %2$s. Create a key that has them in your Zinn® dashboard (Settings, API keys)."
 msgstr[0] "Αυτό το κλειδί API δεν διαθέτει %1$d άδεια που χρησιμοποιεί το πρόσθετο: %2$s. Δημιουργήστε ένα κλειδί που να τη διαθέτει στον πίνακα ελέγχου σας στο Zinn® (Ρυθμίσεις, Κλειδιά API)."
 msgstr[1] "Αυτό το κλειδί API στερείται %1$d δικαιωμάτων που χρησιμοποιεί το πρόσθετο: %2$s. Δημιουργήστε ένα κλειδί που τα διαθέτει στον πίνακα ελέγχου σας στο Zinn® (Ρυθμίσεις, Κλειδιά API)."
 
-#: includes/class-settings.php:613
+#: includes/class-settings.php:624
 msgid "No API key yet, so nothing is connected."
 msgstr "Δεν υπάρχει κλειδί API ακόμα, επομένως τίποτα δεν είναι συνδεδεμένο."
 
 #. translators: %s: error message returned by the hosting API.
-#: includes/class-settings.php:622
+#: includes/class-settings.php:633
 #, php-format
 msgid "Not connected: %s"
 msgstr "Δεν έχει συνδεθεί: %s"
 
-#: includes/class-settings.php:630
+#: includes/class-settings.php:641
 msgid "Connected, but orders will fail:"
 msgstr "Συνδέθηκε, αλλά οι παραγγελίες θα αποτύχουν:"
 
 #. translators: %s: the reseller programme status, e.g. "active".
-#: includes/class-settings.php:641
+#: includes/class-settings.php:652
 #, php-format
 msgid "Connected. Your reseller programme is %s, and this key has every permission the plugin uses."
 msgstr "Συνδέθηκε. Το πρόγραμμα μεταπωλητή σας είναι το %s και αυτό το κλειδί διαθέτει όλα τα δικαιώματα που χρησιμοποιεί το πρόσθετο."
+
+#. translators: 1: the site's domain, 2: its new status, e.g. "Suspended".
+#: includes/class-webhook-endpoint.php:181
+#, php-format
+msgid "Zinn® reports the hosting site %1$s is now: %2$s."
+msgstr "Zinn® αναφέρει ότι ο ιστότοπος φιλοξενίας %1$s είναι πλέον: %2$s."
+
+#. translators: 1: the site's domain, 2: its new status, 3: its status before, e.g. "Active".
+#: includes/class-webhook-endpoint.php:185
+#, php-format
+msgid "Zinn® reports the hosting site %1$s is now: %2$s (it was: %3$s)."
+msgstr "Zinn® αναφέρει ότι ο ιστότοπος φιλοξενίας %1$s είναι πλέον: %2$s (ήταν: %3$s)."
 
 #: includes/class-woocommerce-lifecycle.php:121
 msgid "Hosting suspended on Zinn®."

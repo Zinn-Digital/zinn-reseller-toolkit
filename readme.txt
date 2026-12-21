@@ -7,7 +7,7 @@ Tags: hosting, reseller, domains, woocommerce, api
 Requires at least: 6.6
 Tested up to: 7.2
 Requires PHP: 8.2
-Stable tag: 1.7.51
+Stable tag: 1.7.52
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -225,6 +225,9 @@ Yes. Settings are per site, and uninstalling clears them on every site in the ne
 3. A WooCommerce order: the Zinn® hosting panel shows what provisioning did, or why it did not.
 
 == Changelog ==
+
+= 1.7.52 =
+* The shop now hears from Zinn® when a site it sold is suspended, restricted, reactivated or deleted: add a webhook in your Zinn® dashboard with your shop's address (shown in the settings) and paste its signing secret, and each change is noted on the order that sold the site. Deliveries are checked against the secret, and an older event never overwrites a newer one.
 
 = 1.7.51 =
 * The readme now lists the domain-registration request (/v1/reseller/domain-orders) under External services: what is sent, when, and the registrant data passed on.

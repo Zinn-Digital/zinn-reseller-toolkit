@@ -28,6 +28,7 @@ class Settings {
 	private const DEFAULTS = array(
 		'api_base'             => 'https://api.zinndigital.com',
 		'api_key'              => '',
+		'webhook_secret'       => '',
 		'panel_base'           => 'https://app.zinndigital.com',
 		'enable_domain_search' => false,
 		'enable_panel_link'    => false,
@@ -186,6 +187,15 @@ class Settings {
 				'secret'      => true,
 				'label'       => __( 'Reseller API key', 'zinn-reseller' ),
 				'description' => __( 'Held on this site only, and never included in an export or a diagnostics report.', 'zinn-reseller' ),
+				'default'     => '',
+			),
+			array(
+				'key'         => 'webhook_secret',
+				'type'        => 'password',
+				'secret'      => true,
+				'label'       => __( 'Webhook signing secret', 'zinn-reseller' ),
+				/* translators: %s: this shop's webhook address. */
+				'description' => sprintf( __( 'To have suspensions, reactivations and deletions noted on the order that sold the site, add a webhook in your Zinn® dashboard with the address %s, and paste its signing secret here.', 'zinn-reseller' ), Webhook_Endpoint::url() ),
 				'default'     => '',
 			),
 			array(
@@ -492,6 +502,7 @@ class Settings {
 			'api_base'             => esc_url_raw( (string) ( $input['api_base'] ?? self::DEFAULTS['api_base'] ) ),
 			'panel_base'           => esc_url_raw( (string) ( $input['panel_base'] ?? self::DEFAULTS['panel_base'] ) ),
 			'api_key'              => trim( (string) ( $input['api_key'] ?? '' ) ),
+			'webhook_secret'       => trim( (string) ( $input['webhook_secret'] ?? '' ) ),
 			'plan_code'            => sanitize_text_field( (string) ( $input['plan_code'] ?? '' ) ),
 			'enable_domain_search' => ! empty( $input['enable_domain_search'] ),
 			'enable_panel_link'    => ! empty( $input['enable_panel_link'] ),

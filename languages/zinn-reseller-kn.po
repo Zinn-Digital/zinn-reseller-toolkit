@@ -435,252 +435,274 @@ msgstr "ಈ ಖಾತೆಯು ಇನ್ನೂ ಯಾವುದೇ ಹೋಸ್�
 msgid "The hosting platform did not return a sign-in link."
 msgstr "ಹೋಸ್ಟಿಂಗ್ ಪ್ಲಾಟ್‌ಫಾರ್ಮ್ ಸೈನ್-ಇನ್ ಲಿಂಕ್ ಅನ್ನು ಹಿಂತಿರುಗಿಸಲಿಲ್ಲ."
 
-#: includes/class-settings.php:123
+#: includes/class-settings.php:124
 #: includes/mcp/class-abilities.php:59
 msgid "Reseller Toolkit"
 msgstr "ರಿಸೆಲ್ಲರ್ ಟೂಲ್‌ಕಿಟ್"
 
-#: includes/class-settings.php:129
+#: includes/class-settings.php:130
 msgid "Account"
 msgstr "ಖಾತೆ"
 
-#: includes/class-settings.php:133
+#: includes/class-settings.php:134
 msgid "Features"
 msgstr "ವೈಶಿಷ್ಟ್ಯಗಳು"
 
-#: includes/class-settings.php:137
+#: includes/class-settings.php:138
 msgid "Styling"
 msgstr "ಶೈಲಿಗೊಳಿಸುವಿಕೆ"
 
-#: includes/class-settings.php:141
-#: includes/class-settings.php:159
+#: includes/class-settings.php:142
+#: includes/class-settings.php:160
 #: includes/mcp-kit/class-server.php:362
 msgid "AI agents (MCP)"
 msgstr "AI ಏಜೆಂಟ್‌ಗಳು (MCP)"
 
-#: includes/class-settings.php:160
+#: includes/class-settings.php:161
 #: includes/mcp-kit/class-server.php:371
 msgid "Allow AI agents (MCP)"
 msgstr "AI ಏಜೆಂಟ್‌ಗಳನ್ನು (MCP) ಅನುಮತಿಸಿ"
 
-#: includes/class-settings.php:161
+#: includes/class-settings.php:162
 #: includes/mcp-kit/class-server.php:373
 msgid "Off: the tools below and their REST routes are not registered at all."
 msgstr "ನಿಷ್ಕ್ರಿಯ: ಕೆಳಗಿನ ಪರಿಕರಗಳು ಮತ್ತು ಅವುಗಳ REST ಮಾರ್ಗಗಳು ಯಾವುದೇ ರೀತಿಯಲ್ಲಿ ನೋಂದಾಯಿಸಲ್ಪಟ್ಟಿಲ್ಲ."
 
-#: includes/class-settings.php:180
+#: includes/class-settings.php:181
 msgid "Your Zinn Digital® reseller account"
 msgstr "ನಿಮ್ಮ Zinn Digital® ಮರುಮಾರಾಟಗಾರರ ಖಾತೆ"
 
-#: includes/class-settings.php:181
+#: includes/class-settings.php:182
 msgid "Create a reseller API key in your Zinn® dashboard under Developer → API keys, and paste it here."
 msgstr "ನಿಮ್ಮ Zinn® ಡ್ಯಾಶ್‌ಬೋರ್ಡ್‌ನಲ್ಲಿ Developer → API keys ಅಡಿಯಲ್ಲಿ ಮರುಮಾರಾಟಗಾರರ API ಕೀಲಿಯನ್ನು ರಚಿಸಿ ಮತ್ತು ಅದನ್ನು ಇಲ್ಲಿ ಅಂಟಿಸಿ."
 
-#: includes/class-settings.php:187
+#: includes/class-settings.php:188
 msgid "Reseller API key"
 msgstr "ರಿಸೆಲ್ಲರ್ API ಕೀ"
 
-#: includes/class-settings.php:188
+#: includes/class-settings.php:189
 msgid "Held on this site only, and never included in an export or a diagnostics report."
 msgstr "ಈ ಸೈಟ್‌ನಲ್ಲಿ ಮಾತ್ರ ಇರಿಸಲಾಗುತ್ತದೆ, ಮತ್ತು ರಫ್ತು ಅಥವಾ ರೋಗನಿರ್ಣಯ ವರದಿಯಲ್ಲಿ ಎಂದಿಗೂ ಸೇರಿಸಲಾಗುವುದಿಲ್ಲ."
 
-#: includes/class-settings.php:194
+#: includes/class-settings.php:196
+msgid "Webhook signing secret"
+msgstr "ವೆಬ್‌ಹುಕ್ ಸಹಿ ರಹಸ್ಯ"
+
+#. translators: %s: this shop's webhook address.
+#: includes/class-settings.php:198
+#, php-format
+msgid "To have suspensions, reactivations and deletions noted on the order that sold the site, add a webhook in your Zinn® dashboard with the address %s, and paste its signing secret here."
+msgstr "ಸೈಟ್ ಅನ್ನು ಮಾರಾಟ ಮಾಡಿದ ಆದೇಶದಲ್ಲಿ ನಿಲಂಬನೆಗಳು, ಮರುಸಕ್ರಿಯಗೊಳಿಸುವಿಕೆಗಳು ಮತ್ತು ಅಳಿಸುವಿಕೆಗಳನ್ನು ದಾಖಲಿಸಲು, ನಿಮ್ಮ Zinn® ಡ್ಯಾಶ್‌ಬೋರ್ಡ್‌ನಲ್ಲಿ %s ವಿಳಾಸದೊಂದಿಗೆ ಒಂದು ವೆಬ್‌ಹುಕ್ ಸೇರಿಸಿ, ಮತ್ತು ಅದರ ಸಹಿ ರಹಸ್ಯವನ್ನು ಇಲ್ಲಿ ಅಂಟಿಸಿ."
+
+#: includes/class-settings.php:204
 msgid "Plan to provision"
 msgstr "ಒದಗಿಸಬೇಕಾದ ಯೋಜನೆ"
 
-#: includes/class-settings.php:195
+#: includes/class-settings.php:205
 msgid "The plan code new customers are put on. Leave blank to be asked each time."
 msgstr "ಹೊಸ ಗ್ರಾಹಕರನ್ನು ಸೇರಿಸಲಾಗುವ ಯೋಜನೆ ಕೋಡ್. ಪ್ರತಿ ಬಾರಿಯೂ ಕೇಳಲ್ಪಡಲು ಖಾಲಿ ಬಿಡಿ."
 
-#: includes/class-settings.php:201
+#: includes/class-settings.php:211
 msgid "API address"
 msgstr "API ವಿಳಾಸ"
 
-#: includes/class-settings.php:202
+#: includes/class-settings.php:212
 msgid "Leave this alone unless Zinn® support has asked you to change it."
 msgstr "Zinn® ಬೆಂಬಲ ತಂಡವು ಇದನ್ನು ಬದಲಾಯಿಸಲು ನಿಮಗೆ ಕೇಳದ ಹೊರತು ಇದನ್ನು ಹಾಗೆಯೇ ಬಿಡಿ."
 
-#: includes/class-settings.php:208
+#: includes/class-settings.php:218
 msgid "Control-panel address"
 msgstr "ನಿಯಂತ್ರಣ ಫಲಕದ ವಿಳಾಸ"
 
-#: includes/class-settings.php:209
+#: includes/class-settings.php:219
 msgid "Where the “My hosting” link sends your customers."
 msgstr "\"ನನ್ನ ಹೋಸ್ಟಿಂಗ್\" ಲಿಂಕ್ ನಿಮ್ಮ ಗ್ರಾಹಕರನ್ನು ಎಲ್ಲಿಗೆ ಕಳುಹಿಸುತ್ತದೆ ಎಂಬುದು."
 
-#: includes/class-settings.php:225
+#: includes/class-settings.php:235
 msgid "Domain search"
 msgstr "ಡೊಮೇನ್ ಹುಡುಕಾಟ"
 
-#: includes/class-settings.php:226
+#: includes/class-settings.php:236
 msgid "Provide the [zinn_domain_search] shortcode"
 msgstr "[zinn_domain_search] ಶಾರ್ಟ್‌ಕೋಡ್ ಒದಗಿಸಿ"
 
-#: includes/class-settings.php:227
+#: includes/class-settings.php:237
 msgid "Put the shortcode on any page to let visitors check a domain and buy it through you."
 msgstr "ಸಂದರ್ಶಕರು ಡೊಮೇನ್ ಅನ್ನು ಪರಿಶೀಲಿಸಲು ಮತ್ತು ನಿಮ್ಮ ಮೂಲಕ ಅದನ್ನು ಖರೀದಿಸಲು ಅನುಮತಿಸಲು ಯಾವುದೇ ಪುಟದಲ್ಲಿ ಶಾರ್ಟ್‌ಕೋಡ್ ಅನ್ನು ಇರಿಸಿ."
 
-#: includes/class-settings.php:233
+#: includes/class-settings.php:243
 msgid "Panel link"
 msgstr "ಪ್ಯಾನೆಲ್ ಲಿಂಕ್"
 
-#: includes/class-settings.php:234
+#: includes/class-settings.php:244
 msgid "Show a “My hosting” link to signed-in customers"
 msgstr "ಸೈನ್-ಇನ್ ಆಗಿರುವ ಗ್ರಾಹಕರಿಗೆ \"ನನ್ನ ಹೋಸ್ಟಿಂಗ್\" ಲಿಂಕ್ ತೋರಿಸಿ"
 
-#: includes/class-settings.php:240
+#: includes/class-settings.php:250
 msgid "WooCommerce provisioning"
 msgstr "WooCommerce ಒದಗಿಸುವಿಕೆ"
 
-#: includes/class-settings.php:241
+#: includes/class-settings.php:251
 msgid "Provision hosting automatically when a WooCommerce order completes"
 msgstr "WooCommerce ಆರ್ಡರ್ ಪೂರ್ಣಗೊಂಡಾಗ ಹೋಸ್ಟಿಂಗ್ ಅನ್ನು ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಒದಗಿಸಿ"
 
-#: includes/class-settings.php:242
+#: includes/class-settings.php:252
 msgid "Only takes effect on orders containing a product you have mapped to a Zinn® plan."
 msgstr "ನೀವು Zinn® ಪ್ಲಾನ್‌ಗೆ ಮ್ಯಾಪ್ ಮಾಡಿದ ಉತ್ಪನ್ನವನ್ನು ಹೊಂದಿರುವ ಆರ್ಡರ್‌ಗಳ ಮೇಲೆ ಮಾತ್ರ ಇದು ಅನ್ವಯಿಸುತ್ತದೆ."
 
-#: includes/class-settings.php:258
+#: includes/class-settings.php:268
 msgid "Domain search appearance"
 msgstr "ಡೊಮೇನ್ ಹುಡುಕಾಟದ ನೋಟ"
 
-#: includes/class-settings.php:259
+#: includes/class-settings.php:269
 msgid "This widget renders inside your own theme. Pick a preset, or set your own colours — either way nothing is added to your pages that a visitor can see as ours."
 msgstr "ಈ ವಿಜೆಟ್ ನಿಮ್ಮ ಸ್ವಂತ ಥೀಮ್‌ನಲ್ಲಿ ಪ್ರದರ್ಶನಗೊಳ್ಳುತ್ತದೆ. ಪೂರ್ವನಿಗದಿತವನ್ನು ಆರಿಸಿ, ಅಥವಾ ನಿಮ್ಮ ಸ್ವಂತ ಬಣ್ಣಗಳನ್ನು ಹೊಂದಿಸಿ — ಯಾವುದೇ ರೀತಿಯಲ್ಲಿ ಸಂದರ್ಶಕರು ನಮ್ಮದು ಎಂದು ಗುರುತಿಸಬಹುದಾದ ಯಾವುದನ್ನೂ ನಿಮ್ಮ ಪುಟಗಳಿಗೆ ಸೇರಿಸಲಾಗುವುದಿಲ್ಲ."
 
-#: includes/class-settings.php:267
+#: includes/class-settings.php:277
 msgid "Every class the widget uses is listed in the plugin’s readme, so a developer can override anything a preset does not cover."
 msgstr "ವಿಜೆಟ್ ಬಳಸುವ ಪ್ರತಿಯೊಂದು ಕ್ಲಾಸ್ ಅನ್ನು ಪ್ಲಗಿನ್‌ನ readme ನಲ್ಲಿ ಪಟ್ಟಿ ಮಾಡಲಾಗಿದೆ, ಆದ್ದರಿಂದ ಮೊದಲೇ ಹೊಂದಿಸಲಾದ ಸೆಟ್ಟಿಂಗ್ ಒಳಗೊಳ್ಳದ ಯಾವುದೇ ಅಂಶವನ್ನು ಡೆವಲಪರ್ ಅತಿಕ್ರಮಿಸಬಹುದು."
 
-#: includes/class-settings.php:284
+#: includes/class-settings.php:294
 msgid "Follow my theme"
 msgstr "ನನ್ನ ಥೀಮ್ ಅನ್ನು ಅನುಸರಿಸಿ"
 
-#: includes/class-settings.php:300
+#: includes/class-settings.php:310
 msgid "Soft"
 msgstr "ಮೃದು"
 
-#: includes/class-settings.php:316
+#: includes/class-settings.php:326
 msgid "High contrast"
 msgstr "ಹೆಚ್ಚಿನ ಕಾಂಟ್ರಾಸ್ಟ್"
 
-#: includes/class-settings.php:332
+#: includes/class-settings.php:342
 msgid "Compact"
 msgstr "ಕಾಂಪ್ಯಾಕ್ಟ್"
 
-#: includes/class-settings.php:351
+#: includes/class-settings.php:361
 msgid "Buy-link colour"
 msgstr "ಖರೀದಿ ಲಿಂಕ್ ಬಣ್ಣ"
 
-#: includes/class-settings.php:355
+#: includes/class-settings.php:365
 msgid "“Available” colour"
 msgstr "\"ಲಭ್ಯವಿದೆ\" ಬಣ್ಣ"
 
-#: includes/class-settings.php:359
+#: includes/class-settings.php:369
 msgid "“Could not check” colour"
 msgstr "\"ಪರಿಶೀಲಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ\" ಬಣ್ಣ"
 
-#: includes/class-settings.php:363
+#: includes/class-settings.php:373
 msgid "Error colour"
 msgstr "ದೋಷದ ಬಣ್ಣ"
 
-#: includes/class-settings.php:367
+#: includes/class-settings.php:377
 msgid "Corner rounding"
 msgstr "ಮೂಲೆ ದುಂಡಾಗಿಸುವಿಕೆ"
 
-#: includes/class-settings.php:371
+#: includes/class-settings.php:381
 msgid "Space inside each row"
 msgstr "ಪ್ರತಿಯೊಂದು ಅಡ್ಡಸಾಲಿನ ಒಳಗಿನ ಜಾಗ"
 
-#: includes/class-settings.php:375
+#: includes/class-settings.php:385
 msgid "Text size"
 msgstr "ಪಠ್ಯದ ಗಾತ್ರ"
 
-#: includes/class-settings.php:379
+#: includes/class-settings.php:389
 msgid "Domain-name weight"
 msgstr "ಡೊಮೇನ್ ಹೆಸರಿನ ತೂಕ"
 
-#: includes/class-settings.php:400
+#: includes/class-settings.php:410
 msgid "No reseller API key yet."
 msgstr "ಇನ್ನೂ ಯಾವುದೇ ಮರುಮಾರಾಟಗಾರರ API ಕೀ ಇಲ್ಲ."
 
-#: includes/class-settings.php:401
+#: includes/class-settings.php:411
 msgid "Domain search already works without one, at the public prices. The panel link and WooCommerce provisioning need a key: create one in your Zinn® dashboard under Developer → API keys."
 msgstr "ಡೊಮೇನ್ ಹುಡುಕಾಟವು ಈಗಾಗಲೇ ಒಂದಿಲ್ಲದೆಯೇ, ಸಾರ್ವಜನಿಕ ಬೆಲೆಗಳಲ್ಲಿ ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತದೆ. ಪ್ಯಾನೆಲ್ ಲಿಂಕ್ ಮತ್ತು WooCommerce ಪ್ರಾವಿಷನಿಂಗ್‌ಗೆ ಕೀ ಅಗತ್ಯವಿದೆ: ನಿಮ್ಮ Zinn® ಡ್ಯಾಶ್‌ಬೋರ್ಡ್‌ನಲ್ಲಿ Developer → API keys ಅಡಿಯಲ್ಲಿ ಒಂದನ್ನು ರಚಿಸಿ."
 
-#: includes/class-settings.php:403
+#: includes/class-settings.php:413
 msgid "Open my Zinn® dashboard"
 msgstr "ನನ್ನ Zinn® ಡ್ಯಾಶ್‌ಬೋರ್ಡ್ ತೆರೆಯಿರಿ"
 
-#: includes/class-settings.php:421
+#: includes/class-settings.php:431
 msgid "A key is set, but nothing is switched on."
 msgstr "ಕೀಲಿಯನ್ನು ಹೊಂದಿಸಲಾಗಿದೆ, ಆದರೆ ಯಾವುದನ್ನೂ ಆನ್ ಮಾಡಲಾಗಿಲ್ಲ."
 
-#: includes/class-settings.php:422
+#: includes/class-settings.php:432
 msgid "None of the three features is enabled, so this plugin is doing nothing on your site. Turn on what you need under Features."
 msgstr "ಮೂರು ವೈಶಿಷ್ಟ್ಯಗಳಲ್ಲಿ ಯಾವುದನ್ನೂ ಸಕ್ರಿಯಗೊಳಿಸಲಾಗಿಲ್ಲ, ಆದ್ದರಿಂದ ಈ ಪ್ಲಗಿನ್ ನಿಮ್ಮ ಸೈಟ್‌ನಲ್ಲಿ ಏನನ್ನೂ ಮಾಡುತ್ತಿಲ್ಲ. ವೈಶಿಷ್ಟ್ಯಗಳ ಅಡಿಯಲ್ಲಿ ನಿಮಗೆ ಬೇಕಾದುದನ್ನು ಆನ್ ಮಾಡಿ."
 
-#: includes/class-settings.php:424
+#: includes/class-settings.php:434
 msgid "Open Features"
 msgstr "ವೈಶಿಷ್ಟ್ಯಗಳನ್ನು ತೆರೆಯಿರಿ"
 
 #. translators: %d: how many toolkit features are switched on.
-#: includes/class-settings.php:434
+#: includes/class-settings.php:444
 #, php-format
 msgid "Ready — %d feature switched on."
 msgid_plural "Ready — %d features switched on."
 msgstr[0] "ಸಿದ್ಧವಾಗಿದೆ — %d ವೈಶಿಷ್ಟ್ಯವನ್ನು ಆನ್ ಮಾಡಲಾಗಿದೆ."
 msgstr[1] "ಸಿದ್ಧವಾಗಿದೆ — %d ವೈಶಿಷ್ಟ್ಯಗಳನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಲಾಗಿದೆ."
 
-#: includes/class-settings.php:439
+#: includes/class-settings.php:449
 msgid "Selling from"
 msgstr "ಮಾರಾಟದ ಮೂಲ"
 
-#: includes/class-settings.php:473
+#: includes/class-settings.php:483
 msgid "Settings"
 msgstr "ಸಂಯೋಜನೆಗಳು"
 
 #. translators: %s: the reseller programme status, e.g. "pending".
-#: includes/class-settings.php:567
+#: includes/class-settings.php:578
 #, php-format
 msgid "Your reseller programme is \"%s\", so it cannot sell yet. Check your Zinn® dashboard."
 msgstr "ನಿಮ್ಮ ರಿಸೆಲ್ಲರ್ ಪ್ರೋಗ್ರಾಂ \"%s\" ಆಗಿದೆ, ಆದ್ದರಿಂದ ಇದು ಇನ್ನೂ ಮಾರಾಟ ಮಾಡಲು ಸಾಧ್ಯವಿಲ್ಲ. ನಿಮ್ಮ Zinn® ಡ್ಯಾಶ್‌ಬೋರ್ಡ್ ಪರಿಶೀಲಿಸಿ."
 
-#: includes/class-settings.php:574
+#: includes/class-settings.php:585
 msgid "You have no reseller plan yet, so your first order will be refused (\"This organization has no hosting plan\"). Choose a reseller plan in your Zinn® dashboard, then test again."
 msgstr "ನೀವು ಇನ್ನೂ ಯಾವುದೇ ರಿಸೆಲ್ಲರ್ ಯೋಜನೆಯನ್ನು ಹೊಂದಿಲ್ಲ, ಆದ್ದರಿಂದ ನಿಮ್ಮ ಮೊದಲ ಆರ್ಡರ್ ತಿರಸ್ಕರಿಸಲ್ಪಡುತ್ತದೆ (\"This organization has no hosting plan\"). ನಿಮ್ಮ Zinn® ಡ್ಯಾಶ್‌ಬೋರ್ಡ್‌ನಲ್ಲಿ ರಿಸೆಲ್ಲರ್ ಯೋಜನೆಯನ್ನು ಆಯ್ಕೆಮಾಡಿ, ನಂತರ ಮತ್ತೊಮ್ಮೆ ಪರೀಕ್ಷಿಸಿ."
 
-#: includes/class-settings.php:577
+#: includes/class-settings.php:588
 msgid "The plugin's permission list (api-permissions.json) is missing, so the key's permissions could not be checked. Reinstall the plugin."
 msgstr "ಪ್ಲಗಿನ್‌ನ ಅನುಮತಿಗಳ ಪಟ್ಟಿ (api-permissions.json) ಕಾಣೆಯಾಗಿದೆ, ಆದ್ದರಿಂದ ಕೀಲಿಯ ಅನುಮತಿಗಳನ್ನು ಪರಿಶೀಲಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ. ಪ್ಲಗಿನ್ ಅನ್ನು ಮರುಸ್ಥಾಪಿಸಿ."
 
 #. translators: 1: how many permissions are missing, 2: their names, comma separated.
-#: includes/class-settings.php:584
+#: includes/class-settings.php:595
 #, php-format
 msgid "This API key is missing %1$d permission the plugin uses: %2$s. Create a key that has it in your Zinn® dashboard (Settings, API keys)."
 msgid_plural "This API key is missing %1$d permissions the plugin uses: %2$s. Create a key that has them in your Zinn® dashboard (Settings, API keys)."
 msgstr[0] "ಈ API ಕೀಯು ಪ್ಲಗಿನ್ ಬಳಸುವ %1$d ಅನುಮತಿಯನ್ನು ಹೊಂದಿಲ್ಲ: %2$s. ನಿಮ್ಮ Zinn® ಡ್ಯಾಶ್‌ಬೋರ್ಡ್‌ನಲ್ಲಿ (ಸೆಟ್ಟಿಂಗ್‌ಗಳು, API ಕೀಗಳು) ಅದನ್ನು ಹೊಂದಿರುವ ಕೀಯನ್ನು ರಚಿಸಿ."
 msgstr[1] "ಈ API ಕೀ ಪ್ಲಗಿನ್ ಬಳಸುವ %1$d ಅನುಮತಿಗಳನ್ನು ಹೊಂದಿಲ್ಲ: %2$s. ನಿಮ್ಮ Zinn® ಡ್ಯಾಶ್‌ಬೋರ್ಡ್‌ನಲ್ಲಿ (ಸೆಟ್ಟಿಂಗ್‌ಗಳು, API ಕೀಗಳು) ಅವುಗಳನ್ನು ಹೊಂದಿರುವ ಕೀಯನ್ನು ರಚಿಸಿ."
 
-#: includes/class-settings.php:613
+#: includes/class-settings.php:624
 msgid "No API key yet, so nothing is connected."
 msgstr "ಇನ್ನೂ ಯಾವುದೇ API ಕೀ ಇಲ್ಲ, ಆದ್ದರಿಂದ ಯಾವುದೂ ಸಂಪರ್ಕಗೊಂಡಿಲ್ಲ."
 
 #. translators: %s: error message returned by the hosting API.
-#: includes/class-settings.php:622
+#: includes/class-settings.php:633
 #, php-format
 msgid "Not connected: %s"
 msgstr "ಸಂಪರ್ಕಗೊಂಡಿಲ್ಲ: %s"
 
-#: includes/class-settings.php:630
+#: includes/class-settings.php:641
 msgid "Connected, but orders will fail:"
 msgstr "ಸಂಪರ್ಕಗೊಂಡಿದೆ, ಆದರೆ ಆರ್ಡರ್‌ಗಳು ವಿಫಲಗೊಳ್ಳುತ್ತವೆ:"
 
 #. translators: %s: the reseller programme status, e.g. "active".
-#: includes/class-settings.php:641
+#: includes/class-settings.php:652
 #, php-format
 msgid "Connected. Your reseller programme is %s, and this key has every permission the plugin uses."
 msgstr "ಸಂಪರ್ಕಗೊಂಡಿದೆ. ನಿಮ್ಮ ರಿಸೆಲ್ಲರ್ ಪ್ರೋಗ್ರಾಂ %s ಆಗಿದೆ, ಮತ್ತು ಈ ಕೀಲಿಯು ಪ್ಲಗಿನ್ ಬಳಸುವ ಪ್ರತಿಯೊಂದು ಅನುಮತಿಯನ್ನು ಹೊಂದಿದೆ."
+
+#. translators: 1: the site's domain, 2: its new status, e.g. "Suspended".
+#: includes/class-webhook-endpoint.php:181
+#, php-format
+msgid "Zinn® reports the hosting site %1$s is now: %2$s."
+msgstr "Zinn® ಹೋಸ್ಟಿಂಗ್ ಸೈಟ್ %1$s ಈಗ ಇದೆ ಎಂದು ವರದಿ ಮಾಡುತ್ತದೆ: %2$s."
+
+#. translators: 1: the site's domain, 2: its new status, 3: its status before, e.g. "Active".
+#: includes/class-webhook-endpoint.php:185
+#, php-format
+msgid "Zinn® reports the hosting site %1$s is now: %2$s (it was: %3$s)."
+msgstr "Zinn® ಹೋಸ್ಟಿಂಗ್ ಸೈಟ್ %1$s ಈಗ: %2$s ಎಂದು ವರದಿ ಮಾಡುತ್ತದೆ (ಅದು: %3$s ಆಗಿತ್ತು)."
 
 #: includes/class-woocommerce-lifecycle.php:121
 msgid "Hosting suspended on Zinn®."

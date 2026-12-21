@@ -436,197 +436,207 @@ msgstr "Ovaj račun još nije povezan s uslugom hostinga."
 msgid "The hosting platform did not return a sign-in link."
 msgstr "Platforma za smještaj web-stranica nije vratila poveznicu za prijavu."
 
-#: includes/class-settings.php:123
+#: includes/class-settings.php:124
 #: includes/mcp/class-abilities.php:59
 msgid "Reseller Toolkit"
 msgstr "Alati za preprodavače"
 
-#: includes/class-settings.php:129
+#: includes/class-settings.php:130
 msgid "Account"
 msgstr "Račun"
 
-#: includes/class-settings.php:133
+#: includes/class-settings.php:134
 msgid "Features"
 msgstr "Značajke"
 
-#: includes/class-settings.php:137
+#: includes/class-settings.php:138
 msgid "Styling"
 msgstr "Stiliziranje"
 
-#: includes/class-settings.php:141
-#: includes/class-settings.php:159
+#: includes/class-settings.php:142
+#: includes/class-settings.php:160
 #: includes/mcp-kit/class-server.php:362
 msgid "AI agents (MCP)"
 msgstr "AI agenti (MCP)"
 
-#: includes/class-settings.php:160
+#: includes/class-settings.php:161
 #: includes/mcp-kit/class-server.php:371
 msgid "Allow AI agents (MCP)"
 msgstr "Dozvoli AI agente (MCP)"
 
-#: includes/class-settings.php:161
+#: includes/class-settings.php:162
 #: includes/mcp-kit/class-server.php:373
 msgid "Off: the tools below and their REST routes are not registered at all."
 msgstr "Isključeno: alati u nastavku i njihove REST rute uopće nisu registrirani."
 
-#: includes/class-settings.php:180
+#: includes/class-settings.php:181
 msgid "Your Zinn Digital® reseller account"
 msgstr "Vaš Zinn Digital® preprodavački račun"
 
-#: includes/class-settings.php:181
+#: includes/class-settings.php:182
 msgid "Create a reseller API key in your Zinn® dashboard under Developer → API keys, and paste it here."
 msgstr "Stvorite API ključ preprodavača na svojoj nadzornoj ploči Zinn® pod Razvojni programer → API ključevi i zalijepite ga ovdje."
 
-#: includes/class-settings.php:187
+#: includes/class-settings.php:188
 msgid "Reseller API key"
 msgstr "API ključ preprodavača"
 
-#: includes/class-settings.php:188
+#: includes/class-settings.php:189
 msgid "Held on this site only, and never included in an export or a diagnostics report."
 msgstr "Pohranjeno samo na ovom web-mjestu i nikada nije uključeno u izvoz ili dijagnostički izvještaj."
 
-#: includes/class-settings.php:194
+#: includes/class-settings.php:196
+msgid "Webhook signing secret"
+msgstr "Tajna za potpisivanje webhooka"
+
+#. translators: %s: this shop's webhook address.
+#: includes/class-settings.php:198
+#, php-format
+msgid "To have suspensions, reactivations and deletions noted on the order that sold the site, add a webhook in your Zinn® dashboard with the address %s, and paste its signing secret here."
+msgstr "Kako bi se suspenzije, reaktivacije i brisanja zabilježili na narudžbi koja je prodala web-mjesto, dodajte webhook u vašoj Zinn® nadzornoj ploči s adresom %s i zalijepite njegov tajni ključ za potpisivanje ovdje."
+
+#: includes/class-settings.php:204
 msgid "Plan to provision"
 msgstr "Paket za dodjelu"
 
-#: includes/class-settings.php:195
+#: includes/class-settings.php:205
 msgid "The plan code new customers are put on. Leave blank to be asked each time."
 msgstr "Kod plana na koji se dodjeljuju novi korisnici. Ostavite prazno ako želite da vas se svaki put pita."
 
-#: includes/class-settings.php:201
+#: includes/class-settings.php:211
 msgid "API address"
 msgstr "API adresa"
 
-#: includes/class-settings.php:202
+#: includes/class-settings.php:212
 msgid "Leave this alone unless Zinn® support has asked you to change it."
 msgstr "Ostavite ovo kako jest, osim ako vam podrška za Zinn® nije zatražila da to promijenite."
 
-#: includes/class-settings.php:208
+#: includes/class-settings.php:218
 msgid "Control-panel address"
 msgstr "Adresa upravljačke ploče"
 
-#: includes/class-settings.php:209
+#: includes/class-settings.php:219
 msgid "Where the “My hosting” link sends your customers."
 msgstr "Kamo poveznica „Moj smještaj” šalje vaše klijente."
 
-#: includes/class-settings.php:225
+#: includes/class-settings.php:235
 msgid "Domain search"
 msgstr "Pretraživanje domena"
 
-#: includes/class-settings.php:226
+#: includes/class-settings.php:236
 msgid "Provide the [zinn_domain_search] shortcode"
 msgstr "Navedite kratki kôd [zinn_domain_search]"
 
-#: includes/class-settings.php:227
+#: includes/class-settings.php:237
 msgid "Put the shortcode on any page to let visitors check a domain and buy it through you."
 msgstr "Postavite kratki kôd na bilo koju stranicu kako biste posjetiteljima omogućili provjeru domene i njezinu kupnju putem vas."
 
-#: includes/class-settings.php:233
+#: includes/class-settings.php:243
 msgid "Panel link"
 msgstr "Poveznica ploče"
 
-#: includes/class-settings.php:234
+#: includes/class-settings.php:244
 msgid "Show a “My hosting” link to signed-in customers"
 msgstr "Prikaži poveznicu „Moj hosting” prijavljenim korisnicima"
 
-#: includes/class-settings.php:240
+#: includes/class-settings.php:250
 msgid "WooCommerce provisioning"
 msgstr "Pružanje usluge WooCommerce"
 
-#: includes/class-settings.php:241
+#: includes/class-settings.php:251
 msgid "Provision hosting automatically when a WooCommerce order completes"
 msgstr "Automatski dodijelite hosting kada se narudžba u WooCommerceu dovrši"
 
-#: includes/class-settings.php:242
+#: includes/class-settings.php:252
 msgid "Only takes effect on orders containing a product you have mapped to a Zinn® plan."
 msgstr "Primjenjuje se samo na narudžbe koje sadrže proizvod koji ste mapirali na Zinn® paket."
 
-#: includes/class-settings.php:258
+#: includes/class-settings.php:268
 msgid "Domain search appearance"
 msgstr "Izgled pretraživanja domene"
 
-#: includes/class-settings.php:259
+#: includes/class-settings.php:269
 msgid "This widget renders inside your own theme. Pick a preset, or set your own colours — either way nothing is added to your pages that a visitor can see as ours."
 msgstr "Ovaj se widget prikazuje unutar vaše vlastite teme. Odaberite predložak ili postavite vlastite boje — u svakom slučaju na vaše se stranice ne dodaje ništa što bi posjetitelj mogao prepoznati kao naše."
 
-#: includes/class-settings.php:267
+#: includes/class-settings.php:277
 msgid "Every class the widget uses is listed in the plugin’s readme, so a developer can override anything a preset does not cover."
 msgstr "Svaka klasa koju widget koristi navedena je u datoteci readme dodatka, tako da razvojni programer može nadjačati sve što unaprijed postavljena postavka ne pokriva."
 
-#: includes/class-settings.php:284
+#: includes/class-settings.php:294
 msgid "Follow my theme"
 msgstr "Pratite moju temu"
 
-#: includes/class-settings.php:300
+#: includes/class-settings.php:310
 msgid "Soft"
 msgstr "Meko"
 
-#: includes/class-settings.php:316
+#: includes/class-settings.php:326
 msgid "High contrast"
 msgstr "Visoki kontrast"
 
-#: includes/class-settings.php:332
+#: includes/class-settings.php:342
 msgid "Compact"
 msgstr "Kompaktno"
 
-#: includes/class-settings.php:351
+#: includes/class-settings.php:361
 msgid "Buy-link colour"
 msgstr "Boja poveznice za kupnju"
 
-#: includes/class-settings.php:355
+#: includes/class-settings.php:365
 msgid "“Available” colour"
 msgstr "Boja za „Dostupno”"
 
-#: includes/class-settings.php:359
+#: includes/class-settings.php:369
 msgid "“Could not check” colour"
 msgstr "Boja za „Nije uspjela provjera”"
 
-#: includes/class-settings.php:363
+#: includes/class-settings.php:373
 msgid "Error colour"
 msgstr "Boja pogreške"
 
-#: includes/class-settings.php:367
+#: includes/class-settings.php:377
 msgid "Corner rounding"
 msgstr "Zaobljenje kuteva"
 
-#: includes/class-settings.php:371
+#: includes/class-settings.php:381
 msgid "Space inside each row"
 msgstr "Razmak unutar svakog retka"
 
-#: includes/class-settings.php:375
+#: includes/class-settings.php:385
 msgid "Text size"
 msgstr "Veličina teksta"
 
-#: includes/class-settings.php:379
+#: includes/class-settings.php:389
 msgid "Domain-name weight"
 msgstr "Težina naziva domene"
 
-#: includes/class-settings.php:400
+#: includes/class-settings.php:410
 msgid "No reseller API key yet."
 msgstr "Još nema API ključa za preprodavača."
 
-#: includes/class-settings.php:401
+#: includes/class-settings.php:411
 msgid "Domain search already works without one, at the public prices. The panel link and WooCommerce provisioning need a key: create one in your Zinn® dashboard under Developer → API keys."
 msgstr "Pretraživanje domena već radi bez ključa, po javnim cijenama. Poveznica na upravljačku ploču i omogućavanje za WooCommerce zahtijevaju ključ: izradite ga na svojoj Zinn® nadzornoj ploči pod Developer → API keys."
 
-#: includes/class-settings.php:403
+#: includes/class-settings.php:413
 msgid "Open my Zinn® dashboard"
 msgstr "Otvorite moju Zinn® upravljačku ploču"
 
-#: includes/class-settings.php:421
+#: includes/class-settings.php:431
 msgid "A key is set, but nothing is switched on."
 msgstr "Ključ je postavljen, ali ništa nije uključeno."
 
-#: includes/class-settings.php:422
+#: includes/class-settings.php:432
 msgid "None of the three features is enabled, so this plugin is doing nothing on your site. Turn on what you need under Features."
 msgstr "Nijedna od triju značajki nije omogućena, pa ovaj priključak ne radi ništa na vašem web-mjestu. Uključite ono što vam je potrebno pod Značajke."
 
-#: includes/class-settings.php:424
+#: includes/class-settings.php:434
 msgid "Open Features"
 msgstr "Otvori značajke"
 
 #. translators: %d: how many toolkit features are switched on.
-#: includes/class-settings.php:434
+#: includes/class-settings.php:444
 #, php-format
 msgid "Ready — %d feature switched on."
 msgid_plural "Ready — %d features switched on."
@@ -634,30 +644,30 @@ msgstr[0] "Spremno — %d značajka uključena."
 msgstr[1] "Spremno — %d značajke uključene."
 msgstr[2] "Spremno — %d značajki uključeno."
 
-#: includes/class-settings.php:439
+#: includes/class-settings.php:449
 msgid "Selling from"
 msgstr "Prodaja od"
 
-#: includes/class-settings.php:473
+#: includes/class-settings.php:483
 msgid "Settings"
 msgstr "Postavke"
 
 #. translators: %s: the reseller programme status, e.g. "pending".
-#: includes/class-settings.php:567
+#: includes/class-settings.php:578
 #, php-format
 msgid "Your reseller programme is \"%s\", so it cannot sell yet. Check your Zinn® dashboard."
 msgstr "Vaš program za preprodavača je „%s”, stoga još ne može prodavati. Provjerite svoju Zinn® nadzornu ploču."
 
-#: includes/class-settings.php:574
+#: includes/class-settings.php:585
 msgid "You have no reseller plan yet, so your first order will be refused (\"This organization has no hosting plan\"). Choose a reseller plan in your Zinn® dashboard, then test again."
 msgstr "Još nemate paket preprodavača, stoga će vaša prva narudžba biti odbijena („This organization has no hosting plan”). Odaberite paket preprodavača na svojoj Zinn® nadzornoj ploči, a zatim pokušajte ponovno."
 
-#: includes/class-settings.php:577
+#: includes/class-settings.php:588
 msgid "The plugin's permission list (api-permissions.json) is missing, so the key's permissions could not be checked. Reinstall the plugin."
 msgstr "Popis dopuštenja priključka (api-permissions.json) nedostaje, pa se dopuštenja ključa nisu mogla provjeriti. Ponovno instalirajte priključak."
 
 #. translators: 1: how many permissions are missing, 2: their names, comma separated.
-#: includes/class-settings.php:584
+#: includes/class-settings.php:595
 #, php-format
 msgid "This API key is missing %1$d permission the plugin uses: %2$s. Create a key that has it in your Zinn® dashboard (Settings, API keys)."
 msgid_plural "This API key is missing %1$d permissions the plugin uses: %2$s. Create a key that has them in your Zinn® dashboard (Settings, API keys)."
@@ -665,25 +675,37 @@ msgstr[0] "Ovome API ključu nedostaje %1$d dozvola koju priključak koristi: %2
 msgstr[1] "Ovom API ključu nedostaje %1$d dozvola koje priključak koristi: %2$s. Stvorite ključ koji ih ima na svojoj Zinn® nadzornoj ploči (Postavke, API ključevi)."
 msgstr[2] "Ovom API ključu nedostaje %1$d dozvola koje priključak koristi: %2$s. Izradite ključ koji ih ima na svojoj Zinn® nadzornoj ploči (Postavke, API ključevi)."
 
-#: includes/class-settings.php:613
+#: includes/class-settings.php:624
 msgid "No API key yet, so nothing is connected."
 msgstr "Još nema API ključa, pa ništa nije povezano."
 
 #. translators: %s: error message returned by the hosting API.
-#: includes/class-settings.php:622
+#: includes/class-settings.php:633
 #, php-format
 msgid "Not connected: %s"
 msgstr "Nije povezano: %s"
 
-#: includes/class-settings.php:630
+#: includes/class-settings.php:641
 msgid "Connected, but orders will fail:"
 msgstr "Povezano, ali narudžbe neće uspjeti:"
 
 #. translators: %s: the reseller programme status, e.g. "active".
-#: includes/class-settings.php:641
+#: includes/class-settings.php:652
 #, php-format
 msgid "Connected. Your reseller programme is %s, and this key has every permission the plugin uses."
 msgstr "Povezano. Vaš program za preprodavača je %s, a ovaj ključ ima sve dozvole koje priključak koristi."
+
+#. translators: 1: the site's domain, 2: its new status, e.g. "Suspended".
+#: includes/class-webhook-endpoint.php:181
+#, php-format
+msgid "Zinn® reports the hosting site %1$s is now: %2$s."
+msgstr "Zinn® izvještava da je hosting web-mjesto %1$s sada: %2$s."
+
+#. translators: 1: the site's domain, 2: its new status, 3: its status before, e.g. "Active".
+#: includes/class-webhook-endpoint.php:185
+#, php-format
+msgid "Zinn® reports the hosting site %1$s is now: %2$s (it was: %3$s)."
+msgstr "Zinn® izvješćuje da je hosting web-mjesto %1$s sada: %2$s (bilo je: %3$s)."
 
 #: includes/class-woocommerce-lifecycle.php:121
 msgid "Hosting suspended on Zinn®."

@@ -435,252 +435,274 @@ msgstr "Ин ҳисоб ҳанӯз ба ягон хидмати хостинг �
 msgid "The hosting platform did not return a sign-in link."
 msgstr "Платформаи мизбон пайванди вурудро барнагардонид."
 
-#: includes/class-settings.php:123
+#: includes/class-settings.php:124
 #: includes/mcp/class-abilities.php:59
 msgid "Reseller Toolkit"
 msgstr "Маҷмӯи абзорҳои реселлер"
 
-#: includes/class-settings.php:129
+#: includes/class-settings.php:130
 msgid "Account"
 msgstr "Ҳисоб"
 
-#: includes/class-settings.php:133
+#: includes/class-settings.php:134
 msgid "Features"
 msgstr "Хусусиятҳо"
 
-#: includes/class-settings.php:137
+#: includes/class-settings.php:138
 msgid "Styling"
 msgstr "Ороишдиҳӣ"
 
-#: includes/class-settings.php:141
-#: includes/class-settings.php:159
+#: includes/class-settings.php:142
+#: includes/class-settings.php:160
 #: includes/mcp-kit/class-server.php:362
 msgid "AI agents (MCP)"
 msgstr "Агентҳои зеҳни сунъӣ (MCP)"
 
-#: includes/class-settings.php:160
+#: includes/class-settings.php:161
 #: includes/mcp-kit/class-server.php:371
 msgid "Allow AI agents (MCP)"
 msgstr "Иҷозат додан ба агентҳои зеҳни сунъӣ (MCP)"
 
-#: includes/class-settings.php:161
+#: includes/class-settings.php:162
 #: includes/mcp-kit/class-server.php:373
 msgid "Off: the tools below and their REST routes are not registered at all."
 msgstr "Хомӯш: абзорҳои дар поён овардашуда ва масирҳои REST-и онҳо умуман сабт нашудаанд."
 
-#: includes/class-settings.php:180
+#: includes/class-settings.php:181
 msgid "Your Zinn Digital® reseller account"
 msgstr "Ҳисоби фурӯшандаи Zinn Digital®-и шумо"
 
-#: includes/class-settings.php:181
+#: includes/class-settings.php:182
 msgid "Create a reseller API key in your Zinn® dashboard under Developer → API keys, and paste it here."
 msgstr "Дар панели идораи Zinn®-и худ дар бахши Барономасоз → Калидҳои API калиди API-и фурӯшандаро созед ва онро дар ин ҷо гузоред."
 
-#: includes/class-settings.php:187
+#: includes/class-settings.php:188
 msgid "Reseller API key"
 msgstr "Калиди API-и реселлер"
 
-#: includes/class-settings.php:188
+#: includes/class-settings.php:189
 msgid "Held on this site only, and never included in an export or a diagnostics report."
 msgstr "Танҳо дар ин сомона нигоҳ дошта мешавад ва ҳеҷ гоҳ ба содирот ё гузориши ташхисӣ дохил карда намешавад."
 
-#: includes/class-settings.php:194
+#: includes/class-settings.php:196
+msgid "Webhook signing secret"
+msgstr "Сирри имзои вебҳук"
+
+#. translators: %s: this shop's webhook address.
+#: includes/class-settings.php:198
+#, php-format
+msgid "To have suspensions, reactivations and deletions noted on the order that sold the site, add a webhook in your Zinn® dashboard with the address %s, and paste its signing secret here."
+msgstr "Барои он ки боздоштҳо, аз нав фаъолсозиҳо ва несткуниҳо дар фармоише, ки сомонаро фурӯхтааст, қайд карда шаванд, вебҳуке дар лавҳаи идоракунии Zinn®-и шумо бо суроғаи %s илова кунед ва сирри имзои онро дар ин ҷо гузоред."
+
+#: includes/class-settings.php:204
 msgid "Plan to provision"
 msgstr "Нақша барои омодасозӣ"
 
-#: includes/class-settings.php:195
+#: includes/class-settings.php:205
 msgid "The plan code new customers are put on. Leave blank to be asked each time."
 msgstr "Рамзи нақшае, ки муштариёни нав ба он дохил карда мешаванд. Барои он ки ҳар дафъа аз Шумо пурсида шавад, холӣ гузоред."
 
-#: includes/class-settings.php:201
+#: includes/class-settings.php:211
 msgid "API address"
 msgstr "Нишонии API"
 
-#: includes/class-settings.php:202
+#: includes/class-settings.php:212
 msgid "Leave this alone unless Zinn® support has asked you to change it."
 msgstr "Инро бетағйир гузоред, магар ин ки дастгирии Zinn® аз шумо тағйир додани онро хоҳиш накарда бошад."
 
-#: includes/class-settings.php:208
+#: includes/class-settings.php:218
 msgid "Control-panel address"
 msgstr "Нишонии панели идоракунӣ"
 
-#: includes/class-settings.php:209
+#: includes/class-settings.php:219
 msgid "Where the “My hosting” link sends your customers."
 msgstr "Ҷое, ки пайванди «Хостинги ман» мизоҷони шуморо равона мекунад."
 
-#: includes/class-settings.php:225
+#: includes/class-settings.php:235
 msgid "Domain search"
 msgstr "Ҷустуҷӯи домен"
 
-#: includes/class-settings.php:226
+#: includes/class-settings.php:236
 msgid "Provide the [zinn_domain_search] shortcode"
 msgstr "Шорткоди [zinn_domain_search]-ро ворид кунед"
 
-#: includes/class-settings.php:227
+#: includes/class-settings.php:237
 msgid "Put the shortcode on any page to let visitors check a domain and buy it through you."
 msgstr "Шорткодро дар дилхоҳ саҳифа ҷойгир кунед, то меҳмонон тавонанд домейнро санҷанд ва онро тавассути шумо харанд."
 
-#: includes/class-settings.php:233
+#: includes/class-settings.php:243
 msgid "Panel link"
 msgstr "Пайванди панел"
 
-#: includes/class-settings.php:234
+#: includes/class-settings.php:244
 msgid "Show a “My hosting” link to signed-in customers"
 msgstr "Ба муштариёни воридшуда пайванди «Хостинги ман»-ро нишон диҳед"
 
-#: includes/class-settings.php:240
+#: includes/class-settings.php:250
 msgid "WooCommerce provisioning"
 msgstr "Омодасозии WooCommerce"
 
-#: includes/class-settings.php:241
+#: includes/class-settings.php:251
 msgid "Provision hosting automatically when a WooCommerce order completes"
 msgstr "Ҳангоми анҷом ёфтани фармоиши WooCommerce хостингро ба таври худкор омода созед"
 
-#: includes/class-settings.php:242
+#: includes/class-settings.php:252
 msgid "Only takes effect on orders containing a product you have mapped to a Zinn® plan."
 msgstr "Танҳо барои фармоишҳое амал мекунад, ки дорои маҳсулоти ба нақшаи Zinn® пайвасткардаи шумо мебошанд."
 
-#: includes/class-settings.php:258
+#: includes/class-settings.php:268
 msgid "Domain search appearance"
 msgstr "Намуди зоҳирии ҷустуҷӯи домен"
 
-#: includes/class-settings.php:259
+#: includes/class-settings.php:269
 msgid "This widget renders inside your own theme. Pick a preset, or set your own colours — either way nothing is added to your pages that a visitor can see as ours."
 msgstr "Ин виҷет дар дохили мавзӯи худи шумо намоиш дода мешавад. Танзимоти пешакиро интихоб кунед ё рангҳои худро муайян созед — дар ҳар сурат, ба саҳифаҳои шумо чизе илова карда намешавад, ки меҳмон онро ҳамчун моли мо бинад."
 
-#: includes/class-settings.php:267
+#: includes/class-settings.php:277
 msgid "Every class the widget uses is listed in the plugin’s readme, so a developer can override anything a preset does not cover."
 msgstr "Ҳар як синфе, ки видҷет истифода мебарад, дар файли readme-и плагин номбар шудааст, бинобар ин таҳиягар метавонад ҳар чизеро, ки танзимоти пешакӣ фаро намегирад, аз нав таъйин кунад."
 
-#: includes/class-settings.php:284
+#: includes/class-settings.php:294
 msgid "Follow my theme"
 msgstr "Мавзӯи маро риоя кунед"
 
-#: includes/class-settings.php:300
+#: includes/class-settings.php:310
 msgid "Soft"
 msgstr "Мулоим"
 
-#: includes/class-settings.php:316
+#: includes/class-settings.php:326
 msgid "High contrast"
 msgstr "Контрасти баланд"
 
-#: includes/class-settings.php:332
+#: includes/class-settings.php:342
 msgid "Compact"
 msgstr "Фишурда"
 
-#: includes/class-settings.php:351
+#: includes/class-settings.php:361
 msgid "Buy-link colour"
 msgstr "Ранги пайванди харид"
 
-#: includes/class-settings.php:355
+#: includes/class-settings.php:365
 msgid "“Available” colour"
 msgstr "Ранги «Дастрас»"
 
-#: includes/class-settings.php:359
+#: includes/class-settings.php:369
 msgid "“Could not check” colour"
 msgstr "Ранги «Санҷидан имконнопазир буд»"
 
-#: includes/class-settings.php:363
+#: includes/class-settings.php:373
 msgid "Error colour"
 msgstr "Ранги хатогӣ"
 
-#: includes/class-settings.php:367
+#: includes/class-settings.php:377
 msgid "Corner rounding"
 msgstr "Давракунии кунҷҳо"
 
-#: includes/class-settings.php:371
+#: includes/class-settings.php:381
 msgid "Space inside each row"
 msgstr "Фосила дар дохили ҳар як сатр"
 
-#: includes/class-settings.php:375
+#: includes/class-settings.php:385
 msgid "Text size"
 msgstr "Андозаи матн"
 
-#: includes/class-settings.php:379
+#: includes/class-settings.php:389
 msgid "Domain-name weight"
 msgstr "Вазни номи домен"
 
-#: includes/class-settings.php:400
+#: includes/class-settings.php:410
 msgid "No reseller API key yet."
 msgstr "Ҳанӯз калиди API-и фурӯшанда нест."
 
-#: includes/class-settings.php:401
+#: includes/class-settings.php:411
 msgid "Domain search already works without one, at the public prices. The panel link and WooCommerce provisioning need a key: create one in your Zinn® dashboard under Developer → API keys."
 msgstr "Ҷустуҷӯи домен аллакай бе он, бо нархҳои оммавӣ кор мекунад. Пайванди панел ва таъминоти WooCommerce ба калид ниёз доранд: дар панели идораи Zinn®-и худ дар зери Бахши барномасоз → Калидҳои API яке созед."
 
-#: includes/class-settings.php:403
+#: includes/class-settings.php:413
 msgid "Open my Zinn® dashboard"
 msgstr "Панели идораи Zinn®-и маро кушоед"
 
-#: includes/class-settings.php:421
+#: includes/class-settings.php:431
 msgid "A key is set, but nothing is switched on."
 msgstr "Калид муқаррар шудааст, вале чизе фаъол нагардидааст."
 
-#: includes/class-settings.php:422
+#: includes/class-settings.php:432
 msgid "None of the three features is enabled, so this plugin is doing nothing on your site. Turn on what you need under Features."
 msgstr "Ҳеҷ яке аз се хусусият фаъол нест, бинобар ин ин плагин дар сомонаи шумо коре намекунад. Он чизеро, ки лозим доред, дар зери «Хусусиятҳо» фаъол кунед."
 
-#: includes/class-settings.php:424
+#: includes/class-settings.php:434
 msgid "Open Features"
 msgstr "Кушодани имкониятҳо"
 
 #. translators: %d: how many toolkit features are switched on.
-#: includes/class-settings.php:434
+#: includes/class-settings.php:444
 #, php-format
 msgid "Ready — %d feature switched on."
 msgid_plural "Ready — %d features switched on."
 msgstr[0] "Тайёр — %d имконият фаъол карда шуд."
 msgstr[1] "Омода — %d имконият фаъол карда шуд."
 
-#: includes/class-settings.php:439
+#: includes/class-settings.php:449
 msgid "Selling from"
 msgstr "Фурӯш аз"
 
-#: includes/class-settings.php:473
+#: includes/class-settings.php:483
 msgid "Settings"
 msgstr "Танзимот"
 
 #. translators: %s: the reseller programme status, e.g. "pending".
-#: includes/class-settings.php:567
+#: includes/class-settings.php:578
 #, php-format
 msgid "Your reseller programme is \"%s\", so it cannot sell yet. Check your Zinn® dashboard."
 msgstr "Барномаи бозфурӯшандаи шумо «%s» мебошад, бинобар ин он ҳоло наметавонад фурӯшад. Лавҳаи идоракунии Zinn®-и худро санҷед."
 
-#: includes/class-settings.php:574
+#: includes/class-settings.php:585
 msgid "You have no reseller plan yet, so your first order will be refused (\"This organization has no hosting plan\"). Choose a reseller plan in your Zinn® dashboard, then test again."
 msgstr "Шумо то ҳол тарофаи бозфурӯшанда надоред, бинобар ин фармоиши аввалини шумо рад карда мешавад («Ин созмон тарофаи хостинг надорад»). Дар лавҳаи идоракунии Zinn®-и худ тарофаи бозфурӯшандаро интихоб кунед, сипас дубора санҷед."
 
-#: includes/class-settings.php:577
+#: includes/class-settings.php:588
 msgid "The plugin's permission list (api-permissions.json) is missing, so the key's permissions could not be checked. Reinstall the plugin."
 msgstr "Рӯйхати иҷозатҳои плагин (api-permissions.json) мавҷуд нест, бинобар ин иҷозатҳои калидро санҷидан имконнопазир буд. Плагинро аз нав насб кунед."
 
 #. translators: 1: how many permissions are missing, 2: their names, comma separated.
-#: includes/class-settings.php:584
+#: includes/class-settings.php:595
 #, php-format
 msgid "This API key is missing %1$d permission the plugin uses: %2$s. Create a key that has it in your Zinn® dashboard (Settings, API keys)."
 msgid_plural "This API key is missing %1$d permissions the plugin uses: %2$s. Create a key that has them in your Zinn® dashboard (Settings, API keys)."
 msgstr[0] "Дар ин калиди API %1$d иҷозате, ки плагин истифода мебарад, намерасад: %2$s. Дар лавҳаи идоракунии Zinn®-и худ (Танзимот, Калидҳои API) калидеро созед, ки онро дорад."
 msgstr[1] "Дар ин калиди API %1$d иҷозатҳое, ки плагин истифода мебарад, намерасанд: %2$s. Калидеро, ки дорои инҳо мебошад, дар лавҳаи идоракунии Zinn®-и худ (Танзимот, Калидҳои API) созед."
 
-#: includes/class-settings.php:613
+#: includes/class-settings.php:624
 msgid "No API key yet, so nothing is connected."
 msgstr "Ҳанӯз калиди API нест, бинобар ин чизе пайваст нашудааст."
 
 #. translators: %s: error message returned by the hosting API.
-#: includes/class-settings.php:622
+#: includes/class-settings.php:633
 #, php-format
 msgid "Not connected: %s"
 msgstr "Пайваст нашудааст: %s"
 
-#: includes/class-settings.php:630
+#: includes/class-settings.php:641
 msgid "Connected, but orders will fail:"
 msgstr "Пайваст шуд, аммо фармоишҳо қатъ мегарданд:"
 
 #. translators: %s: the reseller programme status, e.g. "active".
-#: includes/class-settings.php:641
+#: includes/class-settings.php:652
 #, php-format
 msgid "Connected. Your reseller programme is %s, and this key has every permission the plugin uses."
 msgstr "Пайваст шуд. Барномаи бозфурӯшандаи шумо %s мебошад ва ин калид ҳамаи иҷозатҳоеро, ки плагин истифода мебарад, дорад."
+
+#. translators: 1: the site's domain, 2: its new status, e.g. "Suspended".
+#: includes/class-webhook-endpoint.php:181
+#, php-format
+msgid "Zinn® reports the hosting site %1$s is now: %2$s."
+msgstr "Zinn® хабар медиҳад, ки сомонаи хостинг %1$s ҳоло: %2$s."
+
+#. translators: 1: the site's domain, 2: its new status, 3: its status before, e.g. "Active".
+#: includes/class-webhook-endpoint.php:185
+#, php-format
+msgid "Zinn® reports the hosting site %1$s is now: %2$s (it was: %3$s)."
+msgstr "Zinn® хабар медиҳад, ки сомонаи хостинг %1$s ҳоло: %2$s аст (он: %3$s буд)."
 
 #: includes/class-woocommerce-lifecycle.php:121
 msgid "Hosting suspended on Zinn®."

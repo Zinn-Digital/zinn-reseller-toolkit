@@ -434,250 +434,272 @@ msgstr "ဤအကောင့်သည် ဟိုစတင်းဝန်ဆ�
 msgid "The hosting platform did not return a sign-in link."
 msgstr "ဟိုးစတင်း ပလက်ဖောင်းမှ အကောင့်ဝင်ရန် လင့်ခ်တစ်ခု ပြန်မပို့ခဲ့ပါ။"
 
-#: includes/class-settings.php:123
+#: includes/class-settings.php:124
 #: includes/mcp/class-abilities.php:59
 msgid "Reseller Toolkit"
 msgstr "ပြန်လည်ရောင်းချသူ ကိရိယာအစုံ"
 
-#: includes/class-settings.php:129
+#: includes/class-settings.php:130
 msgid "Account"
 msgstr "အကောင့်"
 
-#: includes/class-settings.php:133
+#: includes/class-settings.php:134
 msgid "Features"
 msgstr "လုပ်ဆောင်ချက်များ"
 
-#: includes/class-settings.php:137
+#: includes/class-settings.php:138
 msgid "Styling"
 msgstr "စတိုင်ပုံစံပြုလုပ်ခြင်း"
 
-#: includes/class-settings.php:141
-#: includes/class-settings.php:159
+#: includes/class-settings.php:142
+#: includes/class-settings.php:160
 #: includes/mcp-kit/class-server.php:362
 msgid "AI agents (MCP)"
 msgstr "AI အေဂျင့်များ (MCP)"
 
-#: includes/class-settings.php:160
+#: includes/class-settings.php:161
 #: includes/mcp-kit/class-server.php:371
 msgid "Allow AI agents (MCP)"
 msgstr "AI အေးဂျင့်များ (MCP) ကို ခွင့်ပြုရန်"
 
-#: includes/class-settings.php:161
+#: includes/class-settings.php:162
 #: includes/mcp-kit/class-server.php:373
 msgid "Off: the tools below and their REST routes are not registered at all."
 msgstr "ပိတ်ထားသည်- အောက်ပါ ကိရိယာများနှင့် ၎င်းတို့၏ REST လမ်းကြောင်းများကို မှတ်ပုံတင်ထားခြင်း လုံးဝ မရှိပါ။"
 
-#: includes/class-settings.php:180
+#: includes/class-settings.php:181
 msgid "Your Zinn Digital® reseller account"
 msgstr "သင်၏ Zinn Digital® ပြန်လည်ရောင်းချသူအကောင့်"
 
-#: includes/class-settings.php:181
+#: includes/class-settings.php:182
 msgid "Create a reseller API key in your Zinn® dashboard under Developer → API keys, and paste it here."
 msgstr "သင့် Zinn® ဒက်ရှ်ဘုတ်ရှိ Developer → API keys အောက်တွင် ပြန်လည်ရောင်းချသူ API သော့တစ်ခု ဖန်တီးပြီး ၎င်းကို ဤနေရာတွင် ကူးထည့်ပါ။"
 
-#: includes/class-settings.php:187
+#: includes/class-settings.php:188
 msgid "Reseller API key"
 msgstr "ပြန်လည်ရောင်းချသူ API သော့"
 
-#: includes/class-settings.php:188
+#: includes/class-settings.php:189
 msgid "Held on this site only, and never included in an export or a diagnostics report."
 msgstr "ဤဆိုက်တွင်သာ ထိန်းသိမ်းထားပြီး ထုတ်ယူမှု သို့မဟုတ် ရောဂါရှာဖွေရေး အစီရင်ခံစာတွင် ဘယ်သောအခါမျှ ထည့်သွင်းမည်မဟုတ်ပါ။"
 
-#: includes/class-settings.php:194
+#: includes/class-settings.php:196
+msgid "Webhook signing secret"
+msgstr "ဝဘ်ဟွတ်ခ် လက်မှတ်ထိုး လျှို့ဝှက်ချက်"
+
+#. translators: %s: this shop's webhook address.
+#: includes/class-settings.php:198
+#, php-format
+msgid "To have suspensions, reactivations and deletions noted on the order that sold the site, add a webhook in your Zinn® dashboard with the address %s, and paste its signing secret here."
+msgstr "ဆိုက်ကို ရောင်းချခဲ့သော အော်ဒါပေါ်တွင် ရပ်ဆိုင်းမှုများ၊ ပြန်လည်ဖွင့်လှစ်မှုများနှင့် ဖျက်သိမ်းမှုများကို မှတ်သားနိုင်ရန်၊ သင့် Zinn® ဒက်ရှ်ဘုတ်တွင် လိပ်စာ %s ဖြင့် ဝဘ်ဟွတ်ခ်တစ်ခု ထည့်ပြီး ၎င်း၏ လက်မှတ်ရေးထိုးလျှို့ဝှက်ချက်ကို ဤနေရာတွင် ကူးထည့်ပါ။"
+
+#: includes/class-settings.php:204
 msgid "Plan to provision"
 msgstr "ပြင်ဆင်သတ်မှတ်ရမည့် အစီအစဉ်"
 
-#: includes/class-settings.php:195
+#: includes/class-settings.php:205
 msgid "The plan code new customers are put on. Leave blank to be asked each time."
 msgstr "ဖောက်သည်အသစ်များအား သတ်မှတ်ပေးမည့် အစီအစဉ်ကုဒ်။ အကြိမ်တိုင်း မေးမြန်းစေလိုပါက အလွတ်ထားခဲ့ပါ။"
 
-#: includes/class-settings.php:201
+#: includes/class-settings.php:211
 msgid "API address"
 msgstr "API လိပ်စာ"
 
-#: includes/class-settings.php:202
+#: includes/class-settings.php:212
 msgid "Leave this alone unless Zinn® support has asked you to change it."
 msgstr "Zinn® အကူအညီပေးရေးအဖွဲ့က ပြောင်းလဲရန် သင့်အား မတောင်းဆိုမချင်း ၎င်းကို မူလအတိုင်းထားပါ။"
 
-#: includes/class-settings.php:208
+#: includes/class-settings.php:218
 msgid "Control-panel address"
 msgstr "ထိန်းချုပ်မှုဘောင် လိပ်စာ"
 
-#: includes/class-settings.php:209
+#: includes/class-settings.php:219
 msgid "Where the “My hosting” link sends your customers."
 msgstr "\"ကျွန်ုပ်၏ ဝဘ်ဆိုဒ်လက်ခံရာနေရာ\" လင့်ခ်က သင့်ဖောက်သည်များအား ပို့ပေးမည့်နေရာ။"
 
-#: includes/class-settings.php:225
+#: includes/class-settings.php:235
 msgid "Domain search"
 msgstr "ဒိုမိန်း ရှာဖွေခြင်း"
 
-#: includes/class-settings.php:226
+#: includes/class-settings.php:236
 msgid "Provide the [zinn_domain_search] shortcode"
 msgstr "[zinn_domain_search] ဖြတ်လမ်းကုဒ်ကို ထည့်သွင်းပါ"
 
-#: includes/class-settings.php:227
+#: includes/class-settings.php:237
 msgid "Put the shortcode on any page to let visitors check a domain and buy it through you."
 msgstr "ဧည့်သည်များအား ဒိုမိန်းတစ်ခုကို စစ်ဆေးပြီး သင့်မှတစ်ဆင့် ဝယ်ယူခွင့်ပြုရန် မည်သည့်စာမျက်နှာတွင်မဆို shortcode ကို ထည့်သွင်းပါ။"
 
-#: includes/class-settings.php:233
+#: includes/class-settings.php:243
 msgid "Panel link"
 msgstr "Panel လင့်ခ်"
 
-#: includes/class-settings.php:234
+#: includes/class-settings.php:244
 msgid "Show a “My hosting” link to signed-in customers"
 msgstr "အကောင့်ဝင်ထားသော ဝယ်ယူသူများအား \"ကျွန်ုပ်၏ ဟိုစတင်း\" လင့်ခ်ကို ပြပါ"
 
-#: includes/class-settings.php:240
+#: includes/class-settings.php:250
 msgid "WooCommerce provisioning"
 msgstr "WooCommerce ပြင်ဆင်သတ်မှတ်ပေးခြင်း"
 
-#: includes/class-settings.php:241
+#: includes/class-settings.php:251
 msgid "Provision hosting automatically when a WooCommerce order completes"
 msgstr "WooCommerce အမှာစာ ပြီးစီးသည့်အခါ ဟိုစတင်းကို အလိုအလျောက် ပြင်ဆင်သတ်မှတ်ပါ"
 
-#: includes/class-settings.php:242
+#: includes/class-settings.php:252
 msgid "Only takes effect on orders containing a product you have mapped to a Zinn® plan."
 msgstr "သင်သည် Zinn® အစီအစဉ်တစ်ခုသို့ ချိတ်ဆက်ထားသော ထုတ်ကုန်ပါဝင်သည့် အမှာစာများတွင်သာ အကျိုးသက်ရောက်မှုရှိသည်။"
 
-#: includes/class-settings.php:258
+#: includes/class-settings.php:268
 msgid "Domain search appearance"
 msgstr "ဒိုမိန်းရှာဖွေမှု ပုံပန်းသွင်ပြင်"
 
-#: includes/class-settings.php:259
+#: includes/class-settings.php:269
 msgid "This widget renders inside your own theme. Pick a preset, or set your own colours — either way nothing is added to your pages that a visitor can see as ours."
 msgstr "ဤဝစ်ဂျက်သည် သင်၏ကိုယ်ပိုင် သင်းမ် အတွင်း၌ ပေါ်လာမည်ဖြစ်သည်။ ကြိုတင်သတ်မှတ်ချက်တစ်ခုကို ရွေးချယ်ပါ သို့မဟုတ် သင်၏ကိုယ်ပိုင်အရောင်များကို သတ်မှတ်ပါ — မည်သည့်နည်းလမ်းဖြင့်မဆို ဝင်ရောက်ကြည့်ရှုသူတစ်ဦးက ကျွန်ုပ်တို့၏အရာအဖြစ် မြင်တွေ့နိုင်သည့် မည်သည့်အရာကိုမျှ သင်၏စာမျက်နှာများထဲသို့ ထည့်သွင်းမည်မဟုတ်ပါ။"
 
-#: includes/class-settings.php:267
+#: includes/class-settings.php:277
 msgid "Every class the widget uses is listed in the plugin’s readme, so a developer can override anything a preset does not cover."
 msgstr "ဝစ်ဂျက်မှ အသုံးပြုသော class တစ်ခုချင်းစီကို ပလပ်အင်၏ readme တွင် ဖော်ပြထားသောကြောင့် ကြိုတင်သတ်မှတ်ချက်မှ မလွှမ်းခြုံနိုင်သောအရာများကို developer အနေဖြင့် အစားထိုးနိုင်ပါသည်။"
 
-#: includes/class-settings.php:284
+#: includes/class-settings.php:294
 msgid "Follow my theme"
 msgstr "ကျွန်ုပ်၏ သီးမ်ကို လိုက်နာပါ"
 
-#: includes/class-settings.php:300
+#: includes/class-settings.php:310
 msgid "Soft"
 msgstr "ပျော့"
 
-#: includes/class-settings.php:316
+#: includes/class-settings.php:326
 msgid "High contrast"
 msgstr "အရောင်ခြားနားမှု မြင့်မားခြင်း"
 
-#: includes/class-settings.php:332
+#: includes/class-settings.php:342
 msgid "Compact"
 msgstr "ကျစ်လျစ်သော"
 
-#: includes/class-settings.php:351
+#: includes/class-settings.php:361
 msgid "Buy-link colour"
 msgstr "ဝယ်ယူရန်လင့်ခ် အရောင်"
 
-#: includes/class-settings.php:355
+#: includes/class-settings.php:365
 msgid "“Available” colour"
 msgstr "“ရရှိနိုင်သည်” အရောင်"
 
-#: includes/class-settings.php:359
+#: includes/class-settings.php:369
 msgid "“Could not check” colour"
 msgstr "“စစ်ဆေး၍မရပါ” အရောင်"
 
-#: includes/class-settings.php:363
+#: includes/class-settings.php:373
 msgid "Error colour"
 msgstr "အမှားအရောင်"
 
-#: includes/class-settings.php:367
+#: includes/class-settings.php:377
 msgid "Corner rounding"
 msgstr "ထောင့်ဝန်းခြင်း"
 
-#: includes/class-settings.php:371
+#: includes/class-settings.php:381
 msgid "Space inside each row"
 msgstr "အတန်းတစ်ခုစီအတွင်းရှိ နေရာလွတ်"
 
-#: includes/class-settings.php:375
+#: includes/class-settings.php:385
 msgid "Text size"
 msgstr "စာသားအရွယ်အစား"
 
-#: includes/class-settings.php:379
+#: includes/class-settings.php:389
 msgid "Domain-name weight"
 msgstr "ဒိုမိန်းအမည် အလေးချိန်"
 
-#: includes/class-settings.php:400
+#: includes/class-settings.php:410
 msgid "No reseller API key yet."
 msgstr "ပြန်လည်ရောင်းချသူ API သော့ မရှိသေးပါ။"
 
-#: includes/class-settings.php:401
+#: includes/class-settings.php:411
 msgid "Domain search already works without one, at the public prices. The panel link and WooCommerce provisioning need a key: create one in your Zinn® dashboard under Developer → API keys."
 msgstr "ဒိုမိန်းရှာဖွေမှုသည် ၎င်းမပါဘဲ လူထုစျေးနှုန်းများဖြင့် အလုပ်လုပ်နှင့်ပြီးဖြစ်သည်။ အကန့်လင့်ခ်နှင့် WooCommerce ပံ့ပိုးပေးမှုအတွက် ကီးတစ်ခု လိုအပ်သည်- Developer → API keys အောက်ရှိ သင်၏ Zinn® ဒက်ရှ်ဘုတ်တွင် တစ်ခု ဖန်တီးပါ။"
 
-#: includes/class-settings.php:403
+#: includes/class-settings.php:413
 msgid "Open my Zinn® dashboard"
 msgstr "ကျွန်ုပ်၏ Zinn® ဒက်ရှ်ဘုတ်ကို ဖွင့်ပါ"
 
-#: includes/class-settings.php:421
+#: includes/class-settings.php:431
 msgid "A key is set, but nothing is switched on."
 msgstr "ကီးတစ်ခု သတ်မှတ်ထားသော်လည်း မည်သည့်အရာမျှ ဖွင့်မထားပါ။"
 
-#: includes/class-settings.php:422
+#: includes/class-settings.php:432
 msgid "None of the three features is enabled, so this plugin is doing nothing on your site. Turn on what you need under Features."
 msgstr "အင်္ဂါရပ်သုံးခုအနက် မည်သည့်အရာကိုမျှ ဖွင့်မထားသောကြောင့် ဤပလပ်အင်သည် သင်၏ဆိုက်တွင် မည်သည့်အရာမျှ လုပ်ဆောင်နေခြင်းမရှိပါ။ 'အင်္ဂါရပ်များ' အောက်တွင် သင်လိုအပ်သည်များကို ဖွင့်ပါ။"
 
-#: includes/class-settings.php:424
+#: includes/class-settings.php:434
 msgid "Open Features"
 msgstr "လုပ်ဆောင်ချက်များကို ဖွင့်ပါ"
 
 #. translators: %d: how many toolkit features are switched on.
-#: includes/class-settings.php:434
+#: includes/class-settings.php:444
 #, php-format
 msgid "Ready — %d feature switched on."
 msgid_plural "Ready — %d features switched on."
 msgstr[0] "အသင့်ဖြစ်ပါပြီ — အင်္ဂါရပ် %d ခု ဖွင့်ထားသည်။"
 
-#: includes/class-settings.php:439
+#: includes/class-settings.php:449
 msgid "Selling from"
 msgstr "ရောင်းချသည့်နေရာ"
 
-#: includes/class-settings.php:473
+#: includes/class-settings.php:483
 msgid "Settings"
 msgstr "ဆက်တင်များ"
 
 #. translators: %s: the reseller programme status, e.g. "pending".
-#: includes/class-settings.php:567
+#: includes/class-settings.php:578
 #, php-format
 msgid "Your reseller programme is \"%s\", so it cannot sell yet. Check your Zinn® dashboard."
 msgstr "သင့်ပြန်လည်ရောင်းချသူ အစီအစဉ်သည် \"%s\" ဖြစ်နေသောကြောင့် ရောင်းချ၍ မရသေးပါ။ သင်၏ Zinn® ဒက်ရှ်ဘုတ်ကို စစ်ဆေးပါ။"
 
-#: includes/class-settings.php:574
+#: includes/class-settings.php:585
 msgid "You have no reseller plan yet, so your first order will be refused (\"This organization has no hosting plan\"). Choose a reseller plan in your Zinn® dashboard, then test again."
 msgstr "သင့်တွင် ပြန်လည်ရောင်းချသူ အစီအစဉ် မရှိသေးပါသဖြင့် သင့်ပထမဆုံး အမှာစာကို ငြင်းပယ်ပါမည် (\"This organization has no hosting plan\")။ သင်၏ Zinn® ဒက်ရှ်ဘုတ်တွင် ပြန်လည်ရောင်းချသူ အစီအစဉ်တစ်ခုကို ရွေးချယ်ပါ၊ ထို့နောက် ထပ်မံစမ်းသပ်ပါ။"
 
-#: includes/class-settings.php:577
+#: includes/class-settings.php:588
 msgid "The plugin's permission list (api-permissions.json) is missing, so the key's permissions could not be checked. Reinstall the plugin."
 msgstr "ပလပ်အင်၏ ခွင့်ပြုချက်စာရင်း (api-permissions.json) ပျောက်ဆုံးနေပါသဖြင့် ကီး၏ ခွင့်ပြုချက်များကို စစ်ဆေး၍မရပါ။ ပလပ်အင်ကို ပြန်လည်ထည့်သွင်းပါ။"
 
 #. translators: 1: how many permissions are missing, 2: their names, comma separated.
-#: includes/class-settings.php:584
+#: includes/class-settings.php:595
 #, php-format
 msgid "This API key is missing %1$d permission the plugin uses: %2$s. Create a key that has it in your Zinn® dashboard (Settings, API keys)."
 msgid_plural "This API key is missing %1$d permissions the plugin uses: %2$s. Create a key that has them in your Zinn® dashboard (Settings, API keys)."
 msgstr[0] "ဤ API သော့တွင် ပလပ်အင်အသုံးပြုသော ခွင့်ပြုချက် %1$d ခု လိုအပ်နေပါသည်- %2$s။ ၎င်းရှိသော သော့တစ်ခုကို သင်၏ Zinn® ဒက်ရှ်ဘုတ် (ဆက်တင်များ၊ API သော့များ) တွင် ဖန်တီးပါ။"
 
-#: includes/class-settings.php:613
+#: includes/class-settings.php:624
 msgid "No API key yet, so nothing is connected."
 msgstr "API သော့ မရှိသေးသဖြင့် မည်သည့်အရာမျှ ချိတ်ဆက်မထားပါ။"
 
 #. translators: %s: error message returned by the hosting API.
-#: includes/class-settings.php:622
+#: includes/class-settings.php:633
 #, php-format
 msgid "Not connected: %s"
 msgstr "ချိတ်ဆက်မထားပါ- %s"
 
-#: includes/class-settings.php:630
+#: includes/class-settings.php:641
 msgid "Connected, but orders will fail:"
 msgstr "ချိတ်ဆက်ထားသော်လည်း အော်ဒါများ မအောင်မြင်ပါ-"
 
 #. translators: %s: the reseller programme status, e.g. "active".
-#: includes/class-settings.php:641
+#: includes/class-settings.php:652
 #, php-format
 msgid "Connected. Your reseller programme is %s, and this key has every permission the plugin uses."
 msgstr "ချိတ်ဆက်ပြီးပါပြီ။ သင်၏ ပြန်လည်ရောင်းချသူ အစီအစဉ်မှာ %s ဖြစ်ပြီး ဤကီးတွင် ပလပ်အင် အသုံးပြုသော ခွင့်ပြုချက်အားလုံး ရှိပါသည်။"
+
+#. translators: 1: the site's domain, 2: its new status, e.g. "Suspended".
+#: includes/class-webhook-endpoint.php:181
+#, php-format
+msgid "Zinn® reports the hosting site %1$s is now: %2$s."
+msgstr "Zinn® ဟို့စ်တင်း ဆိုက် %1$s သည် ယခု: %2$s ဖြစ်ကြောင်း အစီရင်ခံသည်။"
+
+#. translators: 1: the site's domain, 2: its new status, 3: its status before, e.g. "Active".
+#: includes/class-webhook-endpoint.php:185
+#, php-format
+msgid "Zinn® reports the hosting site %1$s is now: %2$s (it was: %3$s)."
+msgstr "Zinn® ဟို့စ်တင်း ဆိုက် %1$s သည် ယခု: %2$s ဖြစ်ကြောင်း အစီရင်ခံသည် (၎င်းသည်: %3$s ဖြစ်ခဲ့သည်)။"
 
 #: includes/class-woocommerce-lifecycle.php:121
 msgid "Hosting suspended on Zinn®."

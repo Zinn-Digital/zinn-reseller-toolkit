@@ -434,250 +434,272 @@ msgstr "บัญชีนี้ยังไม่ได้เชื่อมโ
 msgid "The hosting platform did not return a sign-in link."
 msgstr "แพลตฟอร์มโฮสติ้งไม่ได้ส่งคืนลิงก์สำหรับลงชื่อเข้าใช้"
 
-#: includes/class-settings.php:123
+#: includes/class-settings.php:124
 #: includes/mcp/class-abilities.php:59
 msgid "Reseller Toolkit"
 msgstr "ชุดเครื่องมือสำหรับตัวแทนจำหน่าย"
 
-#: includes/class-settings.php:129
+#: includes/class-settings.php:130
 msgid "Account"
 msgstr "บัญชี"
 
-#: includes/class-settings.php:133
+#: includes/class-settings.php:134
 msgid "Features"
 msgstr "คุณสมบัติ"
 
-#: includes/class-settings.php:137
+#: includes/class-settings.php:138
 msgid "Styling"
 msgstr "การจัดรูปแบบสไตล์"
 
-#: includes/class-settings.php:141
-#: includes/class-settings.php:159
+#: includes/class-settings.php:142
+#: includes/class-settings.php:160
 #: includes/mcp-kit/class-server.php:362
 msgid "AI agents (MCP)"
 msgstr "ตัวแทน AI (MCP)"
 
-#: includes/class-settings.php:160
+#: includes/class-settings.php:161
 #: includes/mcp-kit/class-server.php:371
 msgid "Allow AI agents (MCP)"
 msgstr "อนุญาตให้ตัวแทน AI (MCP) ทำงาน"
 
-#: includes/class-settings.php:161
+#: includes/class-settings.php:162
 #: includes/mcp-kit/class-server.php:373
 msgid "Off: the tools below and their REST routes are not registered at all."
 msgstr "ปิด: เครื่องมือด้านล่างและเส้นทาง REST ของเครื่องมือเหล่านั้นไม่ได้ลงทะเบียนไว้เลย"
 
-#: includes/class-settings.php:180
+#: includes/class-settings.php:181
 msgid "Your Zinn Digital® reseller account"
 msgstr "บัญชีตัวแทนจำหน่าย Zinn Digital® ของคุณ"
 
-#: includes/class-settings.php:181
+#: includes/class-settings.php:182
 msgid "Create a reseller API key in your Zinn® dashboard under Developer → API keys, and paste it here."
 msgstr "สร้างคีย์ API สำหรับตัวแทนจำหน่ายในแดชบอร์ด Zinn® ของคุณใต้ นักพัฒนา → คีย์ API และวางที่นี่"
 
-#: includes/class-settings.php:187
+#: includes/class-settings.php:188
 msgid "Reseller API key"
 msgstr "คีย์ API สำหรับตัวแทนจำหน่าย"
 
-#: includes/class-settings.php:188
+#: includes/class-settings.php:189
 msgid "Held on this site only, and never included in an export or a diagnostics report."
 msgstr "เก็บไว้ในไซต์นี้เท่านั้น และจะไม่ถูกรวมไว้ในการส่งออกหรือรายงานการวินิจฉัยอย่างเด็ดขาด"
 
-#: includes/class-settings.php:194
+#: includes/class-settings.php:196
+msgid "Webhook signing secret"
+msgstr "ความลับสำหรับลงนามเว็บฮุก"
+
+#. translators: %s: this shop's webhook address.
+#: includes/class-settings.php:198
+#, php-format
+msgid "To have suspensions, reactivations and deletions noted on the order that sold the site, add a webhook in your Zinn® dashboard with the address %s, and paste its signing secret here."
+msgstr "หากต้องการให้การระงับ การเปิดใช้งานอีกครั้ง และการลบถูกบันทึกไว้ในคำสั่งซื้อที่ขายไซต์ ให้เพิ่มเว็บฮุกในแดชบอร์ด Zinn® ของคุณด้วยที่อยู่ %s แล้ววางรหัสลับสำหรับลงนามที่นี่"
+
+#: includes/class-settings.php:204
 msgid "Plan to provision"
 msgstr "แพ็กเกจที่จะจัดสรร"
 
-#: includes/class-settings.php:195
+#: includes/class-settings.php:205
 msgid "The plan code new customers are put on. Leave blank to be asked each time."
 msgstr "รหัสแผนบริการที่ลูกค้าใหม่จะได้รับ เว้นว่างไว้หากต้องการให้ระบบถามทุกครั้ง"
 
-#: includes/class-settings.php:201
+#: includes/class-settings.php:211
 msgid "API address"
 msgstr "ที่อยู่ API"
 
-#: includes/class-settings.php:202
+#: includes/class-settings.php:212
 msgid "Leave this alone unless Zinn® support has asked you to change it."
 msgstr "ปล่อยค่านี้ไว้ตามเดิม เว้นแต่ฝ่ายสนับสนุนของ Zinn® จะขอให้คุณเปลี่ยนแปลง"
 
-#: includes/class-settings.php:208
+#: includes/class-settings.php:218
 msgid "Control-panel address"
 msgstr "ที่อยู่แผงควบคุม"
 
-#: includes/class-settings.php:209
+#: includes/class-settings.php:219
 msgid "Where the “My hosting” link sends your customers."
 msgstr "ตำแหน่งที่ลิงก์ “โฮสติ้งของฉัน” จะส่งลูกค้าของคุณไป"
 
-#: includes/class-settings.php:225
+#: includes/class-settings.php:235
 msgid "Domain search"
 msgstr "ค้นหาโดเมน"
 
-#: includes/class-settings.php:226
+#: includes/class-settings.php:236
 msgid "Provide the [zinn_domain_search] shortcode"
 msgstr "ระบุชอร์ตโค้ด [zinn_domain_search]"
 
-#: includes/class-settings.php:227
+#: includes/class-settings.php:237
 msgid "Put the shortcode on any page to let visitors check a domain and buy it through you."
 msgstr "ใส่ชอร์ตโค้ดลงในหน้าใดก็ได้เพื่อให้ผู้เยี่ยมชมตรวจสอบโดเมนและสั่งซื้อผ่านคุณได้"
 
-#: includes/class-settings.php:233
+#: includes/class-settings.php:243
 msgid "Panel link"
 msgstr "ลิงก์แผงควบคุม"
 
-#: includes/class-settings.php:234
+#: includes/class-settings.php:244
 msgid "Show a “My hosting” link to signed-in customers"
 msgstr "แสดงลิงก์ \"โฮสติ้งของฉัน\" ให้กับลูกค้าที่เข้าสู่ระบบแล้ว"
 
-#: includes/class-settings.php:240
+#: includes/class-settings.php:250
 msgid "WooCommerce provisioning"
 msgstr "การจัดสรร WooCommerce"
 
-#: includes/class-settings.php:241
+#: includes/class-settings.php:251
 msgid "Provision hosting automatically when a WooCommerce order completes"
 msgstr "จัดเตรียมโฮสติ้งโดยอัตโนมัติเมื่อคำสั่งซื้อ WooCommerce เสร็จสมบูรณ์"
 
-#: includes/class-settings.php:242
+#: includes/class-settings.php:252
 msgid "Only takes effect on orders containing a product you have mapped to a Zinn® plan."
 msgstr "มีผลเฉพาะกับคำสั่งซื้อที่มีผลิตภัณฑ์ที่คุณได้จับคู่กับแผน Zinn® เท่านั้น"
 
-#: includes/class-settings.php:258
+#: includes/class-settings.php:268
 msgid "Domain search appearance"
 msgstr "ลักษณะการค้นหาโดเมน"
 
-#: includes/class-settings.php:259
+#: includes/class-settings.php:269
 msgid "This widget renders inside your own theme. Pick a preset, or set your own colours — either way nothing is added to your pages that a visitor can see as ours."
 msgstr "วิดเจ็ตนี้จะแสดงผลภายในธีมของคุณเอง เลือกชุดค่าที่กำหนดไว้ล่วงหน้า หรือกำหนดสีของคุณเอง — ไม่ว่าจะเลือกแบบใด ก็ไม่มีสิ่งใดถูกเพิ่มลงในหน้าเว็บของคุณที่ผู้เยี่ยมชมจะมองเห็นว่าเป็นของเรา"
 
-#: includes/class-settings.php:267
+#: includes/class-settings.php:277
 msgid "Every class the widget uses is listed in the plugin’s readme, so a developer can override anything a preset does not cover."
 msgstr "ทุกคลาสที่วิดเจ็ตใช้จะแสดงอยู่ใน readme ของปลั๊กอิน เพื่อให้นักพัฒนาสามารถเขียนทับสิ่งใดก็ตามที่ค่าที่ตั้งไว้ล่วงหน้าไม่ครอบคลุมได้"
 
-#: includes/class-settings.php:284
+#: includes/class-settings.php:294
 msgid "Follow my theme"
 msgstr "ใช้ตามธีมของฉัน"
 
-#: includes/class-settings.php:300
+#: includes/class-settings.php:310
 msgid "Soft"
 msgstr "แบบยืดหยุ่น"
 
-#: includes/class-settings.php:316
+#: includes/class-settings.php:326
 msgid "High contrast"
 msgstr "คอนทราสต์สูง"
 
-#: includes/class-settings.php:332
+#: includes/class-settings.php:342
 msgid "Compact"
 msgstr "กะทัดรัด"
 
-#: includes/class-settings.php:351
+#: includes/class-settings.php:361
 msgid "Buy-link colour"
 msgstr "สีของลิงก์สั่งซื้อ"
 
-#: includes/class-settings.php:355
+#: includes/class-settings.php:365
 msgid "“Available” colour"
 msgstr "สีของ \"พร้อมใช้งาน\""
 
-#: includes/class-settings.php:359
+#: includes/class-settings.php:369
 msgid "“Could not check” colour"
 msgstr "สีของ \"ไม่สามารถตรวจสอบได้\""
 
-#: includes/class-settings.php:363
+#: includes/class-settings.php:373
 msgid "Error colour"
 msgstr "สีของข้อผิดพลาด"
 
-#: includes/class-settings.php:367
+#: includes/class-settings.php:377
 msgid "Corner rounding"
 msgstr "การลบมุม"
 
-#: includes/class-settings.php:371
+#: includes/class-settings.php:381
 msgid "Space inside each row"
 msgstr "ระยะห่างภายในแต่ละแถว"
 
-#: includes/class-settings.php:375
+#: includes/class-settings.php:385
 msgid "Text size"
 msgstr "ขนาดข้อความ"
 
-#: includes/class-settings.php:379
+#: includes/class-settings.php:389
 msgid "Domain-name weight"
 msgstr "ค่าน้ำหนักของชื่อโดเมน"
 
-#: includes/class-settings.php:400
+#: includes/class-settings.php:410
 msgid "No reseller API key yet."
 msgstr "ยังไม่มีคีย์ API สำหรับตัวแทนจำหน่าย"
 
-#: includes/class-settings.php:401
+#: includes/class-settings.php:411
 msgid "Domain search already works without one, at the public prices. The panel link and WooCommerce provisioning need a key: create one in your Zinn® dashboard under Developer → API keys."
 msgstr "การค้นหาโดเมนสามารถใช้งานได้แล้วโดยไม่ต้องมีคีย์ตามราคาปกติ ลิงก์แผงควบคุมและการจัดเตรียม WooCommerce จำเป็นต้องมีคีย์: โปรดสร้างคีย์ในแดชบอร์ด Zinn® ของคุณที่ นักพัฒนา → คีย์ API"
 
-#: includes/class-settings.php:403
+#: includes/class-settings.php:413
 msgid "Open my Zinn® dashboard"
 msgstr "เปิดแดชบอร์ด Zinn® ของฉัน"
 
-#: includes/class-settings.php:421
+#: includes/class-settings.php:431
 msgid "A key is set, but nothing is switched on."
 msgstr "มีการตั้งค่าคีย์แล้ว แต่ยังไม่มีการเปิดใช้งานสิ่งใด"
 
-#: includes/class-settings.php:422
+#: includes/class-settings.php:432
 msgid "None of the three features is enabled, so this plugin is doing nothing on your site. Turn on what you need under Features."
 msgstr "ไม่มีคุณสมบัติใดในสามอย่างเปิดใช้งานอยู่ ปลั๊กอินนี้จึงไม่ได้ทำอะไรบนไซต์ของคุณ เปิดสิ่งที่คุณต้องการได้ที่ใต้หัวข้อคุณสมบัติ"
 
-#: includes/class-settings.php:424
+#: includes/class-settings.php:434
 msgid "Open Features"
 msgstr "เปิดฟีเจอร์"
 
 #. translators: %d: how many toolkit features are switched on.
-#: includes/class-settings.php:434
+#: includes/class-settings.php:444
 #, php-format
 msgid "Ready — %d feature switched on."
 msgid_plural "Ready — %d features switched on."
 msgstr[0] "พร้อมแล้ว — เปิดใช้งาน %d คุณลักษณะแล้ว"
 
-#: includes/class-settings.php:439
+#: includes/class-settings.php:449
 msgid "Selling from"
 msgstr "ขายจาก"
 
-#: includes/class-settings.php:473
+#: includes/class-settings.php:483
 msgid "Settings"
 msgstr "การตั้งค่า"
 
 #. translators: %s: the reseller programme status, e.g. "pending".
-#: includes/class-settings.php:567
+#: includes/class-settings.php:578
 #, php-format
 msgid "Your reseller programme is \"%s\", so it cannot sell yet. Check your Zinn® dashboard."
 msgstr "โปรแกรมตัวแทนจำหน่ายของคุณคือ \"%s\" จึงยังไม่สามารถขายได้ โปรดตรวจสอบแดชบอร์ด Zinn® ของคุณ"
 
-#: includes/class-settings.php:574
+#: includes/class-settings.php:585
 msgid "You have no reseller plan yet, so your first order will be refused (\"This organization has no hosting plan\"). Choose a reseller plan in your Zinn® dashboard, then test again."
 msgstr "คุณยังไม่มีแพ็กเกจตัวแทนจำหน่าย ดังนั้นคำสั่งซื้อแรกของคุณจะถูกปฏิเสธ (\"องค์กรนี้ไม่มีแพ็กเกจโฮสติ้ง\") เลือกแพ็กเกจตัวแทนจำหน่ายในแดชบอร์ด Zinn® ของคุณ จากนั้นทดสอบอีกครั้ง"
 
-#: includes/class-settings.php:577
+#: includes/class-settings.php:588
 msgid "The plugin's permission list (api-permissions.json) is missing, so the key's permissions could not be checked. Reinstall the plugin."
 msgstr "ไม่มีรายการการอนุญาตของปลั๊กอิน (api-permissions.json) จึงไม่สามารถตรวจสอบการอนุญาตของคีย์ได้ โปรดติดตั้งปลั๊กอินใหม่อีกครั้ง"
 
 #. translators: 1: how many permissions are missing, 2: their names, comma separated.
-#: includes/class-settings.php:584
+#: includes/class-settings.php:595
 #, php-format
 msgid "This API key is missing %1$d permission the plugin uses: %2$s. Create a key that has it in your Zinn® dashboard (Settings, API keys)."
 msgid_plural "This API key is missing %1$d permissions the plugin uses: %2$s. Create a key that has them in your Zinn® dashboard (Settings, API keys)."
 msgstr[0] "คีย์ API นี้ไม่มีสิทธิ์ %1$d รายการที่ปลั๊กอินใช้: %2$s สร้างคีย์ที่มีสิทธิ์นี้ในแดชบอร์ด Zinn® ของคุณ (การตั้งค่า, คีย์ API)"
 
-#: includes/class-settings.php:613
+#: includes/class-settings.php:624
 msgid "No API key yet, so nothing is connected."
 msgstr "ยังไม่มีคีย์ API จึงไม่มีสิ่งใดเชื่อมต่ออยู่"
 
 #. translators: %s: error message returned by the hosting API.
-#: includes/class-settings.php:622
+#: includes/class-settings.php:633
 #, php-format
 msgid "Not connected: %s"
 msgstr "ไม่ได้เชื่อมต่อ: %s"
 
-#: includes/class-settings.php:630
+#: includes/class-settings.php:641
 msgid "Connected, but orders will fail:"
 msgstr "เชื่อมต่อแล้ว แต่คำสั่งซื้อจะล้มเหลว:"
 
 #. translators: %s: the reseller programme status, e.g. "active".
-#: includes/class-settings.php:641
+#: includes/class-settings.php:652
 #, php-format
 msgid "Connected. Your reseller programme is %s, and this key has every permission the plugin uses."
 msgstr "เชื่อมต่อแล้ว โปรแกรมตัวแทนจำหน่ายของคุณคือ %s และคีย์นี้มีทุกสิทธิ์การอนุญาตที่ปลั๊กอินใช้"
+
+#. translators: 1: the site's domain, 2: its new status, e.g. "Suspended".
+#: includes/class-webhook-endpoint.php:181
+#, php-format
+msgid "Zinn® reports the hosting site %1$s is now: %2$s."
+msgstr "Zinn® รายงานว่าไซต์โฮสติ้ง %1$s ขณะนี้คือ: %2$s"
+
+#. translators: 1: the site's domain, 2: its new status, 3: its status before, e.g. "Active".
+#: includes/class-webhook-endpoint.php:185
+#, php-format
+msgid "Zinn® reports the hosting site %1$s is now: %2$s (it was: %3$s)."
+msgstr "Zinn® รายงานว่าไซต์โฮสติ้ง %1$s ตอนนี้คือ: %2$s (เคยเป็น: %3$s)"
 
 #: includes/class-woocommerce-lifecycle.php:121
 msgid "Hosting suspended on Zinn®."

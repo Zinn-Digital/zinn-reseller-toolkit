@@ -435,252 +435,274 @@ msgstr "Ez a fiók még nincs összekapcsolva tárhelyszolgáltatással."
 msgid "The hosting platform did not return a sign-in link."
 msgstr "A tárhelyplatform nem küldött vissza bejelentkezési hivatkozást."
 
-#: includes/class-settings.php:123
+#: includes/class-settings.php:124
 #: includes/mcp/class-abilities.php:59
 msgid "Reseller Toolkit"
 msgstr "Viszonteladói eszköztár"
 
-#: includes/class-settings.php:129
+#: includes/class-settings.php:130
 msgid "Account"
 msgstr "Fiók"
 
-#: includes/class-settings.php:133
+#: includes/class-settings.php:134
 msgid "Features"
 msgstr "Funkciók"
 
-#: includes/class-settings.php:137
+#: includes/class-settings.php:138
 msgid "Styling"
 msgstr "Stílusok beállítása"
 
-#: includes/class-settings.php:141
-#: includes/class-settings.php:159
+#: includes/class-settings.php:142
+#: includes/class-settings.php:160
 #: includes/mcp-kit/class-server.php:362
 msgid "AI agents (MCP)"
 msgstr "MI-ágensek (MCP)"
 
-#: includes/class-settings.php:160
+#: includes/class-settings.php:161
 #: includes/mcp-kit/class-server.php:371
 msgid "Allow AI agents (MCP)"
 msgstr "MI-ágensek engedélyezése (MCP)"
 
-#: includes/class-settings.php:161
+#: includes/class-settings.php:162
 #: includes/mcp-kit/class-server.php:373
 msgid "Off: the tools below and their REST routes are not registered at all."
 msgstr "Kikapcsolva: az alábbi eszközök és a hozzájuk tartozó REST-útvonalak egyáltalán nincsenek regisztrálva."
 
-#: includes/class-settings.php:180
+#: includes/class-settings.php:181
 msgid "Your Zinn Digital® reseller account"
 msgstr "Zinn Digital® viszonteladói fiók"
 
-#: includes/class-settings.php:181
+#: includes/class-settings.php:182
 msgid "Create a reseller API key in your Zinn® dashboard under Developer → API keys, and paste it here."
 msgstr "Hozzon létre egy viszonteladói API-kulcsot a Zinn® vezérlőpultján a Fejlesztő → API-kulcsok menüpontban, majd illessze be ide."
 
-#: includes/class-settings.php:187
+#: includes/class-settings.php:188
 msgid "Reseller API key"
 msgstr "Viszonteladói API-kulcs"
 
-#: includes/class-settings.php:188
+#: includes/class-settings.php:189
 msgid "Held on this site only, and never included in an export or a diagnostics report."
 msgstr "Csak ezen a webhelyen tárolva, és soha nem szerepel exportálásban vagy diagnosztikai jelentésben."
 
-#: includes/class-settings.php:194
+#: includes/class-settings.php:196
+msgid "Webhook signing secret"
+msgstr "Webhook aláírási titok"
+
+#. translators: %s: this shop's webhook address.
+#: includes/class-settings.php:198
+#, php-format
+msgid "To have suspensions, reactivations and deletions noted on the order that sold the site, add a webhook in your Zinn® dashboard with the address %s, and paste its signing secret here."
+msgstr "A felfüggesztések, újraaktiválások és törlések a webhelyet értékesítő rendelésen történő feljegyzéséhez egy webhookot kell hozzáadni a Zinn® vezérlőpulton a %s címmel, és ide kell beilleszteni annak aláírási titkát."
+
+#: includes/class-settings.php:204
 msgid "Plan to provision"
 msgstr "Létrehozandó csomag"
 
-#: includes/class-settings.php:195
+#: includes/class-settings.php:205
 msgid "The plan code new customers are put on. Leave blank to be asked each time."
 msgstr "Az új ügyfelekhez rendelt díjcsomagkód. Üresen hagyva a rendszer minden alkalommal rákérdez."
 
-#: includes/class-settings.php:201
+#: includes/class-settings.php:211
 msgid "API address"
 msgstr "API-cím"
 
-#: includes/class-settings.php:202
+#: includes/class-settings.php:212
 msgid "Leave this alone unless Zinn® support has asked you to change it."
 msgstr "Hagyja változatlanul, hacsak a Zinn® ügyfélszolgálata nem kérte a módosítását."
 
-#: includes/class-settings.php:208
+#: includes/class-settings.php:218
 msgid "Control-panel address"
 msgstr "Vezérlőpult címe"
 
-#: includes/class-settings.php:209
+#: includes/class-settings.php:219
 msgid "Where the “My hosting” link sends your customers."
 msgstr "Ahová az „Ügyfélszolgálat” hivatkozás irányítja a vásárlókat."
 
-#: includes/class-settings.php:225
+#: includes/class-settings.php:235
 msgid "Domain search"
 msgstr "Doménkeresés"
 
-#: includes/class-settings.php:226
+#: includes/class-settings.php:236
 msgid "Provide the [zinn_domain_search] shortcode"
 msgstr "Adja meg a(z) [zinn_domain_search] rövidkódot"
 
-#: includes/class-settings.php:227
+#: includes/class-settings.php:237
 msgid "Put the shortcode on any page to let visitors check a domain and buy it through you."
 msgstr "Helyezze el a rövidkódot bármelyik oldalon, hogy a látogatók ellenőrizhessék a kívánt domaint, és megvásárolhassák azt."
 
-#: includes/class-settings.php:233
+#: includes/class-settings.php:243
 msgid "Panel link"
 msgstr "Panelhivatkozás"
 
-#: includes/class-settings.php:234
+#: includes/class-settings.php:244
 msgid "Show a “My hosting” link to signed-in customers"
 msgstr "A „Tárhelyem” hivatkozás megjelenítése a bejelentkezett ügyfeleknek"
 
-#: includes/class-settings.php:240
+#: includes/class-settings.php:250
 msgid "WooCommerce provisioning"
 msgstr "WooCommerce létesítése"
 
-#: includes/class-settings.php:241
+#: includes/class-settings.php:251
 msgid "Provision hosting automatically when a WooCommerce order completes"
 msgstr "Tárhely automatikus kiosztása a WooCommerce-rendelés teljesülésekor"
 
-#: includes/class-settings.php:242
+#: includes/class-settings.php:252
 msgid "Only takes effect on orders containing a product you have mapped to a Zinn® plan."
 msgstr "Csak olyan megrendelésekre érvényes, amelyek egy Zinn® díjcsomaghoz társított terméket tartalmaznak."
 
-#: includes/class-settings.php:258
+#: includes/class-settings.php:268
 msgid "Domain search appearance"
 msgstr "Domainkeresési megjelenés"
 
-#: includes/class-settings.php:259
+#: includes/class-settings.php:269
 msgid "This widget renders inside your own theme. Pick a preset, or set your own colours — either way nothing is added to your pages that a visitor can see as ours."
 msgstr "Ez a widget a saját sablonon belül jelenik meg. Válasszon egy előbeállítást, vagy állítsa be a saját színeket — az oldalakhoz egyik esetben sem adódik hozzá semmi olyan, amit a látogató a miénkként azonosíthatna."
 
-#: includes/class-settings.php:267
+#: includes/class-settings.php:277
 msgid "Every class the widget uses is listed in the plugin’s readme, so a developer can override anything a preset does not cover."
 msgstr "A widget által használt összes osztály fel van sorolva a bővítmény readme fájljában, így a fejlesztő bármit felülírhat, amit az előbeállítás nem fed le."
 
-#: includes/class-settings.php:284
+#: includes/class-settings.php:294
 msgid "Follow my theme"
 msgstr "Saját sablon követése"
 
-#: includes/class-settings.php:300
+#: includes/class-settings.php:310
 msgid "Soft"
 msgstr "Lágy"
 
-#: includes/class-settings.php:316
+#: includes/class-settings.php:326
 msgid "High contrast"
 msgstr "Nagy kontraszt"
 
-#: includes/class-settings.php:332
+#: includes/class-settings.php:342
 msgid "Compact"
 msgstr "Kompakt"
 
-#: includes/class-settings.php:351
+#: includes/class-settings.php:361
 msgid "Buy-link colour"
 msgstr "Vásárlási hivatkozás színe"
 
-#: includes/class-settings.php:355
+#: includes/class-settings.php:365
 msgid "“Available” colour"
 msgstr "„Elérhető” színe"
 
-#: includes/class-settings.php:359
+#: includes/class-settings.php:369
 msgid "“Could not check” colour"
 msgstr "A „Nem sikerült ellenőrizni” állapot színe"
 
-#: includes/class-settings.php:363
+#: includes/class-settings.php:373
 msgid "Error colour"
 msgstr "Hiba színe"
 
-#: includes/class-settings.php:367
+#: includes/class-settings.php:377
 msgid "Corner rounding"
 msgstr "Sarokkerekítés"
 
-#: includes/class-settings.php:371
+#: includes/class-settings.php:381
 msgid "Space inside each row"
 msgstr "Térköz az egyes sorokon belül"
 
-#: includes/class-settings.php:375
+#: includes/class-settings.php:385
 msgid "Text size"
 msgstr "Szövegméret"
 
-#: includes/class-settings.php:379
+#: includes/class-settings.php:389
 msgid "Domain-name weight"
 msgstr "Domainnév súlya"
 
-#: includes/class-settings.php:400
+#: includes/class-settings.php:410
 msgid "No reseller API key yet."
 msgstr "Még nincs viszonteladói API-kulcs."
 
-#: includes/class-settings.php:401
+#: includes/class-settings.php:411
 msgid "Domain search already works without one, at the public prices. The panel link and WooCommerce provisioning need a key: create one in your Zinn® dashboard under Developer → API keys."
 msgstr "A doménkeresés már anélkül is működik, nyilvános árakon. A vezérlőpult hivatkozásához és a WooCommerce provizionáláshoz kulcs szükséges: hozzon létre egyet a Zinn® vezérlőpultján a Developer → API keys menüpont alatt."
 
-#: includes/class-settings.php:403
+#: includes/class-settings.php:413
 msgid "Open my Zinn® dashboard"
 msgstr "A Zinn® vezérlőpult megnyitása"
 
-#: includes/class-settings.php:421
+#: includes/class-settings.php:431
 msgid "A key is set, but nothing is switched on."
 msgstr "Egy kulcs be van állítva, de semmi sincs bekapcsolva."
 
-#: includes/class-settings.php:422
+#: includes/class-settings.php:432
 msgid "None of the three features is enabled, so this plugin is doing nothing on your site. Turn on what you need under Features."
 msgstr "A három funkció egyike sincs engedélyezve, így ez a bővítmény semmit sem csinál az oldalon. Kapcsolja be a szükséges elemeket a Funkciók alatt."
 
-#: includes/class-settings.php:424
+#: includes/class-settings.php:434
 msgid "Open Features"
 msgstr "Funkciók megnyitása"
 
 #. translators: %d: how many toolkit features are switched on.
-#: includes/class-settings.php:434
+#: includes/class-settings.php:444
 #, php-format
 msgid "Ready — %d feature switched on."
 msgid_plural "Ready — %d features switched on."
 msgstr[0] "Kész — %d funkció bekapcsolva."
 msgstr[1] "Kész — %d funkció bekapcsolva."
 
-#: includes/class-settings.php:439
+#: includes/class-settings.php:449
 msgid "Selling from"
 msgstr "Értékesítés helye"
 
-#: includes/class-settings.php:473
+#: includes/class-settings.php:483
 msgid "Settings"
 msgstr "Beállítások"
 
 #. translators: %s: the reseller programme status, e.g. "pending".
-#: includes/class-settings.php:567
+#: includes/class-settings.php:578
 #, php-format
 msgid "Your reseller programme is \"%s\", so it cannot sell yet. Check your Zinn® dashboard."
 msgstr "A viszonteladói program állapota: „%s”, így még nem lehet értékesíteni vele. Ellenőrizze a Zinn® vezérlőpultot."
 
-#: includes/class-settings.php:574
+#: includes/class-settings.php:585
 msgid "You have no reseller plan yet, so your first order will be refused (\"This organization has no hosting plan\"). Choose a reseller plan in your Zinn® dashboard, then test again."
 msgstr "Még nincs viszonteladói csomag, így az első megrendelés elutasításra kerül („This organization has no hosting plan”). Válasszunk egy viszonteladói csomagot a Zinn® vezérlőpulton, majd teszteljük újra."
 
-#: includes/class-settings.php:577
+#: includes/class-settings.php:588
 msgid "The plugin's permission list (api-permissions.json) is missing, so the key's permissions could not be checked. Reinstall the plugin."
 msgstr "A bővítmény jogosultsági listája (api-permissions.json) hiányzik, így a kulcs jogosultságait nem sikerült ellenőrizni. Újra kell telepíteni a bővítményt."
 
 #. translators: 1: how many permissions are missing, 2: their names, comma separated.
-#: includes/class-settings.php:584
+#: includes/class-settings.php:595
 #, php-format
 msgid "This API key is missing %1$d permission the plugin uses: %2$s. Create a key that has it in your Zinn® dashboard (Settings, API keys)."
 msgid_plural "This API key is missing %1$d permissions the plugin uses: %2$s. Create a key that has them in your Zinn® dashboard (Settings, API keys)."
 msgstr[0] "Ebből az API-kulcsból hiányzik a bővítmény által használt %1$d engedély: %2$s. Hozzon létre egy ilyennel rendelkező kulcsot a Zinn® vezérlőpulton (Beállítások, API-kulcsok)."
 msgstr[1] "Ez az API-kulcs nélkülözi a bővítmény által használt alábbi %1$d jogosultságot: %2$s. Létre kell hozni egy ezekkel rendelkező kulcsot a Zinn® vezérlőpulton (Beállítások, API-kulcsok)."
 
-#: includes/class-settings.php:613
+#: includes/class-settings.php:624
 msgid "No API key yet, so nothing is connected."
 msgstr "Még nincs API-kulcs, így semmi sincs összekapcsolva."
 
 #. translators: %s: error message returned by the hosting API.
-#: includes/class-settings.php:622
+#: includes/class-settings.php:633
 #, php-format
 msgid "Not connected: %s"
 msgstr "Nincs kapcsolódva: %s"
 
-#: includes/class-settings.php:630
+#: includes/class-settings.php:641
 msgid "Connected, but orders will fail:"
 msgstr "Csatlakoztatva, de a rendelések sikertelenek lesznek:"
 
 #. translators: %s: the reseller programme status, e.g. "active".
-#: includes/class-settings.php:641
+#: includes/class-settings.php:652
 #, php-format
 msgid "Connected. Your reseller programme is %s, and this key has every permission the plugin uses."
 msgstr "Csatlakoztatva. A viszonteladói program a(z) %s, és ez a kulcs rendelkezik minden, a bővítmény által használt jogosultsággal."
+
+#. translators: 1: the site's domain, 2: its new status, e.g. "Suspended".
+#: includes/class-webhook-endpoint.php:181
+#, php-format
+msgid "Zinn® reports the hosting site %1$s is now: %2$s."
+msgstr "Zinn® jelenti, hogy a tárhely webhely %1$s most: %2$s."
+
+#. translators: 1: the site's domain, 2: its new status, 3: its status before, e.g. "Active".
+#: includes/class-webhook-endpoint.php:185
+#, php-format
+msgid "Zinn® reports the hosting site %1$s is now: %2$s (it was: %3$s)."
+msgstr "Zinn® jelenti, hogy a tárhely webhely %1$s most: %2$s (korábban: %3$s)."
 
 #: includes/class-woocommerce-lifecycle.php:121
 msgid "Hosting suspended on Zinn®."
