@@ -690,13 +690,13 @@ msgid "Connected. Your reseller programme is %s, and this key has every permissi
 msgstr "ချိတ်ဆက်ပြီးပါပြီ။ သင်၏ ပြန်လည်ရောင်းချသူ အစီအစဉ်မှာ %s ဖြစ်ပြီး ဤကီးတွင် ပလပ်အင် အသုံးပြုသော ခွင့်ပြုချက်အားလုံး ရှိပါသည်။"
 
 #. translators: 1: the site's domain, 2: its new status, e.g. "Suspended".
-#: includes/class-webhook-endpoint.php:181
+#: includes/class-webhook-endpoint.php:211
 #, php-format
 msgid "Zinn® reports the hosting site %1$s is now: %2$s."
 msgstr "Zinn® ဟို့စ်တင်း ဆိုက် %1$s သည် ယခု: %2$s ဖြစ်ကြောင်း အစီရင်ခံသည်။"
 
 #. translators: 1: the site's domain, 2: its new status, 3: its status before, e.g. "Active".
-#: includes/class-webhook-endpoint.php:185
+#: includes/class-webhook-endpoint.php:215
 #, php-format
 msgid "Zinn® reports the hosting site %1$s is now: %2$s (it was: %3$s)."
 msgstr "Zinn® ဟို့စ်တင်း ဆိုက် %1$s သည် ယခု: %2$s ဖြစ်ကြောင်း အစီရင်ခံသည် (၎င်းသည်: %3$s ဖြစ်ခဲ့သည်)။"
@@ -1122,21 +1122,93 @@ msgstr "WordPress အတွက် Zinn® ဟိုစတင်း"
 msgid "LiteSpeed, daily backups, free migration and a control panel built for people who run more than one site."
 msgstr "LiteSpeed၊ နေ့စဉ် အရန်သိမ်းဆည်းမှုများ၊ အခမဲ့ ရွှေ့ပြောင်းခြင်းနှင့် ဆိုက်တစ်ခုထက်ပို၍ စီမံလည်ပတ်သူများအတွက် တည်ဆောက်ထားသော ထိန်းချုပ်နေရာတစ်ခု။"
 
-#: includes/class-zinn-reseller-promo.php:569
-msgid "The Zinn® marketplace"
-msgstr "Zinn® စျေးကွက်"
+#: includes/class-zinn-reseller-promo.php:572
+msgid "Zinn Hub®: buy and sell websites"
+msgstr "Zinn Hub® - ဝဘ်ဆိုက်များ ဝယ်ယူပြီး ရောင်းချပါ"
 
-#: includes/class-zinn-reseller-promo.php:570
-msgid "Buy and sell established sites, domains and link placements, with the money held safely until both sides are happy."
-msgstr "နှစ်ဖက်စလုံး ကျေနပ်သည်အထိ ငွေကို လုံခြုံစွာ ထိန်းသိမ်းထားပြီး နာမည်ရပြီးသား ဝဘ်ဆိုက်များ၊ ဒိုမိန်းများနှင့် လင့်ခ်နေရာချထားမှုများကို ရောင်းဝယ်ဖောက်ကားပါ။"
+#: includes/class-zinn-reseller-promo.php:573
+msgid "Buy and sell established websites, online businesses and domains on Zinn Hub®."
+msgstr "Zinn Hub® တွင် တည်ထောင်ပြီးသား ဝဘ်ဆိုက်များ၊ အွန်လိုင်းလုပ်ငန်းများနှင့် ဒိုမိန်းများ ကို ဝယ်ယူရောင်းချပါ။"
 
-#: includes/class-zinn-reseller-promo.php:617
+#: includes/class-zinn-reseller-promo.php:620
 msgid "Zinn Hub® — hire people who do this for a living"
 msgstr "Zinn Hub® — ဤလုပ်ငန်းဖြင့် အသက်မွေးဝမ်းကျောင်းပြုသူများကို ငှားရမ်းပါ"
 
-#: includes/class-zinn-reseller-promo.php:618
+#: includes/class-zinn-reseller-promo.php:621
 msgid "Our global freelance marketplace: browse over 10,000 ready-made services from writers, designers, developers and SEOs, or post a project and let them bid."
 msgstr "ကျွန်ုပ်တို့၏ ကမ္ဘာလုံးဆိုင်ရာ အလွတ်တန်းဈေးကွက်- စာရေးဆရာများ၊ ဒီဇိုင်နာများ၊ ဆော့ဖ်ဝဲရေးသားသူများနှင့် SEOs များထံမှ အဆင်သင့်ပြုလုပ်ထားသော ဝန်ဆောင်မှုပေါင်း ၁၀,၀၀၀ ကျော်ကို ကြည့်ရှုပါ၊ သို့မဟုတ် ပရောဂျက်တစ်ခု တင်ပြီး သူတို့အား လေလံဆွဲစေပါ။"
+
+#: includes/class-zinn-reseller-promo.php:650
+msgid "SEO Autopilot: done-for-you SEO"
+msgstr "SEO အလိုအလျောက်မောင်းနှင်မှု- သင့်အတွက် အဆင်သင့်လုပ်ဆောင်ပေးထားသော SEO"
+
+#: includes/class-zinn-reseller-promo.php:651
+msgid "Listings, guest posts, links and monthly reports, handled for you."
+msgstr "စာရင်းများ၊ ဧည့်သည်ပို့စ်များ၊ လင့်ခ်များနှင့် လစဉ်အစီရင်ခံစာများကို သင့်အတွက် ဆောင်ရွက်ပေးထားပါသည်။"
+
+#: includes/class-zinn-reseller-promo.php:655
+msgid "AI visibility monitoring"
+msgstr "AI မြင်သာမှု စောင့်ကြည့်ခြင်း"
+
+#: includes/class-zinn-reseller-promo.php:656
+msgid "See whether ChatGPT, Gemini and other AI assistants recommend your site, and what to fix."
+msgstr "ChatGPT၊ Gemini နှင့် အခြားသော AI အကူအညီပေးသူများက သင့်ဆိုက်ကို အကြံပြုထားခြင်း ရှိမရှိနှင့် မည်သည့်အရာကို ပြင်ဆင်ရမည်ကို ကြည့်ရှုပါ။"
+
+#: includes/class-zinn-reseller-promo.php:660
+msgid "RankLume SEO Autopilot"
+msgstr "RankLume SEO အလိုအလျောက်မောင်းနှင်စနစ်"
+
+#: includes/class-zinn-reseller-promo.php:661
+msgid "Done-for-you SEO and AI visibility: listings, links and AI mentions. Any niche welcome."
+msgstr "သင့်အတွက် အသင့်လုပ်ဆောင်ပေးထားသော SEO နှင့် AI မြင်သာနိုင်စွမ်း- စာရင်းသွင်းမှုများ၊ လင့်ခ်များနှင့် AI ဖော်ပြချက်များ။ မည်သည့်နယ်ပယ်ကိုမဆို ကြိုဆိုပါသည်။"
+
+#: includes/class-zinn-reseller-promo.php:665
+msgid "Zinn® Campaigns"
+msgstr "Zinn® Campaigns"
+
+#: includes/class-zinn-reseller-promo.php:666
+msgid "AI email, SMS and WhatsApp campaigns, each contact in their own language at their best hour."
+msgstr "အဆက်အသွယ်တစ်ခုချင်းစီအတွက် မိမိတို့၏ ဘာသာစကားဖြင့် အကောင်းဆုံးအချိန်တွင် ပေးပို့နိုင်သော AI အီးမေးလ်၊ SMS နှင့် WhatsApp ကမ်ပိန်းများ။"
+
+#: includes/class-zinn-reseller-promo.php:670
+msgid "Zinn® Social"
+msgstr "Zinn® Social"
+
+#: includes/class-zinn-reseller-promo.php:671
+msgid "Plan, write and publish posts to every social network from one calendar, with AI."
+msgstr "AI ဖြင့် ပြက္ခဒိန်တစ်ခုတည်းမှ လူမှုကွန်ရက်တိုင်းသို့ ပို့စ်များကို စီစဉ်ခြင်း၊ ရေးသားခြင်းနှင့် လွှင့်တင်ခြင်းများ ပြုလုပ်ပါ။"
+
+#: includes/class-zinn-reseller-promo.php:675
+msgid "Zinn® Deploy"
+msgstr "Zinn® Deploy"
+
+#: includes/class-zinn-reseller-promo.php:676
+msgid "Free app hosting: deploy a Git repo or container to a live HTTPS address with your own domain."
+msgstr "အခမဲ့ အက်ပ် ဟို့စ်တင်း- သင့်ကိုယ်ပိုင် ဒိုမိန်း ဖြင့် တိုက်ရိုက် HTTPS လိပ်စာသို့ Git repo သို့မဟုတ် ကွန်တိန်နာကို စတင်အသုံးပြုပါ။"
+
+#: includes/class-zinn-reseller-promo.php:680
+msgid "Zinn® cloud servers"
+msgstr "Zinn® ကလောက် ဆာဗာများ"
+
+#: includes/class-zinn-reseller-promo.php:681
+msgid "Cloud servers with root access, a firewall and DDoS protection."
+msgstr "root အသုံးပြုခွင့်၊ ဖိုင်ယာဝေါ နှင့် DDoS ကာကွယ်မှု ပါဝင်သော ကလောက် ဆာဗာများ။"
+
+#: includes/class-zinn-reseller-promo.php:685
+msgid "Zinn® domains"
+msgstr "Zinn® ဒိုမိန်းများ"
+
+#: includes/class-zinn-reseller-promo.php:686
+msgid "Register and transfer domains, with DNS managed in the same place."
+msgstr "DNS ကို တစ်နေရာတည်းတွင် စီမံခန့်ခွဲနိုင်ပြီး ဒိုမိန်းများကို မှတ်ပုံတင်ကာ လွှဲပြောင်းပါ။"
+
+#: includes/class-zinn-reseller-promo.php:690
+msgid "Best Launch Directories"
+msgstr "အကောင်းဆုံး စတင်လွှင့်တင်မှု လမ်းညွှန်များ"
+
+#: includes/class-zinn-reseller-promo.php:691
+msgid "Every launch directory in one table, with Domain Rating, traffic, pricing and link type."
+msgstr "ဒိုမိန်း အဆင့်သတ်မှတ်ချက်၊ အသွားအလာ၊ စျေးနှုန်းနှင့် လင့်ခ်အမျိုးအစားတို့ပါဝင်သည့် လွှင့်တင်မှု လမ်းညွှန်တိုင်းကို ဇယားတစ်ခုတည်းတွင် ဖော်ပြထားသည်။"
 
 #: includes/class-zinn-reseller-style-presets.php:118
 msgid "Style preset"

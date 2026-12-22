@@ -693,13 +693,13 @@ msgid "Connected. Your reseller programme is %s, and this key has every permissi
 msgstr "დაკავშირებულია. თქვენი რესელერის პროგრამაა %s და ამ გასაღებს აქვს ყველა ნებართვა, რომელსაც ფლაგინი იყენებს."
 
 #. translators: 1: the site's domain, 2: its new status, e.g. "Suspended".
-#: includes/class-webhook-endpoint.php:181
+#: includes/class-webhook-endpoint.php:211
 #, php-format
 msgid "Zinn® reports the hosting site %1$s is now: %2$s."
 msgstr "Zinn® აცხადებს, რომ ჰოსტინგის საიტი %1$s ახლა არის: %2$s."
 
 #. translators: 1: the site's domain, 2: its new status, 3: its status before, e.g. "Active".
-#: includes/class-webhook-endpoint.php:185
+#: includes/class-webhook-endpoint.php:215
 #, php-format
 msgid "Zinn® reports the hosting site %1$s is now: %2$s (it was: %3$s)."
 msgstr "Zinn® აცნობებს, რომ ჰოსტინგის საიტი %1$s ახლა არის: %2$s (იყო: %3$s)."
@@ -1126,21 +1126,93 @@ msgstr "Zinn® ჰოსტინგი WordPress-ისთვის"
 msgid "LiteSpeed, daily backups, free migration and a control panel built for people who run more than one site."
 msgstr "LiteSpeed, ყოველდღიური სარეზერვო ასლები, უფასო მიგრაცია და მართვის პანელი, შექმნილი მათთვის, ვინც ერთზე მეტ საიტს მართავს."
 
-#: includes/class-zinn-reseller-promo.php:569
-msgid "The Zinn® marketplace"
-msgstr "Zinn®-ის ბაზარი"
+#: includes/class-zinn-reseller-promo.php:572
+msgid "Zinn Hub®: buy and sell websites"
+msgstr "Zinn Hub®: იყიდეთ და გაყიდეთ ვებსაიტები"
 
-#: includes/class-zinn-reseller-promo.php:570
-msgid "Buy and sell established sites, domains and link placements, with the money held safely until both sides are happy."
-msgstr "იყიდეთ და გაყიდეთ დამკვიდრებული საიტები, დომენები და ბმულების განთავსებები თანხის უსაფრთხო შენახვით, სანამ ორივე მხარე კმაყოფილი არ დარჩება."
+#: includes/class-zinn-reseller-promo.php:573
+msgid "Buy and sell established websites, online businesses and domains on Zinn Hub®."
+msgstr "იყიდეთ და გაყიდეთ დამკვიდრებული ვებსაიტები, ონლაინ ბიზნესები და დომენები Zinn Hub®-ზე."
 
-#: includes/class-zinn-reseller-promo.php:617
+#: includes/class-zinn-reseller-promo.php:620
 msgid "Zinn Hub® — hire people who do this for a living"
 msgstr "Zinn Hub® — დაიქირავეთ ადამიანები, რომლებისთვისაც ეს პროფესიაა"
 
-#: includes/class-zinn-reseller-promo.php:618
+#: includes/class-zinn-reseller-promo.php:621
 msgid "Our global freelance marketplace: browse over 10,000 ready-made services from writers, designers, developers and SEOs, or post a project and let them bid."
 msgstr "ჩვენი გლობალური ფრილანს ბაზარი: დაათვალიერეთ 10 000-ზე მეტი მზა მომსახურება ავტორებისგან, დიზაინერებისგან, დეველოპერებისგან და SEO სპეციალისტებისგან, ან განათავსეთ პროექტი და მიეცით მათ ფასის შეთავაზების საშუალება."
+
+#: includes/class-zinn-reseller-promo.php:650
+msgid "SEO Autopilot: done-for-you SEO"
+msgstr "SEO-ს ავტოპილოტი: SEO თქვენთვის გამზადებული"
+
+#: includes/class-zinn-reseller-promo.php:651
+msgid "Listings, guest posts, links and monthly reports, handled for you."
+msgstr "სიები, სტუმრის პოსტები, ბმულები და ყოველთვიური ანგარიშები, მართული თქვენთვის."
+
+#: includes/class-zinn-reseller-promo.php:655
+msgid "AI visibility monitoring"
+msgstr "AI ხილვადობის მონიტორინგი"
+
+#: includes/class-zinn-reseller-promo.php:656
+msgid "See whether ChatGPT, Gemini and other AI assistants recommend your site, and what to fix."
+msgstr "ნახეთ, უწევენ თუ არა რეკომენდაციას თქვენს საიტს ChatGPT, Gemini და სხვა ხელოვნური ინტელექტის ასისტენტები და რა არის გამოსასწორებელი."
+
+#: includes/class-zinn-reseller-promo.php:660
+msgid "RankLume SEO Autopilot"
+msgstr "RankLume SEO ავტოპილოტი"
+
+#: includes/class-zinn-reseller-promo.php:661
+msgid "Done-for-you SEO and AI visibility: listings, links and AI mentions. Any niche welcome."
+msgstr "თქვენთვის მზა SEO და AI ხილვადობა: ჩამონათვალები, ბმულები და AI ხსენებები. ნებისმიერი სფერო მისასალმებელია."
+
+#: includes/class-zinn-reseller-promo.php:665
+msgid "Zinn® Campaigns"
+msgstr "Zinn® Campaigns"
+
+#: includes/class-zinn-reseller-promo.php:666
+msgid "AI email, SMS and WhatsApp campaigns, each contact in their own language at their best hour."
+msgstr "AI-ის ელფოსტის, SMS-ისა და WhatsApp-ის კამპანიები, თითოეული კონტაქტი თავის ენაზე, მისთვის საუკეთესო დროს."
+
+#: includes/class-zinn-reseller-promo.php:670
+msgid "Zinn® Social"
+msgstr "Zinn® Social"
+
+#: includes/class-zinn-reseller-promo.php:671
+msgid "Plan, write and publish posts to every social network from one calendar, with AI."
+msgstr "დაგეგმეთ, დაწერეთ და გამოაქვეყნეთ პოსტები ყველა სოციალურ ქსელში ერთი კალენდრიდან, ხელოვნური ინტელექტის დახმარებით."
+
+#: includes/class-zinn-reseller-promo.php:675
+msgid "Zinn® Deploy"
+msgstr "Zinn® Deploy"
+
+#: includes/class-zinn-reseller-promo.php:676
+msgid "Free app hosting: deploy a Git repo or container to a live HTTPS address with your own domain."
+msgstr "აპლიკაციის უფასო ჰოსტინგი: განათავსეთ Git საცავი ან კონტეინერი აქტიურ HTTPS მისამართზე თქვენი საკუთარი დომენით."
+
+#: includes/class-zinn-reseller-promo.php:680
+msgid "Zinn® cloud servers"
+msgstr "Zinn® ღრუბლოვანი სერვერები"
+
+#: includes/class-zinn-reseller-promo.php:681
+msgid "Cloud servers with root access, a firewall and DDoS protection."
+msgstr "ღრუბლოვანი სერვერები root წვდომით, ფაირვოლით და DDoS დაცვით."
+
+#: includes/class-zinn-reseller-promo.php:685
+msgid "Zinn® domains"
+msgstr "Zinn® დომენები"
+
+#: includes/class-zinn-reseller-promo.php:686
+msgid "Register and transfer domains, with DNS managed in the same place."
+msgstr "დაარეგისტრირეთ და გადაიტანეთ დომენები, იმავე ადგილას მართული DNS-ით."
+
+#: includes/class-zinn-reseller-promo.php:690
+msgid "Best Launch Directories"
+msgstr "გაშვების საუკეთესო დირექტორიები"
+
+#: includes/class-zinn-reseller-promo.php:691
+msgid "Every launch directory in one table, with Domain Rating, traffic, pricing and link type."
+msgstr "გაშვების თითოეული დირექტორია ერთ ცხრილში, დომენის რეიტინგით, ტრაფიკით, ფასებითა და ბმულის ტიპით."
 
 #: includes/class-zinn-reseller-style-presets.php:118
 msgid "Style preset"

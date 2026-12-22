@@ -693,13 +693,13 @@ msgid "Connected. Your reseller programme is %s, and this key has every permissi
 msgstr "An haɗa. Shirin mai sake sayarwa naka shine %s, kuma wannan maɓallin yana da kowane izini da fulogin ke amfani da shi."
 
 #. translators: 1: the site's domain, 2: its new status, e.g. "Suspended".
-#: includes/class-webhook-endpoint.php:181
+#: includes/class-webhook-endpoint.php:211
 #, php-format
 msgid "Zinn® reports the hosting site %1$s is now: %2$s."
 msgstr "Zinn® ya ba da rahoto cewa shafin hosting %1$s yanzu shine: %2$s."
 
 #. translators: 1: the site's domain, 2: its new status, 3: its status before, e.g. "Active".
-#: includes/class-webhook-endpoint.php:185
+#: includes/class-webhook-endpoint.php:215
 #, php-format
 msgid "Zinn® reports the hosting site %1$s is now: %2$s (it was: %3$s)."
 msgstr "Zinn® ya ba da rahoto cewa shafin hosting %1$s yanzu: %2$s (ya kasance: %3$s)."
@@ -1126,21 +1126,93 @@ msgstr "Bakuncin Zinn® don WordPress"
 msgid "LiteSpeed, daily backups, free migration and a control panel built for people who run more than one site."
 msgstr "LiteSpeed, adana bayanan yau da kullum, sauya wurin aiki kyauta da kuma allon sarrafawa da aka gina don mutanen da ke gudanar da shafuka fiye da daya."
 
-#: includes/class-zinn-reseller-promo.php:569
-msgid "The Zinn® marketplace"
-msgstr "Kasuwar Zinn®"
+#: includes/class-zinn-reseller-promo.php:572
+msgid "Zinn Hub®: buy and sell websites"
+msgstr "Zinn Hub®: saya kuma sayar da shafukan yanar gizo"
 
-#: includes/class-zinn-reseller-promo.php:570
-msgid "Buy and sell established sites, domains and link placements, with the money held safely until both sides are happy."
-msgstr "Sayi kuma sayar da shafukan da aka kafa, yankuna (domains) da wuraren sanya hanyoyin haɗi (link placements), tare da ajiye kuɗin lafiya har sai ɓangarorin biyu sun gamsu."
+#: includes/class-zinn-reseller-promo.php:573
+msgid "Buy and sell established websites, online businesses and domains on Zinn Hub®."
+msgstr "Sayi kuma sayar da shafukan yanar gizo da suka kafu, kasuwancin kan layi da yankuna a Zinn Hub®."
 
-#: includes/class-zinn-reseller-promo.php:617
+#: includes/class-zinn-reseller-promo.php:620
 msgid "Zinn Hub® — hire people who do this for a living"
 msgstr "Zinn Hub® — ɗauki mutanen da ke yin wannan a matsayin sana'a"
 
-#: includes/class-zinn-reseller-promo.php:618
+#: includes/class-zinn-reseller-promo.php:621
 msgid "Our global freelance marketplace: browse over 10,000 ready-made services from writers, designers, developers and SEOs, or post a project and let them bid."
 msgstr "Kasuwar mu ta masu zaman kansu ta duniya: bincika ayyuka da aka shirya sama da 10,000 daga marubuta, masu ƙira, masu haɓakawa da ƙwararrun SEO, ko sanya aiki kuma bari su yi tayin farashi."
+
+#: includes/class-zinn-reseller-promo.php:650
+msgid "SEO Autopilot: done-for-you SEO"
+msgstr "SEO Autopilot: SEO da aka yi muku"
+
+#: includes/class-zinn-reseller-promo.php:651
+msgid "Listings, guest posts, links and monthly reports, handled for you."
+msgstr "Jadawali, rubutun baki, hanyoyin haɗi da rahotannin wata-wata, an kula da su dominku."
+
+#: includes/class-zinn-reseller-promo.php:655
+msgid "AI visibility monitoring"
+msgstr "Kula da bayyanar AI"
+
+#: includes/class-zinn-reseller-promo.php:656
+msgid "See whether ChatGPT, Gemini and other AI assistants recommend your site, and what to fix."
+msgstr "Duba ko ChatGPT, Gemini da sauran mataimaka na AI suna ba da shawarar shafinku, da abin da za a gyara."
+
+#: includes/class-zinn-reseller-promo.php:660
+msgid "RankLume SEO Autopilot"
+msgstr "RankLume SEO Na'ura mai sarrafa kanta"
+
+#: includes/class-zinn-reseller-promo.php:661
+msgid "Done-for-you SEO and AI visibility: listings, links and AI mentions. Any niche welcome."
+msgstr "SEO da ganuwa a AI da aka shirya muku: lissafi, hanyoyin haɗi da ambaton AI. Ana maraba da kowane fanni."
+
+#: includes/class-zinn-reseller-promo.php:665
+msgid "Zinn® Campaigns"
+msgstr "Zinn® Campaigns"
+
+#: includes/class-zinn-reseller-promo.php:666
+msgid "AI email, SMS and WhatsApp campaigns, each contact in their own language at their best hour."
+msgstr "Kamfen na AI na imel, SMS da WhatsApp, kowace lamba a cikin harshenta a mafi kyawun lokacinta."
+
+#: includes/class-zinn-reseller-promo.php:670
+msgid "Zinn® Social"
+msgstr "Zinn® Social"
+
+#: includes/class-zinn-reseller-promo.php:671
+msgid "Plan, write and publish posts to every social network from one calendar, with AI."
+msgstr "Tsara, rubuta kuma wallafa rubuce-rubuce zuwa kowace kafar sada zumunta daga kalanda guda ɗaya, tare da AI."
+
+#: includes/class-zinn-reseller-promo.php:675
+msgid "Zinn® Deploy"
+msgstr "Zinn® Deploy"
+
+#: includes/class-zinn-reseller-promo.php:676
+msgid "Free app hosting: deploy a Git repo or container to a live HTTPS address with your own domain."
+msgstr "Hosting na manhaja kyauta: tura ma'ajiyar Git ko akwati zuwa adireshin HTTPS mai aiki tare da mallakar domain ɗinku."
+
+#: includes/class-zinn-reseller-promo.php:680
+msgid "Zinn® cloud servers"
+msgstr "Sabis na gajimare na Zinn®"
+
+#: includes/class-zinn-reseller-promo.php:681
+msgid "Cloud servers with root access, a firewall and DDoS protection."
+msgstr "Sabis na gajimare tare da damar shiga root, kariyar intanet da kariya daga DDoS."
+
+#: includes/class-zinn-reseller-promo.php:685
+msgid "Zinn® domains"
+msgstr "Yankunan Zinn®"
+
+#: includes/class-zinn-reseller-promo.php:686
+msgid "Register and transfer domains, with DNS managed in the same place."
+msgstr "Yi rajista kuma canja wurin yankuna, tare da sarrafa DNS a wuri guda."
+
+#: includes/class-zinn-reseller-promo.php:690
+msgid "Best Launch Directories"
+msgstr "Mafi Kyawun Manyan Fayilolin Kaddamarwa"
+
+#: includes/class-zinn-reseller-promo.php:691
+msgid "Every launch directory in one table, with Domain Rating, traffic, pricing and link type."
+msgstr "Kowane kundin ƙaddamarwa a cikin teburi ɗaya, tare da Kimar domain, zirga-zirga, farashi da nau'in mahada."
 
 #: includes/class-zinn-reseller-style-presets.php:118
 msgid "Style preset"

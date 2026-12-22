@@ -690,13 +690,13 @@ msgid "Connected. Your reseller programme is %s, and this key has every permissi
 msgstr "เชื่อมต่อแล้ว โปรแกรมตัวแทนจำหน่ายของคุณคือ %s และคีย์นี้มีทุกสิทธิ์การอนุญาตที่ปลั๊กอินใช้"
 
 #. translators: 1: the site's domain, 2: its new status, e.g. "Suspended".
-#: includes/class-webhook-endpoint.php:181
+#: includes/class-webhook-endpoint.php:211
 #, php-format
 msgid "Zinn® reports the hosting site %1$s is now: %2$s."
 msgstr "Zinn® รายงานว่าไซต์โฮสติ้ง %1$s ขณะนี้คือ: %2$s"
 
 #. translators: 1: the site's domain, 2: its new status, 3: its status before, e.g. "Active".
-#: includes/class-webhook-endpoint.php:185
+#: includes/class-webhook-endpoint.php:215
 #, php-format
 msgid "Zinn® reports the hosting site %1$s is now: %2$s (it was: %3$s)."
 msgstr "Zinn® รายงานว่าไซต์โฮสติ้ง %1$s ตอนนี้คือ: %2$s (เคยเป็น: %3$s)"
@@ -1122,21 +1122,93 @@ msgstr "โฮสติ้ง Zinn® สำหรับ WordPress"
 msgid "LiteSpeed, daily backups, free migration and a control panel built for people who run more than one site."
 msgstr "LiteSpeed การสำรองข้อมูลรายวัน การย้ายข้อมูลฟรี และแผงควบคุมที่สร้างขึ้นสำหรับผู้ที่ดูแลเว็บไซต์มากกว่าหนึ่งแห่ง"
 
-#: includes/class-zinn-reseller-promo.php:569
-msgid "The Zinn® marketplace"
-msgstr "ตลาด Zinn®"
+#: includes/class-zinn-reseller-promo.php:572
+msgid "Zinn Hub®: buy and sell websites"
+msgstr "Zinn Hub®: ซื้อและขายเว็บไซต์"
 
-#: includes/class-zinn-reseller-promo.php:570
-msgid "Buy and sell established sites, domains and link placements, with the money held safely until both sides are happy."
-msgstr "ซื้อและขายเว็บไซต์ที่เป็นที่ยอมรับ โดเมน และการวางตำแหน่งลิงก์ โดยเงินจะถูกเก็บไว้อย่างปลอดภัยจนกว่าทั้งสองฝ่ายจะพึงพอใจ"
+#: includes/class-zinn-reseller-promo.php:573
+msgid "Buy and sell established websites, online businesses and domains on Zinn Hub®."
+msgstr "ซื้อและขาย เว็บไซต์ ธุรกิจออนไลน์ และ โดเมน ที่สร้างขึ้นแล้วบน Zinn Hub®"
 
-#: includes/class-zinn-reseller-promo.php:617
+#: includes/class-zinn-reseller-promo.php:620
 msgid "Zinn Hub® — hire people who do this for a living"
 msgstr "Zinn Hub® — จ้างผู้ที่มีความเชี่ยวชาญในสายงานนี้โดยเฉพาะ"
 
-#: includes/class-zinn-reseller-promo.php:618
+#: includes/class-zinn-reseller-promo.php:621
 msgid "Our global freelance marketplace: browse over 10,000 ready-made services from writers, designers, developers and SEOs, or post a project and let them bid."
 msgstr "ตลาดฟรีแลนซ์ระดับโลกของเรา: เลือกดูบริการสำเร็จรูปกว่า 10,000 รายการจากนักเขียน นักออกแบบ นักพัฒนา และผู้เชี่ยวชาญด้าน SEO หรือโพสต์โปรเจกต์เพื่อให้พวกเขายื่นข้อเสนอ"
+
+#: includes/class-zinn-reseller-promo.php:650
+msgid "SEO Autopilot: done-for-you SEO"
+msgstr "SEO อัตโนมัติ: บริการ SEO แบบเบ็ดเสร็จสำหรับคุณ"
+
+#: includes/class-zinn-reseller-promo.php:651
+msgid "Listings, guest posts, links and monthly reports, handled for you."
+msgstr "รายการ ข้อมูล โพสต์ของแขก ลิงก์ และรายงานประจำเดือน จัดการให้เรียบร้อยสำหรับคุณ"
+
+#: includes/class-zinn-reseller-promo.php:655
+msgid "AI visibility monitoring"
+msgstr "การตรวจสอบการมองเห็นของ AI"
+
+#: includes/class-zinn-reseller-promo.php:656
+msgid "See whether ChatGPT, Gemini and other AI assistants recommend your site, and what to fix."
+msgstr "ดูว่า ChatGPT, Gemini และผู้ช่วย AI อื่นๆ แนะนำไซต์ของคุณหรือไม่ และมีสิ่งใดที่ต้องแก้ไขบ้าง"
+
+#: includes/class-zinn-reseller-promo.php:660
+msgid "RankLume SEO Autopilot"
+msgstr "ระบบอัตโนมัติสำหรับ SEO ของ RankLume"
+
+#: includes/class-zinn-reseller-promo.php:661
+msgid "Done-for-you SEO and AI visibility: listings, links and AI mentions. Any niche welcome."
+msgstr "บริการ SEO และการมองเห็นบน AI แบบครบวงจร: ลิสต์รายชื่อ ลิงก์ และการกล่าวถึงบน AI ยินดีต้อนรับทุกกลุ่มธุรกิจ"
+
+#: includes/class-zinn-reseller-promo.php:665
+msgid "Zinn® Campaigns"
+msgstr "Zinn® Campaigns"
+
+#: includes/class-zinn-reseller-promo.php:666
+msgid "AI email, SMS and WhatsApp campaigns, each contact in their own language at their best hour."
+msgstr "แคมเปญ AI สำหรับอีเมล, SMS และ WhatsApp ถึงแต่ละผู้ติดต่อในภาษาของตนเองในเวลาที่ดีที่สุดสำหรับพวกเขา"
+
+#: includes/class-zinn-reseller-promo.php:670
+msgid "Zinn® Social"
+msgstr "Zinn® Social"
+
+#: includes/class-zinn-reseller-promo.php:671
+msgid "Plan, write and publish posts to every social network from one calendar, with AI."
+msgstr "วางแผน เขียน และเผยแพร่โพสต์ไปยังทุกโซเชียลเน็ตเวิร์กได้จากปฏิทินเดียว ด้วย AI"
+
+#: includes/class-zinn-reseller-promo.php:675
+msgid "Zinn® Deploy"
+msgstr "Zinn® Deploy"
+
+#: includes/class-zinn-reseller-promo.php:676
+msgid "Free app hosting: deploy a Git repo or container to a live HTTPS address with your own domain."
+msgstr "โฮสติ้งแอปฟรี: ปรับใช้ Git repo หรือคอนเทนเนอร์ไปยังที่อยู่ HTTPS สดด้วยโดเมนของคุณเอง"
+
+#: includes/class-zinn-reseller-promo.php:680
+msgid "Zinn® cloud servers"
+msgstr "คลาวด์เซิร์ฟเวอร์ Zinn®"
+
+#: includes/class-zinn-reseller-promo.php:681
+msgid "Cloud servers with root access, a firewall and DDoS protection."
+msgstr "คลาวด์เซิร์ฟเวอร์พร้อมการเข้าถึงระดับ root, ไฟร์วอลล์ และการป้องกัน DDoS"
+
+#: includes/class-zinn-reseller-promo.php:685
+msgid "Zinn® domains"
+msgstr "โดเมน Zinn®"
+
+#: includes/class-zinn-reseller-promo.php:686
+msgid "Register and transfer domains, with DNS managed in the same place."
+msgstr "จดทะเบียนและย้ายโดเมน พร้อมจัดการ DNS ได้ในที่เดียวกัน"
+
+#: includes/class-zinn-reseller-promo.php:690
+msgid "Best Launch Directories"
+msgstr "ไดเรกทอรีเปิดตัวที่ดีที่สุด"
+
+#: includes/class-zinn-reseller-promo.php:691
+msgid "Every launch directory in one table, with Domain Rating, traffic, pricing and link type."
+msgstr "ทุกไดเรกทอรีการเปิดตัวในตารางเดียว พร้อมการจัดอันดับโดเมน ทราฟฟิก ราคา และประเภทลิงก์"
 
 #: includes/class-zinn-reseller-style-presets.php:118
 msgid "Style preset"

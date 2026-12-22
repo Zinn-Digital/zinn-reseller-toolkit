@@ -693,13 +693,13 @@ msgid "Connected. Your reseller programme is %s, and this key has every permissi
 msgstr "Đã kết nối. Chương trình đại lý bán lại của bạn là %s, và khóa này có mọi quyền mà plugin sử dụng."
 
 #. translators: 1: the site's domain, 2: its new status, e.g. "Suspended".
-#: includes/class-webhook-endpoint.php:181
+#: includes/class-webhook-endpoint.php:211
 #, php-format
 msgid "Zinn® reports the hosting site %1$s is now: %2$s."
 msgstr "Zinn® báo cáo rằng trang web lưu trữ web %1$s hiện là: %2$s."
 
 #. translators: 1: the site's domain, 2: its new status, 3: its status before, e.g. "Active".
-#: includes/class-webhook-endpoint.php:185
+#: includes/class-webhook-endpoint.php:215
 #, php-format
 msgid "Zinn® reports the hosting site %1$s is now: %2$s (it was: %3$s)."
 msgstr "Zinn® báo cáo rằng trang web lưu trữ web %1$s hiện là: %2$s (trước đây là: %3$s)."
@@ -1126,21 +1126,93 @@ msgstr "Dịch vụ lưu trữ Zinn® cho WordPress"
 msgid "LiteSpeed, daily backups, free migration and a control panel built for people who run more than one site."
 msgstr "LiteSpeed, sao lưu hàng ngày, chuyển dữ liệu miễn phí và bảng điều khiển được thiết kế cho những người quản lý nhiều trang web."
 
-#: includes/class-zinn-reseller-promo.php:569
-msgid "The Zinn® marketplace"
-msgstr "Thị trường Zinn®"
+#: includes/class-zinn-reseller-promo.php:572
+msgid "Zinn Hub®: buy and sell websites"
+msgstr "Zinn Hub®: mua và bán trang web"
 
-#: includes/class-zinn-reseller-promo.php:570
-msgid "Buy and sell established sites, domains and link placements, with the money held safely until both sides are happy."
-msgstr "Mua và bán các trang web đã phát triển, tên miền và vị trí đặt liên kết, với tiền được giữ an toàn cho đến khi cả hai bên đều hài lòng."
+#: includes/class-zinn-reseller-promo.php:573
+msgid "Buy and sell established websites, online businesses and domains on Zinn Hub®."
+msgstr "Mua và bán trang web đã thành lập, doanh nghiệp trực tuyến và tên miền trên Zinn Hub®."
 
-#: includes/class-zinn-reseller-promo.php:617
+#: includes/class-zinn-reseller-promo.php:620
 msgid "Zinn Hub® — hire people who do this for a living"
 msgstr "Zinn Hub® — thuê những người làm công việc này để kiếm sống"
 
-#: includes/class-zinn-reseller-promo.php:618
+#: includes/class-zinn-reseller-promo.php:621
 msgid "Our global freelance marketplace: browse over 10,000 ready-made services from writers, designers, developers and SEOs, or post a project and let them bid."
 msgstr "Thị trường làm việc tự do toàn cầu của chúng tôi: khám phá hơn 10.000 dịch vụ có sẵn từ các cây viết, nhà thiết kế, lập trình viên và chuyên gia SEO, hoặc đăng dự án và để họ đấu thầu."
+
+#: includes/class-zinn-reseller-promo.php:650
+msgid "SEO Autopilot: done-for-you SEO"
+msgstr "SEO tự động: SEO trọn gói cho bạn"
+
+#: includes/class-zinn-reseller-promo.php:651
+msgid "Listings, guest posts, links and monthly reports, handled for you."
+msgstr "Danh sách niêm yết, bài viết của khách, liên kết và báo cáo hàng tháng, được xử lý cho bạn."
+
+#: includes/class-zinn-reseller-promo.php:655
+msgid "AI visibility monitoring"
+msgstr "Theo dõi khả năng hiển thị AI"
+
+#: includes/class-zinn-reseller-promo.php:656
+msgid "See whether ChatGPT, Gemini and other AI assistants recommend your site, and what to fix."
+msgstr "Xem liệu ChatGPT, Gemini và các trợ lý AI khác có đề xuất trang web của bạn hay không, và những gì cần khắc phục."
+
+#: includes/class-zinn-reseller-promo.php:660
+msgid "RankLume SEO Autopilot"
+msgstr "Chế độ tự lái SEO RankLume"
+
+#: includes/class-zinn-reseller-promo.php:661
+msgid "Done-for-you SEO and AI visibility: listings, links and AI mentions. Any niche welcome."
+msgstr "Dịch vụ SEO và khả năng hiển thị AI trọn gói: danh sách niêm yết, liên kết và lượt nhắc đến trên AI. Chào đón mọi lĩnh vực ngách."
+
+#: includes/class-zinn-reseller-promo.php:665
+msgid "Zinn® Campaigns"
+msgstr "Zinn® Campaigns"
+
+#: includes/class-zinn-reseller-promo.php:666
+msgid "AI email, SMS and WhatsApp campaigns, each contact in their own language at their best hour."
+msgstr "Các chiến dịch AI cho email, SMS và WhatsApp, mỗi liên hệ bằng ngôn ngữ riêng của họ vào khung giờ tối ưu nhất."
+
+#: includes/class-zinn-reseller-promo.php:670
+msgid "Zinn® Social"
+msgstr "Zinn® Social"
+
+#: includes/class-zinn-reseller-promo.php:671
+msgid "Plan, write and publish posts to every social network from one calendar, with AI."
+msgstr "Lập kế hoạch, viết và xuất bản bài đăng lên mọi mạng xã hội từ một lịch duy nhất, với AI."
+
+#: includes/class-zinn-reseller-promo.php:675
+msgid "Zinn® Deploy"
+msgstr "Zinn® Deploy"
+
+#: includes/class-zinn-reseller-promo.php:676
+msgid "Free app hosting: deploy a Git repo or container to a live HTTPS address with your own domain."
+msgstr "Lưu trữ web ứng dụng miễn phí: triển khai kho lưu trữ Git hoặc vùng chứa tới một địa chỉ HTTPS trực tiếp với tên miền của riêng bạn."
+
+#: includes/class-zinn-reseller-promo.php:680
+msgid "Zinn® cloud servers"
+msgstr "Máy chủ đám mây Zinn®"
+
+#: includes/class-zinn-reseller-promo.php:681
+msgid "Cloud servers with root access, a firewall and DDoS protection."
+msgstr "Máy chủ đám mây với quyền truy cập root, tường lửa và tính năng bảo vệ DDoS."
+
+#: includes/class-zinn-reseller-promo.php:685
+msgid "Zinn® domains"
+msgstr "Tên miền Zinn®"
+
+#: includes/class-zinn-reseller-promo.php:686
+msgid "Register and transfer domains, with DNS managed in the same place."
+msgstr "Đăng ký và chuyển nhượng tên miền, với DNS được quản lý ở cùng một nơi."
+
+#: includes/class-zinn-reseller-promo.php:690
+msgid "Best Launch Directories"
+msgstr "Thư mục khởi chạy tốt nhất"
+
+#: includes/class-zinn-reseller-promo.php:691
+msgid "Every launch directory in one table, with Domain Rating, traffic, pricing and link type."
+msgstr "Mọi thư mục ra mắt trong một bảng duy nhất, kèm Xếp hạng tên miền, lưu lượng truy cập, bảng giá và loại liên kết."
 
 #: includes/class-zinn-reseller-style-presets.php:118
 msgid "Style preset"

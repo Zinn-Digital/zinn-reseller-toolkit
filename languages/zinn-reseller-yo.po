@@ -690,13 +690,13 @@ msgid "Connected. Your reseller programme is %s, and this key has every permissi
 msgstr "Ti sopọ̀. Ètò olùtúntà rẹ ni %s, bẹ́ẹ̀ sì ni kókóró yìí ní gbogbo àwọn àṣẹ tí púlọ́ọ̀gì-inì náà ń lò."
 
 #. translators: 1: the site's domain, 2: its new status, e.g. "Suspended".
-#: includes/class-webhook-endpoint.php:181
+#: includes/class-webhook-endpoint.php:211
 #, php-format
 msgid "Zinn® reports the hosting site %1$s is now: %2$s."
 msgstr "Zinn® ń ròyìn pé ojú-òpó alejo %1$s jẹ́ nísinsìnyí: %2$s."
 
 #. translators: 1: the site's domain, 2: its new status, 3: its status before, e.g. "Active".
-#: includes/class-webhook-endpoint.php:185
+#: includes/class-webhook-endpoint.php:215
 #, php-format
 msgid "Zinn® reports the hosting site %1$s is now: %2$s (it was: %3$s)."
 msgstr "Zinn® ń ròyìn pé ojú-òpó alejo %1$s nísinsinyí ni: %2$s (ó jẹ́ tẹ́lẹ̀: %3$s)."
@@ -1122,21 +1122,93 @@ msgstr "Alejo Zinn® fun WordPress"
 msgid "LiteSpeed, daily backups, free migration and a control panel built for people who run more than one site."
 msgstr "LiteSpeed, àwọn àfipamọ́ ojoojúmọ́, ìṣípòpadà ọ̀fẹ́ àti pánẹ́ẹ̀lì ìṣàkóso tí a kọ́ fún àwọn ènìyàn tí ń ṣiṣẹ́ lórí ojúlé wẹ́ẹ̀bù tó ju ẹyọ kan lọ."
 
-#: includes/class-zinn-reseller-promo.php:569
-msgid "The Zinn® marketplace"
-msgstr "Ọjà Zinn®"
+#: includes/class-zinn-reseller-promo.php:572
+msgid "Zinn Hub®: buy and sell websites"
+msgstr "Zinn Hub®: ra kí o sì ta àwọn ojúlé wẹ́ẹ̀bù"
 
-#: includes/class-zinn-reseller-promo.php:570
-msgid "Buy and sell established sites, domains and link placements, with the money held safely until both sides are happy."
-msgstr "Ra ki o si ta awọn aaye ti a ti fi idi rẹ mulẹ, awọn orukọ ìkànnì ati gbigbe ọna asopọ, pẹlu owo ti a tọju lailewu titi ti awọn ẹgbẹ mejeeji yoo fi ni itẹlọrun."
+#: includes/class-zinn-reseller-promo.php:573
+msgid "Buy and sell established websites, online businesses and domains on Zinn Hub®."
+msgstr "Ra kí o sì ta àwọn ojúlé wẹ́ẹ̀bù tí a ti fìdí múlẹ̀, àwọn iṣowo orí ayélujára àti àwọn Dóméènì lórí Zinn Hub®."
 
-#: includes/class-zinn-reseller-promo.php:617
+#: includes/class-zinn-reseller-promo.php:620
 msgid "Zinn Hub® — hire people who do this for a living"
 msgstr "Zinn Hub® — gba àwọn ènìyàn tí iṣẹ́ yìí jẹ́ ohun ìgbésí ayé wọn"
 
-#: includes/class-zinn-reseller-promo.php:618
+#: includes/class-zinn-reseller-promo.php:621
 msgid "Our global freelance marketplace: browse over 10,000 ready-made services from writers, designers, developers and SEOs, or post a project and let them bid."
 msgstr "Ọjà àwọn oṣiṣẹ́ aládàáni ti gbogbo àgbáyé wa: wò ju 10,000 àwọn iṣẹ́ tí a ti pèsè sílẹ̀ láti ọwọ́ àwọn olùkọ̀wé, àwọn olùṣe àwòrán, àwọn olùgbédàgbà àti àwọn SEO, tàbí fi iṣẹ́ akanṣe sílẹ̀ kí o jẹ́ kí wọ́n dúnádúurà."
+
+#: includes/class-zinn-reseller-promo.php:650
+msgid "SEO Autopilot: done-for-you SEO"
+msgstr "SEO Autopilot: SEO ti a ṣe tán fún yín"
+
+#: includes/class-zinn-reseller-promo.php:651
+msgid "Listings, guest posts, links and monthly reports, handled for you."
+msgstr "Àwọn àkójọ, awọn ifiweranṣẹ alejo, àwọn ọ̀nà ìsopọ̀ ati awọn iroyin oṣooṣu, ti a ṣakoso fun ọ."
+
+#: includes/class-zinn-reseller-promo.php:655
+msgid "AI visibility monitoring"
+msgstr "Ìṣàyẹ̀wò ìhàn AI"
+
+#: includes/class-zinn-reseller-promo.php:656
+msgid "See whether ChatGPT, Gemini and other AI assistants recommend your site, and what to fix."
+msgstr "Wo bóyá ChatGPT, Gemini àti àwọn olùrànlọ́wọ́ AI mìíràn dábàá ojú-òpó rẹ, àti ohun tí ó yẹ kí a túnṣe."
+
+#: includes/class-zinn-reseller-promo.php:660
+msgid "RankLume SEO Autopilot"
+msgstr "RankLume SEO Aṣawakiri Adaṣe"
+
+#: includes/class-zinn-reseller-promo.php:661
+msgid "Done-for-you SEO and AI visibility: listings, links and AI mentions. Any niche welcome."
+msgstr "SEO àti ìhàn lórí AI tí a ṣe tán fún yín: àkójọ, àwọn ọ̀nà ìsopọ̀ àti ìdárúkọ lórí AI. A gba gbogbo ẹ̀ka lálejò."
+
+#: includes/class-zinn-reseller-promo.php:665
+msgid "Zinn® Campaigns"
+msgstr "Zinn® Campaigns"
+
+#: includes/class-zinn-reseller-promo.php:666
+msgid "AI email, SMS and WhatsApp campaigns, each contact in their own language at their best hour."
+msgstr "Àwọn ìpolongo AI fún imeeli, SMS àti WhatsApp, olubasọrọ kọ̀ọ̀kan ní èdè tiwọn ní àkókò tí ó dára jùlọ fún wọn."
+
+#: includes/class-zinn-reseller-promo.php:670
+msgid "Zinn® Social"
+msgstr "Zinn® Social"
+
+#: includes/class-zinn-reseller-promo.php:671
+msgid "Plan, write and publish posts to every social network from one calendar, with AI."
+msgstr "Ṣètò, kọ, kí o sì tẹ àwọn ìfìweranṣẹ́ jáde sí gbogbo àwùjọ orí ayélujára láti inú kàlẹ́ńdà kan ṣoṣo, pẹ̀lú AI."
+
+#: includes/class-zinn-reseller-promo.php:675
+msgid "Zinn® Deploy"
+msgstr "Zinn® Deploy"
+
+#: includes/class-zinn-reseller-promo.php:676
+msgid "Free app hosting: deploy a Git repo or container to a live HTTPS address with your own domain."
+msgstr "Alejo àpù ọ̀fẹ́: gbe ibi ipamọ Git tabi eiyan lọ si adirẹsi HTTPS ti n ṣiṣẹ pẹlu ààyè tirẹ."
+
+#: includes/class-zinn-reseller-promo.php:680
+msgid "Zinn® cloud servers"
+msgstr "Àwọn olupin awọsánmọ̀ Zinn®"
+
+#: includes/class-zinn-reseller-promo.php:681
+msgid "Cloud servers with root access, a firewall and DDoS protection."
+msgstr "Àwọn olupin awọsánmọ̀ pẹ̀lú àyè gbígbà root, fayawoolu àti ààbò DDoS."
+
+#: includes/class-zinn-reseller-promo.php:685
+msgid "Zinn® domains"
+msgstr "Àwọn Dóméènì Zinn®"
+
+#: includes/class-zinn-reseller-promo.php:686
+msgid "Register and transfer domains, with DNS managed in the same place."
+msgstr "Forúukọsilẹ̀ kí o sì gbé àwọn Dóméènì kúrò, pẹ̀lú àkóso DNS ní ibi kan náà."
+
+#: includes/class-zinn-reseller-promo.php:690
+msgid "Best Launch Directories"
+msgstr "Àwọn Àpò Ìfílọ́lẹ̀ Tí Ó Dára Jù Lọ"
+
+#: includes/class-zinn-reseller-promo.php:691
+msgid "Every launch directory in one table, with Domain Rating, traffic, pricing and link type."
+msgstr "Gbogbo itọsọna ifilọlẹ ninu tabili kan, pẹlu Idawọle ààyè, ijabọ, iye owó ati iru ọ̀nà ìsopọ̀."
 
 #: includes/class-zinn-reseller-style-presets.php:118
 msgid "Style preset"

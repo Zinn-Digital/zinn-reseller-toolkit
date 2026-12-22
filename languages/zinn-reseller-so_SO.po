@@ -693,13 +693,13 @@ msgid "Connected. Your reseller programme is %s, and this key has every permissi
 msgstr "Waa ku xidhan yahay. Barnaamijkaaga dib-u-iibiye waa %s, furahanna wuxuu leeyahay dhammaan oggolaanshaha uu fur-ku-xir isticmaalo."
 
 #. translators: 1: the site's domain, 2: its new status, e.g. "Suspended".
-#: includes/class-webhook-endpoint.php:181
+#: includes/class-webhook-endpoint.php:211
 #, php-format
 msgid "Zinn® reports the hosting site %1$s is now: %2$s."
 msgstr "Zinn® wuxuu soo sheegayaa in bogga martigelinta %1$s hadda yahay: %2$s."
 
 #. translators: 1: the site's domain, 2: its new status, 3: its status before, e.g. "Active".
-#: includes/class-webhook-endpoint.php:185
+#: includes/class-webhook-endpoint.php:215
 #, php-format
 msgid "Zinn® reports the hosting site %1$s is now: %2$s (it was: %3$s)."
 msgstr "Zinn® wuxuu soo sheegayaa in bogga martigelinta %1$s hadda yahay: %2$s (wuxuu ahaa: %3$s)."
@@ -1126,21 +1126,93 @@ msgstr "Martigelinta Zinn® ee WordPress"
 msgid "LiteSpeed, daily backups, free migration and a control panel built for people who run more than one site."
 msgstr "LiteSpeed, kaydinta xogta maalinlaha ah, wareejin bilaash ah iyo qaybta xakamaynta oo loo dhisay dadka maamula wax ka badan hal goob."
 
-#: includes/class-zinn-reseller-promo.php:569
-msgid "The Zinn® marketplace"
-msgstr "Suuqa Zinn®"
+#: includes/class-zinn-reseller-promo.php:572
+msgid "Zinn Hub®: buy and sell websites"
+msgstr "Zinn Hub®: iibso oo iibi bogagga internetka"
 
-#: includes/class-zinn-reseller-promo.php:570
-msgid "Buy and sell established sites, domains and link placements, with the money held safely until both sides are happy."
-msgstr "Iibso oo iibi boggag dhisan, magacyada domain-ka iyo meelaynta xiriiriyeyaasha, iyadoo lacagta si ammaan ah loo haynayo ilaa ay labada dhinacba ku qancaan."
+#: includes/class-zinn-reseller-promo.php:573
+msgid "Buy and sell established websites, online businesses and domains on Zinn Hub®."
+msgstr "Ku iibso oo ku iibi bogagga internetka ee dhisan, meheradaha khadka tooska ah iyo domenyada Zinn Hub®."
 
-#: includes/class-zinn-reseller-promo.php:617
+#: includes/class-zinn-reseller-promo.php:620
 msgid "Zinn Hub® — hire people who do this for a living"
 msgstr "Zinn Hub® — shaqaalayso dad shaqo ahaan u qabta arrintan"
 
-#: includes/class-zinn-reseller-promo.php:618
+#: includes/class-zinn-reseller-promo.php:621
 msgid "Our global freelance marketplace: browse over 10,000 ready-made services from writers, designers, developers and SEOs, or post a project and let them bid."
 msgstr "Suuqa xorta ah ee caalamiga ah: baadh in ka badan 10,000 oo adeegyo diyaarsan oo ka yimid qorayaal, naqshadeeyayaal, sameeyayaal softiweer iyo khubaro SEO, ama daabac mashruuc oo u oggolow inay dalab ku soo gudbiyaan."
+
+#: includes/class-zinn-reseller-promo.php:650
+msgid "SEO Autopilot: done-for-you SEO"
+msgstr "SEO Autopilot: SEO laguu diyaariyay"
+
+#: includes/class-zinn-reseller-promo.php:651
+msgid "Listings, guest posts, links and monthly reports, handled for you."
+msgstr "Liisaska, qoraallada martida, xiriirinta iyo warbixinnada bishii, wax walba adigaa laguu qabtay."
+
+#: includes/class-zinn-reseller-promo.php:655
+msgid "AI visibility monitoring"
+msgstr "Kormeerka muuqaalka AI"
+
+#: includes/class-zinn-reseller-promo.php:656
+msgid "See whether ChatGPT, Gemini and other AI assistants recommend your site, and what to fix."
+msgstr "Eeg bal in ChatGPT, Gemini iyo kaaliyayaasha kale ee AI ay ku taliyaan boggaaga, iyo waxa u baahan in la saxo."
+
+#: includes/class-zinn-reseller-promo.php:660
+msgid "RankLume SEO Autopilot"
+msgstr "RankLume SEO Tijaabada Tooska ah"
+
+#: includes/class-zinn-reseller-promo.php:661
+msgid "Done-for-you SEO and AI visibility: listings, links and AI mentions. Any niche welcome."
+msgstr "SEO iyo muuqaalka AI oo laguu diyaariyay: diiwaangelinta, xiriirinta iyo xusidda AI. Qayb kasta waa la soo dhoweynayaa."
+
+#: includes/class-zinn-reseller-promo.php:665
+msgid "Zinn® Campaigns"
+msgstr "Zinn® Campaigns"
+
+#: includes/class-zinn-reseller-promo.php:666
+msgid "AI email, SMS and WhatsApp campaigns, each contact in their own language at their best hour."
+msgstr "Ololaha AI ee iimaylka, SMS-ka iyo WhatsApp-ka, xiriir kasta oo ku qoran luqaddooda xilliga ugu fiican iyaga."
+
+#: includes/class-zinn-reseller-promo.php:670
+msgid "Zinn® Social"
+msgstr "Zinn® Social"
+
+#: includes/class-zinn-reseller-promo.php:671
+msgid "Plan, write and publish posts to every social network from one calendar, with AI."
+msgstr "Ku qorshee, ku qor, kuna daabac qoraallada bar kasta oo xiriir bulsho hal jadwal dhexdiisa, adoo adeegsanaya AI."
+
+#: includes/class-zinn-reseller-promo.php:675
+msgid "Zinn® Deploy"
+msgstr "Zinn® Deploy"
+
+#: includes/class-zinn-reseller-promo.php:676
+msgid "Free app hosting: deploy a Git repo or container to a live HTTPS address with your own domain."
+msgstr "Martigelinta app-ka ee bilaashka ah: ku daaci kaydka Git ama weelka cinwaan HTTPS toos ah oo wata domain-kaaga."
+
+#: includes/class-zinn-reseller-promo.php:680
+msgid "Zinn® cloud servers"
+msgstr "Zinn® adeeg bixiyeyaasha daruuraha"
+
+#: includes/class-zinn-reseller-promo.php:681
+msgid "Cloud servers with root access, a firewall and DDoS protection."
+msgstr "Adeeg bixiyeyaasha daruuraha oo leh gelitaanka root, darbbiga dabka iyo ilaalinta DDoS."
+
+#: includes/class-zinn-reseller-promo.php:685
+msgid "Zinn® domains"
+msgstr "Domenyada Zinn®"
+
+#: includes/class-zinn-reseller-promo.php:686
+msgid "Register and transfer domains, with DNS managed in the same place."
+msgstr "Diiwaangeli oo wareeji domenyada, iyadoo DNS-ka laga maamulayo isla goobta."
+
+#: includes/class-zinn-reseller-promo.php:690
+msgid "Best Launch Directories"
+msgstr "Tusmooyinka Bilowga ee ugu Fiican"
+
+#: includes/class-zinn-reseller-promo.php:691
+msgid "Every launch directory in one table, with Domain Rating, traffic, pricing and link type."
+msgstr "Hagaha furitaanka kasta oo ku jira hal miis, oo leh Qiimeynta domain-ka, taraafikada, qiimaha iyo nooca xiriiriyaha."
 
 #: includes/class-zinn-reseller-style-presets.php:118
 msgid "Style preset"

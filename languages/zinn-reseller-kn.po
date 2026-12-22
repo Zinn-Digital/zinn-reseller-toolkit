@@ -693,13 +693,13 @@ msgid "Connected. Your reseller programme is %s, and this key has every permissi
 msgstr "ಸಂಪರ್ಕಗೊಂಡಿದೆ. ನಿಮ್ಮ ರಿಸೆಲ್ಲರ್ ಪ್ರೋಗ್ರಾಂ %s ಆಗಿದೆ, ಮತ್ತು ಈ ಕೀಲಿಯು ಪ್ಲಗಿನ್ ಬಳಸುವ ಪ್ರತಿಯೊಂದು ಅನುಮತಿಯನ್ನು ಹೊಂದಿದೆ."
 
 #. translators: 1: the site's domain, 2: its new status, e.g. "Suspended".
-#: includes/class-webhook-endpoint.php:181
+#: includes/class-webhook-endpoint.php:211
 #, php-format
 msgid "Zinn® reports the hosting site %1$s is now: %2$s."
 msgstr "Zinn® ಹೋಸ್ಟಿಂಗ್ ಸೈಟ್ %1$s ಈಗ ಇದೆ ಎಂದು ವರದಿ ಮಾಡುತ್ತದೆ: %2$s."
 
 #. translators: 1: the site's domain, 2: its new status, 3: its status before, e.g. "Active".
-#: includes/class-webhook-endpoint.php:185
+#: includes/class-webhook-endpoint.php:215
 #, php-format
 msgid "Zinn® reports the hosting site %1$s is now: %2$s (it was: %3$s)."
 msgstr "Zinn® ಹೋಸ್ಟಿಂಗ್ ಸೈಟ್ %1$s ಈಗ: %2$s ಎಂದು ವರದಿ ಮಾಡುತ್ತದೆ (ಅದು: %3$s ಆಗಿತ್ತು)."
@@ -1126,21 +1126,93 @@ msgstr "WordPress ಗಾಗಿ Zinn® ಹೋಸ್ಟಿಂಗ್"
 msgid "LiteSpeed, daily backups, free migration and a control panel built for people who run more than one site."
 msgstr "LiteSpeed, ದೈನಂದಿನ ಬ್ಯಾಕಪ್‌ಗಳು, ಉಚಿತ ವಲಸೆ ಮತ್ತು ಒಂದಕ್ಕಿಂತ ಹೆಚ್ಚು ಸೈಟ್‌ಗಳನ್ನು ನಿರ್ವಹಿಸುವ ಜನರಿಗಾಗಿ ನಿರ್ಮಿಸಲಾದ ನಿಯಂತ್ರಣ ಫಲಕ."
 
-#: includes/class-zinn-reseller-promo.php:569
-msgid "The Zinn® marketplace"
-msgstr "Zinn® ಮಾರುಕಟ್ಟೆ"
+#: includes/class-zinn-reseller-promo.php:572
+msgid "Zinn Hub®: buy and sell websites"
+msgstr "Zinn Hub®: ವೆಬ್‌ಸೈಟ್‌ಗಳನ್ನು ಖರೀದಿಸಿ ಮತ್ತು ಮಾರಿ"
 
-#: includes/class-zinn-reseller-promo.php:570
-msgid "Buy and sell established sites, domains and link placements, with the money held safely until both sides are happy."
-msgstr "ಎರಡೂ ಕಡೆಯವರು ತೃಪ್ತರಾಗುವವರೆಗೆ ಹಣವನ್ನು ಸುರಕ್ಷಿತವಾಗಿ ಇರಿಸಿ, ಸ್ಥಾಪಿತ ಸೈಟ್‌ಗಳು, ಡೊಮೇನ್‌ಗಳು ಮತ್ತು ಲಿಂಕ್ ನಿಯೋಜನೆಗಳನ್ನು ಖರೀದಿಸಿ ಮತ್ತು ಮಾರಾಟ ಮಾಡಿ."
+#: includes/class-zinn-reseller-promo.php:573
+msgid "Buy and sell established websites, online businesses and domains on Zinn Hub®."
+msgstr "Zinn Hub® ನಲ್ಲಿ ಸ್ಥಾಪಿತ ವೆಬ್‌ಸೈಟ್‌ಗಳು, ಆನ್‌ಲೈನ್ ವ್ಯಾಪಾರಗಳು ಮತ್ತು ಡೊಮೇನ್‌ಗಳು ಖರೀದಿಸಿ ಮತ್ತು ಮಾರಾಟ ಮಾಡಿ."
 
-#: includes/class-zinn-reseller-promo.php:617
+#: includes/class-zinn-reseller-promo.php:620
 msgid "Zinn Hub® — hire people who do this for a living"
 msgstr "Zinn Hub® — ಇದನ್ನು ತಮ್ಮ ವೃತ್ತಿಯನ್ನಾಗಿ ಮಾಡಿಕೊಂಡಿರುವ ಜನರನ್ನು ನೇಮಿಸಿಕೊಳ್ಳಿ"
 
-#: includes/class-zinn-reseller-promo.php:618
+#: includes/class-zinn-reseller-promo.php:621
 msgid "Our global freelance marketplace: browse over 10,000 ready-made services from writers, designers, developers and SEOs, or post a project and let them bid."
 msgstr "ನಮ್ಮ ಜಾಗತಿಕ ಫ್ರೀಲ್ಯಾನ್ಸ್ ಮಾರುಕಟ್ಟೆ: ಬರಹಗಾರರು, ವಿನ್ಯಾಸಕರು, ಡೆವಲಪರ್‌ಗಳು ಮತ್ತು ಎಸ್‌ಇಒ ತಜ್ಞರಿಂದ 10,000 ಕ್ಕೂ ಹೆಚ್ಚು ಸಿದ್ಧ ಸೇವೆಗಳನ್ನು ಬ್ರೌಸ್ ಮಾಡಿ, ಅಥವಾ ಯೋಜನೆಯನ್ನು ಪೋಸ್ಟ್ ಮಾಡಿ ಮತ್ತು ಬಿಡ್ ಮಾಡಲು ಅವರಿಗೆ ಅವಕಾಶ ನೀಡಿ."
+
+#: includes/class-zinn-reseller-promo.php:650
+msgid "SEO Autopilot: done-for-you SEO"
+msgstr "SEO ಆಟೋಪೈಲಟ್: ನಿಮಗಾಗಿ ಮಾಡಿದ SEO"
+
+#: includes/class-zinn-reseller-promo.php:651
+msgid "Listings, guest posts, links and monthly reports, handled for you."
+msgstr "ಪಟ್ಟಿಗಳು, ಅತಿಥಿ ಪೋಸ್ಟ್‌ಗಳು, ಲಿಂಕ್‌ಗಳು ಮತ್ತು ಮಾಸಿಕ ವರದಿಗಳು, ನಿಮಗಾಗಿ ನಿರ್ವಹಿಸಲಾಗಿದೆ."
+
+#: includes/class-zinn-reseller-promo.php:655
+msgid "AI visibility monitoring"
+msgstr "AI ಗೋಚರತೆ ಮೇಲ್ವಿಚಾರಣೆ"
+
+#: includes/class-zinn-reseller-promo.php:656
+msgid "See whether ChatGPT, Gemini and other AI assistants recommend your site, and what to fix."
+msgstr "ChatGPT, Gemini ಮತ್ತು ಇತರ AI ಸಹಾಯಕರು ನಿಮ್ಮ ಸೈಟ್ ಅನ್ನು ಶಿಫಾರಸು ಮಾಡುತ್ತಾರೆಯೇ ಮತ್ತು ಏನನ್ನು ಸರಿಪಡಿಸಬೇಕು ಎಂಬುದನ್ನು ನೋಡಿ."
+
+#: includes/class-zinn-reseller-promo.php:660
+msgid "RankLume SEO Autopilot"
+msgstr "RankLume SEO ಆಟೋಪೈಲಟ್"
+
+#: includes/class-zinn-reseller-promo.php:661
+msgid "Done-for-you SEO and AI visibility: listings, links and AI mentions. Any niche welcome."
+msgstr "ನಿಮಗಾಗಿ ಸಿದ್ಧಪಡಿಸಲಾದ SEO ಮತ್ತು AI ಗೋಚರತೆ: ಪಟ್ಟಿಗಳು, ಲಿಂಕ್‌ಗಳು ಮತ್ತು AI ಉಲ್ಲೇಖಗಳು. ಯಾವುದೇ ಕ್ಷೇತ್ರಕ್ಕೂ ಸ್ವಾಗತ."
+
+#: includes/class-zinn-reseller-promo.php:665
+msgid "Zinn® Campaigns"
+msgstr "Zinn® Campaigns"
+
+#: includes/class-zinn-reseller-promo.php:666
+msgid "AI email, SMS and WhatsApp campaigns, each contact in their own language at their best hour."
+msgstr "AI ಇಮೇಲ್, SMS ಮತ್ತು WhatsApp ಅಭಿಯಾನಗಳು, ಪ್ರತಿಯೊಂದು ಸಂಪರ್ಕವು ಅವರ ಸ್ವಂತ ಭಾಷೆಯಲ್ಲಿ ಮತ್ತು ಅವರ ಅತ್ಯುತ್ತಮ ಸಮಯದಲ್ಲಿ."
+
+#: includes/class-zinn-reseller-promo.php:670
+msgid "Zinn® Social"
+msgstr "Zinn® Social"
+
+#: includes/class-zinn-reseller-promo.php:671
+msgid "Plan, write and publish posts to every social network from one calendar, with AI."
+msgstr "AI ಸಹಾಯದಿಂದ ಒಂದೇ ಕ್ಯಾಲೆಂಡರ್‌ನಿಂದ ಪ್ರತಿಯೊಂದು ಸಾಮಾಜಿಕ ಜಾಲತಾಣಕ್ಕೂ ಪೋಸ್ಟ್‌ಗಳನ್ನು ಯೋಜಿಸಿ, ಬರೆಯಿರಿ ಮತ್ತು ಪ್ರಕಟಿಸಿ."
+
+#: includes/class-zinn-reseller-promo.php:675
+msgid "Zinn® Deploy"
+msgstr "Zinn® Deploy"
+
+#: includes/class-zinn-reseller-promo.php:676
+msgid "Free app hosting: deploy a Git repo or container to a live HTTPS address with your own domain."
+msgstr "ಉಚಿತ ಆ್ಯಪ್ ಹೋಸ್ಟಿಂಗ್: ನಿಮ್ಮ ಸ್ವಂತ ಡೊಮೇನ್‌ನೊಂದಿಗೆ ಲೈವ್ HTTPS ವಿಳಾಸಕ್ಕೆ Git ರೆಪೊ ಅಥವಾ ಕಂಟೇನರ್ ಅನ್ನು ನಿಯೋಜಿಸಿ."
+
+#: includes/class-zinn-reseller-promo.php:680
+msgid "Zinn® cloud servers"
+msgstr "Zinn® ಕ್ಲೌಡ್ ಸರ್ವರ್‌ಗಳು"
+
+#: includes/class-zinn-reseller-promo.php:681
+msgid "Cloud servers with root access, a firewall and DDoS protection."
+msgstr "root ಪ್ರವೇಶ, ಫೈರ್‌ವಾಲ್ ಮತ್ತು DDoS ರಕ್ಷಣೆಯೊಂದಿಗೆ ಕ್ಲೌಡ್ ಸರ್ವರ್‌ಗಳು."
+
+#: includes/class-zinn-reseller-promo.php:685
+msgid "Zinn® domains"
+msgstr "Zinn® ಡೊಮೇನ್‌ಗಳು"
+
+#: includes/class-zinn-reseller-promo.php:686
+msgid "Register and transfer domains, with DNS managed in the same place."
+msgstr "ಒಂದೇ ಸ್ಥಳದಲ್ಲಿ ನಿರ್ವಹಿಸಲಾದ DNS ನೊಂದಿಗೆ ಡೊಮೇನ್‌ಗಳನ್ನು ನೋಂದಾಯಿಸಿ ಮತ್ತು ವರ್ಗಾಯಿಸಿ."
+
+#: includes/class-zinn-reseller-promo.php:690
+msgid "Best Launch Directories"
+msgstr "ಅತ್ಯುತ್ತಮ ಬಿಡುಗಡೆ ಡೈರೆಕ್ಟರಿಗಳು"
+
+#: includes/class-zinn-reseller-promo.php:691
+msgid "Every launch directory in one table, with Domain Rating, traffic, pricing and link type."
+msgstr "ಡೊಮೇನ್ ರೇಟಿಂಗ್, ಟ್ರಾಫಿಕ್, ಬೆಲೆ ನಿಗದಿ ಮತ್ತು ಲಿಂಕ್ ಪ್ರಕಾರದೊಂದಿಗೆ ಪ್ರತಿ ಲಾಂಚ್ ಡೈರೆಕ್ಟರಿ ಒಂದೇ ಕೋಷ್ಟಕದಲ್ಲಿ."
 
 #: includes/class-zinn-reseller-style-presets.php:118
 msgid "Style preset"

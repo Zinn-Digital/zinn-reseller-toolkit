@@ -693,13 +693,13 @@ msgid "Connected. Your reseller programme is %s, and this key has every permissi
 msgstr "Imeunganishwa. Mpango wako wa muuzaji tena ni %s, na ufunguo huu una kila ruhusa ambayo programu-jalizi hutumia."
 
 #. translators: 1: the site's domain, 2: its new status, e.g. "Suspended".
-#: includes/class-webhook-endpoint.php:181
+#: includes/class-webhook-endpoint.php:211
 #, php-format
 msgid "Zinn® reports the hosting site %1$s is now: %2$s."
 msgstr "Zinn® inaripoti kuwa tovuti ya upangishaji %1$s sasa ni: %2$s."
 
 #. translators: 1: the site's domain, 2: its new status, 3: its status before, e.g. "Active".
-#: includes/class-webhook-endpoint.php:185
+#: includes/class-webhook-endpoint.php:215
 #, php-format
 msgid "Zinn® reports the hosting site %1$s is now: %2$s (it was: %3$s)."
 msgstr "Zinn® inaripoti kuwa tovuti ya upangishaji %1$s sasa ni: %2$s (ilikuwa: %3$s)."
@@ -1126,21 +1126,93 @@ msgstr "Uhosti wa Zinn® kwa ajili ya WordPress"
 msgid "LiteSpeed, daily backups, free migration and a control panel built for people who run more than one site."
 msgstr "LiteSpeed, nakala rudufu za kila siku, uhamishaji wa bila malipo na paneli dhibiti iliyoundwa kwa ajili ya watu wanaoendesha tovuti zaidi ya moja."
 
-#: includes/class-zinn-reseller-promo.php:569
-msgid "The Zinn® marketplace"
-msgstr "Soko la Zinn®"
+#: includes/class-zinn-reseller-promo.php:572
+msgid "Zinn Hub®: buy and sell websites"
+msgstr "Zinn Hub®: nunua na uuze tovuti"
 
-#: includes/class-zinn-reseller-promo.php:570
-msgid "Buy and sell established sites, domains and link placements, with the money held safely until both sides are happy."
-msgstr "Nunua na uuze tovuti zilizothibitishwa, vikoa na upangaji wa viungo, huku pesa zikiwekwa salama hadi pande zote mbili ziridhike."
+#: includes/class-zinn-reseller-promo.php:573
+msgid "Buy and sell established websites, online businesses and domains on Zinn Hub®."
+msgstr "Nunua na uuze tovuti zilizoimarika, biashara za mtandaoni na vikoa kwenye Zinn Hub®."
 
-#: includes/class-zinn-reseller-promo.php:617
+#: includes/class-zinn-reseller-promo.php:620
 msgid "Zinn Hub® — hire people who do this for a living"
 msgstr "Zinn Hub® — ajiri watu wanaofanya kazi hii ili kujipatia riziki"
 
-#: includes/class-zinn-reseller-promo.php:618
+#: includes/class-zinn-reseller-promo.php:621
 msgid "Our global freelance marketplace: browse over 10,000 ready-made services from writers, designers, developers and SEOs, or post a project and let them bid."
 msgstr "Soko letu la kimataifa la wataalamu huru: vinjari zaidi ya huduma 10,000 zilizotayarishwa tayari kutoka kwa waandishi, wabunifu, wasanidi programu na wataalamu wa SEO, au chapisha mradi na uwape nafasi ya kutoa zabuni."
+
+#: includes/class-zinn-reseller-promo.php:650
+msgid "SEO Autopilot: done-for-you SEO"
+msgstr "Autopilot ya SEO: SEO iliyofanywa kwa ajili yako"
+
+#: includes/class-zinn-reseller-promo.php:651
+msgid "Listings, guest posts, links and monthly reports, handled for you."
+msgstr "Orodha, machapisho ya wageni, viungo na ripoti za kila mwezi, zikishughulikiwa kwa ajili yako."
+
+#: includes/class-zinn-reseller-promo.php:655
+msgid "AI visibility monitoring"
+msgstr "Ufuatiliaji wa kuonekana kwa AI"
+
+#: includes/class-zinn-reseller-promo.php:656
+msgid "See whether ChatGPT, Gemini and other AI assistants recommend your site, and what to fix."
+msgstr "Angalia ikiwa ChatGPT, Gemini na wasaidizi wengine wa AI wanapendekeza tovuti yako, na kile cha kurekebisha."
+
+#: includes/class-zinn-reseller-promo.php:660
+msgid "RankLume SEO Autopilot"
+msgstr "Rubani Otomatiki wa SEO wa RankLume"
+
+#: includes/class-zinn-reseller-promo.php:661
+msgid "Done-for-you SEO and AI visibility: listings, links and AI mentions. Any niche welcome."
+msgstr "SEO na kuonekana kwenye AI iliyoandaliwa kwa ajili yako: orodha, viungo na marejeleo ya AI. Nyanja yoyote inakaribishwa."
+
+#: includes/class-zinn-reseller-promo.php:665
+msgid "Zinn® Campaigns"
+msgstr "Zinn® Campaigns"
+
+#: includes/class-zinn-reseller-promo.php:666
+msgid "AI email, SMS and WhatsApp campaigns, each contact in their own language at their best hour."
+msgstr "Kampeni za AI za barua pepe, SMS na WhatsApp, kila mwasiliani katika lugha yake kwa wakati wake mzuri zaidi."
+
+#: includes/class-zinn-reseller-promo.php:670
+msgid "Zinn® Social"
+msgstr "Zinn® Social"
+
+#: includes/class-zinn-reseller-promo.php:671
+msgid "Plan, write and publish posts to every social network from one calendar, with AI."
+msgstr "Panga, andika na uchapishe machapisho kwenye kila mtandao wa kijamii kutoka kwenye kalenda moja, ukitumia AI."
+
+#: includes/class-zinn-reseller-promo.php:675
+msgid "Zinn® Deploy"
+msgstr "Zinn® Deploy"
+
+#: includes/class-zinn-reseller-promo.php:676
+msgid "Free app hosting: deploy a Git repo or container to a live HTTPS address with your own domain."
+msgstr "Upangishaji wa programu bila malipo: peleka hazina ya Git au kontena kwenye anwani ya HTTPS ya moja kwa moja ukitumia kikoa chako mwenyewe."
+
+#: includes/class-zinn-reseller-promo.php:680
+msgid "Zinn® cloud servers"
+msgstr "Seva za wingu za Zinn®"
+
+#: includes/class-zinn-reseller-promo.php:681
+msgid "Cloud servers with root access, a firewall and DDoS protection."
+msgstr "Seva za wingu zenye ufikiaji wa root, firewall na ulinzi wa DDoS."
+
+#: includes/class-zinn-reseller-promo.php:685
+msgid "Zinn® domains"
+msgstr "Vikoa vya Zinn®"
+
+#: includes/class-zinn-reseller-promo.php:686
+msgid "Register and transfer domains, with DNS managed in the same place."
+msgstr "Sajili na uhamishe vikoa, huku DNS ikisimamiwa mahali pamoja."
+
+#: includes/class-zinn-reseller-promo.php:690
+msgid "Best Launch Directories"
+msgstr "Saraka Bora za Uzinduzi"
+
+#: includes/class-zinn-reseller-promo.php:691
+msgid "Every launch directory in one table, with Domain Rating, traffic, pricing and link type."
+msgstr "Kila saraka ya uzinduzi katika jedwali moja, ikiwa na Ukadiriaji wa kikoa, trafiki, bei na aina ya kiungo."
 
 #: includes/class-zinn-reseller-style-presets.php:118
 msgid "Style preset"

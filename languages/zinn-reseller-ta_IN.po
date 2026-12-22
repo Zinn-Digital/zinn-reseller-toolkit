@@ -693,13 +693,13 @@ msgid "Connected. Your reseller programme is %s, and this key has every permissi
 msgstr "இணைக்கப்பட்டது. உங்கள் மறுவிற்பனையாளர் திட்டம் %s, மேலும் இந்த விசை செருகுநிரல் பயன்படுத்தும் அனைத்து அனுமதிகளையும் கொண்டுள்ளது."
 
 #. translators: 1: the site's domain, 2: its new status, e.g. "Suspended".
-#: includes/class-webhook-endpoint.php:181
+#: includes/class-webhook-endpoint.php:211
 #, php-format
 msgid "Zinn® reports the hosting site %1$s is now: %2$s."
 msgstr "Zinn® ஹோஸ்டிங் தளம் %1$s இப்போது உள்ளது என அறிக்கை செய்கிறது: %2$s."
 
 #. translators: 1: the site's domain, 2: its new status, 3: its status before, e.g. "Active".
-#: includes/class-webhook-endpoint.php:185
+#: includes/class-webhook-endpoint.php:215
 #, php-format
 msgid "Zinn® reports the hosting site %1$s is now: %2$s (it was: %3$s)."
 msgstr "Zinn® ஹோஸ்டிங் தளம் %1$s இப்போது: %2$s என்று அறிக்கை செய்கிறது (அது: %3$s ஆக இருந்தது)."
@@ -1126,21 +1126,93 @@ msgstr "WordPress க்கான Zinn® ஹோஸ்டிங்"
 msgid "LiteSpeed, daily backups, free migration and a control panel built for people who run more than one site."
 msgstr "LiteSpeed, தினசரி காப்புப் பிரதிகள், இலவச இடம்பெயர்வு மற்றும் ஒன்றுக்கு மேற்பட்ட தளங்களை நிர்வகிப்பவர்களுக்காக உருவாக்கப்பட்ட ஒரு கட்டுப்பாட்டுப் பலகம்."
 
-#: includes/class-zinn-reseller-promo.php:569
-msgid "The Zinn® marketplace"
-msgstr "Zinn® சந்தை"
+#: includes/class-zinn-reseller-promo.php:572
+msgid "Zinn Hub®: buy and sell websites"
+msgstr "Zinn Hub®: வலைத்தளங்களை வாங்கவும் விற்கவும்"
 
-#: includes/class-zinn-reseller-promo.php:570
-msgid "Buy and sell established sites, domains and link placements, with the money held safely until both sides are happy."
-msgstr "இரு தரப்பும் திருப்தி அடையும் வரை பணம் பாதுகாப்பாக வைக்கப்பட்டு, நிறுவப்பட்ட தளங்கள், டொமைன்கள் மற்றும் இணைப்பு இடவமைப்புகளை வாங்கவும் விற்கவும்."
+#: includes/class-zinn-reseller-promo.php:573
+msgid "Buy and sell established websites, online businesses and domains on Zinn Hub®."
+msgstr "Zinn Hub® இல் நிறுவப்பட்ட வலைத்தளங்கள், ஆன்லைன் வணிகங்கள் மற்றும் டொமைன்கள் வாங்கவும் விற்கவும்."
 
-#: includes/class-zinn-reseller-promo.php:617
+#: includes/class-zinn-reseller-promo.php:620
 msgid "Zinn Hub® — hire people who do this for a living"
 msgstr "Zinn Hub® — இதைத் தொழிலாகச் செய்பவர்களைப் பணியமர்த்தவும்"
 
-#: includes/class-zinn-reseller-promo.php:618
+#: includes/class-zinn-reseller-promo.php:621
 msgid "Our global freelance marketplace: browse over 10,000 ready-made services from writers, designers, developers and SEOs, or post a project and let them bid."
 msgstr "எங்கள் உலகளாவிய ஃப்ரீலான்ஸ் சந்தை: எழுத்தாளர்கள், வடிவமைப்பாளர்கள், டெவலப்பர்கள் மற்றும் எஸ்சிஓ நிபுணர்களின் 10,000 க்கும் மேற்பட்ட ஆயத்த சேவைகளை உலாவவும், அல்லது திட்டத்தைப் பதிவிட்டு அவர்களை ஏலமிட அனுமதிக்கவும்."
+
+#: includes/class-zinn-reseller-promo.php:650
+msgid "SEO Autopilot: done-for-you SEO"
+msgstr "SEO தானியங்கி முறை: உங்களுக்காகச் செய்யப்படும் SEO"
+
+#: includes/class-zinn-reseller-promo.php:651
+msgid "Listings, guest posts, links and monthly reports, handled for you."
+msgstr "பட்டியல்கள், விருந்தினர் பதிவுகள், இணைப்புகள் மற்றும் மாதாந்திர அறிக்கைகள், உங்களுக்காகக் கையாளப்படுகின்றன."
+
+#: includes/class-zinn-reseller-promo.php:655
+msgid "AI visibility monitoring"
+msgstr "AI தெரிவுநிலை கண்காணிப்பு"
+
+#: includes/class-zinn-reseller-promo.php:656
+msgid "See whether ChatGPT, Gemini and other AI assistants recommend your site, and what to fix."
+msgstr "ChatGPT, Gemini மற்றும் பிற AI உதவியாளர்கள் உங்கள் தளத்தைப் பரிந்துரைக்கிறார்களா என்பதையும், எதைச் சரிசெய்ய வேண்டும் என்பதையும் பாருங்கள்."
+
+#: includes/class-zinn-reseller-promo.php:660
+msgid "RankLume SEO Autopilot"
+msgstr "RankLume SEO தானியங்கு இயக்கி"
+
+#: includes/class-zinn-reseller-promo.php:661
+msgid "Done-for-you SEO and AI visibility: listings, links and AI mentions. Any niche welcome."
+msgstr "உங்களுக்காக முழுமையாகச் செய்யப்படும் SEO மற்றும் AI தெரிவுநிலை: பட்டியல்கள், இணைப்புகள் மற்றும் AI குறிப்புகள். எந்தவொரு துறைக்கும் வரவேற்பு."
+
+#: includes/class-zinn-reseller-promo.php:665
+msgid "Zinn® Campaigns"
+msgstr "Zinn® Campaigns"
+
+#: includes/class-zinn-reseller-promo.php:666
+msgid "AI email, SMS and WhatsApp campaigns, each contact in their own language at their best hour."
+msgstr "AI மின்னஞ்சல், SMS மற்றும் WhatsApp பிரச்சாரங்கள், ஒவ்வொரு தொடர்பும் அவர்களின் சொந்த மொழியில் அவர்களுக்கு மிகவும் பொருத்தமான நேரத்தில்."
+
+#: includes/class-zinn-reseller-promo.php:670
+msgid "Zinn® Social"
+msgstr "Zinn® Social"
+
+#: includes/class-zinn-reseller-promo.php:671
+msgid "Plan, write and publish posts to every social network from one calendar, with AI."
+msgstr "AI-இன் உதவியுடன் ஒரே காலெண்டரிலிருந்து ஒவ்வொரு சமூக வலைப்பின்னலுக்கும் இடுகைகளைத் திட்டமிடுங்கள், எழுதுங்கள் மற்றும் வெளியிடுங்கள்."
+
+#: includes/class-zinn-reseller-promo.php:675
+msgid "Zinn® Deploy"
+msgstr "Zinn® Deploy"
+
+#: includes/class-zinn-reseller-promo.php:676
+msgid "Free app hosting: deploy a Git repo or container to a live HTTPS address with your own domain."
+msgstr "இலவச செயலி ஹோஸ்டிங்: உங்கள் சொந்த டொமைன் உடன் நேரலை HTTPS முகவரிக்கு ஒரு Git களஞ்சியம் அல்லது கொள்கலனைப் பயன்படுத்துங்கள்."
+
+#: includes/class-zinn-reseller-promo.php:680
+msgid "Zinn® cloud servers"
+msgstr "Zinn® கிளவுட் சேவையகங்கள்"
+
+#: includes/class-zinn-reseller-promo.php:681
+msgid "Cloud servers with root access, a firewall and DDoS protection."
+msgstr "root அணுகல், ஃபயர்வால் மற்றும் DDoS பாதுகாப்புடன் கூடிய கிளவுட் சேவையகங்கள்."
+
+#: includes/class-zinn-reseller-promo.php:685
+msgid "Zinn® domains"
+msgstr "Zinn® டொமைன்கள்"
+
+#: includes/class-zinn-reseller-promo.php:686
+msgid "Register and transfer domains, with DNS managed in the same place."
+msgstr "டொமைன்களைப் பதிவுசெய்து இடமாற்றுங்கள், அதே இடத்தில் நிர்வகிக்கப்படும் DNS உடன்."
+
+#: includes/class-zinn-reseller-promo.php:690
+msgid "Best Launch Directories"
+msgstr "சிறந்த தொடக்கக் கோப்பகங்கள்"
+
+#: includes/class-zinn-reseller-promo.php:691
+msgid "Every launch directory in one table, with Domain Rating, traffic, pricing and link type."
+msgstr "டொமைன் மதிப்பீடு, டிராஃபிக், விலை விவரம் மற்றும் இணைப்பு வகையுடன் கூடிய ஒவ்வொரு வெளியீட்டு கோப்பகமும் ஒரே அட்டவணையில்."
 
 #: includes/class-zinn-reseller-style-presets.php:118
 msgid "Style preset"
