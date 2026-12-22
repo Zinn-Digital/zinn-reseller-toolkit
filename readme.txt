@@ -7,7 +7,7 @@ Tags: hosting, reseller, domains, woocommerce, api
 Requires at least: 6.6
 Tested up to: 7.2
 Requires PHP: 8.2
-Stable tag: 1.7.57
+Stable tag: 1.7.58
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -112,6 +112,10 @@ for the Zinn® reseller API and requires a reseller account.
 * **Connection status (when an administrator opens the plugin settings).** `/v1/api-keys/current`
   is read with your reseller credential to check the key holds every permission the plugin
   uses. Nothing about your customers or visitors is sent; it runs only once an API key is saved.
+* **Panel address (when a client link is shown).** `/v1/reseller/brand` is read with your reseller
+  credential to learn your own branded panel address, so client links point to your panel; the
+  answer is cached for 12 hours. Nothing about your customers or visitors is sent; it runs only
+  once an API key is saved, and the neutral panel address is used otherwise.
 * **Provisioning (when a WooCommerce order is paid).** Three requests, in order. The customer's
   name and e-mail go to `/v1/orgs` so their hosting account can be created, the product's
   package goes to `/v1/reseller/clients/<client-id>/plan` (the package list on the product screen
@@ -225,6 +229,9 @@ Yes. Settings are per site, and uninstalling clears them on every site in the ne
 3. A WooCommerce order: the Zinn® hosting panel shows what provisioning did, or why it did not.
 
 == Changelog ==
+
+= 1.7.58 =
+* Readme and permission list name the branded panel address read (/v1/reseller/brand).
 
 = 1.7.57 =
 * The AI visibility link in the Zinn® panel now goes straight to its page.
