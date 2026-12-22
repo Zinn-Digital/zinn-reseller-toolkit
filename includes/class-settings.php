@@ -19,6 +19,21 @@ if ( ! defined( 'ABSPATH' ) ) {
 class Settings {
 
 	/**
+	 * The neutral client panel: where a reseller's client lands when the brand has no
+	 * panel address the edge serves yet. Never our own dashboard host (P7-224).
+	 */
+	public const NEUTRAL_PANEL_BASE = 'https://www.clientsitepanel.com';
+
+	/**
+	 * The reseller's OWN dashboard, for the reseller-only "create an API key" link in
+	 * wp-admin. A reseller's client never sees it.
+	 */
+	public const RESELLER_DASHBOARD = 'https://app.zinndigital.com';
+
+	/** Transient holding the panel address read from the API. */
+	public const PANEL_CACHE_KEY = 'zinn_res_panel_base';
+
+	/**
 	 * Defaults. Every module is OFF until the reseller turns it on: installing a plugin
 	 * is not consent to start calling an API, and a shop owner who activates this and
 	 * immediately has provisioning hooks on their checkout has been surprised by us.
@@ -26,10 +41,10 @@ class Settings {
 	 * @var array<string,mixed>
 	 */
 	private const DEFAULTS = array(
-		'api_base'             => 'https://api.zinndigital.com',
+		'api_base'             => 'https://api.clientsitepanel.com',
 		'api_key'              => '',
 		'webhook_secret'       => '',
-		'panel_base'           => 'https://app.zinndigital.com',
+		'panel_base'           => '',
 		'enable_domain_search' => false,
 		'enable_panel_link'    => false,
 		'enable_woocommerce'   => false,
@@ -80,7 +95,55 @@ class Settings {
 	 * @return string
 	 */
 	public static function panel_base(): string {
-		return (string) self::get()['panel_base'];
+		$typed = untrailingslashit( (string) self::get()['panel_base'] );
+		if ( '' !== $typed ) {
+			return $typed;
+		}
+		return self::resolved_panel_base();
+	}
+
+	/**
+	 * The reseller's own panel address, read from the API (P7-224).
+	 *
+	 * ⛔ A client of a reseller must never be sent to our own dashboard host. With no
+	 * address typed on the settings screen, the brand's `panel_hostname` (their own
+	 * domain, or the neutral `<brand>.clientsitepanel.com` every brand is given) is used
+	 * once the edge serves it; otherwise the neutral client panel. Cached for twelve
+	 * hours (ten minutes after a failed read), so a domain search never waits on it twice.
+	 *
+	 * @return string
+	 */
+	public static function resolved_panel_base(): string {
+		if ( '' === (string) self::get()['api_key'] ) {
+			return self::NEUTRAL_PANEL_BASE;
+		}
+		$cached = get_transient( self::PANEL_CACHE_KEY );
+		if ( is_string( $cached ) && '' !== $cached ) {
+			return $cached;
+		}
+		$brand = Client::get( '/v1/reseller/brand' );
+		$base  = self::panel_base_from_brand( $brand );
+		set_transient( self::PANEL_CACHE_KEY, $base, is_wp_error( $brand ) ? 600 : 12 * HOUR_IN_SECONDS );
+		return $base;
+	}
+
+	/**
+	 * The panel address a `GET /v1/reseller/brand` answer names, or the neutral panel.
+	 *
+	 * Only a hostname the edge is measured to serve (`panel_hostname_active`) is used:
+	 * a claimed-but-unserved one is a link to nowhere on every client's screen.
+	 *
+	 * @param mixed $brand The decoded answer, or a WP_Error.
+	 * @return string
+	 */
+	public static function panel_base_from_brand( $brand ): string {
+		if ( is_array( $brand ) && ! empty( $brand['panel_hostname_active'] ) ) {
+			$host = strtolower( (string) ( $brand['panel_hostname'] ?? '' ) );
+			if ( 1 === preg_match( '/^[a-z0-9]([a-z0-9-]*[a-z0-9])?(\.[a-z0-9]([a-z0-9-]*[a-z0-9])?)+$/', $host ) ) {
+				return 'https://' . $host;
+			}
+		}
+		return self::NEUTRAL_PANEL_BASE;
 	}
 
 	/**
@@ -216,7 +279,7 @@ class Settings {
 				'key'         => 'panel_base',
 				'type'        => 'url',
 				'label'       => __( 'Control-panel address', 'zinn-reseller' ),
-				'description' => __( 'Where the “My hosting” link sends your customers.', 'zinn-reseller' ),
+				'description' => __( 'Where the “My hosting” link sends your customers. Leave it empty to use your own panel address from your account, or the neutral client panel until you have one.', 'zinn-reseller' ),
 				'default'     => self::DEFAULTS['panel_base'],
 			),
 		);
@@ -411,7 +474,7 @@ class Settings {
 				'reason'  => __( 'Domain search already works without one, at the public prices. The panel link and WooCommerce provisioning need a key: create one in your Zinn® dashboard under Developer → API keys.', 'zinn-reseller' ),
 				'action'  => array(
 					'label' => __( 'Open my Zinn® dashboard', 'zinn-reseller' ),
-					'url'   => rtrim( (string) $settings['panel_base'], '/' ) . '/api-keys',
+					'url'   => self::RESELLER_DASHBOARD . '/api-keys',
 					'style' => 'primary',
 				),
 			);
@@ -447,7 +510,7 @@ class Settings {
 			'details' => array(
 				array(
 					'label' => __( 'Selling from', 'zinn-reseller' ),
-					'value' => (string) $settings['panel_base'],
+					'value' => self::panel_base(),
 				),
 			),
 		);
@@ -498,6 +561,7 @@ class Settings {
 	 */
 	public static function sanitize( $input ): array {
 		$input = is_array( $input ) ? $input : array();
+		delete_transient( self::PANEL_CACHE_KEY );
 		$clean = array(
 			'api_base'             => esc_url_raw( (string) ( $input['api_base'] ?? self::DEFAULTS['api_base'] ) ),
 			'panel_base'           => esc_url_raw( (string) ( $input['panel_base'] ?? self::DEFAULTS['panel_base'] ) ),

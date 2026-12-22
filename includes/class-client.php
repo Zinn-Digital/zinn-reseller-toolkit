@@ -257,7 +257,7 @@ class Client {
 				'Accept'        => 'application/json',
 				// So we can tell a reseller's WordPress site apart from their WHMCS box in
 				// our own logs when they ask us why something did not provision.
-				'User-Agent'    => 'ZinnResellerToolkit/' . ZINN_RESELLER_VERSION . '; ' . home_url( '/' ),
+				'User-Agent'    => 'ClientSitePanel-Toolkit/' . ZINN_RESELLER_VERSION . '; ' . home_url( '/' ),
 			),
 		);
 	}

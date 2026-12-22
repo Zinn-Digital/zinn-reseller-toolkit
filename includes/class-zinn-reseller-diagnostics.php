@@ -329,6 +329,6 @@ final class Zinn_Reseller_Diagnostics {
 		 *
 		 * @param string $base Absolute URL with no trailing slash.
 		 */
-		return (string) apply_filters( 'zinn_diagnostics_api_base', 'https://api.zinndigital.com' );
+		return (string) apply_filters( 'zinn_diagnostics_api_base', 'https://api.clientsitepanel.com' );
 	}
 }
