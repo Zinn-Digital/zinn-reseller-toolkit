@@ -436,207 +436,207 @@ msgstr "To konto nie jest jeszcze połączone z usługą hostingową."
 msgid "The hosting platform did not return a sign-in link."
 msgstr "Platforma hostingowa nie zwróciła linku do logowania."
 
-#: includes/class-settings.php:124
+#: includes/class-settings.php:187
 #: includes/mcp/class-abilities.php:59
 msgid "Reseller Toolkit"
 msgstr "Zestaw narzędzi resellera"
 
-#: includes/class-settings.php:130
+#: includes/class-settings.php:193
 msgid "Account"
 msgstr "Konto"
 
-#: includes/class-settings.php:134
+#: includes/class-settings.php:197
 msgid "Features"
 msgstr "Funkcje"
 
-#: includes/class-settings.php:138
+#: includes/class-settings.php:201
 msgid "Styling"
 msgstr "Stylizacja"
 
-#: includes/class-settings.php:142
-#: includes/class-settings.php:160
+#: includes/class-settings.php:205
+#: includes/class-settings.php:223
 #: includes/mcp-kit/class-server.php:362
 msgid "AI agents (MCP)"
 msgstr "Agenci AI (MCP)"
 
-#: includes/class-settings.php:161
+#: includes/class-settings.php:224
 #: includes/mcp-kit/class-server.php:371
 msgid "Allow AI agents (MCP)"
 msgstr "Zezwól na agentów AI (MCP)"
 
-#: includes/class-settings.php:162
+#: includes/class-settings.php:225
 #: includes/mcp-kit/class-server.php:373
 msgid "Off: the tools below and their REST routes are not registered at all."
 msgstr "Wyłączone: poniższe narzędzia i ich trasy REST w ogóle nie są zarejestrowane."
 
-#: includes/class-settings.php:181
+#: includes/class-settings.php:244
 msgid "Your Zinn Digital® reseller account"
 msgstr "Twoje konto resellera Zinn Digital®"
 
-#: includes/class-settings.php:182
+#: includes/class-settings.php:245
 msgid "Create a reseller API key in your Zinn® dashboard under Developer → API keys, and paste it here."
 msgstr "Utwórz klucz API sprzedawcy w swoim kokpicie Zinn® w sekcji Programista → Klucze API i wklej go tutaj."
 
-#: includes/class-settings.php:188
+#: includes/class-settings.php:251
 msgid "Reseller API key"
 msgstr "Klucz API resellera"
 
-#: includes/class-settings.php:189
+#: includes/class-settings.php:252
 msgid "Held on this site only, and never included in an export or a diagnostics report."
 msgstr "Przechowywane tylko na tej witrynie i nigdy niedołączane do eksportu ani raportu diagnostycznego."
 
-#: includes/class-settings.php:196
+#: includes/class-settings.php:259
 msgid "Webhook signing secret"
 msgstr "Sekret podpisywania webhooka"
 
 #. translators: %s: this shop's webhook address.
-#: includes/class-settings.php:198
+#: includes/class-settings.php:261
 #, php-format
 msgid "To have suspensions, reactivations and deletions noted on the order that sold the site, add a webhook in your Zinn® dashboard with the address %s, and paste its signing secret here."
 msgstr "Aby zawieszenia, reaktywacje i usunięcia były odnotowane na zamówieniu, które sprzedało witrynę, dodaj webhook w swoim pulpicie Zinn® z adresem %s i wklej tutaj jego sekret podpisu."
 
-#: includes/class-settings.php:204
+#: includes/class-settings.php:267
 msgid "Plan to provision"
 msgstr "Plan do wdrożenia"
 
-#: includes/class-settings.php:205
+#: includes/class-settings.php:268
 msgid "The plan code new customers are put on. Leave blank to be asked each time."
 msgstr "Kod planu, do którego przypisywani są nowi klienci. Pozostaw puste, aby wybierać za każdym razem."
 
-#: includes/class-settings.php:211
+#: includes/class-settings.php:274
 msgid "API address"
 msgstr "Adres API"
 
-#: includes/class-settings.php:212
+#: includes/class-settings.php:275
 msgid "Leave this alone unless Zinn® support has asked you to change it."
 msgstr "Zostaw to w spokoju, chyba że pomoc techniczna Zinn® poprosiła cię o zmianę."
 
-#: includes/class-settings.php:218
+#: includes/class-settings.php:281
 msgid "Control-panel address"
 msgstr "Adres panelu sterowania"
 
-#: includes/class-settings.php:219
-msgid "Where the “My hosting” link sends your customers."
-msgstr "Dokąd odnośnik „Mój hosting” kieruje twoich klientów."
+#: includes/class-settings.php:282
+msgid "Where the “My hosting” link sends your customers. Leave it empty to use your own panel address from your account, or the neutral client panel until you have one."
+msgstr "Miejsce, dokąd link „Mój hosting” kieruje twoich klientów. Pozostaw to pole puste, aby użyć adresu własnego panelu ze swojego konta, lub neutralnego panelu klienta, dopóki nie będziesz mieć własnego."
 
-#: includes/class-settings.php:235
+#: includes/class-settings.php:298
 msgid "Domain search"
 msgstr "Wyszukiwanie domen"
 
-#: includes/class-settings.php:236
+#: includes/class-settings.php:299
 msgid "Provide the [zinn_domain_search] shortcode"
 msgstr "Podaj shortcode [zinn_domain_search]"
 
-#: includes/class-settings.php:237
+#: includes/class-settings.php:300
 msgid "Put the shortcode on any page to let visitors check a domain and buy it through you."
 msgstr "Umieść shortcode na dowolnej stronie, aby umożliwić odwiedzającym sprawdzenie domeny i jej zakup za twoim pośrednictwem."
 
-#: includes/class-settings.php:243
+#: includes/class-settings.php:306
 msgid "Panel link"
 msgstr "Odnośnik do panelu"
 
-#: includes/class-settings.php:244
+#: includes/class-settings.php:307
 msgid "Show a “My hosting” link to signed-in customers"
 msgstr "Pokaż odnośnik „Mój hosting” zalogowanym klientom"
 
-#: includes/class-settings.php:250
+#: includes/class-settings.php:313
 msgid "WooCommerce provisioning"
 msgstr "Aprowizowanie WooCommerce"
 
-#: includes/class-settings.php:251
+#: includes/class-settings.php:314
 msgid "Provision hosting automatically when a WooCommerce order completes"
 msgstr "Udostępniaj hosting automatycznie po zrealizowaniu zamówienia WooCommerce"
 
-#: includes/class-settings.php:252
+#: includes/class-settings.php:315
 msgid "Only takes effect on orders containing a product you have mapped to a Zinn® plan."
 msgstr "Działa tylko w przypadku zamówień zawierających produkt przypisany przez ciebie do planu Zinn®."
 
-#: includes/class-settings.php:268
+#: includes/class-settings.php:331
 msgid "Domain search appearance"
 msgstr "Wygląd wyszukiwarki domen"
 
-#: includes/class-settings.php:269
+#: includes/class-settings.php:332
 msgid "This widget renders inside your own theme. Pick a preset, or set your own colours — either way nothing is added to your pages that a visitor can see as ours."
 msgstr "Ten widżet wyświetla się wewnątrz twojego własnego motywu. Wybierz gotowy zestaw lub ustaw własne kolory — w obu przypadkach do twoich stron nie zostanie dodane nic, co odwiedzający mógłby uznać za nasze."
 
-#: includes/class-settings.php:277
+#: includes/class-settings.php:340
 msgid "Every class the widget uses is listed in the plugin’s readme, so a developer can override anything a preset does not cover."
 msgstr "Każda klasa używana przez widżet jest wymieniona w pliku readme wtyczki, dzięki czemu programista może nadpisać wszystko, czego nie obejmuje ustawienie wstępne."
 
-#: includes/class-settings.php:294
+#: includes/class-settings.php:357
 msgid "Follow my theme"
 msgstr "Dopasuj do mojego motywu"
 
-#: includes/class-settings.php:310
+#: includes/class-settings.php:373
 msgid "Soft"
 msgstr "Miękki"
 
-#: includes/class-settings.php:326
+#: includes/class-settings.php:389
 msgid "High contrast"
 msgstr "Wysoki kontrast"
 
-#: includes/class-settings.php:342
+#: includes/class-settings.php:405
 msgid "Compact"
 msgstr "Kompaktowy"
 
-#: includes/class-settings.php:361
+#: includes/class-settings.php:424
 msgid "Buy-link colour"
 msgstr "Kolor odnośnika zakupu"
 
-#: includes/class-settings.php:365
+#: includes/class-settings.php:428
 msgid "“Available” colour"
 msgstr "Kolor dla „Dostępne”"
 
-#: includes/class-settings.php:369
+#: includes/class-settings.php:432
 msgid "“Could not check” colour"
 msgstr "Kolor „Nie udało się sprawdzić”"
 
-#: includes/class-settings.php:373
+#: includes/class-settings.php:436
 msgid "Error colour"
 msgstr "Kolor błędu"
 
-#: includes/class-settings.php:377
+#: includes/class-settings.php:440
 msgid "Corner rounding"
 msgstr "Zaokrąglenie rogów"
 
-#: includes/class-settings.php:381
+#: includes/class-settings.php:444
 msgid "Space inside each row"
 msgstr "Odstęp wewnątrz każdego wiersza"
 
-#: includes/class-settings.php:385
+#: includes/class-settings.php:448
 msgid "Text size"
 msgstr "Rozmiar tekstu"
 
-#: includes/class-settings.php:389
+#: includes/class-settings.php:452
 msgid "Domain-name weight"
 msgstr "Waga nazwy domeny"
 
-#: includes/class-settings.php:410
+#: includes/class-settings.php:473
 msgid "No reseller API key yet."
 msgstr "Brak jeszcze klucza API sprzedawcy."
 
-#: includes/class-settings.php:411
+#: includes/class-settings.php:474
 msgid "Domain search already works without one, at the public prices. The panel link and WooCommerce provisioning need a key: create one in your Zinn® dashboard under Developer → API keys."
 msgstr "Wyszukiwanie domen działa już bez niego, w cenach publicznych. Link do panelu i aprowizacja WooCommerce wymagają klucza: utwórz go w swoim panelu Zinn® w sekcji Developer → API keys."
 
-#: includes/class-settings.php:413
+#: includes/class-settings.php:476
 msgid "Open my Zinn® dashboard"
 msgstr "Otwórz mój kokpit Zinn®"
 
-#: includes/class-settings.php:431
+#: includes/class-settings.php:494
 msgid "A key is set, but nothing is switched on."
 msgstr "Klucz jest ustawiony, ale nic nie jest włączone."
 
-#: includes/class-settings.php:432
+#: includes/class-settings.php:495
 msgid "None of the three features is enabled, so this plugin is doing nothing on your site. Turn on what you need under Features."
 msgstr "Żadna z trzech funkcji nie jest włączona, więc ta wtyczka nie robi nic na twojej stronie. Włącz to, czego potrzebujesz, w sekcji Funkcje."
 
-#: includes/class-settings.php:434
+#: includes/class-settings.php:497
 msgid "Open Features"
 msgstr "Otwórz funkcje"
 
 #. translators: %d: how many toolkit features are switched on.
-#: includes/class-settings.php:444
+#: includes/class-settings.php:507
 #, php-format
 msgid "Ready — %d feature switched on."
 msgid_plural "Ready — %d features switched on."
@@ -644,30 +644,30 @@ msgstr[0] "Gotowe — włączono %d funkcję."
 msgstr[1] "Gotowe — włączono %d funkcje."
 msgstr[2] "Gotowe — włączono %d funkcji."
 
-#: includes/class-settings.php:449
+#: includes/class-settings.php:512
 msgid "Selling from"
 msgstr "Sprzedaż z"
 
-#: includes/class-settings.php:483
+#: includes/class-settings.php:546
 msgid "Settings"
 msgstr "Ustawienia"
 
 #. translators: %s: the reseller programme status, e.g. "pending".
-#: includes/class-settings.php:578
+#: includes/class-settings.php:642
 #, php-format
 msgid "Your reseller programme is \"%s\", so it cannot sell yet. Check your Zinn® dashboard."
 msgstr "Twój program dla resellerów ma status „%s”, więc nie może jeszcze sprzedawać. Sprawdź swój pulpit Zinn®."
 
-#: includes/class-settings.php:585
+#: includes/class-settings.php:649
 msgid "You have no reseller plan yet, so your first order will be refused (\"This organization has no hosting plan\"). Choose a reseller plan in your Zinn® dashboard, then test again."
 msgstr "Nie masz jeszcze planu resellera, więc twoje pierwsze zamówienie zostanie odrzucone („This organization has no hosting plan”). Wybierz plan resellera w swoim pulpicie Zinn®, a następnie przetestuj ponownie."
 
-#: includes/class-settings.php:588
+#: includes/class-settings.php:652
 msgid "The plugin's permission list (api-permissions.json) is missing, so the key's permissions could not be checked. Reinstall the plugin."
 msgstr "Brakuje listy uprawnień wtyczki (api-permissions.json), dlatego nie można było sprawdzić uprawnień klucza. Zainstaluj wtyczkę ponownie."
 
 #. translators: 1: how many permissions are missing, 2: their names, comma separated.
-#: includes/class-settings.php:595
+#: includes/class-settings.php:659
 #, php-format
 msgid "This API key is missing %1$d permission the plugin uses: %2$s. Create a key that has it in your Zinn® dashboard (Settings, API keys)."
 msgid_plural "This API key is missing %1$d permissions the plugin uses: %2$s. Create a key that has them in your Zinn® dashboard (Settings, API keys)."
@@ -675,22 +675,22 @@ msgstr[0] "Ten klucz API nie ma %1$d uprawnienia, którego używa wtyczka: %2$s.
 msgstr[1] "Ten klucz API nie ma %1$d uprawnień, z których korzysta wtyczka: %2$s. Utwórz klucz, który je posiada, w swoim pulpicie Zinn® (Ustawienia, Klucze API)."
 msgstr[2] "Temu kluczowi API brakuje %1$d uprawnień, których używa wtyczka: %2$s. Utwórz klucz, który je posiada, w swoim pulpicie Zinn® (Ustawienia, Klucze API)."
 
-#: includes/class-settings.php:624
+#: includes/class-settings.php:688
 msgid "No API key yet, so nothing is connected."
 msgstr "Nie ma jeszcze klucza API, więc nic nie jest połączone."
 
 #. translators: %s: error message returned by the hosting API.
-#: includes/class-settings.php:633
+#: includes/class-settings.php:697
 #, php-format
 msgid "Not connected: %s"
 msgstr "Nie połączono: %s"
 
-#: includes/class-settings.php:641
+#: includes/class-settings.php:705
 msgid "Connected, but orders will fail:"
 msgstr "Połączono, ale zamówienia zakończą się niepowodzeniem:"
 
 #. translators: %s: the reseller programme status, e.g. "active".
-#: includes/class-settings.php:652
+#: includes/class-settings.php:716
 #, php-format
 msgid "Connected. Your reseller programme is %s, and this key has every permission the plugin uses."
 msgstr "Połączono. Twój program dla resellerów to %s, a ten klucz ma wszystkie uprawnienia, z których korzysta wtyczka."

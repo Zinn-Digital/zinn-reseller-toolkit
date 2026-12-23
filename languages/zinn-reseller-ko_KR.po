@@ -434,257 +434,257 @@ msgstr "이 계정은 아직 호스팅 서비스에 연결되지 않았습니다
 msgid "The hosting platform did not return a sign-in link."
 msgstr "호스팅 플랫폼에서 로그인 링크를 반환하지 않았습니다."
 
-#: includes/class-settings.php:124
+#: includes/class-settings.php:187
 #: includes/mcp/class-abilities.php:59
 msgid "Reseller Toolkit"
 msgstr "리셀러 툴킷"
 
-#: includes/class-settings.php:130
+#: includes/class-settings.php:193
 msgid "Account"
 msgstr "계정"
 
-#: includes/class-settings.php:134
+#: includes/class-settings.php:197
 msgid "Features"
 msgstr "기능"
 
-#: includes/class-settings.php:138
+#: includes/class-settings.php:201
 msgid "Styling"
 msgstr "스타일링"
 
-#: includes/class-settings.php:142
-#: includes/class-settings.php:160
+#: includes/class-settings.php:205
+#: includes/class-settings.php:223
 #: includes/mcp-kit/class-server.php:362
 msgid "AI agents (MCP)"
 msgstr "AI 에이전트(MCP)"
 
-#: includes/class-settings.php:161
+#: includes/class-settings.php:224
 #: includes/mcp-kit/class-server.php:371
 msgid "Allow AI agents (MCP)"
 msgstr "AI 에이전트 허용(MCP)"
 
-#: includes/class-settings.php:162
+#: includes/class-settings.php:225
 #: includes/mcp-kit/class-server.php:373
 msgid "Off: the tools below and their REST routes are not registered at all."
 msgstr "비활성화: 아래 도구와 해당 REST 경로는 전혀 등록되지 않았습니다."
 
-#: includes/class-settings.php:181
+#: includes/class-settings.php:244
 msgid "Your Zinn Digital® reseller account"
 msgstr "귀하의 Zinn Digital® 리셀러 계정"
 
-#: includes/class-settings.php:182
+#: includes/class-settings.php:245
 msgid "Create a reseller API key in your Zinn® dashboard under Developer → API keys, and paste it here."
 msgstr "Zinn® 대시보드의 개발자 → API 키에서 리셀러 API 키를 생성하고 여기에 붙여넣으세요."
 
-#: includes/class-settings.php:188
+#: includes/class-settings.php:251
 msgid "Reseller API key"
 msgstr "리셀러 API 키"
 
-#: includes/class-settings.php:189
+#: includes/class-settings.php:252
 msgid "Held on this site only, and never included in an export or a diagnostics report."
 msgstr "이 사이트에만 보관되며 내보내기나 진단 보고서에는 절대로 포함되지 않습니다."
 
-#: includes/class-settings.php:196
+#: includes/class-settings.php:259
 msgid "Webhook signing secret"
 msgstr "웹훅 서명 비밀"
 
 #. translators: %s: this shop's webhook address.
-#: includes/class-settings.php:198
+#: includes/class-settings.php:261
 #, php-format
 msgid "To have suspensions, reactivations and deletions noted on the order that sold the site, add a webhook in your Zinn® dashboard with the address %s, and paste its signing secret here."
 msgstr "사이트를 판매한 주문에 일시 중지, 재활성화 및 삭제가 기록되도록 하려면, 귀하의 Zinn® 대시보드에서 주소가 %s인 웹훅을 추가하고 여기에 해당 서명 비밀을 붙여넣으십시오."
 
-#: includes/class-settings.php:204
+#: includes/class-settings.php:267
 msgid "Plan to provision"
 msgstr "프로비저닝할 플랜"
 
-#: includes/class-settings.php:205
+#: includes/class-settings.php:268
 msgid "The plan code new customers are put on. Leave blank to be asked each time."
 msgstr "신규 고객에게 적용되는 요금제 코드입니다. 매번 확인 메시지를 받으려면 비워 두세요."
 
-#: includes/class-settings.php:211
+#: includes/class-settings.php:274
 msgid "API address"
 msgstr "API 주소"
 
-#: includes/class-settings.php:212
+#: includes/class-settings.php:275
 msgid "Leave this alone unless Zinn® support has asked you to change it."
 msgstr "Zinn® 지원팀에서 변경을 요청하지 않은 경우 이대로 두십시오."
 
-#: includes/class-settings.php:218
+#: includes/class-settings.php:281
 msgid "Control-panel address"
 msgstr "제어판 주소"
 
-#: includes/class-settings.php:219
-msgid "Where the “My hosting” link sends your customers."
-msgstr "'내 호스팅' 링크가 고객을 이동시키는 위치입니다."
+#: includes/class-settings.php:282
+msgid "Where the “My hosting” link sends your customers. Leave it empty to use your own panel address from your account, or the neutral client panel until you have one."
+msgstr "“내 호스팅” 링크가 고객을 이동시키는 위치입니다. 계정의 자체 패널 주소를 사용하거나 자체 패널이 생길 때까지 중립적인 클라이언트 패널을 사용하려면 비워 두세요."
 
-#: includes/class-settings.php:235
+#: includes/class-settings.php:298
 msgid "Domain search"
 msgstr "도메인 검색"
 
-#: includes/class-settings.php:236
+#: includes/class-settings.php:299
 msgid "Provide the [zinn_domain_search] shortcode"
 msgstr "[zinn_domain_search] 숏코드를 입력하세요"
 
-#: includes/class-settings.php:237
+#: includes/class-settings.php:300
 msgid "Put the shortcode on any page to let visitors check a domain and buy it through you."
 msgstr "방문자가 도메인을 확인하고 귀하를 통해 구매할 수 있도록 쇼트코드를 원하는 페이지에 배치하세요."
 
-#: includes/class-settings.php:243
+#: includes/class-settings.php:306
 msgid "Panel link"
 msgstr "패널 링크"
 
-#: includes/class-settings.php:244
+#: includes/class-settings.php:307
 msgid "Show a “My hosting” link to signed-in customers"
 msgstr "로그인한 고객에게 '내 호스팅' 링크 표시"
 
-#: includes/class-settings.php:250
+#: includes/class-settings.php:313
 msgid "WooCommerce provisioning"
 msgstr "WooCommerce 프로비저닝"
 
-#: includes/class-settings.php:251
+#: includes/class-settings.php:314
 msgid "Provision hosting automatically when a WooCommerce order completes"
 msgstr "WooCommerce 주문이 완료되면 호스팅 자동 프로비저닝"
 
-#: includes/class-settings.php:252
+#: includes/class-settings.php:315
 msgid "Only takes effect on orders containing a product you have mapped to a Zinn® plan."
 msgstr "Zinn® 요금제에 매핑한 제품이 포함된 주문에만 적용됩니다."
 
-#: includes/class-settings.php:268
+#: includes/class-settings.php:331
 msgid "Domain search appearance"
 msgstr "도메인 검색 표시 모양"
 
-#: includes/class-settings.php:269
+#: includes/class-settings.php:332
 msgid "This widget renders inside your own theme. Pick a preset, or set your own colours — either way nothing is added to your pages that a visitor can see as ours."
 msgstr "이 위젯은 자체 테마 내에서 렌더링됩니다. 사전 설정을 선택하거나 원하는 색상을 지정하세요. 어떤 방식을 선택하든 방문자가 당사의 것으로 인식할 수 있는 요소는 페이지에 추가되지 않습니다."
 
-#: includes/class-settings.php:277
+#: includes/class-settings.php:340
 msgid "Every class the widget uses is listed in the plugin’s readme, so a developer can override anything a preset does not cover."
 msgstr "위젯이 사용하는 모든 클래스는 플러그인의 readme에 나열되어 있으므로 개발자는 프리셋에서 다루지 않는 모든 항목을 재정의할 수 있습니다."
 
-#: includes/class-settings.php:294
+#: includes/class-settings.php:357
 msgid "Follow my theme"
 msgstr "내 테마 따르기"
 
-#: includes/class-settings.php:310
+#: includes/class-settings.php:373
 msgid "Soft"
 msgstr "소프트"
 
-#: includes/class-settings.php:326
+#: includes/class-settings.php:389
 msgid "High contrast"
 msgstr "고대비"
 
-#: includes/class-settings.php:342
+#: includes/class-settings.php:405
 msgid "Compact"
 msgstr "컴팩트"
 
-#: includes/class-settings.php:361
+#: includes/class-settings.php:424
 msgid "Buy-link colour"
 msgstr "구매 링크 색상"
 
-#: includes/class-settings.php:365
+#: includes/class-settings.php:428
 msgid "“Available” colour"
 msgstr "\"사용 가능\" 색상"
 
-#: includes/class-settings.php:369
+#: includes/class-settings.php:432
 msgid "“Could not check” colour"
 msgstr "\"확인할 수 없음\" 색상"
 
-#: includes/class-settings.php:373
+#: includes/class-settings.php:436
 msgid "Error colour"
 msgstr "오류 색상"
 
-#: includes/class-settings.php:377
+#: includes/class-settings.php:440
 msgid "Corner rounding"
 msgstr "모서리 둥글기"
 
-#: includes/class-settings.php:381
+#: includes/class-settings.php:444
 msgid "Space inside each row"
 msgstr "각 행 내부 간격"
 
-#: includes/class-settings.php:385
+#: includes/class-settings.php:448
 msgid "Text size"
 msgstr "텍스트 크기"
 
-#: includes/class-settings.php:389
+#: includes/class-settings.php:452
 msgid "Domain-name weight"
 msgstr "도메인 이름 가중치"
 
-#: includes/class-settings.php:410
+#: includes/class-settings.php:473
 msgid "No reseller API key yet."
 msgstr "아직 리셀러 API 키가 없습니다."
 
-#: includes/class-settings.php:411
+#: includes/class-settings.php:474
 msgid "Domain search already works without one, at the public prices. The panel link and WooCommerce provisioning need a key: create one in your Zinn® dashboard under Developer → API keys."
 msgstr "도메인 검색은 키 없이도 공개 가격으로 이미 작동합니다. 패널 링크와 WooCommerce 프로비저닝에는 키가 필요합니다. Zinn® 대시보드의 Developer → API keys에서 키를 생성하세요."
 
-#: includes/class-settings.php:413
+#: includes/class-settings.php:476
 msgid "Open my Zinn® dashboard"
 msgstr "내 Zinn® 대시보드 열기"
 
-#: includes/class-settings.php:431
+#: includes/class-settings.php:494
 msgid "A key is set, but nothing is switched on."
 msgstr "키가 설정되어 있지만 아무것도 켜져 있지 않습니다."
 
-#: includes/class-settings.php:432
+#: includes/class-settings.php:495
 msgid "None of the three features is enabled, so this plugin is doing nothing on your site. Turn on what you need under Features."
 msgstr "세 가지 기능 중 어느 것도 활성화되어 있지 않으므로, 이 플러그인은 사이트에서 아무 작업도 수행하지 않습니다. '기능'에서 필요한 항목을 켜세요."
 
-#: includes/class-settings.php:434
+#: includes/class-settings.php:497
 msgid "Open Features"
 msgstr "기능 열기"
 
 #. translators: %d: how many toolkit features are switched on.
-#: includes/class-settings.php:444
+#: includes/class-settings.php:507
 #, php-format
 msgid "Ready — %d feature switched on."
 msgid_plural "Ready — %d features switched on."
 msgstr[0] "준비 완료 — 기능 %d개가 켜졌습니다."
 
-#: includes/class-settings.php:449
+#: includes/class-settings.php:512
 msgid "Selling from"
 msgstr "판매처"
 
-#: includes/class-settings.php:483
+#: includes/class-settings.php:546
 msgid "Settings"
 msgstr "설정"
 
 #. translators: %s: the reseller programme status, e.g. "pending".
-#: includes/class-settings.php:578
+#: includes/class-settings.php:642
 #, php-format
 msgid "Your reseller programme is \"%s\", so it cannot sell yet. Check your Zinn® dashboard."
 msgstr "귀하의 리셀러 프로그램이 \"%s\" 상태이므로 아직 판매할 수 없습니다. Zinn® 대시보드를 확인하십시오."
 
-#: includes/class-settings.php:585
+#: includes/class-settings.php:649
 msgid "You have no reseller plan yet, so your first order will be refused (\"This organization has no hosting plan\"). Choose a reseller plan in your Zinn® dashboard, then test again."
 msgstr "아직 리셀러 플랜이 없으므로 첫 번째 주문이 거부됩니다(\"This organization has no hosting plan\"). Zinn® 대시보드에서 리셀러 플랜을 선택한 다음 다시 테스트하세요."
 
-#: includes/class-settings.php:588
+#: includes/class-settings.php:652
 msgid "The plugin's permission list (api-permissions.json) is missing, so the key's permissions could not be checked. Reinstall the plugin."
 msgstr "플러그인의 권한 목록(api-permissions.json)이 없으므로 키의 권한을 확인할 수 없습니다. 플러그인을 다시 설치해 주세요."
 
 #. translators: 1: how many permissions are missing, 2: their names, comma separated.
-#: includes/class-settings.php:595
+#: includes/class-settings.php:659
 #, php-format
 msgid "This API key is missing %1$d permission the plugin uses: %2$s. Create a key that has it in your Zinn® dashboard (Settings, API keys)."
 msgid_plural "This API key is missing %1$d permissions the plugin uses: %2$s. Create a key that has them in your Zinn® dashboard (Settings, API keys)."
 msgstr[0] "이 API 키에는 플러그인이 사용하는 %1$d개의 권한이 누락되었습니다: %2$s. Zinn® 대시보드(설정, API 키)에서 해당 권한이 있는 키를 생성하십시오."
 
-#: includes/class-settings.php:624
+#: includes/class-settings.php:688
 msgid "No API key yet, so nothing is connected."
 msgstr "아직 API 키가 없으므로 아무것도 연결되지 않았습니다."
 
 #. translators: %s: error message returned by the hosting API.
-#: includes/class-settings.php:633
+#: includes/class-settings.php:697
 #, php-format
 msgid "Not connected: %s"
 msgstr "연결되지 않음: %s"
 
-#: includes/class-settings.php:641
+#: includes/class-settings.php:705
 msgid "Connected, but orders will fail:"
 msgstr "연결되었지만 주문 처리에 실패합니다:"
 
 #. translators: %s: the reseller programme status, e.g. "active".
-#: includes/class-settings.php:652
+#: includes/class-settings.php:716
 #, php-format
 msgid "Connected. Your reseller programme is %s, and this key has every permission the plugin uses."
 msgstr "연결되었습니다. 귀하의 리셀러 프로그램은 %s이며, 이 키에는 플러그인이 사용하는 모든 권한이 있습니다."

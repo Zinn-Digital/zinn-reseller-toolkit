@@ -435,259 +435,259 @@ msgstr "ఈ ఖాతా ఇంకా ఏ హోస్టింగ్ సేవ�
 msgid "The hosting platform did not return a sign-in link."
 msgstr "హోస్టింగ్ ప్లాట్‌ఫామ్ సైన్-ఇన్ లింక్‌ను అందించలేదు."
 
-#: includes/class-settings.php:124
+#: includes/class-settings.php:187
 #: includes/mcp/class-abilities.php:59
 msgid "Reseller Toolkit"
 msgstr "రీసెల్లర్ టూల్‌కిట్"
 
-#: includes/class-settings.php:130
+#: includes/class-settings.php:193
 msgid "Account"
 msgstr "ఖాతా"
 
-#: includes/class-settings.php:134
+#: includes/class-settings.php:197
 msgid "Features"
 msgstr "ఫీచర్లు"
 
-#: includes/class-settings.php:138
+#: includes/class-settings.php:201
 msgid "Styling"
 msgstr "శైలీకరణ"
 
-#: includes/class-settings.php:142
-#: includes/class-settings.php:160
+#: includes/class-settings.php:205
+#: includes/class-settings.php:223
 #: includes/mcp-kit/class-server.php:362
 msgid "AI agents (MCP)"
 msgstr "AI ఏజెంట్లు (MCP)"
 
-#: includes/class-settings.php:161
+#: includes/class-settings.php:224
 #: includes/mcp-kit/class-server.php:371
 msgid "Allow AI agents (MCP)"
 msgstr "AI ఏజెంట్లను (MCP) అనుమతించండి"
 
-#: includes/class-settings.php:162
+#: includes/class-settings.php:225
 #: includes/mcp-kit/class-server.php:373
 msgid "Off: the tools below and their REST routes are not registered at all."
 msgstr "ఆఫ్: క్రింది సాధనాలు మరియు వాటి REST మార్గాలు అస్సలు నమోదు కాలేదు."
 
-#: includes/class-settings.php:181
+#: includes/class-settings.php:244
 msgid "Your Zinn Digital® reseller account"
 msgstr "మీ Zinn Digital® రీసెల్లర్ ఖాతా"
 
-#: includes/class-settings.php:182
+#: includes/class-settings.php:245
 msgid "Create a reseller API key in your Zinn® dashboard under Developer → API keys, and paste it here."
 msgstr "మీ Zinn® డ్యాష్‌బోర్డ్‌లో డెవలపర్ → API కీలు క్రింద రీసెల్లర్ API కీని సృష్టించండి మరియు దానిని ఇక్కడ అతికించండి."
 
-#: includes/class-settings.php:188
+#: includes/class-settings.php:251
 msgid "Reseller API key"
 msgstr "పునఃవిక్రేత API కీ"
 
-#: includes/class-settings.php:189
+#: includes/class-settings.php:252
 msgid "Held on this site only, and never included in an export or a diagnostics report."
 msgstr "ఈ సైట్‌లో మాత్రమే ఉంచబడుతుంది, మరియు ఎగుమతిలో లేదా విశ్లేషణల నివేదికలో ఎప్పుడూ చేర్చబడదు."
 
-#: includes/class-settings.php:196
+#: includes/class-settings.php:259
 msgid "Webhook signing secret"
 msgstr "వెబ్‌హుక్ సంతకం రహస్యం"
 
 #. translators: %s: this shop's webhook address.
-#: includes/class-settings.php:198
+#: includes/class-settings.php:261
 #, php-format
 msgid "To have suspensions, reactivations and deletions noted on the order that sold the site, add a webhook in your Zinn® dashboard with the address %s, and paste its signing secret here."
 msgstr "సైట్‌ను అమ్మిన ఆర్డర్‌పై నిలిపివేతలు, పునఃసక్రియాలు మరియు తొలగింపులు నమోదు కావాలంటే, మీ Zinn® డాష్‌బోర్డ్‌లో %s చిరునామాతో ఒక వెబ్‌హుక్‌ను జోడించండి, మరియు దాని సంతకపు రహస్యాన్ని ఇక్కడ అతికించండి."
 
-#: includes/class-settings.php:204
+#: includes/class-settings.php:267
 msgid "Plan to provision"
 msgstr "సమకూర్చవలసిన ప్లాన్"
 
-#: includes/class-settings.php:205
+#: includes/class-settings.php:268
 msgid "The plan code new customers are put on. Leave blank to be asked each time."
 msgstr "కొత్త కస్టమర్లను చేర్చే ప్లాన్ కోడ్. ప్రతిసారీ అడగబడటానికి ఖాళీగా ఉంచండి."
 
-#: includes/class-settings.php:211
+#: includes/class-settings.php:274
 msgid "API address"
 msgstr "API చిరునామా"
 
-#: includes/class-settings.php:212
+#: includes/class-settings.php:275
 msgid "Leave this alone unless Zinn® support has asked you to change it."
 msgstr "Zinn® మద్దతు బృందం దీనిని మార్చమని మిమ్మల్ని అడిగితే తప్ప దీనిని ఇలాగే వదిలేయండి."
 
-#: includes/class-settings.php:218
+#: includes/class-settings.php:281
 msgid "Control-panel address"
 msgstr "నియంత్రణ ప్యానెల్ చిరునామా"
 
-#: includes/class-settings.php:219
-msgid "Where the “My hosting” link sends your customers."
-msgstr "\"నా హోస్టింగ్\" లింక్ మీ కస్టమర్‌లను పంపే స్థలం."
+#: includes/class-settings.php:282
+msgid "Where the “My hosting” link sends your customers. Leave it empty to use your own panel address from your account, or the neutral client panel until you have one."
+msgstr "“నా హోస్టింగ్” లింక్ మీ కస్టమర్లను ఎక్కడికి పంపుతుంది. మీ ఖాతా నుండి మీ స్వంత ప్యానెల్ చిరునామాను ఉపయోగించడానికి లేదా మీకు ఒకటి ఉండే వరకు తటస్థ క్లయింట్ ప్యానెల్‌ను ఉపయోగించడానికి దీన్ని ఖాళీగా ఉంచండి."
 
-#: includes/class-settings.php:235
+#: includes/class-settings.php:298
 msgid "Domain search"
 msgstr "డొమైన్ శోధన"
 
-#: includes/class-settings.php:236
+#: includes/class-settings.php:299
 msgid "Provide the [zinn_domain_search] shortcode"
 msgstr "[zinn_domain_search] షార్ట్‌కోడ్‌ను అందించండి"
 
-#: includes/class-settings.php:237
+#: includes/class-settings.php:300
 msgid "Put the shortcode on any page to let visitors check a domain and buy it through you."
 msgstr "సందర్శకులు డొమైన్‌ను తనిఖీ చేసి, మీ ద్వారా దానిని కొనుగోలు చేయడానికి అనుమతించడానికి ఏదైనా పేజీలో షార్ట్‌కోడ్‌ను ఉంచండి."
 
-#: includes/class-settings.php:243
+#: includes/class-settings.php:306
 msgid "Panel link"
 msgstr "ప్యానెల్ లింక్"
 
-#: includes/class-settings.php:244
+#: includes/class-settings.php:307
 msgid "Show a “My hosting” link to signed-in customers"
 msgstr "సైన్ ఇన్ చేసిన కస్టమర్‌లకు \"నా హోస్టింగ్\" లింక్‌ను చూపండి"
 
-#: includes/class-settings.php:250
+#: includes/class-settings.php:313
 msgid "WooCommerce provisioning"
 msgstr "WooCommerce ప్రొవిజనింగ్"
 
-#: includes/class-settings.php:251
+#: includes/class-settings.php:314
 msgid "Provision hosting automatically when a WooCommerce order completes"
 msgstr "WooCommerce ఆర్డర్ పూర్తయినప్పుడు హోస్టింగ్‌ను స్వయంచాలకంగా సమకూర్చండి"
 
-#: includes/class-settings.php:252
+#: includes/class-settings.php:315
 msgid "Only takes effect on orders containing a product you have mapped to a Zinn® plan."
 msgstr "మీరు Zinn® ప్లాన్‌కు మ్యాప్ చేసిన ఉత్పత్తిని కలిగి ఉన్న ఆర్డర్‌లపై మాత్రమే వర్తిస్తుంది."
 
-#: includes/class-settings.php:268
+#: includes/class-settings.php:331
 msgid "Domain search appearance"
 msgstr "డొమైన్ శోధన రూపం"
 
-#: includes/class-settings.php:269
+#: includes/class-settings.php:332
 msgid "This widget renders inside your own theme. Pick a preset, or set your own colours — either way nothing is added to your pages that a visitor can see as ours."
 msgstr "ఈ విడ్జెట్ మీ స్వంత థీమ్ లోపల కనిపిస్తుంది. ప్రీసెట్‌ను ఎంచుకోండి లేదా మీ స్వంత రంగులను సెట్ చేసుకోండి — ఏ విధంగానైనా సందర్శకులు మాదిగా గుర్తించేలా మీ పేజీలకు ఏదీ జోడించబడదు."
 
-#: includes/class-settings.php:277
+#: includes/class-settings.php:340
 msgid "Every class the widget uses is listed in the plugin’s readme, so a developer can override anything a preset does not cover."
 msgstr "విడ్జెట్ ఉపయోగించే ప్రతి క్లాస్ ప్లగిన్ యొక్క readme లో జాబితా చేయబడింది, కాబట్టి ప్రీసెట్ కవర్ చేయని దేనినైనా డెవలపర్ భర్తీ చేయవచ్చు."
 
-#: includes/class-settings.php:294
+#: includes/class-settings.php:357
 msgid "Follow my theme"
 msgstr "నా థీమ్‌ను అనుసరించండి"
 
-#: includes/class-settings.php:310
+#: includes/class-settings.php:373
 msgid "Soft"
 msgstr "మృదువైన"
 
-#: includes/class-settings.php:326
+#: includes/class-settings.php:389
 msgid "High contrast"
 msgstr "అధిక కాంట్రాస్ట్"
 
-#: includes/class-settings.php:342
+#: includes/class-settings.php:405
 msgid "Compact"
 msgstr "కాంపాక్ట్"
 
-#: includes/class-settings.php:361
+#: includes/class-settings.php:424
 msgid "Buy-link colour"
 msgstr "కొనుగోలు లింక్ రంగు"
 
-#: includes/class-settings.php:365
+#: includes/class-settings.php:428
 msgid "“Available” colour"
 msgstr "\"అందుబాటులో ఉంది\" రంగు"
 
-#: includes/class-settings.php:369
+#: includes/class-settings.php:432
 msgid "“Could not check” colour"
 msgstr "“తనిఖీ చేయడం సాధ్యం కాలేదు” రంగు"
 
-#: includes/class-settings.php:373
+#: includes/class-settings.php:436
 msgid "Error colour"
 msgstr "లోపం రంగు"
 
-#: includes/class-settings.php:377
+#: includes/class-settings.php:440
 msgid "Corner rounding"
 msgstr "మూలల గుండ్రనితనం"
 
-#: includes/class-settings.php:381
+#: includes/class-settings.php:444
 msgid "Space inside each row"
 msgstr "ప్రతి వరుస లోపల ఖాళీ స్థలం"
 
-#: includes/class-settings.php:385
+#: includes/class-settings.php:448
 msgid "Text size"
 msgstr "వచన పరిమాణం"
 
-#: includes/class-settings.php:389
+#: includes/class-settings.php:452
 msgid "Domain-name weight"
 msgstr "డొమైన్ పేరు బరువు"
 
-#: includes/class-settings.php:410
+#: includes/class-settings.php:473
 msgid "No reseller API key yet."
 msgstr "ఇంకా రీసెల్లర్ API కీ లేదు."
 
-#: includes/class-settings.php:411
+#: includes/class-settings.php:474
 msgid "Domain search already works without one, at the public prices. The panel link and WooCommerce provisioning need a key: create one in your Zinn® dashboard under Developer → API keys."
 msgstr "పబ్లిక్ ధరలతో, డొమైన్ శోధన ఇప్పటికే ఇది లేకుండానే పనిచేస్తుంది. ప్యానెల్ లింక్ మరియు WooCommerce ప్రొవిజనింగ్ కోసం కీ అవసరం: మీ Zinn® డాష్‌బోర్డ్‌లో డెవలపర్ → API కీలు కింద ఒకదాన్ని సృష్టించండి."
 
-#: includes/class-settings.php:413
+#: includes/class-settings.php:476
 msgid "Open my Zinn® dashboard"
 msgstr "నా Zinn® డాష్‌బోర్డ్‌ను తెరవండి"
 
-#: includes/class-settings.php:431
+#: includes/class-settings.php:494
 msgid "A key is set, but nothing is switched on."
 msgstr "కీ సెట్ చేయబడింది, కానీ ఏదీ ఆన్ చేయబడలేదు."
 
-#: includes/class-settings.php:432
+#: includes/class-settings.php:495
 msgid "None of the three features is enabled, so this plugin is doing nothing on your site. Turn on what you need under Features."
 msgstr "మూడు ఫీచర్లలో ఏదీ ప్రారంభించబడలేదు, కాబట్టి ఈ ప్లగిన్ మీ సైట్‌లో ఏమీ చేయడం లేదు. ఫీచర్‌ల క్రింద మీకు అవసరమైన వాటిని ఆన్ చేయండి."
 
-#: includes/class-settings.php:434
+#: includes/class-settings.php:497
 msgid "Open Features"
 msgstr "ఫీచర్లను తెరవండి"
 
 #. translators: %d: how many toolkit features are switched on.
-#: includes/class-settings.php:444
+#: includes/class-settings.php:507
 #, php-format
 msgid "Ready — %d feature switched on."
 msgid_plural "Ready — %d features switched on."
 msgstr[0] "సిద్ధంగా ఉంది — %d ఫీచర్ ప్రారంభించబడింది."
 msgstr[1] "సిద్ధంగా ఉంది — %d ఫీచర్లు ఆన్ చేయబడ్డాయి."
 
-#: includes/class-settings.php:449
+#: includes/class-settings.php:512
 msgid "Selling from"
 msgstr "విక్రయిస్తున్న ప్రాంతం"
 
-#: includes/class-settings.php:483
+#: includes/class-settings.php:546
 msgid "Settings"
 msgstr "సెట్టింగ్‌లు"
 
 #. translators: %s: the reseller programme status, e.g. "pending".
-#: includes/class-settings.php:578
+#: includes/class-settings.php:642
 #, php-format
 msgid "Your reseller programme is \"%s\", so it cannot sell yet. Check your Zinn® dashboard."
 msgstr "మీ రీసెల్లర్ ప్రోగ్రామ్ \"%s\" గా ఉంది, కాబట్టి ఇది ఇంకా విక్రయించలేదు. మీ Zinn® డాష్‌బోర్డ్‌ను తనిఖీ చేయండి."
 
-#: includes/class-settings.php:585
+#: includes/class-settings.php:649
 msgid "You have no reseller plan yet, so your first order will be refused (\"This organization has no hosting plan\"). Choose a reseller plan in your Zinn® dashboard, then test again."
 msgstr "మీకు ఇంకా రీసెల్లర్ ప్లాన్ లేదు, కాబట్టి మీ మొదటి ఆర్డర్ తిరస్కరించబడుతుంది (\"ఈ సంస్థకు హోస్టింగ్ ప్లాన్ లేదు\"). మీ Zinn® డాష్‌బోర్డ్‌లో రీసెల్లర్ ప్లాన్‌ను ఎంచుకోండి, ఆపై మళ్లీ పరీక్షించండి."
 
-#: includes/class-settings.php:588
+#: includes/class-settings.php:652
 msgid "The plugin's permission list (api-permissions.json) is missing, so the key's permissions could not be checked. Reinstall the plugin."
 msgstr "ప్లగ్ఇన్ అనుమతుల జాబితా (api-permissions.json) లేదు, కాబట్టి కీ అనుమతులను తనిఖీ చేయడం సాధ్యపడలేదు. ప్లగ్ఇన్‌ను మళ్లీ ఇన్‌స్టాల్ చేయండి."
 
 #. translators: 1: how many permissions are missing, 2: their names, comma separated.
-#: includes/class-settings.php:595
+#: includes/class-settings.php:659
 #, php-format
 msgid "This API key is missing %1$d permission the plugin uses: %2$s. Create a key that has it in your Zinn® dashboard (Settings, API keys)."
 msgid_plural "This API key is missing %1$d permissions the plugin uses: %2$s. Create a key that has them in your Zinn® dashboard (Settings, API keys)."
 msgstr[0] "ఈ API కీకి ప్లగ్ఇన్ ఉపయోగించే %1$d అనుమతి లేదు: %2$s. మీ Zinn® డాష్‌బోర్డ్ (సెట్టింగ్‌లు, API కీలు) లో ఆ అనుమతి ఉన్న కీని సృష్టించండి."
 msgstr[1] "ఈ API కీలో ప్లగ్ఇన్ ఉపయోగించే %1$d అనుమతులు లేవు: %2$s. మీ Zinn® డాష్‌బోర్డ్‌లో (సెట్టింగ్‌లు, API కీలు) వాటిని కలిగి ఉన్న కీని సృష్టించండి."
 
-#: includes/class-settings.php:624
+#: includes/class-settings.php:688
 msgid "No API key yet, so nothing is connected."
 msgstr "ఇంకా API కీ లేదు, కనుక ఏదీ కనెక్ట్ కాలేదు."
 
 #. translators: %s: error message returned by the hosting API.
-#: includes/class-settings.php:633
+#: includes/class-settings.php:697
 #, php-format
 msgid "Not connected: %s"
 msgstr "కనెక్ట్ కాలేదు: %s"
 
-#: includes/class-settings.php:641
+#: includes/class-settings.php:705
 msgid "Connected, but orders will fail:"
 msgstr "కనెక్ట్ చేయబడింది, కానీ ఆర్డర్‌లు విఫలమవుతాయి:"
 
 #. translators: %s: the reseller programme status, e.g. "active".
-#: includes/class-settings.php:652
+#: includes/class-settings.php:716
 #, php-format
 msgid "Connected. Your reseller programme is %s, and this key has every permission the plugin uses."
 msgstr "కనెక్ట్ చేయబడింది. మీ రీసెల్లర్ ప్రోగ్రామ్ %s, మరియు ఈ కీ ప్లగ్ఇన్ ఉపయోగించే ప్రతి అనుమతిని కలిగి ఉంది."
