@@ -15,6 +15,7 @@ return array(
 	'Zinn\\Reseller\\Client' => 'includes/class-client.php',
 	'Zinn\\Reseller\\Domain_Product' => 'includes/class-domain-product.php',
 	'Zinn\\Reseller\\Domain_Search' => 'includes/class-domain-search.php',
+	'Zinn\\Reseller\\Free_Domain' => 'includes/class-free-domain.php',
 	'Zinn\\Reseller\\Mcp\\Abilities' => 'includes/mcp/class-abilities.php',
 	'Zinn\\Reseller\\My_Hosting' => 'includes/class-my-hosting.php',
 	'Zinn\\Reseller\\Panel_Link' => 'includes/class-panel-link.php',

@@ -7,7 +7,7 @@ Tags: hosting, reseller, domains, woocommerce, api
 Requires at least: 6.6
 Tested up to: 7.2
 Requires PHP: 8.2
-Stable tag: 1.7.60
+Stable tag: 1.7.61
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -55,6 +55,7 @@ Sell hosting as an ordinary WooCommerce product, take the money through your own
 
 * Set the Zinn® product line on the product's **Inventory** tab, or set one default for the whole shop in the plugin settings.
 * On the same tab choose the **package** (one of your plans: it sets the client's allowances and the line on your wholesale statement), the **stack** (WordPress unless you choose otherwise) and the **billing interval**. A product with no package is not provisioned, and the order note says why.
+* **Free domain with annual orders** (same tab, your choice per product): when the product is billed annually, the client's first domain bought through your domain product in the same order costs them nothing, once per client per product. You pay for the name from your Zinn® credit at your wholesale domain price. Leave it off and the domain is sold at its normal price. Guest checkouts get no free domain, as there is no account to record it against.
 * The customer's chosen hostname is read from the order item's `zinn_domain` meta — set it from your own domain field, or from the domain search above.
 * A returning customer's second order lands under the **same** client account, not a second one.
 * Every call is idempotent, so a gateway retry or an order moved from Processing to Completed can never provision twice.
@@ -229,6 +230,9 @@ Yes. Settings are per site, and uninstalling clears them on every site in the ne
 3. A WooCommerce order: the Zinn® hosting panel shows what provisioning did, or why it did not.
 
 == Changelog ==
+
+= 1.7.61 =
+* Free domain with annual orders: a per-product switch that gives the client their first domain free on an annual hosting order; you pay for it at your wholesale domain price.
 
 = 1.7.60 =
 * Translation template (POT) regenerated.
