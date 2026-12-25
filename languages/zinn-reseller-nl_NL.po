@@ -137,75 +137,75 @@ msgstr "Hier is een betaald reseller-pakket voor nodig. Je proefperiode bevat he
 msgid "The hosting platform answered with status %d."
 msgstr "Het hostingplatform antwoordde met status %d."
 
-#: includes/class-domain-product.php:198
+#: includes/class-domain-product.php:204
 msgid "Zinn® domain product"
 msgstr "Zinn®-domeinproduct"
 
-#: includes/class-domain-product.php:199
+#: includes/class-domain-product.php:205
 msgid "Sell the names visitors find with the [zinn_domain_search] box through this product. Each paid order registers the name from your Zinn® credit at your wholesale price."
 msgstr "Verkoop de namen die bezoekers vinden met het [zinn_domain_search]-veld via dit product. Elke betaalde bestelling registreert de naam vanuit je Zinn®-tegoed tegen jouw groothandelsprijs."
 
-#: includes/class-domain-product.php:205
+#: includes/class-domain-product.php:211
 msgid "Domain mark-up (%)"
 msgstr "Domeinopslag (%)"
 
-#: includes/class-domain-product.php:207
+#: includes/class-domain-product.php:213
 msgid "Leave empty to charge this product's own price for every name. Set a percentage to charge the platform price for each extension plus that mark-up (shop currency must match)."
 msgstr "Laat leeg om voor elke naam de eigen prijs van dit product in rekening te brengen. Stel een percentage in om de platformprijs voor elke extensie plus die opslag in rekening te brengen (valuta van de winkel moet overeenkomen)."
 
-#: includes/class-domain-product.php:292
+#: includes/class-domain-product.php:301
 msgid "Search for a domain name first, then choose \"Register it\"."
 msgstr "Zoek eerst naar een domeinnaam en kies daarna 'Registreer'."
 
 #. translators: %s: domain name.
-#: includes/class-domain-product.php:298
+#: includes/class-domain-product.php:307
 #, php-format
 msgid "%s cannot be registered here right now. Search again, or contact us."
 msgstr "%s kan hier op dit moment niet worden geregistreerd. Zoek opnieuw of neem contact met ons op."
 
-#: includes/class-domain-product.php:353
-#: includes/class-domain-product.php:384
+#: includes/class-domain-product.php:364
+#: includes/class-domain-product.php:395
 msgid "Domain name"
 msgstr "Domeinnaam"
 
-#: includes/class-domain-product.php:387
+#: includes/class-domain-product.php:398
 msgid "Domain order ID"
 msgstr "ID van domeinbestelling"
 
 #. translators: %s: what was on the order line.
-#: includes/class-domain-product.php:430
+#: includes/class-domain-product.php:441
 #, php-format
 msgid "\"%s\" is not a domain name we can register."
 msgstr "\"%s\" is geen domeinnaam die we kunnen registreren."
 
 #. translators: 1: amount needed, 2: amount available, 3: currency code.
-#: includes/class-domain-product.php:466
+#: includes/class-domain-product.php:477
 #, php-format
 msgid "Your Zinn® credit is short: this name needs %1$s %3$s and %2$s %3$s is available. Top up your credit, then set this order back to Processing to register it. Nothing was charged and the order was not refunded."
 msgstr "Je Zinn®-saldo is ontoereikend: deze naam vereist %1$s %3$s en er is %2$s %3$s beschikbaar. Waardeer je saldo op en zet deze bestelling vervolgens weer op Processing om deze te registreren. Er is niets in rekening gebracht en de bestelling is niet terugbetaald."
 
 #. translators: %s: the reason the platform gave.
-#: includes/class-domain-product.php:476
+#: includes/class-domain-product.php:487
 #, php-format
 msgid "%s Fix this, then set this order back to Processing to try again. The order was not refunded."
 msgstr "%s Los dit op en zet deze bestelling weer terug op In behandeling om het opnieuw te proberen. De bestelling is niet terugbetaald."
 
-#: includes/class-domain-product.php:483
+#: includes/class-domain-product.php:494
 msgid "The platform did not confirm the domain order. Set this order back to Processing to try again."
 msgstr "Het platform heeft de domeinbestelling niet bevestigd. Zet deze bestelling terug op In behandeling om het opnieuw te proberen."
 
-#: includes/class-domain-product.php:519
+#: includes/class-domain-product.php:530
 msgid "The domain was NOT registered: no Zinn® API key is configured. Add one, then set this order back to Processing."
 msgstr "Het domein is NIET geregistreerd: er is geen Zinn®-API-sleutel geconfigureerd. Voeg er een toe en zet deze bestelling vervolgens terug op Processing."
 
 #. translators: 1: domain name, 2: platform order id.
-#: includes/class-domain-product.php:530
+#: includes/class-domain-product.php:541
 #, php-format
 msgid "Domain %1$s registered on Zinn® (order %2$s), paid from your credit at wholesale."
 msgstr "Domein %1$s geregistreerd op Zinn® (bestelling %2$s), betaald van je tegoed tegen groothandelsprijs."
 
 #. translators: 1: domain name, 2: the reason.
-#: includes/class-domain-product.php:534
+#: includes/class-domain-product.php:545
 #, php-format
 msgid "Domain %1$s is ON HOLD and was not registered. %2$s"
 msgstr "Domein %1$s staat IN DE WACHT en is niet geregistreerd. %2$s"
@@ -265,21 +265,29 @@ msgstr "Beschikbaar — %1$s %2$s voor het eerste jaar"
 msgid "Register it"
 msgstr "Registreer het"
 
-#: includes/class-free-domain.php:185
+#: includes/class-free-domain.php:276
 msgid "Price"
 msgstr "Prijs"
 
-#: includes/class-free-domain.php:186
+#: includes/class-free-domain.php:277
 msgid "Free with your annual hosting plan"
 msgstr "Gratis bij je jaarlijkse hostingpakket"
 
-#: includes/class-free-domain.php:263
+#: includes/class-free-domain.php:398
 msgid "Free domain with annual orders"
 msgstr "Gratis domein bij jaarlijkse bestellingen"
 
-#: includes/class-free-domain.php:264
+#: includes/class-free-domain.php:399
 msgid "When this product is billed annually, the client's first domain in the same order is free to them, once per client. You pay for the name from your Zinn® credit at your wholesale domain price."
 msgstr "Wanneer dit product jaarlijks wordt gefactureerd, is het eerste domein van de klant in dezelfde bestelling gratis voor hen, eenmaal per klant. Je betaalt voor de naam vanaf je Zinn®-saldo tegen jouw groothandelsdomeinprijs."
+
+#: includes/class-free-domain.php:405
+msgid "Free domain endings"
+msgstr "Gratis domeinextensies"
+
+#: includes/class-free-domain.php:407
+msgid "The endings the free domain covers, separated by commas (for example .com,.net). Premium names are never free. Left empty, the free domain covers .com, .net and .org."
+msgstr "De extensies die je gratis domein dekt, gescheiden door komma's (bijvoorbeeld .com,.net). Premiumnamen zijn nooit gratis. Indien leeg gelaten, dekt het gratis domein .com, .net en .org."
 
 #: includes/class-my-hosting.php:120
 msgid "My hosting"
@@ -450,6 +458,164 @@ msgstr "Dit account is nog niet gekoppeld aan een hostingdienst."
 #: includes/class-panel-link.php:121
 msgid "The hosting platform did not return a sign-in link."
 msgstr "Het hostingplatform heeft geen inloglink geretourneerd."
+
+#: includes/class-region-move.php:102
+msgid "No region was chosen, so nothing was moved."
+msgstr "Er is geen regio gekozen, dus er is niets verplaatst."
+
+#. translators: %s: region code, e.g. eu-de.
+#: includes/class-region-move.php:104
+#, php-format
+msgid "The site already runs in %s."
+msgstr "De site draait al in %s."
+
+#: includes/class-region-move.php:110
+msgid "This kind of site runs where the platform places it and cannot choose a region."
+msgstr "Dit type site draait waar het platform het plaatst en kan geen regio kiezen."
+
+#: includes/class-region-move.php:111
+msgid "A move of this site is already running; wait for it to finish."
+msgstr "Er wordt al een verhuizing van deze site uitgevoerd; wacht tot deze voltooid is."
+
+#: includes/class-region-move.php:112
+msgid "Region moves are not offered on this account yet."
+msgstr "Regioverplaatsingen worden nog niet aangeboden op dit account."
+
+#. translators: %s: the platform's reason code.
+#: includes/class-region-move.php:118
+#, php-format
+msgid "A move cannot start now (%s)."
+msgstr "Een verplaatsing kan nu niet worden gestart (%s)."
+
+#. translators: 1: region code asked for, 2: comma-separated region codes that can take the site.
+#: includes/class-region-move.php:128
+#, php-format
+msgid "%1$s cannot take this site now. It can move to: %2$s."
+msgstr "%1$s kan deze site nu niet aannemen. Hij kan worden verplaatst naar: %2$s."
+
+#: includes/class-region-move.php:130
+msgid "no region at the moment"
+msgstr "op dit moment geen regio"
+
+#. translators: 1: region code the site runs in now, 2: region code it moves to.
+#: includes/class-region-move.php:136
+#, php-format
+msgid "Moving the site from %1$s to %2$s"
+msgstr "De site verplaatsen van %1$s naar %2$s"
+
+#: includes/class-region-move.php:137
+msgid "its current region"
+msgstr "zijn huidige regio"
+
+#. translators: %s: "Moving the site from eu-de to us-east"
+#: includes/class-region-move.php:142
+#, php-format
+msgid "%s is free (the first move of this site in 12 months)."
+msgstr "%s is gratis (de eerste verhuizing van deze site in 12 maanden)."
+
+#. translators: 1: "Moving the site from eu-de to us-east", 2: what it costs, e.g. "adds 5.00 USD to your Zinn® statement".
+#: includes/class-region-move.php:150
+#, php-format
+msgid "%1$s %2$s (your client is not charged)."
+msgstr "%1$s %2$s (je klant hoeft niets te betalen)."
+
+#. translators: %s: "Moving the site … (your client is not charged)."
+#: includes/class-region-move.php:156
+#, php-format
+msgid "%s Nothing was moved: tick \"Accept the charge\", then save again."
+msgstr "%s Er is niets verplaatst: vink 'Kosten accepteren' aan en sla vervolgens opnieuw op."
+
+#. translators: %s: amount with currency, e.g. "5.00 USD".
+#: includes/class-region-move.php:207
+#, php-format
+msgid "adds %s to your Zinn® statement"
+msgstr "voegt %s toe aan je Zinn®-afschrift"
+
+#: includes/class-region-move.php:209
+msgid "adds the region move fee to your Zinn® statement"
+msgstr "Voegt de kosten voor het verplaatsen van de regio toe aan je Zinn®-afschrift"
+
+#: includes/class-region-move.php:243
+msgid "The hosting platform did not answer."
+msgstr "Het hostingplatform antwoordde niet."
+
+#. translators: 1: the site's domain, 2: region code it now runs in.
+#: includes/class-region-move.php:289
+#, php-format
+msgid "Zinn® reports the hosting site %1$s has moved to %2$s."
+msgstr "Zinn® meldt dat de hostingsite %1$s is verplaatst naar %2$s."
+
+#. translators: 1: the site's domain, 2: region code it now runs in, 3: region code it ran in before.
+#: includes/class-region-move.php:292
+#, php-format
+msgid "Zinn® reports the hosting site %1$s has moved to %2$s (it was in %3$s)."
+msgstr "Zinn® meldt dat hosting-site %1$s is verplaatst naar %2$s (deze bevond zich in %3$s)."
+
+#: includes/class-region-move.php:325
+msgid "Where new sites for this product are placed. Any region when blank. Not used on Footprint-Free, which has no region choice."
+msgstr "Waar nieuwe sites voor dit product worden geplaatst. Elke regio indien leeg. Wordt niet gebruikt op Footprint-Free, dat geen regiokeuze heeft."
+
+#: includes/class-region-move.php:331
+msgid "Zinn® region (code)"
+msgstr "Zinn® regio (code)"
+
+#: includes/class-region-move.php:340
+msgid "Zinn® region"
+msgstr "Zinn®-regio"
+
+#: includes/class-region-move.php:343
+msgid "Any region"
+msgstr "Elke regio"
+
+#: includes/class-region-move.php:350
+msgid "Allow paid region moves"
+msgstr "Betaalde regio-verhuizingen toestaan"
+
+#: includes/class-region-move.php:351
+msgid "The first move of a site in 12 months is free. After that a move adds the region move fee to your Zinn® statement (your client is not charged). Ticked, a paid move from the order screen starts without ticking \"Accept the charge\" each time."
+msgstr "De eerste verplaatsing van een site binnen 12 maanden is gratis. Daarna voegt een verplaatsing de regio-verplaatsingskosten toe aan je Zinn®-afschrift (je klant betaalt niets). Indien aangevinkt, start een betaalde verplaatsing vanaf het bestelscherm zonder telkens \"Accepteer de kosten\" aan te vinken."
+
+#: includes/class-region-move.php:385
+msgid "Region"
+msgstr "Regio"
+
+#: includes/class-region-move.php:397
+msgid "Move to"
+msgstr "Verplaatsen naar"
+
+#: includes/class-region-move.php:399
+msgid "Keep the current region"
+msgstr "Huidige regio behouden"
+
+#: includes/class-region-move.php:405
+msgid "The next move of this site is free (the first in 12 months)."
+msgstr "De volgende verhuizing van deze site is gratis (de eerste in 12 maanden)."
+
+#. translators: %s: what it costs, e.g. "adds 5.00 USD to your Zinn® statement".
+#: includes/class-region-move.php:408
+#, php-format
+msgid "A move %s (your client is not charged)."
+msgstr "Een verplaatsing %s (je klant betaalt niets)."
+
+#: includes/class-region-move.php:410
+msgid "Accept the charge"
+msgstr "Accepteer de kosten"
+
+#: includes/class-region-move.php:412
+msgid "The move starts when you update the order."
+msgstr "De verhuizing begint wanneer je de bestelling bijwerkt."
+
+#. translators: %s: "Moving the site from eu-de to us-east is free …"
+#: includes/class-region-move.php:467
+#, php-format
+msgid "Zinn® region move started. %s"
+msgstr "Verplaatsen van Zinn®-regio gestart. %s"
+
+#. translators: %s: why the move did not start.
+#: includes/class-region-move.php:469
+#, php-format
+msgid "Zinn® region move not started. %s"
+msgstr "Verplaatsing van Zinn®-regio niet gestart. %s"
 
 #: includes/class-settings.php:187
 #: includes/mcp/class-abilities.php:59
@@ -709,13 +875,13 @@ msgid "Connected. Your reseller programme is %s, and this key has every permissi
 msgstr "Verbonden. Je reseller-programma is %s en deze sleutel heeft alle rechten die de plug-in gebruikt."
 
 #. translators: 1: the site's domain, 2: its new status, e.g. "Suspended".
-#: includes/class-webhook-endpoint.php:211
+#: includes/class-webhook-endpoint.php:220
 #, php-format
 msgid "Zinn® reports the hosting site %1$s is now: %2$s."
 msgstr "Zinn® meldt dat de hostingsite %1$s nu is: %2$s."
 
 #. translators: 1: the site's domain, 2: its new status, 3: its status before, e.g. "Active".
-#: includes/class-webhook-endpoint.php:215
+#: includes/class-webhook-endpoint.php:224
 #, php-format
 msgid "Zinn® reports the hosting site %1$s is now: %2$s (it was: %3$s)."
 msgstr "Zinn® meldt dat de hosting-site %1$s nu: %2$s is (het was: %3$s)."
@@ -784,77 +950,77 @@ msgstr "Het hostingplatform heeft de klant niet op pakket '%s' geplaatst, waardo
 msgid "The hosting platform did not return a site."
 msgstr "Het hostingplatform heeft geen site geretourneerd."
 
-#: includes/class-woocommerce-provisioning.php:440
+#: includes/class-woocommerce-provisioning.php:448
 msgid "This hosting product has no Zinn® package, so nothing was provisioned and no client account was created. Choose a package in the product's Inventory tab, then set the order back to Processing."
 msgstr "Dit hostingproduct heeft geen Zinn®-pakket, dus er is niets ingericht en er is geen klantaccount aangemaakt. Kies een pakket op het tabblad Voorraad van het product en zet de bestelling vervolgens weer op In behandeling."
 
-#: includes/class-woocommerce-provisioning.php:492
+#: includes/class-woocommerce-provisioning.php:500
 msgid "The hosting platform did not return a client account."
 msgstr "Het hostingplatform heeft geen klantaccount geretourneerd."
 
 #. translators: %s: the reason provisioning failed.
-#: includes/class-woocommerce-provisioning.php:601
+#: includes/class-woocommerce-provisioning.php:609
 #, php-format
 msgid "Zinn® hosting was NOT provisioned: %s"
 msgstr "Zinn®-hosting is NIET ingericht: %s"
 
-#: includes/class-woocommerce-provisioning.php:617
+#: includes/class-woocommerce-provisioning.php:625
 msgid "Zinn® product line"
 msgstr "Zinn®-productlijn"
 
-#: includes/class-woocommerce-provisioning.php:618
+#: includes/class-woocommerce-provisioning.php:626
 msgid "The Zinn® product line to provision when this product is bought. Leave blank to use the default from the plugin settings."
 msgstr "De Zinn®-productlijn die moet worden geleverd wanneer dit product wordt gekocht. Laat leeg om de standaardwaarde uit de plugin-instellingen te gebruiken."
 
-#: includes/class-woocommerce-provisioning.php:630
+#: includes/class-woocommerce-provisioning.php:638
 msgid "Zinn® stack"
 msgstr "Zinn®-stack"
 
-#: includes/class-woocommerce-provisioning.php:631
+#: includes/class-woocommerce-provisioning.php:639
 msgid "What the site is built on. WordPress unless you choose otherwise."
 msgstr "Waar de site op gebouwd is. WordPress, tenzij je anders kiest."
 
-#: includes/class-woocommerce-provisioning.php:638
+#: includes/class-woocommerce-provisioning.php:646
 msgid "Required for hosting: the package your client is put on. It sets their allowances and the line on your wholesale statement. An order for a product with no package is not provisioned."
 msgstr "Vereist voor hosting: het pakket waarop je klant is geplaatst. Dit bepaalt hun limieten en de regel op jouw groothandelsoverzicht. Een bestelling voor een product zonder pakket wordt niet geleverd."
 
-#: includes/class-woocommerce-provisioning.php:645
+#: includes/class-woocommerce-provisioning.php:653
 msgid "Zinn® package (plan code)"
 msgstr "Zinn®-pakket (abonnementcode)"
 
-#: includes/class-woocommerce-provisioning.php:654
+#: includes/class-woocommerce-provisioning.php:662
 msgid "Zinn® package"
 msgstr "Zinn®-pakket"
 
-#: includes/class-woocommerce-provisioning.php:657
+#: includes/class-woocommerce-provisioning.php:665
 msgid "Choose a package"
 msgstr "Kies een pakket"
 
-#: includes/class-woocommerce-provisioning.php:665
+#: includes/class-woocommerce-provisioning.php:673
 msgid "Zinn® billing interval"
 msgstr "Zinn®-factureringsinterval"
 
-#: includes/class-woocommerce-provisioning.php:666
+#: includes/class-woocommerce-provisioning.php:674
 msgid "How often the client's line appears on your wholesale statement."
 msgstr "Hoe vaak de regel van de klant op jouw groothandelsoverzicht verschijnt."
 
-#: includes/class-woocommerce-provisioning.php:669
+#: includes/class-woocommerce-provisioning.php:677
 msgid "Monthly"
 msgstr "Maandelijks"
 
-#: includes/class-woocommerce-provisioning.php:670
+#: includes/class-woocommerce-provisioning.php:678
 msgid "Annual"
 msgstr "Jaarlijks"
 
-#: includes/class-woocommerce-provisioning.php:735
+#: includes/class-woocommerce-provisioning.php:746
 msgid "Zinn® hosting"
 msgstr "Zinn®-hosting"
 
-#: includes/class-woocommerce-provisioning.php:759
+#: includes/class-woocommerce-provisioning.php:770
 msgid "Service id"
 msgstr "Service-ID"
 
-#: includes/class-woocommerce-provisioning.php:767
+#: includes/class-woocommerce-provisioning.php:782
 msgid "Nothing provisioned for this order."
 msgstr "Niets klaargezet voor deze bestelling."
 

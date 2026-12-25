@@ -137,75 +137,75 @@ msgstr "Tính năng này cần có gói dịch vụ đại lý bán lại trả 
 msgid "The hosting platform answered with status %d."
 msgstr "Nền tảng lưu trữ đã phản hồi với trạng thái %d."
 
-#: includes/class-domain-product.php:198
+#: includes/class-domain-product.php:204
 msgid "Zinn® domain product"
 msgstr "Sản phẩm tên miền Zinn®"
 
-#: includes/class-domain-product.php:199
+#: includes/class-domain-product.php:205
 msgid "Sell the names visitors find with the [zinn_domain_search] box through this product. Each paid order registers the name from your Zinn® credit at your wholesale price."
 msgstr "Bán các tên mà khách truy cập tìm thấy bằng hộp [zinn_domain_search] thông qua sản phẩm này. Mỗi đơn hàng đã thanh toán sẽ đăng ký tên đó từ số dư tín dụng Zinn® của bạn theo giá bán buôn của bạn."
 
-#: includes/class-domain-product.php:205
+#: includes/class-domain-product.php:211
 msgid "Domain mark-up (%)"
 msgstr "Mức tăng giá tên miền (%)"
 
-#: includes/class-domain-product.php:207
+#: includes/class-domain-product.php:213
 msgid "Leave empty to charge this product's own price for every name. Set a percentage to charge the platform price for each extension plus that mark-up (shop currency must match)."
 msgstr "Để trống để tính giá riêng của sản phẩm này cho mỗi tên. Đặt tỷ lệ phần trăm để tính giá của nền tảng cho mỗi phần mở rộng cộng với mức chênh lệch đó (tiền tệ của cửa hàng phải trùng khớp)."
 
-#: includes/class-domain-product.php:292
+#: includes/class-domain-product.php:301
 msgid "Search for a domain name first, then choose \"Register it\"."
 msgstr "Trước tiên hãy tìm kiếm tên miền, sau đó chọn \"Đăng ký\"."
 
 #. translators: %s: domain name.
-#: includes/class-domain-product.php:298
+#: includes/class-domain-product.php:307
 #, php-format
 msgid "%s cannot be registered here right now. Search again, or contact us."
 msgstr "Hiện không thể đăng ký %s tại đây. Vui lòng tìm kiếm lại hoặc liên hệ với chúng tôi."
 
-#: includes/class-domain-product.php:353
-#: includes/class-domain-product.php:384
+#: includes/class-domain-product.php:364
+#: includes/class-domain-product.php:395
 msgid "Domain name"
 msgstr "Tên miền"
 
-#: includes/class-domain-product.php:387
+#: includes/class-domain-product.php:398
 msgid "Domain order ID"
 msgstr "ID đơn hàng tên miền"
 
 #. translators: %s: what was on the order line.
-#: includes/class-domain-product.php:430
+#: includes/class-domain-product.php:441
 #, php-format
 msgid "\"%s\" is not a domain name we can register."
 msgstr "\"%s\" không phải là tên miền chúng tôi có thể đăng ký."
 
 #. translators: 1: amount needed, 2: amount available, 3: currency code.
-#: includes/class-domain-product.php:466
+#: includes/class-domain-product.php:477
 #, php-format
 msgid "Your Zinn® credit is short: this name needs %1$s %3$s and %2$s %3$s is available. Top up your credit, then set this order back to Processing to register it. Nothing was charged and the order was not refunded."
 msgstr "Số dư Zinn® của bạn không đủ: tên này cần %1$s %3$s và hiện có %2$s %3$s. Hãy nạp tiền vào số dư của bạn, sau đó chuyển đơn hàng này trở lại Đang xử lý để đăng ký. Bạn không bị trừ tiền và đơn hàng không bị hoàn lại."
 
 #. translators: %s: the reason the platform gave.
-#: includes/class-domain-product.php:476
+#: includes/class-domain-product.php:487
 #, php-format
 msgid "%s Fix this, then set this order back to Processing to try again. The order was not refunded."
 msgstr "%s Hãy khắc phục lỗi này, sau đó chuyển đơn hàng này về lại Đang xử lý để thử lại. Đơn hàng chưa được hoàn tiền."
 
-#: includes/class-domain-product.php:483
+#: includes/class-domain-product.php:494
 msgid "The platform did not confirm the domain order. Set this order back to Processing to try again."
 msgstr "Nền tảng đã không xác nhận đơn hàng tên miền. Đặt lại đơn hàng này thành Đang xử lý để thử lại."
 
-#: includes/class-domain-product.php:519
+#: includes/class-domain-product.php:530
 msgid "The domain was NOT registered: no Zinn® API key is configured. Add one, then set this order back to Processing."
 msgstr "Tên miền KHÔNG được đăng ký: chưa có khóa API Zinn® nào được định cấu hình. Hãy thêm một khóa, sau đó đặt lại đơn hàng này về Processing."
 
 #. translators: 1: domain name, 2: platform order id.
-#: includes/class-domain-product.php:530
+#: includes/class-domain-product.php:541
 #, php-format
 msgid "Domain %1$s registered on Zinn® (order %2$s), paid from your credit at wholesale."
 msgstr "Tên miền %1$s đã đăng ký trên Zinn® (đơn hàng %2$s), được thanh toán từ số dư của bạn theo giá bán buôn."
 
 #. translators: 1: domain name, 2: the reason.
-#: includes/class-domain-product.php:534
+#: includes/class-domain-product.php:545
 #, php-format
 msgid "Domain %1$s is ON HOLD and was not registered. %2$s"
 msgstr "Tên miền %1$s ĐANG TẠM GIỮ và chưa được đăng ký. %2$s"
@@ -265,21 +265,29 @@ msgstr "Khả dụng — %1$s %2$s cho năm đầu tiên"
 msgid "Register it"
 msgstr "Đăng ký ngay"
 
-#: includes/class-free-domain.php:185
+#: includes/class-free-domain.php:276
 msgid "Price"
 msgstr "Giá"
 
-#: includes/class-free-domain.php:186
+#: includes/class-free-domain.php:277
 msgid "Free with your annual hosting plan"
 msgstr "Miễn phí với gói dịch vụ lưu trữ web hàng năm của bạn"
 
-#: includes/class-free-domain.php:263
+#: includes/class-free-domain.php:398
 msgid "Free domain with annual orders"
 msgstr "Tên miền miễn phí với các đơn hàng theo năm"
 
-#: includes/class-free-domain.php:264
+#: includes/class-free-domain.php:399
 msgid "When this product is billed annually, the client's first domain in the same order is free to them, once per client. You pay for the name from your Zinn® credit at your wholesale domain price."
 msgstr "Khi sản phẩm này được lập hóa đơn hàng năm, tên miền đầu tiên của khách hàng trong cùng một đơn hàng sẽ được miễn phí cho họ, một lần cho mỗi khách hàng. Bạn thanh toán cho tên đó từ số dư tín dụng Zinn® của mình theo giá tên miền bán buôn của bạn."
+
+#: includes/class-free-domain.php:405
+msgid "Free domain endings"
+msgstr "Đuôi tên miền miễn phí"
+
+#: includes/class-free-domain.php:407
+msgid "The endings the free domain covers, separated by commas (for example .com,.net). Premium names are never free. Left empty, the free domain covers .com, .net and .org."
+msgstr "Phần đuôi mà tên miền miễn phí bao gồm, phân tách bằng dấu phẩy (ví dụ: .com,.net). Các tên cao cấp không bao giờ miễn phí. Nếu để trống, tên miền miễn phí sẽ bao gồm .com, .net và .org."
 
 #: includes/class-my-hosting.php:120
 msgid "My hosting"
@@ -450,6 +458,164 @@ msgstr "Tài khoản này chưa được liên kết với dịch vụ lưu tr�
 #: includes/class-panel-link.php:121
 msgid "The hosting platform did not return a sign-in link."
 msgstr "Nền tảng lưu trữ đã không trả về liên kết đăng nhập."
+
+#: includes/class-region-move.php:102
+msgid "No region was chosen, so nothing was moved."
+msgstr "Không có khu vực nào được chọn, vì vậy không có gì được di chuyển."
+
+#. translators: %s: region code, e.g. eu-de.
+#: includes/class-region-move.php:104
+#, php-format
+msgid "The site already runs in %s."
+msgstr "Trang web đã chạy bằng %s."
+
+#: includes/class-region-move.php:110
+msgid "This kind of site runs where the platform places it and cannot choose a region."
+msgstr "Loại trang web này chạy ở nơi nền tảng đặt nó và không thể chọn khu vực."
+
+#: includes/class-region-move.php:111
+msgid "A move of this site is already running; wait for it to finish."
+msgstr "Quá trình di chuyển trang web này đang chạy; vui lòng đợi quá trình này hoàn tất."
+
+#: includes/class-region-move.php:112
+msgid "Region moves are not offered on this account yet."
+msgstr "Tính năng di chuyển khu vực chưa được cung cấp trên tài khoản này."
+
+#. translators: %s: the platform's reason code.
+#: includes/class-region-move.php:118
+#, php-format
+msgid "A move cannot start now (%s)."
+msgstr "Không thể bắt đầu di chuyển bây giờ (%s)."
+
+#. translators: 1: region code asked for, 2: comma-separated region codes that can take the site.
+#: includes/class-region-move.php:128
+#, php-format
+msgid "%1$s cannot take this site now. It can move to: %2$s."
+msgstr "%1$s hiện không thể nhận trang web này. Nó có thể chuyển sang: %2$s."
+
+#: includes/class-region-move.php:130
+msgid "no region at the moment"
+msgstr "hiện tại không có khu vực nào"
+
+#. translators: 1: region code the site runs in now, 2: region code it moves to.
+#: includes/class-region-move.php:136
+#, php-format
+msgid "Moving the site from %1$s to %2$s"
+msgstr "Đang chuyển trang web từ %1$s sang %2$s"
+
+#: includes/class-region-move.php:137
+msgid "its current region"
+msgstr "khu vực hiện tại của nó"
+
+#. translators: %s: "Moving the site from eu-de to us-east"
+#: includes/class-region-move.php:142
+#, php-format
+msgid "%s is free (the first move of this site in 12 months)."
+msgstr "%s được miễn phí (lần chuyển đầu tiên của trang web này trong 12 tháng)."
+
+#. translators: 1: "Moving the site from eu-de to us-east", 2: what it costs, e.g. "adds 5.00 USD to your Zinn® statement".
+#: includes/class-region-move.php:150
+#, php-format
+msgid "%1$s %2$s (your client is not charged)."
+msgstr "%1$s %2$s (khách hàng của bạn không bị tính phí)."
+
+#. translators: %s: "Moving the site … (your client is not charged)."
+#: includes/class-region-move.php:156
+#, php-format
+msgid "%s Nothing was moved: tick \"Accept the charge\", then save again."
+msgstr "%s Không có gì được di chuyển: đánh dấu vào \"Chấp nhận phí\", sau đó lưu lại."
+
+#. translators: %s: amount with currency, e.g. "5.00 USD".
+#: includes/class-region-move.php:207
+#, php-format
+msgid "adds %s to your Zinn® statement"
+msgstr "thêm %s vào sao kê Zinn® của bạn"
+
+#: includes/class-region-move.php:209
+msgid "adds the region move fee to your Zinn® statement"
+msgstr "Thêm phí chuyển khu vực vào bảng sao kê Zinn® của bạn"
+
+#: includes/class-region-move.php:243
+msgid "The hosting platform did not answer."
+msgstr "Nền tảng lưu trữ web đã không phản hồi."
+
+#. translators: 1: the site's domain, 2: region code it now runs in.
+#: includes/class-region-move.php:289
+#, php-format
+msgid "Zinn® reports the hosting site %1$s has moved to %2$s."
+msgstr "Zinn® báo cáo rằng trang web lưu trữ web %1$s đã được chuyển đến %2$s."
+
+#. translators: 1: the site's domain, 2: region code it now runs in, 3: region code it ran in before.
+#: includes/class-region-move.php:292
+#, php-format
+msgid "Zinn® reports the hosting site %1$s has moved to %2$s (it was in %3$s)."
+msgstr "Zinn® báo cáo trang web lưu trữ web %1$s đã được chuyển đến %2$s (trước đây ở %3$s)."
+
+#: includes/class-region-move.php:325
+msgid "Where new sites for this product are placed. Any region when blank. Not used on Footprint-Free, which has no region choice."
+msgstr "Nơi đặt các trang web mới cho sản phẩm này. Bất kỳ khu vực nào khi để trống. Không sử dụng trên Footprint-Free, nơi không có tùy chọn khu vực."
+
+#: includes/class-region-move.php:331
+msgid "Zinn® region (code)"
+msgstr "Zinn® khu vực (mã)"
+
+#: includes/class-region-move.php:340
+msgid "Zinn® region"
+msgstr "Khu vực Zinn®"
+
+#: includes/class-region-move.php:343
+msgid "Any region"
+msgstr "Bất kỳ khu vực nào"
+
+#: includes/class-region-move.php:350
+msgid "Allow paid region moves"
+msgstr "Cho phép di chuyển khu vực có tính phí"
+
+#: includes/class-region-move.php:351
+msgid "The first move of a site in 12 months is free. After that a move adds the region move fee to your Zinn® statement (your client is not charged). Ticked, a paid move from the order screen starts without ticking \"Accept the charge\" each time."
+msgstr "Lần chuyển trang web đầu tiên trong 12 tháng được miễn phí. Sau đó, việc chuyển sẽ cộng thêm phí chuyển khu vực vào sao kê Zinn® của bạn (khách hàng của bạn không bị tính phí). Khi được đánh dấu, quá trình chuyển trả phí từ màn hình đơn hàng sẽ bắt đầu mà không cần đánh dấu vào \"Chấp nhận phí\" mỗi lần."
+
+#: includes/class-region-move.php:385
+msgid "Region"
+msgstr "Khu vực"
+
+#: includes/class-region-move.php:397
+msgid "Move to"
+msgstr "Di chuyển tới"
+
+#: includes/class-region-move.php:399
+msgid "Keep the current region"
+msgstr "Giữ khu vực hiện tại"
+
+#: includes/class-region-move.php:405
+msgid "The next move of this site is free (the first in 12 months)."
+msgstr "Lần chuyển tiếp theo của trang web này là miễn phí (lần đầu tiên trong 12 tháng)."
+
+#. translators: %s: what it costs, e.g. "adds 5.00 USD to your Zinn® statement".
+#: includes/class-region-move.php:408
+#, php-format
+msgid "A move %s (your client is not charged)."
+msgstr "Chuyển %s (khách hàng của bạn không bị tính phí)."
+
+#: includes/class-region-move.php:410
+msgid "Accept the charge"
+msgstr "Chấp nhận khoản phí"
+
+#: includes/class-region-move.php:412
+msgid "The move starts when you update the order."
+msgstr "Quá trình chuyển đổi bắt đầu khi bạn cập nhật đơn hàng."
+
+#. translators: %s: "Moving the site from eu-de to us-east is free …"
+#: includes/class-region-move.php:467
+#, php-format
+msgid "Zinn® region move started. %s"
+msgstr "Đã bắt đầu chuyển khu vực Zinn®. %s"
+
+#. translators: %s: why the move did not start.
+#: includes/class-region-move.php:469
+#, php-format
+msgid "Zinn® region move not started. %s"
+msgstr "Chưa bắt đầu di chuyển khu vực Zinn®. %s"
 
 #: includes/class-settings.php:187
 #: includes/mcp/class-abilities.php:59
@@ -709,13 +875,13 @@ msgid "Connected. Your reseller programme is %s, and this key has every permissi
 msgstr "Đã kết nối. Chương trình đại lý bán lại của bạn là %s, và khóa này có mọi quyền mà plugin sử dụng."
 
 #. translators: 1: the site's domain, 2: its new status, e.g. "Suspended".
-#: includes/class-webhook-endpoint.php:211
+#: includes/class-webhook-endpoint.php:220
 #, php-format
 msgid "Zinn® reports the hosting site %1$s is now: %2$s."
 msgstr "Zinn® báo cáo rằng trang web lưu trữ web %1$s hiện là: %2$s."
 
 #. translators: 1: the site's domain, 2: its new status, 3: its status before, e.g. "Active".
-#: includes/class-webhook-endpoint.php:215
+#: includes/class-webhook-endpoint.php:224
 #, php-format
 msgid "Zinn® reports the hosting site %1$s is now: %2$s (it was: %3$s)."
 msgstr "Zinn® báo cáo rằng trang web lưu trữ web %1$s hiện là: %2$s (trước đây là: %3$s)."
@@ -784,77 +950,77 @@ msgstr "Nền tảng lưu trữ đã không đưa khách hàng vào gói \"%s\",
 msgid "The hosting platform did not return a site."
 msgstr "Nền tảng lưu trữ không trả về trang web nào."
 
-#: includes/class-woocommerce-provisioning.php:440
+#: includes/class-woocommerce-provisioning.php:448
 msgid "This hosting product has no Zinn® package, so nothing was provisioned and no client account was created. Choose a package in the product's Inventory tab, then set the order back to Processing."
 msgstr "Sản phẩm lưu trữ này không có gói Zinn®, vì vậy không có gì được cung cấp và không có tài khoản khách hàng nào được tạo. Hãy chọn một gói trong thẻ Kho hàng của sản phẩm, sau đó đặt lại đơn hàng thành Đang xử lý."
 
-#: includes/class-woocommerce-provisioning.php:492
+#: includes/class-woocommerce-provisioning.php:500
 msgid "The hosting platform did not return a client account."
 msgstr "Nền tảng lưu trữ không trả về tài khoản khách hàng."
 
 #. translators: %s: the reason provisioning failed.
-#: includes/class-woocommerce-provisioning.php:601
+#: includes/class-woocommerce-provisioning.php:609
 #, php-format
 msgid "Zinn® hosting was NOT provisioned: %s"
 msgstr "Dịch vụ lưu trữ Zinn® ĐÃ KHÔNG được cấp phát: %s"
 
-#: includes/class-woocommerce-provisioning.php:617
+#: includes/class-woocommerce-provisioning.php:625
 msgid "Zinn® product line"
 msgstr "Dòng sản phẩm Zinn®"
 
-#: includes/class-woocommerce-provisioning.php:618
+#: includes/class-woocommerce-provisioning.php:626
 msgid "The Zinn® product line to provision when this product is bought. Leave blank to use the default from the plugin settings."
 msgstr "Dòng sản phẩm Zinn® sẽ được cung cấp khi sản phẩm này được mua. Để trống để sử dụng giá trị mặc định từ cài đặt plugin."
 
-#: includes/class-woocommerce-provisioning.php:630
+#: includes/class-woocommerce-provisioning.php:638
 msgid "Zinn® stack"
 msgstr "Ngăn xếp Zinn®"
 
-#: includes/class-woocommerce-provisioning.php:631
+#: includes/class-woocommerce-provisioning.php:639
 msgid "What the site is built on. WordPress unless you choose otherwise."
 msgstr "Nền tảng xây dựng trang web. WordPress trừ khi bạn chọn khác."
 
-#: includes/class-woocommerce-provisioning.php:638
+#: includes/class-woocommerce-provisioning.php:646
 msgid "Required for hosting: the package your client is put on. It sets their allowances and the line on your wholesale statement. An order for a product with no package is not provisioned."
 msgstr "Bắt buộc đối với dịch vụ lưu trữ: gói được chỉ định cho khách hàng của bạn. Gói này thiết lập hạn mức của họ và dòng trên bảng kê bán buôn của bạn. Đơn hàng cho sản phẩm không có gói sẽ không được cấp phát."
 
-#: includes/class-woocommerce-provisioning.php:645
+#: includes/class-woocommerce-provisioning.php:653
 msgid "Zinn® package (plan code)"
 msgstr "Gói Zinn® (mã gói)"
 
-#: includes/class-woocommerce-provisioning.php:654
+#: includes/class-woocommerce-provisioning.php:662
 msgid "Zinn® package"
 msgstr "Gói Zinn®"
 
-#: includes/class-woocommerce-provisioning.php:657
+#: includes/class-woocommerce-provisioning.php:665
 msgid "Choose a package"
 msgstr "Chọn gói"
 
-#: includes/class-woocommerce-provisioning.php:665
+#: includes/class-woocommerce-provisioning.php:673
 msgid "Zinn® billing interval"
 msgstr "Khoảng thời gian thanh toán Zinn®"
 
-#: includes/class-woocommerce-provisioning.php:666
+#: includes/class-woocommerce-provisioning.php:674
 msgid "How often the client's line appears on your wholesale statement."
 msgstr "Tần suất dòng của khách hàng xuất hiện trên bảng kê bán buôn của bạn."
 
-#: includes/class-woocommerce-provisioning.php:669
+#: includes/class-woocommerce-provisioning.php:677
 msgid "Monthly"
 msgstr "Hàng tháng"
 
-#: includes/class-woocommerce-provisioning.php:670
+#: includes/class-woocommerce-provisioning.php:678
 msgid "Annual"
 msgstr "Hàng năm"
 
-#: includes/class-woocommerce-provisioning.php:735
+#: includes/class-woocommerce-provisioning.php:746
 msgid "Zinn® hosting"
 msgstr "Lưu trữ Zinn®"
 
-#: includes/class-woocommerce-provisioning.php:759
+#: includes/class-woocommerce-provisioning.php:770
 msgid "Service id"
 msgstr "ID dịch vụ"
 
-#: includes/class-woocommerce-provisioning.php:767
+#: includes/class-woocommerce-provisioning.php:782
 msgid "Nothing provisioned for this order."
 msgstr "Không có gì được cấp phát cho đơn hàng này."
 

@@ -137,75 +137,75 @@ msgstr "K tomu je potřeba placený plán prodejce. Vaše zkušební verze zahr
 msgid "The hosting platform answered with status %d."
 msgstr "Hostingová platforma odpověděla se stavovým kódem %d."
 
-#: includes/class-domain-product.php:198
+#: includes/class-domain-product.php:204
 msgid "Zinn® domain product"
 msgstr "Doménový produkt Zinn®"
 
-#: includes/class-domain-product.php:199
+#: includes/class-domain-product.php:205
 msgid "Sell the names visitors find with the [zinn_domain_search] box through this product. Each paid order registers the name from your Zinn® credit at your wholesale price."
 msgstr "Prodávejte prostřednictvím tohoto produktu jména, která návštěvníci najdou pomocí pole [zinn_domain_search]. Každá zaplacená objednávka zaregistruje jméno z Vašeho kreditu Zinn® za Vaši velkoobchodní cenu."
 
-#: includes/class-domain-product.php:205
+#: includes/class-domain-product.php:211
 msgid "Domain mark-up (%)"
 msgstr "Přirážka domény (%)"
 
-#: includes/class-domain-product.php:207
+#: includes/class-domain-product.php:213
 msgid "Leave empty to charge this product's own price for every name. Set a percentage to charge the platform price for each extension plus that mark-up (shop currency must match)."
 msgstr "Ponechte prázdné, chcete-li pro každý název účtovat vlastní cenu tohoto produktu. Nastavte procento, chcete-li účtovat cenu platformy pro každé rozšíření plus tuto přirážku (měna obchodu se musí shodovat)."
 
-#: includes/class-domain-product.php:292
+#: includes/class-domain-product.php:301
 msgid "Search for a domain name first, then choose \"Register it\"."
 msgstr "Nejprve vyhledejte název domény a poté zvolte „Zaregistrovat ji“."
 
 #. translators: %s: domain name.
-#: includes/class-domain-product.php:298
+#: includes/class-domain-product.php:307
 #, php-format
 msgid "%s cannot be registered here right now. Search again, or contact us."
 msgstr "%s zde momentálně nelze zaregistrovat. Vyhledejte znovu nebo nás kontaktujte."
 
-#: includes/class-domain-product.php:353
-#: includes/class-domain-product.php:384
+#: includes/class-domain-product.php:364
+#: includes/class-domain-product.php:395
 msgid "Domain name"
 msgstr "Název domény"
 
-#: includes/class-domain-product.php:387
+#: includes/class-domain-product.php:398
 msgid "Domain order ID"
 msgstr "ID objednávky domény"
 
 #. translators: %s: what was on the order line.
-#: includes/class-domain-product.php:430
+#: includes/class-domain-product.php:441
 #, php-format
 msgid "\"%s\" is not a domain name we can register."
 msgstr "„%s“ není název domény, který bychom mohli zaregistrovat."
 
 #. translators: 1: amount needed, 2: amount available, 3: currency code.
-#: includes/class-domain-product.php:466
+#: includes/class-domain-product.php:477
 #, php-format
 msgid "Your Zinn® credit is short: this name needs %1$s %3$s and %2$s %3$s is available. Top up your credit, then set this order back to Processing to register it. Nothing was charged and the order was not refunded."
 msgstr "Váš zůstatek Zinn® je nedostatečný: tento název vyžaduje %1$s %3$s a k dispozici je %2$s %3$s. Dobijte svůj zůstatek a poté nastavte tuto objednávku zpět na Processing, abyste ji zaregistrovali. Nic nebylo účtováno a objednávka nebyla refundována."
 
 #. translators: %s: the reason the platform gave.
-#: includes/class-domain-product.php:476
+#: includes/class-domain-product.php:487
 #, php-format
 msgid "%s Fix this, then set this order back to Processing to try again. The order was not refunded."
 msgstr "%s Opravte to a poté tuto objednávku vraťte do stavu Zpracovává se, abyste to zkusili znovu. Za objednávku nebyly vráceny peníze."
 
-#: includes/class-domain-product.php:483
+#: includes/class-domain-product.php:494
 msgid "The platform did not confirm the domain order. Set this order back to Processing to try again."
 msgstr "Platforma nepotvrdila objednávku domény. Chcete-li to zkusit znovu, nastavte tuto objednávku zpět na Zpracovává se."
 
-#: includes/class-domain-product.php:519
+#: includes/class-domain-product.php:530
 msgid "The domain was NOT registered: no Zinn® API key is configured. Add one, then set this order back to Processing."
 msgstr "Doména NEBYLA zaregistrována: není nakonfigurován žádný klíč API pro Zinn®. Jeden přidejte a poté tuto objednávku vraťte zpět do stavu Processing."
 
 #. translators: 1: domain name, 2: platform order id.
-#: includes/class-domain-product.php:530
+#: includes/class-domain-product.php:541
 #, php-format
 msgid "Domain %1$s registered on Zinn® (order %2$s), paid from your credit at wholesale."
 msgstr "Doména %1$s byla zaregistrována na Zinn® (objednávka %2$s), zaplacena z vašeho kreditu za velkoobchodní cenu."
 
 #. translators: 1: domain name, 2: the reason.
-#: includes/class-domain-product.php:534
+#: includes/class-domain-product.php:545
 #, php-format
 msgid "Domain %1$s is ON HOLD and was not registered. %2$s"
 msgstr "Doména %1$s je POZASTAVENA a nebyla zaregistrována. %2$s"
@@ -265,21 +265,29 @@ msgstr "Dostupné — %1$s %2$s na první rok"
 msgid "Register it"
 msgstr "Zaregistrovat ji"
 
-#: includes/class-free-domain.php:185
+#: includes/class-free-domain.php:276
 msgid "Price"
 msgstr "Cena"
 
-#: includes/class-free-domain.php:186
+#: includes/class-free-domain.php:277
 msgid "Free with your annual hosting plan"
 msgstr "Zdarma k Vašemu ročnímu plánu hostingu"
 
-#: includes/class-free-domain.php:263
+#: includes/class-free-domain.php:398
 msgid "Free domain with annual orders"
 msgstr "Bezplatná doména k ročním objednávkám"
 
-#: includes/class-free-domain.php:264
+#: includes/class-free-domain.php:399
 msgid "When this product is billed annually, the client's first domain in the same order is free to them, once per client. You pay for the name from your Zinn® credit at your wholesale domain price."
 msgstr "Když je tento produkt účtován ročně, první doména klienta ve stejné objednávce je pro něj zdarma, a to jednou na klienta. Vy za název zaplatíte ze svého Zinn® kreditu za svou velkoobchodní cenu domény."
+
+#: includes/class-free-domain.php:405
+msgid "Free domain endings"
+msgstr "Bezplatná zakončení domén"
+
+#: includes/class-free-domain.php:407
+msgid "The endings the free domain covers, separated by commas (for example .com,.net). Premium names are never free. Left empty, the free domain covers .com, .net and .org."
+msgstr "Koncovky, které bezplatná doména pokrývá, oddělené čárkami (například .com,.net). Prémiová jména nejsou nikdy zdarma. Pokud zůstane prázdné, bezplatná doména pokrývá .com, .net a .org."
 
 #: includes/class-my-hosting.php:120
 msgid "My hosting"
@@ -452,6 +460,164 @@ msgstr "Tento účet zatím není propojen s žádnou hostingovou službou."
 #: includes/class-panel-link.php:121
 msgid "The hosting platform did not return a sign-in link."
 msgstr "Hostingová platforma nevrátila přihlašovací odkaz."
+
+#: includes/class-region-move.php:102
+msgid "No region was chosen, so nothing was moved."
+msgstr "Nebyla vybrána žádná oblast, takže nebylo nic přesunuto."
+
+#. translators: %s: region code, e.g. eu-de.
+#: includes/class-region-move.php:104
+#, php-format
+msgid "The site already runs in %s."
+msgstr "Web již běží v %s."
+
+#: includes/class-region-move.php:110
+msgid "This kind of site runs where the platform places it and cannot choose a region."
+msgstr "Tento druh webu běží tam, kam jej platforma umístí, a nemůže vybrat oblast."
+
+#: includes/class-region-move.php:111
+msgid "A move of this site is already running; wait for it to finish."
+msgstr "Přesun tohoto webu již probíhá; počkejte, až bude dokončen."
+
+#: includes/class-region-move.php:112
+msgid "Region moves are not offered on this account yet."
+msgstr "Přesuny oblasti nejsou na tomto účtu zatím nabízeny."
+
+#. translators: %s: the platform's reason code.
+#: includes/class-region-move.php:118
+#, php-format
+msgid "A move cannot start now (%s)."
+msgstr "Přesun nyní nelze spustit (%s)."
+
+#. translators: 1: region code asked for, 2: comma-separated region codes that can take the site.
+#: includes/class-region-move.php:128
+#, php-format
+msgid "%1$s cannot take this site now. It can move to: %2$s."
+msgstr "%1$s nyní nemůže převzít tento web. Lze jej přesunout na: %2$s."
+
+#: includes/class-region-move.php:130
+msgid "no region at the moment"
+msgstr "v tuto chvíli žádná oblast"
+
+#. translators: 1: region code the site runs in now, 2: region code it moves to.
+#: includes/class-region-move.php:136
+#, php-format
+msgid "Moving the site from %1$s to %2$s"
+msgstr "Přesouvání webu z %1$s na %2$s"
+
+#: includes/class-region-move.php:137
+msgid "its current region"
+msgstr "jeho aktuální oblast"
+
+#. translators: %s: "Moving the site from eu-de to us-east"
+#: includes/class-region-move.php:142
+#, php-format
+msgid "%s is free (the first move of this site in 12 months)."
+msgstr "%s je zdarma (první přesun tohoto webu za 12 měsíců)."
+
+#. translators: 1: "Moving the site from eu-de to us-east", 2: what it costs, e.g. "adds 5.00 USD to your Zinn® statement".
+#: includes/class-region-move.php:150
+#, php-format
+msgid "%1$s %2$s (your client is not charged)."
+msgstr "%1$s %2$s (váš klient není zpoplatněn)."
+
+#. translators: %s: "Moving the site … (your client is not charged)."
+#: includes/class-region-move.php:156
+#, php-format
+msgid "%s Nothing was moved: tick \"Accept the charge\", then save again."
+msgstr "%s Nic nebylo přesunuto: zaškrtněte „Přijmout poplatek“ a poté znovu uložte."
+
+#. translators: %s: amount with currency, e.g. "5.00 USD".
+#: includes/class-region-move.php:207
+#, php-format
+msgid "adds %s to your Zinn® statement"
+msgstr "přidá %s na váš výpis Zinn®"
+
+#: includes/class-region-move.php:209
+msgid "adds the region move fee to your Zinn® statement"
+msgstr "Přidá poplatek za přesun oblasti k vašemu výpisu Zinn®"
+
+#: includes/class-region-move.php:243
+msgid "The hosting platform did not answer."
+msgstr "Hostingová platforma neodpověděla."
+
+#. translators: 1: the site's domain, 2: region code it now runs in.
+#: includes/class-region-move.php:289
+#, php-format
+msgid "Zinn® reports the hosting site %1$s has moved to %2$s."
+msgstr "Zinn® hlásí, že hostingový web %1$s byl přesunut na %2$s."
+
+#. translators: 1: the site's domain, 2: region code it now runs in, 3: region code it ran in before.
+#: includes/class-region-move.php:292
+#, php-format
+msgid "Zinn® reports the hosting site %1$s has moved to %2$s (it was in %3$s)."
+msgstr "Zinn® hlásí, že hostingový web %1$s byl přesunut na %2$s (byl v %3$s)."
+
+#: includes/class-region-move.php:325
+msgid "Where new sites for this product are placed. Any region when blank. Not used on Footprint-Free, which has no region choice."
+msgstr "Kde jsou umístěny nové weby pro tento produkt. Pokud je pole prázdné, kterákoli oblast. Nepoužívá se u Footprint-Free, kde není volba oblasti."
+
+#: includes/class-region-move.php:331
+msgid "Zinn® region (code)"
+msgstr "Zinn® oblast (kód)"
+
+#: includes/class-region-move.php:340
+msgid "Zinn® region"
+msgstr "Oblast Zinn®"
+
+#: includes/class-region-move.php:343
+msgid "Any region"
+msgstr "Libovolná oblast"
+
+#: includes/class-region-move.php:350
+msgid "Allow paid region moves"
+msgstr "Povolit placené přesuny oblasti"
+
+#: includes/class-region-move.php:351
+msgid "The first move of a site in 12 months is free. After that a move adds the region move fee to your Zinn® statement (your client is not charged). Ticked, a paid move from the order screen starts without ticking \"Accept the charge\" each time."
+msgstr "První přesun webu během 12 měsíců je zdarma. Poté přesun přidá poplatek za přesun oblasti do vašeho vyúčtování Zinn® (váš klient není zpoplatněn). Pokud je zaškrtnuto, placený přesun z obrazovky objednávky se spustí, aniž by bylo nutné pokaždé zaškrtnout „Přijmout poplatek“."
+
+#: includes/class-region-move.php:385
+msgid "Region"
+msgstr "Oblast"
+
+#: includes/class-region-move.php:397
+msgid "Move to"
+msgstr "Přesunout do"
+
+#: includes/class-region-move.php:399
+msgid "Keep the current region"
+msgstr "Ponechat aktuální oblast"
+
+#: includes/class-region-move.php:405
+msgid "The next move of this site is free (the first in 12 months)."
+msgstr "Další přesun tohoto webu je zdarma (první za 12 měsíců)."
+
+#. translators: %s: what it costs, e.g. "adds 5.00 USD to your Zinn® statement".
+#: includes/class-region-move.php:408
+#, php-format
+msgid "A move %s (your client is not charged)."
+msgstr "Přesun %s (vašemu klientovi není nic účtováno)."
+
+#: includes/class-region-move.php:410
+msgid "Accept the charge"
+msgstr "Přijmout poplatek"
+
+#: includes/class-region-move.php:412
+msgid "The move starts when you update the order."
+msgstr "Přesun začne, jakmile aktualizujete objednávku."
+
+#. translators: %s: "Moving the site from eu-de to us-east is free …"
+#: includes/class-region-move.php:467
+#, php-format
+msgid "Zinn® region move started. %s"
+msgstr "Přesun oblasti Zinn® byl zahájen. %s"
+
+#. translators: %s: why the move did not start.
+#: includes/class-region-move.php:469
+#, php-format
+msgid "Zinn® region move not started. %s"
+msgstr "Přesun oblasti Zinn® nebyl zahájen. %s"
 
 #: includes/class-settings.php:187
 #: includes/mcp/class-abilities.php:59
@@ -715,13 +881,13 @@ msgid "Connected. Your reseller programme is %s, and this key has every permissi
 msgstr "Připojeno. Váš program pro prodejce je %s a tento klíč má všechna oprávnění, která zásuvný modul používá."
 
 #. translators: 1: the site's domain, 2: its new status, e.g. "Suspended".
-#: includes/class-webhook-endpoint.php:211
+#: includes/class-webhook-endpoint.php:220
 #, php-format
 msgid "Zinn® reports the hosting site %1$s is now: %2$s."
 msgstr "Zinn® hlásí, že hostingový web %1$s je nyní: %2$s."
 
 #. translators: 1: the site's domain, 2: its new status, 3: its status before, e.g. "Active".
-#: includes/class-webhook-endpoint.php:215
+#: includes/class-webhook-endpoint.php:224
 #, php-format
 msgid "Zinn® reports the hosting site %1$s is now: %2$s (it was: %3$s)."
 msgstr "Zinn® hlásí, že hostingový web %1$s je nyní: %2$s (byl: %3$s)."
@@ -790,77 +956,77 @@ msgstr "Hostingová platforma nepřiřadila klientovi balíček „%s“, takže
 msgid "The hosting platform did not return a site."
 msgstr "Hostingová platforma nevrátila žádný web."
 
-#: includes/class-woocommerce-provisioning.php:440
+#: includes/class-woocommerce-provisioning.php:448
 msgid "This hosting product has no Zinn® package, so nothing was provisioned and no client account was created. Choose a package in the product's Inventory tab, then set the order back to Processing."
 msgstr "Tento hostingový produkt nemá žádný balíček Zinn®, proto nebylo nic zřízeno a nebyl vytvořen žádný účet klienta. V záložce Inventář u produktu vyberte balíček a poté objednávku přepněte zpět na Zpracovává se."
 
-#: includes/class-woocommerce-provisioning.php:492
+#: includes/class-woocommerce-provisioning.php:500
 msgid "The hosting platform did not return a client account."
 msgstr "Hostingová platforma nevrátila účet klienta."
 
 #. translators: %s: the reason provisioning failed.
-#: includes/class-woocommerce-provisioning.php:601
+#: includes/class-woocommerce-provisioning.php:609
 #, php-format
 msgid "Zinn® hosting was NOT provisioned: %s"
 msgstr "Hosting Zinn® NEBYL zřízen: %s"
 
-#: includes/class-woocommerce-provisioning.php:617
+#: includes/class-woocommerce-provisioning.php:625
 msgid "Zinn® product line"
 msgstr "Produktová řada Zinn®"
 
-#: includes/class-woocommerce-provisioning.php:618
+#: includes/class-woocommerce-provisioning.php:626
 msgid "The Zinn® product line to provision when this product is bought. Leave blank to use the default from the plugin settings."
 msgstr "Produktová řada Zinn®, která se má zřídit při zakoupení tohoto produktu. Ponechte prázdné, pokud chcete použít výchozí hodnotu z nastavení pluginu."
 
-#: includes/class-woocommerce-provisioning.php:630
+#: includes/class-woocommerce-provisioning.php:638
 msgid "Zinn® stack"
 msgstr "Zinn® stack"
 
-#: includes/class-woocommerce-provisioning.php:631
+#: includes/class-woocommerce-provisioning.php:639
 msgid "What the site is built on. WordPress unless you choose otherwise."
 msgstr "Na čem je web postaven. WordPress, pokud nezvolíte jinak."
 
-#: includes/class-woocommerce-provisioning.php:638
+#: includes/class-woocommerce-provisioning.php:646
 msgid "Required for hosting: the package your client is put on. It sets their allowances and the line on your wholesale statement. An order for a product with no package is not provisioned."
 msgstr "Vyžadováno pro hosting: balíček, do kterého je váš klient zařazen. Určuje jeho kvóty a položku na vašem velkoobchodním vyúčtování. Objednávka produktu bez balíčku se nezřídí."
 
-#: includes/class-woocommerce-provisioning.php:645
+#: includes/class-woocommerce-provisioning.php:653
 msgid "Zinn® package (plan code)"
 msgstr "Balíček Zinn® (kód tarifu)"
 
-#: includes/class-woocommerce-provisioning.php:654
+#: includes/class-woocommerce-provisioning.php:662
 msgid "Zinn® package"
 msgstr "Balíček Zinn®"
 
-#: includes/class-woocommerce-provisioning.php:657
+#: includes/class-woocommerce-provisioning.php:665
 msgid "Choose a package"
 msgstr "Vyberte balíček"
 
-#: includes/class-woocommerce-provisioning.php:665
+#: includes/class-woocommerce-provisioning.php:673
 msgid "Zinn® billing interval"
 msgstr "Fakturační interval Zinn®"
 
-#: includes/class-woocommerce-provisioning.php:666
+#: includes/class-woocommerce-provisioning.php:674
 msgid "How often the client's line appears on your wholesale statement."
 msgstr "Jak často se řádek klienta zobrazuje na vašem velkoobchodním výpisu."
 
-#: includes/class-woocommerce-provisioning.php:669
+#: includes/class-woocommerce-provisioning.php:677
 msgid "Monthly"
 msgstr "Měsíčně"
 
-#: includes/class-woocommerce-provisioning.php:670
+#: includes/class-woocommerce-provisioning.php:678
 msgid "Annual"
 msgstr "Roční"
 
-#: includes/class-woocommerce-provisioning.php:735
+#: includes/class-woocommerce-provisioning.php:746
 msgid "Zinn® hosting"
 msgstr "Hosting Zinn®"
 
-#: includes/class-woocommerce-provisioning.php:759
+#: includes/class-woocommerce-provisioning.php:770
 msgid "Service id"
 msgstr "ID služby"
 
-#: includes/class-woocommerce-provisioning.php:767
+#: includes/class-woocommerce-provisioning.php:782
 msgid "Nothing provisioned for this order."
 msgstr "Pro tuto objednávku nebylo nic zřízeno."
 

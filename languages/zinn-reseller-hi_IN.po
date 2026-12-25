@@ -137,75 +137,75 @@ msgstr "इसके लिए एक सशुल्क पुनर्वि�
 msgid "The hosting platform answered with status %d."
 msgstr "होस्टिंग प्लेटफ़ॉर्म ने स्थिति %d के साथ उत्तर दिया।"
 
-#: includes/class-domain-product.php:198
+#: includes/class-domain-product.php:204
 msgid "Zinn® domain product"
 msgstr "Zinn® डोमेन उत्पाद"
 
-#: includes/class-domain-product.php:199
+#: includes/class-domain-product.php:205
 msgid "Sell the names visitors find with the [zinn_domain_search] box through this product. Each paid order registers the name from your Zinn® credit at your wholesale price."
 msgstr "आगंतुक [zinn_domain_search] बॉक्स से जो नाम खोजते हैं, उन्हें इस उत्पाद के माध्यम से बेचें। प्रत्येक भुगतान किया गया ऑर्डर आपके थोक मूल्य पर आपके Zinn® क्रेडिट से नाम पंजीकृत करता है।"
 
-#: includes/class-domain-product.php:205
+#: includes/class-domain-product.php:211
 msgid "Domain mark-up (%)"
 msgstr "डोमेन मार्क-अप (%)"
 
-#: includes/class-domain-product.php:207
+#: includes/class-domain-product.php:213
 msgid "Leave empty to charge this product's own price for every name. Set a percentage to charge the platform price for each extension plus that mark-up (shop currency must match)."
 msgstr "प्रत्येक नाम के लिए इस उत्पाद की अपनी कीमत लेने के लिए खाली छोड़ दें। प्रत्येक एक्सटेंशन के लिए प्लेटफ़ॉर्म की कीमत और उस मार्क-अप को जोड़ने के लिए एक प्रतिशत निर्धारित करें (दुकान की मुद्रा मेल खानी चाहिए)।"
 
-#: includes/class-domain-product.php:292
+#: includes/class-domain-product.php:301
 msgid "Search for a domain name first, then choose \"Register it\"."
 msgstr "पहले एक डोमेन नाम खोजें, फिर \"इसे पंजीकृत करें\" चुनें।"
 
 #. translators: %s: domain name.
-#: includes/class-domain-product.php:298
+#: includes/class-domain-product.php:307
 #, php-format
 msgid "%s cannot be registered here right now. Search again, or contact us."
 msgstr "%s को अभी यहाँ पंजीकृत नहीं किया जा सकता है। फिर से खोजें, या हमसे संपर्क करें।"
 
-#: includes/class-domain-product.php:353
-#: includes/class-domain-product.php:384
+#: includes/class-domain-product.php:364
+#: includes/class-domain-product.php:395
 msgid "Domain name"
 msgstr "डोमेन नाम"
 
-#: includes/class-domain-product.php:387
+#: includes/class-domain-product.php:398
 msgid "Domain order ID"
 msgstr "डोमेन ऑर्डर आईडी"
 
 #. translators: %s: what was on the order line.
-#: includes/class-domain-product.php:430
+#: includes/class-domain-product.php:441
 #, php-format
 msgid "\"%s\" is not a domain name we can register."
 msgstr "\"%s\" ऐसा डोमेन नाम नहीं है जिसे हम पंजीकृत कर सकें।"
 
 #. translators: 1: amount needed, 2: amount available, 3: currency code.
-#: includes/class-domain-product.php:466
+#: includes/class-domain-product.php:477
 #, php-format
 msgid "Your Zinn® credit is short: this name needs %1$s %3$s and %2$s %3$s is available. Top up your credit, then set this order back to Processing to register it. Nothing was charged and the order was not refunded."
 msgstr "आपका Zinn® बैलेंस कम है: इस नाम के लिए %1$s %3$s की आवश्यकता है और %2$s %3$s उपलब्ध है। अपना बैलेंस टॉप अप करें, फिर इसे पंजीकृत करने के लिए इस ऑर्डर को वापस Processing पर सेट करें। कोई शुल्क नहीं लिया गया और ऑर्डर का रिफंड नहीं किया गया।"
 
 #. translators: %s: the reason the platform gave.
-#: includes/class-domain-product.php:476
+#: includes/class-domain-product.php:487
 #, php-format
 msgid "%s Fix this, then set this order back to Processing to try again. The order was not refunded."
 msgstr "%s इसे ठीक करें, फिर दोबारा प्रयास करने के लिए इस ऑर्डर को वापस प्रक्रियाधीन पर सेट करें। ऑर्डर का रिफंड नहीं किया गया था।"
 
-#: includes/class-domain-product.php:483
+#: includes/class-domain-product.php:494
 msgid "The platform did not confirm the domain order. Set this order back to Processing to try again."
 msgstr "प्लेटफ़ॉर्म ने डोमेन ऑर्डर की पुष्टि नहीं की। पुन: प्रयास करने के लिए इस ऑर्डर को वापस Processing पर सेट करें।"
 
-#: includes/class-domain-product.php:519
+#: includes/class-domain-product.php:530
 msgid "The domain was NOT registered: no Zinn® API key is configured. Add one, then set this order back to Processing."
 msgstr "डोमेन पंजीकृत नहीं किया गया था: कोई Zinn® एपीआई कुंजी कॉन्फ़िगर नहीं की गई है। एक जोड़ें, फिर इस ऑर्डर को वापस Processing पर सेट करें।"
 
 #. translators: 1: domain name, 2: platform order id.
-#: includes/class-domain-product.php:530
+#: includes/class-domain-product.php:541
 #, php-format
 msgid "Domain %1$s registered on Zinn® (order %2$s), paid from your credit at wholesale."
 msgstr "Zinn® पर डोमेन %1$s पंजीकृत किया गया (ऑर्डर %2$s), आपके बैलेंस से थोक मूल्य पर भुगतान किया गया।"
 
 #. translators: 1: domain name, 2: the reason.
-#: includes/class-domain-product.php:534
+#: includes/class-domain-product.php:545
 #, php-format
 msgid "Domain %1$s is ON HOLD and was not registered. %2$s"
 msgstr "डोमेन %1$s होल्ड पर है और पंजीकृत नहीं हुआ था। %2$s"
@@ -265,21 +265,29 @@ msgstr "उपलब्ध — पहले वर्ष के लिए %1$s %
 msgid "Register it"
 msgstr "इसे पंजीकृत करें"
 
-#: includes/class-free-domain.php:185
+#: includes/class-free-domain.php:276
 msgid "Price"
 msgstr "कीमत"
 
-#: includes/class-free-domain.php:186
+#: includes/class-free-domain.php:277
 msgid "Free with your annual hosting plan"
 msgstr "आपके वार्षिक होस्टिंग प्लान के साथ मुफ़्त"
 
-#: includes/class-free-domain.php:263
+#: includes/class-free-domain.php:398
 msgid "Free domain with annual orders"
 msgstr "वार्षिक ऑर्डर के साथ मुफ़्त डोमेन"
 
-#: includes/class-free-domain.php:264
+#: includes/class-free-domain.php:399
 msgid "When this product is billed annually, the client's first domain in the same order is free to them, once per client. You pay for the name from your Zinn® credit at your wholesale domain price."
 msgstr "जब इस उत्पाद का वार्षिक बिल भेजा जाता है, तो उसी ऑर्डर में क्लाइंट का पहला डोमेन उनके लिए मुफ़्त होता है, प्रति क्लाइंट एक बार। आप अपने थोक डोमेन कीमत पर अपने Zinn® बैलेंस से नाम के लिए भुगतान करते हैं।"
+
+#: includes/class-free-domain.php:405
+msgid "Free domain endings"
+msgstr "मुफ़्त डोमेन प्रत्यय"
+
+#: includes/class-free-domain.php:407
+msgid "The endings the free domain covers, separated by commas (for example .com,.net). Premium names are never free. Left empty, the free domain covers .com, .net and .org."
+msgstr "निःशुल्क डोमेन जिन अंतों को कवर करता है, अल्पविराम द्वारा अलग किए गए (उदाहरण के लिए .com,.net)। प्रीमियम नाम कभी निःशुल्क नहीं होते हैं। खाली छोड़े जाने पर, निःशुल्क डोमेन .com, .net और .org को कवर करता है।"
 
 #: includes/class-my-hosting.php:120
 msgid "My hosting"
@@ -450,6 +458,164 @@ msgstr "यह खाता अभी तक किसी होस्टिं�
 #: includes/class-panel-link.php:121
 msgid "The hosting platform did not return a sign-in link."
 msgstr "होस्टिंग प्लेटफ़ॉर्म ने साइन-इन लिंक वापस नहीं किया।"
+
+#: includes/class-region-move.php:102
+msgid "No region was chosen, so nothing was moved."
+msgstr "कोई क्षेत्र नहीं चुना गया था, इसलिए कुछ भी स्थानांतरित नहीं किया गया।"
+
+#. translators: %s: region code, e.g. eu-de.
+#: includes/class-region-move.php:104
+#, php-format
+msgid "The site already runs in %s."
+msgstr "साइट पहले से ही %s में चल रही है।"
+
+#: includes/class-region-move.php:110
+msgid "This kind of site runs where the platform places it and cannot choose a region."
+msgstr "इस प्रकार की साइट वहीं चलती है जहाँ प्लेटफ़ॉर्म इसे रखता है और यह क्षेत्र नहीं चुन सकती है।"
+
+#: includes/class-region-move.php:111
+msgid "A move of this site is already running; wait for it to finish."
+msgstr "इस साइट का स्थानांतरण पहले से ही चल रहा है; इसके समाप्त होने की प्रतीक्षा करें।"
+
+#: includes/class-region-move.php:112
+msgid "Region moves are not offered on this account yet."
+msgstr "इस खाते पर अभी क्षेत्र स्थानांतरण उपलब्ध नहीं हैं।"
+
+#. translators: %s: the platform's reason code.
+#: includes/class-region-move.php:118
+#, php-format
+msgid "A move cannot start now (%s)."
+msgstr "स्थानान्तरण अभी शुरू नहीं किया जा सकता (%s)।"
+
+#. translators: 1: region code asked for, 2: comma-separated region codes that can take the site.
+#: includes/class-region-move.php:128
+#, php-format
+msgid "%1$s cannot take this site now. It can move to: %2$s."
+msgstr "%1$s अभी इस साइट को स्वीकार नहीं कर सकता। इसे यहाँ स्थानांतरित किया जा सकता है: %2$s।"
+
+#: includes/class-region-move.php:130
+msgid "no region at the moment"
+msgstr "फिलहाल कोई क्षेत्र नहीं है"
+
+#. translators: 1: region code the site runs in now, 2: region code it moves to.
+#: includes/class-region-move.php:136
+#, php-format
+msgid "Moving the site from %1$s to %2$s"
+msgstr "साइट को %1$s से %2$s पर स्थानांतरित किया जा रहा है"
+
+#: includes/class-region-move.php:137
+msgid "its current region"
+msgstr "इसका वर्तमान क्षेत्र"
+
+#. translators: %s: "Moving the site from eu-de to us-east"
+#: includes/class-region-move.php:142
+#, php-format
+msgid "%s is free (the first move of this site in 12 months)."
+msgstr "%s निःशुल्क है (12 महीनों में इस साइट का पहला स्थानांतरण)।"
+
+#. translators: 1: "Moving the site from eu-de to us-east", 2: what it costs, e.g. "adds 5.00 USD to your Zinn® statement".
+#: includes/class-region-move.php:150
+#, php-format
+msgid "%1$s %2$s (your client is not charged)."
+msgstr "%1$s %2$s (आपके क्लाइंट से कोई शुल्क नहीं लिया जाता है)।"
+
+#. translators: %s: "Moving the site … (your client is not charged)."
+#: includes/class-region-move.php:156
+#, php-format
+msgid "%s Nothing was moved: tick \"Accept the charge\", then save again."
+msgstr "%s कुछ भी स्थानांतरित नहीं किया गया: \"शुल्क स्वीकार करें\" को चिह्नित करें, फिर पुनः सहेजें।"
+
+#. translators: %s: amount with currency, e.g. "5.00 USD".
+#: includes/class-region-move.php:207
+#, php-format
+msgid "adds %s to your Zinn® statement"
+msgstr "आपके Zinn® विवरण में %s जोड़ता है"
+
+#: includes/class-region-move.php:209
+msgid "adds the region move fee to your Zinn® statement"
+msgstr "क्षेत्र स्थानांतरण शुल्क को आपके Zinn® विवरण में जोड़ता है"
+
+#: includes/class-region-move.php:243
+msgid "The hosting platform did not answer."
+msgstr "होस्टिंग प्लेटफ़ॉर्म ने कोई जवाब नहीं दिया।"
+
+#. translators: 1: the site's domain, 2: region code it now runs in.
+#: includes/class-region-move.php:289
+#, php-format
+msgid "Zinn® reports the hosting site %1$s has moved to %2$s."
+msgstr "Zinn® सूचित करता है कि होस्टिंग साइट %1$s को %2$s पर स्थानांतरित कर दिया गया है।"
+
+#. translators: 1: the site's domain, 2: region code it now runs in, 3: region code it ran in before.
+#: includes/class-region-move.php:292
+#, php-format
+msgid "Zinn® reports the hosting site %1$s has moved to %2$s (it was in %3$s)."
+msgstr "Zinn® सूचित करता है कि होस्टिंग साइट %1$s को %2$s पर स्थानांतरित कर दिया गया है (यह %3$s में थी)।"
+
+#: includes/class-region-move.php:325
+msgid "Where new sites for this product are placed. Any region when blank. Not used on Footprint-Free, which has no region choice."
+msgstr "इस उत्पाद के लिए नई साइटें जहाँ रखी जाती हैं। रिक्त होने पर कोई भी क्षेत्र। Footprint-Free पर उपयोग नहीं किया जाता है, जिसमें क्षेत्र का कोई विकल्प नहीं है।"
+
+#: includes/class-region-move.php:331
+msgid "Zinn® region (code)"
+msgstr "Zinn® क्षेत्र (कोड)"
+
+#: includes/class-region-move.php:340
+msgid "Zinn® region"
+msgstr "Zinn® क्षेत्र"
+
+#: includes/class-region-move.php:343
+msgid "Any region"
+msgstr "कोई भी क्षेत्र"
+
+#: includes/class-region-move.php:350
+msgid "Allow paid region moves"
+msgstr "सशुल्क क्षेत्र स्थानांतरण की अनुमति दें"
+
+#: includes/class-region-move.php:351
+msgid "The first move of a site in 12 months is free. After that a move adds the region move fee to your Zinn® statement (your client is not charged). Ticked, a paid move from the order screen starts without ticking \"Accept the charge\" each time."
+msgstr "12 महीनों में किसी साइट का पहला स्थानांतरण निःशुल्क है। उसके बाद स्थानांतरण करने पर आपके Zinn® विवरण में क्षेत्र स्थानांतरण शुल्क जुड़ जाता है (आपके क्लाइंट से कोई शुल्क नहीं लिया जाता है)। टिक किए जाने पर, ऑर्डर स्क्रीन से सशुल्क स्थानांतरण हर बार \"शुल्क स्वीकार करें\" को टिक किए बिना शुरू हो जाता है।"
+
+#: includes/class-region-move.php:385
+msgid "Region"
+msgstr "क्षेत्र"
+
+#: includes/class-region-move.php:397
+msgid "Move to"
+msgstr "यहाँ ले जाएँ"
+
+#: includes/class-region-move.php:399
+msgid "Keep the current region"
+msgstr "वर्तमान क्षेत्र बनाए रखें"
+
+#: includes/class-region-move.php:405
+msgid "The next move of this site is free (the first in 12 months)."
+msgstr "इस साइट का अगला स्थानांतरण निःशुल्क है (12 महीनों में पहला)।"
+
+#. translators: %s: what it costs, e.g. "adds 5.00 USD to your Zinn® statement".
+#: includes/class-region-move.php:408
+#, php-format
+msgid "A move %s (your client is not charged)."
+msgstr "स्थानांतरण %s (आपके क्लाइंट से कोई शुल्क नहीं लिया जाता है)।"
+
+#: includes/class-region-move.php:410
+msgid "Accept the charge"
+msgstr "शुल्क स्वीकार करें"
+
+#: includes/class-region-move.php:412
+msgid "The move starts when you update the order."
+msgstr "स्थानांतरण तब शुरू होता है जब आप ऑर्डर अपडेट करते हैं।"
+
+#. translators: %s: "Moving the site from eu-de to us-east is free …"
+#: includes/class-region-move.php:467
+#, php-format
+msgid "Zinn® region move started. %s"
+msgstr "Zinn® क्षेत्र स्थानांतरण शुरू हुआ। %s"
+
+#. translators: %s: why the move did not start.
+#: includes/class-region-move.php:469
+#, php-format
+msgid "Zinn® region move not started. %s"
+msgstr "Zinn® क्षेत्र स्थानांतरण शुरू नहीं हुआ। %s"
 
 #: includes/class-settings.php:187
 #: includes/mcp/class-abilities.php:59
@@ -709,13 +875,13 @@ msgid "Connected. Your reseller programme is %s, and this key has every permissi
 msgstr "कनेक्ट हो गया। आपका पुनर्विक्रेता कार्यक्रम %s है, और इस कुंजी में वे सभी अनुमतियां हैं जिनका प्लगइन उपयोग करता है।"
 
 #. translators: 1: the site's domain, 2: its new status, e.g. "Suspended".
-#: includes/class-webhook-endpoint.php:211
+#: includes/class-webhook-endpoint.php:220
 #, php-format
 msgid "Zinn® reports the hosting site %1$s is now: %2$s."
 msgstr "Zinn® रिपोर्ट करता है कि होस्टिंग साइट %1$s अब है: %2$s।"
 
 #. translators: 1: the site's domain, 2: its new status, 3: its status before, e.g. "Active".
-#: includes/class-webhook-endpoint.php:215
+#: includes/class-webhook-endpoint.php:224
 #, php-format
 msgid "Zinn® reports the hosting site %1$s is now: %2$s (it was: %3$s)."
 msgstr "Zinn® रिपोर्ट करता है कि होस्टिंग साइट %1$s अब: %2$s है (यह थी: %3$s)।"
@@ -784,77 +950,77 @@ msgstr "होस्टिंग प्लेटफ़ॉर्म ने क्
 msgid "The hosting platform did not return a site."
 msgstr "होस्टिंग प्लेटफ़ॉर्म ने कोई साइट वापस नहीं की।"
 
-#: includes/class-woocommerce-provisioning.php:440
+#: includes/class-woocommerce-provisioning.php:448
 msgid "This hosting product has no Zinn® package, so nothing was provisioned and no client account was created. Choose a package in the product's Inventory tab, then set the order back to Processing."
 msgstr "इस होस्टिंग उत्पाद में कोई Zinn® पैकेज नहीं है, इसलिए कुछ भी प्रावधानित नहीं किया गया और कोई ग्राहक खाता नहीं बनाया गया। उत्पाद के इन्वेंटरी टैब में एक पैकेज चुनें, फिर ऑर्डर को वापस प्रक्रियाधीन पर सेट करें।"
 
-#: includes/class-woocommerce-provisioning.php:492
+#: includes/class-woocommerce-provisioning.php:500
 msgid "The hosting platform did not return a client account."
 msgstr "होस्टिंग प्लेटफ़ॉर्म ने क्लाइंट खाता वापस नहीं किया।"
 
 #. translators: %s: the reason provisioning failed.
-#: includes/class-woocommerce-provisioning.php:601
+#: includes/class-woocommerce-provisioning.php:609
 #, php-format
 msgid "Zinn® hosting was NOT provisioned: %s"
 msgstr "Zinn® होस्टिंग का प्रावधान नहीं किया गया था: %s"
 
-#: includes/class-woocommerce-provisioning.php:617
+#: includes/class-woocommerce-provisioning.php:625
 msgid "Zinn® product line"
 msgstr "Zinn® उत्पाद श्रृंखला"
 
-#: includes/class-woocommerce-provisioning.php:618
+#: includes/class-woocommerce-provisioning.php:626
 msgid "The Zinn® product line to provision when this product is bought. Leave blank to use the default from the plugin settings."
 msgstr "इस उत्पाद के खरीदे जाने पर प्रोविज़न की जाने वाली Zinn® उत्पाद शृंखला। प्लगइन सेटिंग्स से डिफ़ॉल्ट का उपयोग करने के लिए इसे खाली छोड़ दें।"
 
-#: includes/class-woocommerce-provisioning.php:630
+#: includes/class-woocommerce-provisioning.php:638
 msgid "Zinn® stack"
 msgstr "Zinn® स्टैक"
 
-#: includes/class-woocommerce-provisioning.php:631
+#: includes/class-woocommerce-provisioning.php:639
 msgid "What the site is built on. WordPress unless you choose otherwise."
 msgstr "साइट किस पर बनी है। WordPress, जब तक कि आप अन्यथा न चुनें।"
 
-#: includes/class-woocommerce-provisioning.php:638
+#: includes/class-woocommerce-provisioning.php:646
 msgid "Required for hosting: the package your client is put on. It sets their allowances and the line on your wholesale statement. An order for a product with no package is not provisioned."
 msgstr "होस्टिंग के लिए आवश्यक: वह पैकेज जिसमें आपका क्लाइंट शामिल है। यह उनके भत्तों और आपके थोक विवरण पर लाइन को निर्धारित करता है। बिना पैकेज वाले उत्पाद का ऑर्डर प्रावधानित नहीं किया जाता है।"
 
-#: includes/class-woocommerce-provisioning.php:645
+#: includes/class-woocommerce-provisioning.php:653
 msgid "Zinn® package (plan code)"
 msgstr "Zinn® पैकेज (प्लान कोड)"
 
-#: includes/class-woocommerce-provisioning.php:654
+#: includes/class-woocommerce-provisioning.php:662
 msgid "Zinn® package"
 msgstr "Zinn® पैकेज"
 
-#: includes/class-woocommerce-provisioning.php:657
+#: includes/class-woocommerce-provisioning.php:665
 msgid "Choose a package"
 msgstr "एक पैकेज चुनें"
 
-#: includes/class-woocommerce-provisioning.php:665
+#: includes/class-woocommerce-provisioning.php:673
 msgid "Zinn® billing interval"
 msgstr "Zinn® बिलिंग अंतराल"
 
-#: includes/class-woocommerce-provisioning.php:666
+#: includes/class-woocommerce-provisioning.php:674
 msgid "How often the client's line appears on your wholesale statement."
 msgstr "आपके थोक विवरण पर क्लाइंट की लाइन कितनी बार दिखाई देती है।"
 
-#: includes/class-woocommerce-provisioning.php:669
+#: includes/class-woocommerce-provisioning.php:677
 msgid "Monthly"
 msgstr "मासिक"
 
-#: includes/class-woocommerce-provisioning.php:670
+#: includes/class-woocommerce-provisioning.php:678
 msgid "Annual"
 msgstr "वार्षिक"
 
-#: includes/class-woocommerce-provisioning.php:735
+#: includes/class-woocommerce-provisioning.php:746
 msgid "Zinn® hosting"
 msgstr "Zinn® होस्टिंग"
 
-#: includes/class-woocommerce-provisioning.php:759
+#: includes/class-woocommerce-provisioning.php:770
 msgid "Service id"
 msgstr "सेवा आईडी"
 
-#: includes/class-woocommerce-provisioning.php:767
+#: includes/class-woocommerce-provisioning.php:782
 msgid "Nothing provisioned for this order."
 msgstr "इस ऑर्डर के लिए कुछ भी प्रावधानित नहीं किया गया है।"
 

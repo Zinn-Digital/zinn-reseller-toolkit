@@ -137,75 +137,75 @@ msgstr "Ehhez fizetős viszonteladói csomag szükséges. A próbaverzió tartal
 msgid "The hosting platform answered with status %d."
 msgstr "A tárhelyplatform a következő állapottal válaszolt: %d."
 
-#: includes/class-domain-product.php:198
+#: includes/class-domain-product.php:204
 msgid "Zinn® domain product"
 msgstr "Zinn® domain termék"
 
-#: includes/class-domain-product.php:199
+#: includes/class-domain-product.php:205
 msgid "Sell the names visitors find with the [zinn_domain_search] box through this product. Each paid order registers the name from your Zinn® credit at your wholesale price."
 msgstr "Értékesítse azokat a neveket ezen a terméken keresztül, amelyeket a látogatók a [zinn_domain_search] mezővel találnak meg. Minden kifizetett rendelés a nagykereskedelmi áron regisztrálja a nevet a Zinn®-egyenlegből."
 
-#: includes/class-domain-product.php:205
+#: includes/class-domain-product.php:211
 msgid "Domain mark-up (%)"
 msgstr "Domain felár (%)"
 
-#: includes/class-domain-product.php:207
+#: includes/class-domain-product.php:213
 msgid "Leave empty to charge this product's own price for every name. Set a percentage to charge the platform price for each extension plus that mark-up (shop currency must match)."
 msgstr "Hagyja üresen, ha minden névhez e termék saját árát kívánja felszámítani. Állítson be egy százalékot, ha az egyes bővítmények platformárát és ezt a felárat kívánja felszámítani (az áruházi pénznemnek egyeznie kell)."
 
-#: includes/class-domain-product.php:292
+#: includes/class-domain-product.php:301
 msgid "Search for a domain name first, then choose \"Register it\"."
 msgstr "Először keressen egy domainnevet, majd válassza a „Regisztrálás” lehetőséget."
 
 #. translators: %s: domain name.
-#: includes/class-domain-product.php:298
+#: includes/class-domain-product.php:307
 #, php-format
 msgid "%s cannot be registered here right now. Search again, or contact us."
 msgstr "A(z) %s jelenleg nem regisztrálható itt. Keressen újra, vagy vegye fel velünk a kapcsolatot."
 
-#: includes/class-domain-product.php:353
-#: includes/class-domain-product.php:384
+#: includes/class-domain-product.php:364
+#: includes/class-domain-product.php:395
 msgid "Domain name"
 msgstr "Domainnév"
 
-#: includes/class-domain-product.php:387
+#: includes/class-domain-product.php:398
 msgid "Domain order ID"
 msgstr "Domainrendelés-azonosító"
 
 #. translators: %s: what was on the order line.
-#: includes/class-domain-product.php:430
+#: includes/class-domain-product.php:441
 #, php-format
 msgid "\"%s\" is not a domain name we can register."
 msgstr "A(z) \"%s\" nem olyan domain név, amelyet regisztrálni tudunk."
 
 #. translators: 1: amount needed, 2: amount available, 3: currency code.
-#: includes/class-domain-product.php:466
+#: includes/class-domain-product.php:477
 #, php-format
 msgid "Your Zinn® credit is short: this name needs %1$s %3$s and %2$s %3$s is available. Top up your credit, then set this order back to Processing to register it. Nothing was charged and the order was not refunded."
 msgstr "A Zinn®-egyenleg nem elegendő: ehhez a névhez %1$s %3$s szükséges, és %2$s %3$s érhető el. Töltse fel egyenlegét, majd állítsa vissza a rendelést Processing állapotra a regisztráláshoz. Nem történt terhelés, és a rendelés nem lett visszatérítve."
 
 #. translators: %s: the reason the platform gave.
-#: includes/class-domain-product.php:476
+#: includes/class-domain-product.php:487
 #, php-format
 msgid "%s Fix this, then set this order back to Processing to try again. The order was not refunded."
 msgstr "%s Javítsa ezt, majd állítsa vissza a rendelést Feldolgozás alatt állapotba az újbóli próbálkozáshoz. A rendelés összege nem került visszatérítésre."
 
-#: includes/class-domain-product.php:483
+#: includes/class-domain-product.php:494
 msgid "The platform did not confirm the domain order. Set this order back to Processing to try again."
 msgstr "A platform nem erősítette meg a domain rendelést. Állítsa vissza a rendelést Feldolgozás alatt állapotba az újbóli próbálkozáshoz."
 
-#: includes/class-domain-product.php:519
+#: includes/class-domain-product.php:530
 msgid "The domain was NOT registered: no Zinn® API key is configured. Add one, then set this order back to Processing."
 msgstr "A domain NEM lett regisztrálva: nincs konfigurálva Zinn® API-kulcs. Adjon hozzá egyet, majd állítsa vissza a rendelést Processing állapotra."
 
 #. translators: 1: domain name, 2: platform order id.
-#: includes/class-domain-product.php:530
+#: includes/class-domain-product.php:541
 #, php-format
 msgid "Domain %1$s registered on Zinn® (order %2$s), paid from your credit at wholesale."
 msgstr "%1$s domain regisztrálva a Zinn® felületén (%2$s rendelés), az egyenlegből nagykereskedelmi áron kifizetve."
 
 #. translators: 1: domain name, 2: the reason.
-#: includes/class-domain-product.php:534
+#: includes/class-domain-product.php:545
 #, php-format
 msgid "Domain %1$s is ON HOLD and was not registered. %2$s"
 msgstr "A(z) %1$s domain VÁRAKOZIK, és nem lett regisztrálva. %2$s"
@@ -265,21 +265,29 @@ msgstr "Elérhető — %1$s %2$s az első évben"
 msgid "Register it"
 msgstr "Regisztrálás"
 
-#: includes/class-free-domain.php:185
+#: includes/class-free-domain.php:276
 msgid "Price"
 msgstr "Ár"
 
-#: includes/class-free-domain.php:186
+#: includes/class-free-domain.php:277
 msgid "Free with your annual hosting plan"
 msgstr "Ingyenes az éves tárhelycsomaggal"
 
-#: includes/class-free-domain.php:263
+#: includes/class-free-domain.php:398
 msgid "Free domain with annual orders"
 msgstr "Ingyenes domain éves megrendelések esetén"
 
-#: includes/class-free-domain.php:264
+#: includes/class-free-domain.php:399
 msgid "When this product is billed annually, the client's first domain in the same order is free to them, once per client. You pay for the name from your Zinn® credit at your wholesale domain price."
 msgstr "Ha a termék számlázása évente történik, az ügyfél első domainje ugyanabban a rendelésben díjmentes számára, ügyfelenként egyszer. A név kifizetése a Zinn®-egyenlegből történik a nagykereskedelmi domain áron."
+
+#: includes/class-free-domain.php:405
+msgid "Free domain endings"
+msgstr "Ingyenes domainvégződések"
+
+#: includes/class-free-domain.php:407
+msgid "The endings the free domain covers, separated by commas (for example .com,.net). Premium names are never free. Left empty, the free domain covers .com, .net and .org."
+msgstr "A végződések, amelyeket az ingyenes domain lefed, vesszővel elválasztva (például .com,.net). A prémium nevek sosem ingyenesek. Üresen hagyva az ingyenes domain a .com, .net és .org végződéseket fedi le."
 
 #: includes/class-my-hosting.php:120
 msgid "My hosting"
@@ -450,6 +458,164 @@ msgstr "Ez a fiók még nincs összekapcsolva tárhelyszolgáltatással."
 #: includes/class-panel-link.php:121
 msgid "The hosting platform did not return a sign-in link."
 msgstr "A tárhelyplatform nem küldött vissza bejelentkezési hivatkozást."
+
+#: includes/class-region-move.php:102
+msgid "No region was chosen, so nothing was moved."
+msgstr "Nem történt régióválasztás, így semmi sem került áthelyezésre."
+
+#. translators: %s: region code, e.g. eu-de.
+#: includes/class-region-move.php:104
+#, php-format
+msgid "The site already runs in %s."
+msgstr "A webhely már a következő nyelven fut: %s."
+
+#: includes/class-region-move.php:110
+msgid "This kind of site runs where the platform places it and cannot choose a region."
+msgstr "Ez a fajta webhely ott fut, ahová a platform helyezi, és nem választhat régiót."
+
+#: includes/class-region-move.php:111
+msgid "A move of this site is already running; wait for it to finish."
+msgstr "Ennek a webhelynek az áthelyezése már folyamatban van; várjuk meg, amíg befejeződik."
+
+#: includes/class-region-move.php:112
+msgid "Region moves are not offered on this account yet."
+msgstr "A régióköltöztetés még nem érhető el ennél a fióknál."
+
+#. translators: %s: the platform's reason code.
+#: includes/class-region-move.php:118
+#, php-format
+msgid "A move cannot start now (%s)."
+msgstr "Az áthelyezés most nem indítható el (%s)."
+
+#. translators: 1: region code asked for, 2: comma-separated region codes that can take the site.
+#: includes/class-region-move.php:128
+#, php-format
+msgid "%1$s cannot take this site now. It can move to: %2$s."
+msgstr "A(z) %1$s jelenleg nem tudja fogadni ezt a webhelyet. Áthelyezhető ide: %2$s."
+
+#: includes/class-region-move.php:130
+msgid "no region at the moment"
+msgstr "jelenleg nincs régió"
+
+#. translators: 1: region code the site runs in now, 2: region code it moves to.
+#: includes/class-region-move.php:136
+#, php-format
+msgid "Moving the site from %1$s to %2$s"
+msgstr "A webhely áthelyezése innen: %1$s ide: %2$s"
+
+#: includes/class-region-move.php:137
+msgid "its current region"
+msgstr "a jelenlegi régiója"
+
+#. translators: %s: "Moving the site from eu-de to us-east"
+#: includes/class-region-move.php:142
+#, php-format
+msgid "%s is free (the first move of this site in 12 months)."
+msgstr "A(z) %s ingyenes (a jelen webhely első költöztetése 12 hónapon belül)."
+
+#. translators: 1: "Moving the site from eu-de to us-east", 2: what it costs, e.g. "adds 5.00 USD to your Zinn® statement".
+#: includes/class-region-move.php:150
+#, php-format
+msgid "%1$s %2$s (your client is not charged)."
+msgstr "%1$s %2$s (az ügyfélnek nem számítunk fel díjat)."
+
+#. translators: %s: "Moving the site … (your client is not charged)."
+#: includes/class-region-move.php:156
+#, php-format
+msgid "%s Nothing was moved: tick \"Accept the charge\", then save again."
+msgstr "%s Semmi sem lett áthelyezve: jelölje be a „Díj elfogadása” opciót, majd mentse újra."
+
+#. translators: %s: amount with currency, e.g. "5.00 USD".
+#: includes/class-region-move.php:207
+#, php-format
+msgid "adds %s to your Zinn® statement"
+msgstr "%s hozzáadása a Zinn®-kivonathoz"
+
+#: includes/class-region-move.php:209
+msgid "adds the region move fee to your Zinn® statement"
+msgstr "Hozzáadja a régió áthelyezési díját a Zinn®-kivonathoz"
+
+#: includes/class-region-move.php:243
+msgid "The hosting platform did not answer."
+msgstr "A tárhelyplatform nem válaszolt."
+
+#. translators: 1: the site's domain, 2: region code it now runs in.
+#: includes/class-region-move.php:289
+#, php-format
+msgid "Zinn® reports the hosting site %1$s has moved to %2$s."
+msgstr "A Zinn® jelentése szerint a(z) %1$s tárhely webhely átköltözött ide: %2$s."
+
+#. translators: 1: the site's domain, 2: region code it now runs in, 3: region code it ran in before.
+#: includes/class-region-move.php:292
+#, php-format
+msgid "Zinn® reports the hosting site %1$s has moved to %2$s (it was in %3$s)."
+msgstr "A Zinn® jelentése szerint a(z) %1$s tárhely webhely át lett helyezve ide: %2$s (itt volt: %3$s)."
+
+#: includes/class-region-move.php:325
+msgid "Where new sites for this product are placed. Any region when blank. Not used on Footprint-Free, which has no region choice."
+msgstr "Ahol a termék új webhelyei elhelyezésre kerülnek. Üresen hagyva bármely régió. Nem használatos a Footprint-Free esetén, amely nem tartalmaz régióválasztási lehetőséget."
+
+#: includes/class-region-move.php:331
+msgid "Zinn® region (code)"
+msgstr "Zinn® régió (kód)"
+
+#: includes/class-region-move.php:340
+msgid "Zinn® region"
+msgstr "Zinn®-régió"
+
+#: includes/class-region-move.php:343
+msgid "Any region"
+msgstr "Bármely régió"
+
+#: includes/class-region-move.php:350
+msgid "Allow paid region moves"
+msgstr "Fizetős régióáthelyezések engedélyezése"
+
+#: includes/class-region-move.php:351
+msgid "The first move of a site in 12 months is free. After that a move adds the region move fee to your Zinn® statement (your client is not charged). Ticked, a paid move from the order screen starts without ticking \"Accept the charge\" each time."
+msgstr "Egy webhely első áthelyezése 12 hónapon belül ingyenes. Ezt követően az áthelyezés hozzáadja a régióáthelyezési díjat a Zinn®-kivonathoz (az ügyfélnek nem kerül felszámításra). Ha be van jelölve, a megrendelési képernyőről indított fizetős áthelyezés anélkül indul el, hogy minden alkalommal be kellene jelölni „A díj elfogadása” lehetőséget."
+
+#: includes/class-region-move.php:385
+msgid "Region"
+msgstr "Régió"
+
+#: includes/class-region-move.php:397
+msgid "Move to"
+msgstr "Áthelyezés ide:"
+
+#: includes/class-region-move.php:399
+msgid "Keep the current region"
+msgstr "A jelenlegi régió megtartása"
+
+#: includes/class-region-move.php:405
+msgid "The next move of this site is free (the first in 12 months)."
+msgstr "A webhely következő költöztetése ingyenes (az első 12 hónapon belül)."
+
+#. translators: %s: what it costs, e.g. "adds 5.00 USD to your Zinn® statement".
+#: includes/class-region-move.php:408
+#, php-format
+msgid "A move %s (your client is not charged)."
+msgstr "Áthelyezés %s (az ügyfélnek nem kerül felszámításra)."
+
+#: includes/class-region-move.php:410
+msgid "Accept the charge"
+msgstr "Díj elfogadása"
+
+#: includes/class-region-move.php:412
+msgid "The move starts when you update the order."
+msgstr "Az áthelyezés a rendelés frissítésekor kezdődik."
+
+#. translators: %s: "Moving the site from eu-de to us-east is free …"
+#: includes/class-region-move.php:467
+#, php-format
+msgid "Zinn® region move started. %s"
+msgstr "A Zinn® régió áthelyezése elindult. %s"
+
+#. translators: %s: why the move did not start.
+#: includes/class-region-move.php:469
+#, php-format
+msgid "Zinn® region move not started. %s"
+msgstr "A Zinn® régió áthelyezése nem indult el. %s"
 
 #: includes/class-settings.php:187
 #: includes/mcp/class-abilities.php:59
@@ -709,13 +875,13 @@ msgid "Connected. Your reseller programme is %s, and this key has every permissi
 msgstr "Csatlakoztatva. A viszonteladói program a(z) %s, és ez a kulcs rendelkezik minden, a bővítmény által használt jogosultsággal."
 
 #. translators: 1: the site's domain, 2: its new status, e.g. "Suspended".
-#: includes/class-webhook-endpoint.php:211
+#: includes/class-webhook-endpoint.php:220
 #, php-format
 msgid "Zinn® reports the hosting site %1$s is now: %2$s."
 msgstr "Zinn® jelenti, hogy a tárhely webhely %1$s most: %2$s."
 
 #. translators: 1: the site's domain, 2: its new status, 3: its status before, e.g. "Active".
-#: includes/class-webhook-endpoint.php:215
+#: includes/class-webhook-endpoint.php:224
 #, php-format
 msgid "Zinn® reports the hosting site %1$s is now: %2$s (it was: %3$s)."
 msgstr "Zinn® jelenti, hogy a tárhely webhely %1$s most: %2$s (korábban: %3$s)."
@@ -784,77 +950,77 @@ msgstr "A tárhelyplatform nem helyezte át az ügyfelet a(z) „%s” csomagra,
 msgid "The hosting platform did not return a site."
 msgstr "A tárhelyplatform nem adott vissza webhelyet."
 
-#: includes/class-woocommerce-provisioning.php:440
+#: includes/class-woocommerce-provisioning.php:448
 msgid "This hosting product has no Zinn® package, so nothing was provisioned and no client account was created. Choose a package in the product's Inventory tab, then set the order back to Processing."
 msgstr "Ez a tárhelytermék nem rendelkezik Zinn®-csomaggal, így semmi sem került kiosztásra, és nem jött létre ügyfélfiók. A termék Készlet lapján válasszunk ki egy csomagot, majd állítsuk vissza a rendelést Feldolgozás alatt állapotra."
 
-#: includes/class-woocommerce-provisioning.php:492
+#: includes/class-woocommerce-provisioning.php:500
 msgid "The hosting platform did not return a client account."
 msgstr "A tárhelyplatform nem adott vissza ügyfélfiókot."
 
 #. translators: %s: the reason provisioning failed.
-#: includes/class-woocommerce-provisioning.php:601
+#: includes/class-woocommerce-provisioning.php:609
 #, php-format
 msgid "Zinn® hosting was NOT provisioned: %s"
 msgstr "A Zinn® tárhely NEM lett kiépítve: %s"
 
-#: includes/class-woocommerce-provisioning.php:617
+#: includes/class-woocommerce-provisioning.php:625
 msgid "Zinn® product line"
 msgstr "Zinn® termékcsalád"
 
-#: includes/class-woocommerce-provisioning.php:618
+#: includes/class-woocommerce-provisioning.php:626
 msgid "The Zinn® product line to provision when this product is bought. Leave blank to use the default from the plugin settings."
 msgstr "A termék megvásárlásakor kiosztandó Zinn® termékcsalád. Hagyja üresen a bővítmény beállításaiban megadott alapértelmezett érték használatához."
 
-#: includes/class-woocommerce-provisioning.php:630
+#: includes/class-woocommerce-provisioning.php:638
 msgid "Zinn® stack"
 msgstr "Zinn® szoftvercsomag"
 
-#: includes/class-woocommerce-provisioning.php:631
+#: includes/class-woocommerce-provisioning.php:639
 msgid "What the site is built on. WordPress unless you choose otherwise."
 msgstr "Amire a webhely épül. Alapértelmezés szerint WordPress, hacsak nincs más kiválasztva."
 
-#: includes/class-woocommerce-provisioning.php:638
+#: includes/class-woocommerce-provisioning.php:646
 msgid "Required for hosting: the package your client is put on. It sets their allowances and the line on your wholesale statement. An order for a product with no package is not provisioned."
 msgstr "Tárhelyhez szükséges: a csomag, amelyhez az ügyfél hozzá van rendelve. Ez határozza meg a korlátokat és a nagykereskedelmi kimutatásban szereplő tételt. A csomag nélküli termékre leadott rendelés nem kerül kiosztásra."
 
-#: includes/class-woocommerce-provisioning.php:645
+#: includes/class-woocommerce-provisioning.php:653
 msgid "Zinn® package (plan code)"
 msgstr "Zinn®-csomag (díjcsomagkód)"
 
-#: includes/class-woocommerce-provisioning.php:654
+#: includes/class-woocommerce-provisioning.php:662
 msgid "Zinn® package"
 msgstr "Zinn®-csomag"
 
-#: includes/class-woocommerce-provisioning.php:657
+#: includes/class-woocommerce-provisioning.php:665
 msgid "Choose a package"
 msgstr "Csomag kiválasztása"
 
-#: includes/class-woocommerce-provisioning.php:665
+#: includes/class-woocommerce-provisioning.php:673
 msgid "Zinn® billing interval"
 msgstr "Zinn® számlázási időköz"
 
-#: includes/class-woocommerce-provisioning.php:666
+#: includes/class-woocommerce-provisioning.php:674
 msgid "How often the client's line appears on your wholesale statement."
 msgstr "Milyen gyakran jelenik meg az ügyfél sora a nagykereskedelmi kimutatáson."
 
-#: includes/class-woocommerce-provisioning.php:669
+#: includes/class-woocommerce-provisioning.php:677
 msgid "Monthly"
 msgstr "Havi"
 
-#: includes/class-woocommerce-provisioning.php:670
+#: includes/class-woocommerce-provisioning.php:678
 msgid "Annual"
 msgstr "Éves"
 
-#: includes/class-woocommerce-provisioning.php:735
+#: includes/class-woocommerce-provisioning.php:746
 msgid "Zinn® hosting"
 msgstr "Zinn® tárhely"
 
-#: includes/class-woocommerce-provisioning.php:759
+#: includes/class-woocommerce-provisioning.php:770
 msgid "Service id"
 msgstr "Szolgáltatás-azonosító"
 
-#: includes/class-woocommerce-provisioning.php:767
+#: includes/class-woocommerce-provisioning.php:782
 msgid "Nothing provisioned for this order."
 msgstr "Semmi sem került kiépítésre ehhez a rendeléshez."
 

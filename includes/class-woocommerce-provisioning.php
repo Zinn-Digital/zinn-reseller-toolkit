@@ -379,7 +379,7 @@ class WooCommerce_Provisioning {
 
 		$site = $post(
 			'/v1/sites',
-			self::site_body( $org_id, (string) $spec['product_line'], $domain, (string) $spec['stack_type'], $subscription_id ),
+			self::site_body( $org_id, (string) $spec['product_line'], $domain, (string) $spec['stack_type'], $subscription_id, (string) ( $spec['region'] ?? '' ) ),
 			'wc-site-' . $order_key
 		);
 		if ( is_wp_error( $site ) ) {
@@ -399,11 +399,13 @@ class WooCommerce_Provisioning {
 	 * @param string $domain          Hostname (lower-cased here).
 	 * @param string $stack           Stack; anything not offered becomes `wordpress`.
 	 * @param string $subscription_id The client's subscription from the plan call.
+	 * @param string $region          P7-230: the product's region code ('' = any region); never
+	 *                                sent on Footprint-Free, which has no region choice.
 	 * @return array<string,string>
 	 */
-	public static function site_body( string $org_id, string $product_line, string $domain, string $stack, string $subscription_id ): array {
+	public static function site_body( string $org_id, string $product_line, string $domain, string $stack, string $subscription_id, string $region = '' ): array {
 		$domain = strtolower( trim( $domain ) );
-		return array(
+		$body   = array(
 			'org_id'          => $org_id,
 			'product_line'    => $product_line,
 			'primary_domain'  => $domain,
@@ -411,6 +413,11 @@ class WooCommerce_Provisioning {
 			'stack_type'      => in_array( $stack, self::STACKS, true ) ? $stack : 'wordpress',
 			'subscription_id' => $subscription_id,
 		);
+		$region = Region_Move::create_region( $product_line, $region );
+		if ( '' !== $region ) {
+			$body['region'] = $region;
+		}
+		return $body;
 	}
 
 	/**
@@ -418,7 +425,7 @@ class WooCommerce_Provisioning {
 	 *
 	 * @param object $item         The hosting line (`WC_Order_Item_Product`).
 	 * @param string $product_line The resolved product line.
-	 * @return array{product_line:string,stack_type:string,package:string,interval:string}
+	 * @return array{product_line:string,stack_type:string,package:string,interval:string,region:string}
 	 */
 	private static function product_spec( object $item, string $product_line ): array {
 		$product = method_exists( $item, 'get_product' ) ? $item->get_product() : null;
@@ -428,6 +435,7 @@ class WooCommerce_Provisioning {
 			'stack_type'   => $meta( self::STACK_META ),
 			'package'      => $meta( self::PACKAGE_META ),
 			'interval'     => $meta( self::INTERVAL_META ),
+			'region'       => $meta( Region_Move::REGION_META ),
 		);
 	}
 
@@ -671,6 +679,8 @@ class WooCommerce_Provisioning {
 				),
 			)
 		);
+
+		Region_Move::product_fields();
 	}
 
 	/**
@@ -720,6 +730,7 @@ class WooCommerce_Provisioning {
 			$posted = isset( $_POST[ $key ] ) ? sanitize_text_field( wp_unslash( (string) $_POST[ $key ] ) ) : '';
 			$product->update_meta_data( $key, $posted );
 		}
+		Region_Move::save_product_fields( $product );
 		$product->save();
 	}
 
@@ -757,6 +768,10 @@ class WooCommerce_Provisioning {
 		$error = (string) $order->get_meta( self::ORDER_ERROR_META );
 		foreach ( $sites as $site ) {
 			echo '<p>' . esc_html__( 'Service id', 'zinn-reseller' ) . '<br /><code>' . esc_html( $site ) . '</code></p>';
+			Region_Move::render_site( $site );
+		}
+		if ( array() !== $sites ) {
+			wp_nonce_field( Region_Move::NONCE, Region_Move::NONCE . '_nonce' );
 		}
 		if ( '' !== $error ) {
 			echo '<p style="color:#b32d2e">' . esc_html( $error ) . '</p>';

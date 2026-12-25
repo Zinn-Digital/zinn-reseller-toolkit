@@ -137,75 +137,75 @@ msgstr "이 기능을 사용하려면 유료 리셀러 플랜이 필요합니다
 msgid "The hosting platform answered with status %d."
 msgstr "호스팅 플랫폼에서 %d 상태로 응답했습니다."
 
-#: includes/class-domain-product.php:198
+#: includes/class-domain-product.php:204
 msgid "Zinn® domain product"
 msgstr "Zinn® 도메인 제품"
 
-#: includes/class-domain-product.php:199
+#: includes/class-domain-product.php:205
 msgid "Sell the names visitors find with the [zinn_domain_search] box through this product. Each paid order registers the name from your Zinn® credit at your wholesale price."
 msgstr "방문자가 [zinn_domain_search] 상자를 통해 찾은 이름을 이 제품을 통해 판매하세요. 결제된 각 주문은 도매 가격으로 귀하의 Zinn® 크레딧에서 해당 이름을 등록합니다."
 
-#: includes/class-domain-product.php:205
+#: includes/class-domain-product.php:211
 msgid "Domain mark-up (%)"
 msgstr "도메인 마크업 (%)"
 
-#: includes/class-domain-product.php:207
+#: includes/class-domain-product.php:213
 msgid "Leave empty to charge this product's own price for every name. Set a percentage to charge the platform price for each extension plus that mark-up (shop currency must match)."
 msgstr "모든 이름에 대해 이 제품 자체의 가격을 청구하려면 비워 두세요. 각 확장 프로그램에 대한 플랫폼 가격에 해당 마크업을 더한 금액을 청구하려면 백분율을 설정하세요(상점 통화가 일치해야 함)."
 
-#: includes/class-domain-product.php:292
+#: includes/class-domain-product.php:301
 msgid "Search for a domain name first, then choose \"Register it\"."
 msgstr "먼저 도메인 이름을 검색한 다음 \"등록하기\"를 선택하세요."
 
 #. translators: %s: domain name.
-#: includes/class-domain-product.php:298
+#: includes/class-domain-product.php:307
 #, php-format
 msgid "%s cannot be registered here right now. Search again, or contact us."
 msgstr "현재 여기에서는 %s을(를) 등록할 수 없습니다. 다시 검색하거나 당사에 문의해 주세요."
 
-#: includes/class-domain-product.php:353
-#: includes/class-domain-product.php:384
+#: includes/class-domain-product.php:364
+#: includes/class-domain-product.php:395
 msgid "Domain name"
 msgstr "도메인 이름"
 
-#: includes/class-domain-product.php:387
+#: includes/class-domain-product.php:398
 msgid "Domain order ID"
 msgstr "도메인 주문 ID"
 
 #. translators: %s: what was on the order line.
-#: includes/class-domain-product.php:430
+#: includes/class-domain-product.php:441
 #, php-format
 msgid "\"%s\" is not a domain name we can register."
 msgstr "\"%s\"은(는) 등록할 수 있는 도메인 이름이 아닙니다."
 
 #. translators: 1: amount needed, 2: amount available, 3: currency code.
-#: includes/class-domain-product.php:466
+#: includes/class-domain-product.php:477
 #, php-format
 msgid "Your Zinn® credit is short: this name needs %1$s %3$s and %2$s %3$s is available. Top up your credit, then set this order back to Processing to register it. Nothing was charged and the order was not refunded."
 msgstr "Zinn® 잔액이 부족합니다. 이 이름에는 %1$s %3$s이(가) 필요하지만 사용 가능한 금액은 %2$s %3$s입니다. 잔액을 충전한 다음, 등록을 완료하기 위해 이 주문을 다시 Processing(으)로 설정하세요. 청구된 금액이 없으며 주문은 환불되지 않았습니다."
 
 #. translators: %s: the reason the platform gave.
-#: includes/class-domain-product.php:476
+#: includes/class-domain-product.php:487
 #, php-format
 msgid "%s Fix this, then set this order back to Processing to try again. The order was not refunded."
 msgstr "%s 이 문제를 해결한 다음, 다시 시도하려면 이 주문을 다시 처리 중으로 설정하세요. 주문은 환불되지 않았습니다."
 
-#: includes/class-domain-product.php:483
+#: includes/class-domain-product.php:494
 msgid "The platform did not confirm the domain order. Set this order back to Processing to try again."
 msgstr "플랫폼에서 도메인 주문을 확인하지 못했습니다. 다시 시도하려면 이 주문을 다시 처리 중으로 설정하세요."
 
-#: includes/class-domain-product.php:519
+#: includes/class-domain-product.php:530
 msgid "The domain was NOT registered: no Zinn® API key is configured. Add one, then set this order back to Processing."
 msgstr "도메인이 등록되지 않았습니다: 구성된 Zinn® API 키가 없습니다. 키를 추가한 후 이 주문을 다시 Processing(으)로 설정하세요."
 
 #. translators: 1: domain name, 2: platform order id.
-#: includes/class-domain-product.php:530
+#: includes/class-domain-product.php:541
 #, php-format
 msgid "Domain %1$s registered on Zinn® (order %2$s), paid from your credit at wholesale."
 msgstr "Zinn®에 도메인 %1$s이(가) 등록되었습니다(주문 %2$s). 도매가로 보유 잔액에서 결제되었습니다."
 
 #. translators: 1: domain name, 2: the reason.
-#: includes/class-domain-product.php:534
+#: includes/class-domain-product.php:545
 #, php-format
 msgid "Domain %1$s is ON HOLD and was not registered. %2$s"
 msgstr "도메인 %1$s이(가) 보류 중이며 등록되지 않았습니다. %2$s"
@@ -265,21 +265,29 @@ msgstr "사용 가능 — 첫해 %1$s %2$s"
 msgid "Register it"
 msgstr "등록하기"
 
-#: includes/class-free-domain.php:185
+#: includes/class-free-domain.php:276
 msgid "Price"
 msgstr "가격"
 
-#: includes/class-free-domain.php:186
+#: includes/class-free-domain.php:277
 msgid "Free with your annual hosting plan"
 msgstr "연간 호스팅 플랜 이용 시 무료"
 
-#: includes/class-free-domain.php:263
+#: includes/class-free-domain.php:398
 msgid "Free domain with annual orders"
 msgstr "연간 주문 시 무료 도메인 제공"
 
-#: includes/class-free-domain.php:264
+#: includes/class-free-domain.php:399
 msgid "When this product is billed annually, the client's first domain in the same order is free to them, once per client. You pay for the name from your Zinn® credit at your wholesale domain price."
 msgstr "이 제품이 연간 청구될 때, 동일한 주문 내 클라이언트의 첫 번째 도메인은 클라이언트당 1회 무료로 제공됩니다. 귀하의 Zinn® 잔액에서 도메인 도매 가격으로 도메인 이름 비용을 지불하게 됩니다."
+
+#: includes/class-free-domain.php:405
+msgid "Free domain endings"
+msgstr "무료 도메인 확장자"
+
+#: includes/class-free-domain.php:407
+msgid "The endings the free domain covers, separated by commas (for example .com,.net). Premium names are never free. Left empty, the free domain covers .com, .net and .org."
+msgstr "무료 도메인이 지원하는 확장자 목록이며 쉼표로 구분합니다 (예: .com,.net). 프리미엄 이름은 절대 무료가 아닙니다. 비워 두면 무료 도메인은 .com, .net 및 .org를 지원합니다."
 
 #: includes/class-my-hosting.php:120
 msgid "My hosting"
@@ -449,6 +457,164 @@ msgstr "이 계정은 아직 호스팅 서비스에 연결되지 않았습니다
 #: includes/class-panel-link.php:121
 msgid "The hosting platform did not return a sign-in link."
 msgstr "호스팅 플랫폼에서 로그인 링크를 반환하지 않았습니다."
+
+#: includes/class-region-move.php:102
+msgid "No region was chosen, so nothing was moved."
+msgstr "선택된 지역이 없으므로 아무것도 이동되지 않았습니다."
+
+#. translators: %s: region code, e.g. eu-de.
+#: includes/class-region-move.php:104
+#, php-format
+msgid "The site already runs in %s."
+msgstr "사이트는 이미 %s에서 실행되고 있습니다."
+
+#: includes/class-region-move.php:110
+msgid "This kind of site runs where the platform places it and cannot choose a region."
+msgstr "이런 종류의 사이트는 플랫폼이 배치한 위치에서 실행되며 지역을 선택할 수 없습니다."
+
+#: includes/class-region-move.php:111
+msgid "A move of this site is already running; wait for it to finish."
+msgstr "이 사이트의 이전이 이미 진행 중입니다. 완료될 때까지 기다려 주세요."
+
+#: includes/class-region-move.php:112
+msgid "Region moves are not offered on this account yet."
+msgstr "이 계정에서는 아직 지역 이전이 제공되지 않습니다."
+
+#. translators: %s: the platform's reason code.
+#: includes/class-region-move.php:118
+#, php-format
+msgid "A move cannot start now (%s)."
+msgstr "지금은 이전을 시작할 수 없습니다 (%s)."
+
+#. translators: 1: region code asked for, 2: comma-separated region codes that can take the site.
+#: includes/class-region-move.php:128
+#, php-format
+msgid "%1$s cannot take this site now. It can move to: %2$s."
+msgstr "%1$s에서 지금 이 사이트를 가져올 수 없습니다. 다음 위치로 이동할 수 있습니다: %2$s."
+
+#: includes/class-region-move.php:130
+msgid "no region at the moment"
+msgstr "현재 지역이 없습니다"
+
+#. translators: 1: region code the site runs in now, 2: region code it moves to.
+#: includes/class-region-move.php:136
+#, php-format
+msgid "Moving the site from %1$s to %2$s"
+msgstr "사이트를 %1$s에서 %2$s(으)로 이전하는 중"
+
+#: includes/class-region-move.php:137
+msgid "its current region"
+msgstr "현재 지역"
+
+#. translators: %s: "Moving the site from eu-de to us-east"
+#: includes/class-region-move.php:142
+#, php-format
+msgid "%s is free (the first move of this site in 12 months)."
+msgstr "%s은(는) 무료입니다(12개월 내 이 사이트의 첫 번째 이전)."
+
+#. translators: 1: "Moving the site from eu-de to us-east", 2: what it costs, e.g. "adds 5.00 USD to your Zinn® statement".
+#: includes/class-region-move.php:150
+#, php-format
+msgid "%1$s %2$s (your client is not charged)."
+msgstr "%1$s %2$s (클라이언트에게는 비용이 청구되지 않습니다)."
+
+#. translators: %s: "Moving the site … (your client is not charged)."
+#: includes/class-region-move.php:156
+#, php-format
+msgid "%s Nothing was moved: tick \"Accept the charge\", then save again."
+msgstr "%s 아무것도 이동되지 않았습니다: \"요금 수락\"을 선택한 다음 다시 저장하세요."
+
+#. translators: %s: amount with currency, e.g. "5.00 USD".
+#: includes/class-region-move.php:207
+#, php-format
+msgid "adds %s to your Zinn® statement"
+msgstr "Zinn® 명세서에 %s을(를) 추가합니다"
+
+#: includes/class-region-move.php:209
+msgid "adds the region move fee to your Zinn® statement"
+msgstr "Zinn® 명세서에 지역 이동 수수료를 추가합니다"
+
+#: includes/class-region-move.php:243
+msgid "The hosting platform did not answer."
+msgstr "호스팅 플랫폼이 응답하지 않았습니다."
+
+#. translators: 1: the site's domain, 2: region code it now runs in.
+#: includes/class-region-move.php:289
+#, php-format
+msgid "Zinn® reports the hosting site %1$s has moved to %2$s."
+msgstr "Zinn®은 호스팅 사이트 %1$s이(가) %2$s(으)로 이동했음을 알립니다."
+
+#. translators: 1: the site's domain, 2: region code it now runs in, 3: region code it ran in before.
+#: includes/class-region-move.php:292
+#, php-format
+msgid "Zinn® reports the hosting site %1$s has moved to %2$s (it was in %3$s)."
+msgstr "Zinn®에서 호스팅 사이트 %1$s이(가) %2$s(으)로 이동했음을 알립니다(기존 위치: %3$s)."
+
+#: includes/class-region-move.php:325
+msgid "Where new sites for this product are placed. Any region when blank. Not used on Footprint-Free, which has no region choice."
+msgstr "이 제품의 새 사이트가 배치되는 위치입니다. 비어 있으면 모든 지역입니다. 지역 선택이 없는 Footprint-Free에서는 사용되지 않습니다."
+
+#: includes/class-region-move.php:331
+msgid "Zinn® region (code)"
+msgstr "Zinn® 지역 (코드)"
+
+#: includes/class-region-move.php:340
+msgid "Zinn® region"
+msgstr "Zinn® 지역"
+
+#: includes/class-region-move.php:343
+msgid "Any region"
+msgstr "모든 지역"
+
+#: includes/class-region-move.php:350
+msgid "Allow paid region moves"
+msgstr "유료 지역 이동 허용"
+
+#: includes/class-region-move.php:351
+msgid "The first move of a site in 12 months is free. After that a move adds the region move fee to your Zinn® statement (your client is not charged). Ticked, a paid move from the order screen starts without ticking \"Accept the charge\" each time."
+msgstr "12개월 내에 사이트를 처음 이전하는 것은 무료입니다. 그 이후의 이전에는 지역 이전 수수료가 Zinn® 명세서에 추가됩니다(클라이언트에게는 청구되지 않음). 선택하면 주문 화면에서 유료 이전 시 매번 \"요금 수락\"을 선택하지 않고도 바로 시작됩니다."
+
+#: includes/class-region-move.php:385
+msgid "Region"
+msgstr "지역"
+
+#: includes/class-region-move.php:397
+msgid "Move to"
+msgstr "다음으로 이동"
+
+#: includes/class-region-move.php:399
+msgid "Keep the current region"
+msgstr "현재 지역 유지"
+
+#: includes/class-region-move.php:405
+msgid "The next move of this site is free (the first in 12 months)."
+msgstr "이 사이트의 다음 이전은 무료입니다(12개월 내 첫 번째)."
+
+#. translators: %s: what it costs, e.g. "adds 5.00 USD to your Zinn® statement".
+#: includes/class-region-move.php:408
+#, php-format
+msgid "A move %s (your client is not charged)."
+msgstr "이동 %s (클라이언트에게 비용이 청구되지 않습니다)."
+
+#: includes/class-region-move.php:410
+msgid "Accept the charge"
+msgstr "요금 수락"
+
+#: includes/class-region-move.php:412
+msgid "The move starts when you update the order."
+msgstr "주문을 업데이트하면 이전이 시작됩니다."
+
+#. translators: %s: "Moving the site from eu-de to us-east is free …"
+#: includes/class-region-move.php:467
+#, php-format
+msgid "Zinn® region move started. %s"
+msgstr "Zinn® 지역 이동이 시작되었습니다. %s"
+
+#. translators: %s: why the move did not start.
+#: includes/class-region-move.php:469
+#, php-format
+msgid "Zinn® region move not started. %s"
+msgstr "Zinn® 지역 이동이 시작되지 않았습니다. %s"
 
 #: includes/class-settings.php:187
 #: includes/mcp/class-abilities.php:59
@@ -706,13 +872,13 @@ msgid "Connected. Your reseller programme is %s, and this key has every permissi
 msgstr "연결되었습니다. 귀하의 리셀러 프로그램은 %s이며, 이 키에는 플러그인이 사용하는 모든 권한이 있습니다."
 
 #. translators: 1: the site's domain, 2: its new status, e.g. "Suspended".
-#: includes/class-webhook-endpoint.php:211
+#: includes/class-webhook-endpoint.php:220
 #, php-format
 msgid "Zinn® reports the hosting site %1$s is now: %2$s."
 msgstr "Zinn®는 호스팅 사이트 %1$s가 현재 다음과 같다고 보고합니다: %2$s."
 
 #. translators: 1: the site's domain, 2: its new status, 3: its status before, e.g. "Active".
-#: includes/class-webhook-endpoint.php:215
+#: includes/class-webhook-endpoint.php:224
 #, php-format
 msgid "Zinn® reports the hosting site %1$s is now: %2$s (it was: %3$s)."
 msgstr "Zinn®은 호스팅 사이트 %1$s이 현재: %2$s이라고 보고합니다(이전: %3$s)."
@@ -781,77 +947,77 @@ msgstr "호스팅 플랫폼이 클라이언트를 \"%s\" 패키지에 배치하�
 msgid "The hosting platform did not return a site."
 msgstr "호스팅 플랫폼에서 사이트를 반환하지 않았습니다."
 
-#: includes/class-woocommerce-provisioning.php:440
+#: includes/class-woocommerce-provisioning.php:448
 msgid "This hosting product has no Zinn® package, so nothing was provisioned and no client account was created. Choose a package in the product's Inventory tab, then set the order back to Processing."
 msgstr "이 호스팅 제품에는 Zinn® 패키지가 없으므로 아무것도 프로비저닝되지 않았으며 클라이언트 계정도 생성되지 않았습니다. 제품의 재고 탭에서 패키지를 선택한 다음 주문을 다시 처리 중으로 설정하십시오."
 
-#: includes/class-woocommerce-provisioning.php:492
+#: includes/class-woocommerce-provisioning.php:500
 msgid "The hosting platform did not return a client account."
 msgstr "호스팅 플랫폼에서 클라이언트 계정을 반환하지 않았습니다."
 
 #. translators: %s: the reason provisioning failed.
-#: includes/class-woocommerce-provisioning.php:601
+#: includes/class-woocommerce-provisioning.php:609
 #, php-format
 msgid "Zinn® hosting was NOT provisioned: %s"
 msgstr "Zinn® 호스팅이 프로비저닝되지 않았습니다: %s"
 
-#: includes/class-woocommerce-provisioning.php:617
+#: includes/class-woocommerce-provisioning.php:625
 msgid "Zinn® product line"
 msgstr "Zinn® 제품군"
 
-#: includes/class-woocommerce-provisioning.php:618
+#: includes/class-woocommerce-provisioning.php:626
 msgid "The Zinn® product line to provision when this product is bought. Leave blank to use the default from the plugin settings."
 msgstr "이 제품을 구매할 때 프로비저닝할 Zinn® 제품 라인입니다. 플러그인 설정의 기본값을 사용하려면 비워 두세요."
 
-#: includes/class-woocommerce-provisioning.php:630
+#: includes/class-woocommerce-provisioning.php:638
 msgid "Zinn® stack"
 msgstr "Zinn® 스택"
 
-#: includes/class-woocommerce-provisioning.php:631
+#: includes/class-woocommerce-provisioning.php:639
 msgid "What the site is built on. WordPress unless you choose otherwise."
 msgstr "사이트가 구축된 기반입니다. 달리 선택하지 않는 한 WordPress입니다."
 
-#: includes/class-woocommerce-provisioning.php:638
+#: includes/class-woocommerce-provisioning.php:646
 msgid "Required for hosting: the package your client is put on. It sets their allowances and the line on your wholesale statement. An order for a product with no package is not provisioned."
 msgstr "호스팅에 필수 항목: 고객이 할당된 패키지입니다. 이는 고객의 할당량 및 귀하의 도매 내역서 항목을 설정합니다. 패키지가 없는 제품에 대한 주문은 프로비저닝되지 않습니다."
 
-#: includes/class-woocommerce-provisioning.php:645
+#: includes/class-woocommerce-provisioning.php:653
 msgid "Zinn® package (plan code)"
 msgstr "Zinn® 패키지(요금제 코드)"
 
-#: includes/class-woocommerce-provisioning.php:654
+#: includes/class-woocommerce-provisioning.php:662
 msgid "Zinn® package"
 msgstr "Zinn® 패키지"
 
-#: includes/class-woocommerce-provisioning.php:657
+#: includes/class-woocommerce-provisioning.php:665
 msgid "Choose a package"
 msgstr "패키지 선택"
 
-#: includes/class-woocommerce-provisioning.php:665
+#: includes/class-woocommerce-provisioning.php:673
 msgid "Zinn® billing interval"
 msgstr "Zinn® 청구 주기"
 
-#: includes/class-woocommerce-provisioning.php:666
+#: includes/class-woocommerce-provisioning.php:674
 msgid "How often the client's line appears on your wholesale statement."
 msgstr "도매 명세서에 클라이언트 행이 표시되는 빈도입니다."
 
-#: includes/class-woocommerce-provisioning.php:669
+#: includes/class-woocommerce-provisioning.php:677
 msgid "Monthly"
 msgstr "월간"
 
-#: includes/class-woocommerce-provisioning.php:670
+#: includes/class-woocommerce-provisioning.php:678
 msgid "Annual"
 msgstr "연간"
 
-#: includes/class-woocommerce-provisioning.php:735
+#: includes/class-woocommerce-provisioning.php:746
 msgid "Zinn® hosting"
 msgstr "Zinn® 호스팅"
 
-#: includes/class-woocommerce-provisioning.php:759
+#: includes/class-woocommerce-provisioning.php:770
 msgid "Service id"
 msgstr "서비스 ID"
 
-#: includes/class-woocommerce-provisioning.php:767
+#: includes/class-woocommerce-provisioning.php:782
 msgid "Nothing provisioned for this order."
 msgstr "이 주문에 프로비저닝된 항목이 없습니다."
 

@@ -137,75 +137,75 @@ msgstr "এর জন্য একটি অর্থপ্রদত্ত র�
 msgid "The hosting platform answered with status %d."
 msgstr "হোস্টিং প্ল্যাটফর্মটি %d স্ট্যাটাস দিয়ে উত্তর দিয়েছে।"
 
-#: includes/class-domain-product.php:198
+#: includes/class-domain-product.php:204
 msgid "Zinn® domain product"
 msgstr "Zinn® ডোমেন পণ্য"
 
-#: includes/class-domain-product.php:199
+#: includes/class-domain-product.php:205
 msgid "Sell the names visitors find with the [zinn_domain_search] box through this product. Each paid order registers the name from your Zinn® credit at your wholesale price."
 msgstr "দর্শনার্থীরা [zinn_domain_search] বাক্সের মাধ্যমে যেসব নাম খুঁজে পান, সেগুলি এই পণ্যের মাধ্যমে বিক্রি করুন। প্রতিটি অর্থপ্রদত্ত অর্ডার আপনার পাইকারি মূল্যে আপনার Zinn® ক্রেডিট থেকে নামটি নিবন্ধন করে।"
 
-#: includes/class-domain-product.php:205
+#: includes/class-domain-product.php:211
 msgid "Domain mark-up (%)"
 msgstr "ডোমেন মার্ক-আপ (%)"
 
-#: includes/class-domain-product.php:207
+#: includes/class-domain-product.php:213
 msgid "Leave empty to charge this product's own price for every name. Set a percentage to charge the platform price for each extension plus that mark-up (shop currency must match)."
 msgstr "প্রতিটি নামের জন্য এই পণ্যের নিজস্ব মূল্য চার্জ করতে খালি রাখুন। প্রতিটি এক্সটেনশনের জন্য প্ল্যাটফর্ম মূল্যের সাথে সেই মার্ক-আপ যোগ করে চার্জ করতে একটি শতাংশ নির্ধারণ করুন (দোকানের মুদ্রা মিলতে হবে)।"
 
-#: includes/class-domain-product.php:292
+#: includes/class-domain-product.php:301
 msgid "Search for a domain name first, then choose \"Register it\"."
 msgstr "প্রথমে একটি ডোমেন নাম অনুসন্ধান করুন, তারপর \"এটি নিবন্ধন করুন\" বেছে নিন।"
 
 #. translators: %s: domain name.
-#: includes/class-domain-product.php:298
+#: includes/class-domain-product.php:307
 #, php-format
 msgid "%s cannot be registered here right now. Search again, or contact us."
 msgstr "%s এই মুহূর্তে এখানে নিবন্ধন করা যাবে না। আবার অনুসন্ধান করুন, অথবা আমাদের সাথে যোগাযোগ করুন।"
 
-#: includes/class-domain-product.php:353
-#: includes/class-domain-product.php:384
+#: includes/class-domain-product.php:364
+#: includes/class-domain-product.php:395
 msgid "Domain name"
 msgstr "ডোমেন নাম"
 
-#: includes/class-domain-product.php:387
+#: includes/class-domain-product.php:398
 msgid "Domain order ID"
 msgstr "ডোমেন অর্ডারের আইডি"
 
 #. translators: %s: what was on the order line.
-#: includes/class-domain-product.php:430
+#: includes/class-domain-product.php:441
 #, php-format
 msgid "\"%s\" is not a domain name we can register."
 msgstr "\"%s\" এমন কোনও ডোমেন নাম নয় যা আমরা নিবন্ধন করতে পারি।"
 
 #. translators: 1: amount needed, 2: amount available, 3: currency code.
-#: includes/class-domain-product.php:466
+#: includes/class-domain-product.php:477
 #, php-format
 msgid "Your Zinn® credit is short: this name needs %1$s %3$s and %2$s %3$s is available. Top up your credit, then set this order back to Processing to register it. Nothing was charged and the order was not refunded."
 msgstr "আপনার Zinn® ব্যালেন্স অপর্যাপ্ত: এই নামের জন্য %1$s %3$s প্রয়োজন এবং %2$s %3$s উপলব্ধ রয়েছে। আপনার ব্যালেন্স টপ আপ করুন, তারপর এটি নিবন্ধন করতে এই অর্ডারটি আবার Processing-এ সেট করুন। কোনো অর্থ কাটা হয়নি এবং অর্ডারটি রিফান্ডও করা হয়নি।"
 
 #. translators: %s: the reason the platform gave.
-#: includes/class-domain-product.php:476
+#: includes/class-domain-product.php:487
 #, php-format
 msgid "%s Fix this, then set this order back to Processing to try again. The order was not refunded."
 msgstr "%s এটি সংশোধন করুন, তারপর আবার চেষ্টা করতে এই অর্ডারটি আবার প্রক্রিয়াধীন-এ সেট করুন। অর্ডারটি রিফান্ড করা হয়নি।"
 
-#: includes/class-domain-product.php:483
+#: includes/class-domain-product.php:494
 msgid "The platform did not confirm the domain order. Set this order back to Processing to try again."
 msgstr "প্ল্যাটফর্মটি ডোমেন অর্ডারটি নিশ্চিত করেনি। আবার চেষ্টা করতে এই অর্ডারটি আবার Processing-এ সেট করুন।"
 
-#: includes/class-domain-product.php:519
+#: includes/class-domain-product.php:530
 msgid "The domain was NOT registered: no Zinn® API key is configured. Add one, then set this order back to Processing."
 msgstr "ডোমেনটি নিবন্ধিত হয়নি: কোনো Zinn® API কী কনফিগার করা নেই। একটি যোগ করুন, তারপর এই অর্ডারটি আবার Processing-এ সেট করুন।"
 
 #. translators: 1: domain name, 2: platform order id.
-#: includes/class-domain-product.php:530
+#: includes/class-domain-product.php:541
 #, php-format
 msgid "Domain %1$s registered on Zinn® (order %2$s), paid from your credit at wholesale."
 msgstr "Zinn®-এ ডোমেন %1$s নিবন্ধিত হয়েছে (অর্ডার %2$s), পাইকারি মূল্যে আপনার ব্যালেন্স থেকে পরিশোধ করা হয়েছে।"
 
 #. translators: 1: domain name, 2: the reason.
-#: includes/class-domain-product.php:534
+#: includes/class-domain-product.php:545
 #, php-format
 msgid "Domain %1$s is ON HOLD and was not registered. %2$s"
 msgstr "ডোমেন %1$s স্থগিত রয়েছে এবং নিবন্ধিত হয়নি। %2$s"
@@ -265,21 +265,29 @@ msgstr "উপলব্ধ — প্রথম বছরের জন্য %1$s
 msgid "Register it"
 msgstr "এটি নিবন্ধন করুন"
 
-#: includes/class-free-domain.php:185
+#: includes/class-free-domain.php:276
 msgid "Price"
 msgstr "মূল্য"
 
-#: includes/class-free-domain.php:186
+#: includes/class-free-domain.php:277
 msgid "Free with your annual hosting plan"
 msgstr "আপনার বার্ষিক হোস্টিং প্ল্যানের সাথে বিনামূল্যে"
 
-#: includes/class-free-domain.php:263
+#: includes/class-free-domain.php:398
 msgid "Free domain with annual orders"
 msgstr "বার্ষিক অর্ডারের সাথে বিনামূল্যে ডোমেন"
 
-#: includes/class-free-domain.php:264
+#: includes/class-free-domain.php:399
 msgid "When this product is billed annually, the client's first domain in the same order is free to them, once per client. You pay for the name from your Zinn® credit at your wholesale domain price."
 msgstr "যখন এই পণ্য বার্ষিক বিল করা হয়, একই অর্ডারে ক্লায়েন্টের প্রথম ডোমেন তাদের জন্য বিনামূল্যে দেওয়া হয়, প্রতি ক্লায়েন্টে একবার। আপনি আপনার পাইকারি ডোমেন মূল্যে আপনার Zinn® ব্যালেন্স থেকে নামের জন্য অর্থ প্রদান করবেন।"
+
+#: includes/class-free-domain.php:405
+msgid "Free domain endings"
+msgstr "বিনামূল্যে ডোমেন সমাপ্তি"
+
+#: includes/class-free-domain.php:407
+msgid "The endings the free domain covers, separated by commas (for example .com,.net). Premium names are never free. Left empty, the free domain covers .com, .net and .org."
+msgstr "বিনামূল্যের ডোমেন যে সমাপ্তিগুলি অন্তর্ভুক্ত করে, কমা দ্বারা পৃথক করা (উদাহরণস্বরূপ .com,.net)। প্রিমিয়াম নামগুলি কখনই বিনামূল্যে নয়। ফাঁকা রাখা হলে, বিনামূল্যের ডোমেন .com, .net এবং .org অন্তর্ভুক্ত করে।"
 
 #: includes/class-my-hosting.php:120
 msgid "My hosting"
@@ -450,6 +458,164 @@ msgstr "এই অ্যাকাউন্টটি এখনও কোনো �
 #: includes/class-panel-link.php:121
 msgid "The hosting platform did not return a sign-in link."
 msgstr "হোস্টিং প্ল্যাটফর্ম কোনো সাইন-ইন লিঙ্ক পাঠায়নি।"
+
+#: includes/class-region-move.php:102
+msgid "No region was chosen, so nothing was moved."
+msgstr "কোনো অঞ্চল নির্বাচন করা হয়নি, তাই কিছুই স্থানান্তরিত হয়নি।"
+
+#. translators: %s: region code, e.g. eu-de.
+#: includes/class-region-move.php:104
+#, php-format
+msgid "The site already runs in %s."
+msgstr "সাইটটি ইতিমধ্যে %s এ চলে।"
+
+#: includes/class-region-move.php:110
+msgid "This kind of site runs where the platform places it and cannot choose a region."
+msgstr "এই ধরণের সাইট প্ল্যাটফর্ম যেখানে স্থাপন করে সেখানেই চলে এবং অঞ্চল নির্বাচন করতে পারে না।"
+
+#: includes/class-region-move.php:111
+msgid "A move of this site is already running; wait for it to finish."
+msgstr "এই সাইটটি স্থানান্তরের কাজ ইতিমধ্যে চলছে; এটি শেষ হওয়া পর্যন্ত অপেক্ষা করুন।"
+
+#: includes/class-region-move.php:112
+msgid "Region moves are not offered on this account yet."
+msgstr "এই অ্যাকাউন্টে এখনও অঞ্চল স্থানান্তর উপলব্ধ নয়।"
+
+#. translators: %s: the platform's reason code.
+#: includes/class-region-move.php:118
+#, php-format
+msgid "A move cannot start now (%s)."
+msgstr "এখন স্থানান্তর শুরু করা যাবে না (%s)।"
+
+#. translators: 1: region code asked for, 2: comma-separated region codes that can take the site.
+#: includes/class-region-move.php:128
+#, php-format
+msgid "%1$s cannot take this site now. It can move to: %2$s."
+msgstr "%1$s এখন এই সাইটটি নিতে পারছে না। এটি এখানে স্থানান্তরিত হতে পারে: %2$s।"
+
+#: includes/class-region-move.php:130
+msgid "no region at the moment"
+msgstr "এই মুহূর্তে কোনো অঞ্চল নেই"
+
+#. translators: 1: region code the site runs in now, 2: region code it moves to.
+#: includes/class-region-move.php:136
+#, php-format
+msgid "Moving the site from %1$s to %2$s"
+msgstr "%1$s থেকে %2$s-এ সাইট সরানো হচ্ছে"
+
+#: includes/class-region-move.php:137
+msgid "its current region"
+msgstr "এর বর্তমান অঞ্চল"
+
+#. translators: %s: "Moving the site from eu-de to us-east"
+#: includes/class-region-move.php:142
+#, php-format
+msgid "%s is free (the first move of this site in 12 months)."
+msgstr "%s বিনামূল্যে (১২ মাসের মধ্যে এই সাইটের প্রথম স্থানান্তর)।"
+
+#. translators: 1: "Moving the site from eu-de to us-east", 2: what it costs, e.g. "adds 5.00 USD to your Zinn® statement".
+#: includes/class-region-move.php:150
+#, php-format
+msgid "%1$s %2$s (your client is not charged)."
+msgstr "%1$s %2$s (আপনার ক্লায়েন্টকে চার্জ করা হবে না)।"
+
+#. translators: %s: "Moving the site … (your client is not charged)."
+#: includes/class-region-move.php:156
+#, php-format
+msgid "%s Nothing was moved: tick \"Accept the charge\", then save again."
+msgstr "%s কিছুই সরানো হয়নি: \"চার্জ গ্রহণ করুন\" চিহ্নিত করুন, তারপর আবার সংরক্ষণ করুন।"
+
+#. translators: %s: amount with currency, e.g. "5.00 USD".
+#: includes/class-region-move.php:207
+#, php-format
+msgid "adds %s to your Zinn® statement"
+msgstr "আপনার Zinn® বিবৃতিতে %s যোগ করে"
+
+#: includes/class-region-move.php:209
+msgid "adds the region move fee to your Zinn® statement"
+msgstr "আপনার Zinn® স্টেটমেন্টে অঞ্চল স্থানান্তরের ফি যোগ করে"
+
+#: includes/class-region-move.php:243
+msgid "The hosting platform did not answer."
+msgstr "হোস্টিং প্ল্যাটফর্মটি কোনো উত্তর দেয়নি।"
+
+#. translators: 1: the site's domain, 2: region code it now runs in.
+#: includes/class-region-move.php:289
+#, php-format
+msgid "Zinn® reports the hosting site %1$s has moved to %2$s."
+msgstr "Zinn® জানাচ্ছে যে হোস্টিং সাইট %1$s %2$s-এ স্থানান্তরিত হয়েছে।"
+
+#. translators: 1: the site's domain, 2: region code it now runs in, 3: region code it ran in before.
+#: includes/class-region-move.php:292
+#, php-format
+msgid "Zinn® reports the hosting site %1$s has moved to %2$s (it was in %3$s)."
+msgstr "Zinn® রিপোর্ট করেছে যে হোস্টিং সাইট %1$s স্থানান্তরিত হয়েছে %2$s-এ (এটি %3$s-এ ছিল)।"
+
+#: includes/class-region-move.php:325
+msgid "Where new sites for this product are placed. Any region when blank. Not used on Footprint-Free, which has no region choice."
+msgstr "এই পণ্যের নতুন সাইটগুলি যেখানে রাখা হয়। ফাঁকা থাকলে যেকোনো অঞ্চল। Footprint-Free-এ ব্যবহৃত হয় না, যাতে কোনো অঞ্চলের পছন্দ নেই।"
+
+#: includes/class-region-move.php:331
+msgid "Zinn® region (code)"
+msgstr "Zinn® অঞ্চল (কোড)"
+
+#: includes/class-region-move.php:340
+msgid "Zinn® region"
+msgstr "Zinn® অঞ্চল"
+
+#: includes/class-region-move.php:343
+msgid "Any region"
+msgstr "যেকোনো অঞ্চল"
+
+#: includes/class-region-move.php:350
+msgid "Allow paid region moves"
+msgstr "অর্থপ্রদত্ত অঞ্চল স্থানান্তর মঞ্জুর করুন"
+
+#: includes/class-region-move.php:351
+msgid "The first move of a site in 12 months is free. After that a move adds the region move fee to your Zinn® statement (your client is not charged). Ticked, a paid move from the order screen starts without ticking \"Accept the charge\" each time."
+msgstr "১২ মাসের মধ্যে একটি সাইটের প্রথম স্থানান্তর বিনামূল্যে। এর পরে একটি স্থানান্তর আপনার Zinn® স্টেটমেন্টে অঞ্চল স্থানান্তর ফি যোগ করে (আপনার ক্লায়েন্টকে চার্জ করা হয় না)। টিক দেওয়া থাকলে, অর্ডার স্ক্রীন থেকে একটি অর্থপ্রদত্ত স্থানান্তর প্রতিবার \"চার্জ গ্রহণ করুন\" টিক না দিয়েই শুরু হয়।"
+
+#: includes/class-region-move.php:385
+msgid "Region"
+msgstr "অঞ্চল"
+
+#: includes/class-region-move.php:397
+msgid "Move to"
+msgstr "এখানে সরান"
+
+#: includes/class-region-move.php:399
+msgid "Keep the current region"
+msgstr "বর্তমান অঞ্চলটি রাখুন"
+
+#: includes/class-region-move.php:405
+msgid "The next move of this site is free (the first in 12 months)."
+msgstr "এই সাইটের পরবর্তী স্থানান্তর বিনামূল্যে (১২ মাসের মধ্যে প্রথমটি)।"
+
+#. translators: %s: what it costs, e.g. "adds 5.00 USD to your Zinn® statement".
+#: includes/class-region-move.php:408
+#, php-format
+msgid "A move %s (your client is not charged)."
+msgstr "স্থানান্তর %s (আপনার ক্লায়েন্টকে চার্জ করা হবে না)।"
+
+#: includes/class-region-move.php:410
+msgid "Accept the charge"
+msgstr "চার্জ গ্রহণ করুন"
+
+#: includes/class-region-move.php:412
+msgid "The move starts when you update the order."
+msgstr "আপনি অর্ডারটি আপডেট করলে স্থানান্তর শুরু হবে।"
+
+#. translators: %s: "Moving the site from eu-de to us-east is free …"
+#: includes/class-region-move.php:467
+#, php-format
+msgid "Zinn® region move started. %s"
+msgstr "Zinn® অঞ্চল স্থানান্তর শুরু হয়েছে। %s"
+
+#. translators: %s: why the move did not start.
+#: includes/class-region-move.php:469
+#, php-format
+msgid "Zinn® region move not started. %s"
+msgstr "Zinn® অঞ্চল স্থানান্তর শুরু হয়নি। %s"
 
 #: includes/class-settings.php:187
 #: includes/mcp/class-abilities.php:59
@@ -709,13 +875,13 @@ msgid "Connected. Your reseller programme is %s, and this key has every permissi
 msgstr "সংযুক্ত হয়েছে। আপনার রিসেলার প্রোগ্রাম হলো %s, এবং এই কীতে প্লাগইন ব্যবহার করে এমন প্রতিটি অনুমতি রয়েছে।"
 
 #. translators: 1: the site's domain, 2: its new status, e.g. "Suspended".
-#: includes/class-webhook-endpoint.php:211
+#: includes/class-webhook-endpoint.php:220
 #, php-format
 msgid "Zinn® reports the hosting site %1$s is now: %2$s."
 msgstr "Zinn® রিপোর্ট করে যে হোস্টিং সাইট %1$s এখন: %2$s।"
 
 #. translators: 1: the site's domain, 2: its new status, 3: its status before, e.g. "Active".
-#: includes/class-webhook-endpoint.php:215
+#: includes/class-webhook-endpoint.php:224
 #, php-format
 msgid "Zinn® reports the hosting site %1$s is now: %2$s (it was: %3$s)."
 msgstr "Zinn® রিপোর্ট করে যে হোস্টিং সাইট %1$s এখন: %2$s (এটি ছিল: %3$s)।"
@@ -784,77 +950,77 @@ msgstr "হোস্টিং প্ল্যাটফর্মটি গ্র�
 msgid "The hosting platform did not return a site."
 msgstr "হোস্টিং প্ল্যাটফর্ম কোনো সাইট ফেরত দেয়নি।"
 
-#: includes/class-woocommerce-provisioning.php:440
+#: includes/class-woocommerce-provisioning.php:448
 msgid "This hosting product has no Zinn® package, so nothing was provisioned and no client account was created. Choose a package in the product's Inventory tab, then set the order back to Processing."
 msgstr "এই হোস্টিং পণ্যের কোনো Zinn® প্যাকেজ নেই, তাই কিছুই প্রস্তুত করা হয়নি এবং কোনো গ্রাহক অ্যাকাউন্ট তৈরি করা হয়নি। পণ্যের ইনভেন্টরি ট্যাবে একটি প্যাকেজ বেছে নিন, তারপর অর্ডারটি প্রক্রিয়াকরণ করা হচ্ছে-এ ফিরিয়ে দিন।"
 
-#: includes/class-woocommerce-provisioning.php:492
+#: includes/class-woocommerce-provisioning.php:500
 msgid "The hosting platform did not return a client account."
 msgstr "হোস্টিং প্ল্যাটফর্ম কোনো ক্লায়েন্ট অ্যাকাউন্ট প্রদান করেনি।"
 
 #. translators: %s: the reason provisioning failed.
-#: includes/class-woocommerce-provisioning.php:601
+#: includes/class-woocommerce-provisioning.php:609
 #, php-format
 msgid "Zinn® hosting was NOT provisioned: %s"
 msgstr "Zinn® হোস্টিং ব্যবস্থা করা যায়নি: %s"
 
-#: includes/class-woocommerce-provisioning.php:617
+#: includes/class-woocommerce-provisioning.php:625
 msgid "Zinn® product line"
 msgstr "Zinn® পণ্য লাইন"
 
-#: includes/class-woocommerce-provisioning.php:618
+#: includes/class-woocommerce-provisioning.php:626
 msgid "The Zinn® product line to provision when this product is bought. Leave blank to use the default from the plugin settings."
 msgstr "এই পণ্যটি কেনা হলে যে Zinn® পণ্য লাইনটি প্রস্তুত করা হবে। প্লাগইন সেটিংসের পূর্বনির্ধারিত মান ব্যবহার করতে এটি খালি রাখুন।"
 
-#: includes/class-woocommerce-provisioning.php:630
+#: includes/class-woocommerce-provisioning.php:638
 msgid "Zinn® stack"
 msgstr "Zinn® স্ট্যাক"
 
-#: includes/class-woocommerce-provisioning.php:631
+#: includes/class-woocommerce-provisioning.php:639
 msgid "What the site is built on. WordPress unless you choose otherwise."
 msgstr "সাইটটি যা দিয়ে তৈরি। আপনি অন্য কিছু বেছে না নিলে WordPress।"
 
-#: includes/class-woocommerce-provisioning.php:638
+#: includes/class-woocommerce-provisioning.php:646
 msgid "Required for hosting: the package your client is put on. It sets their allowances and the line on your wholesale statement. An order for a product with no package is not provisioned."
 msgstr "হোস্টিংয়ের জন্য প্রয়োজনীয়: আপনার ক্লায়েন্টকে যে প্যাকেজে অন্তর্ভুক্ত করা হয়েছে। এটি তাদের বরাদ্দ এবং আপনার পাইকারি বিবরণীর লাইনটি নির্ধারণ করে। প্যাকেজবিহীন কোনো পণ্যের অর্ডার প্রস্তুত করা হয় না।"
 
-#: includes/class-woocommerce-provisioning.php:645
+#: includes/class-woocommerce-provisioning.php:653
 msgid "Zinn® package (plan code)"
 msgstr "Zinn® প্যাকেজ (প্ল্যান কোড)"
 
-#: includes/class-woocommerce-provisioning.php:654
+#: includes/class-woocommerce-provisioning.php:662
 msgid "Zinn® package"
 msgstr "Zinn® প্যাকেজ"
 
-#: includes/class-woocommerce-provisioning.php:657
+#: includes/class-woocommerce-provisioning.php:665
 msgid "Choose a package"
 msgstr "একটি প্যাকেজ নির্বাচন করুন"
 
-#: includes/class-woocommerce-provisioning.php:665
+#: includes/class-woocommerce-provisioning.php:673
 msgid "Zinn® billing interval"
 msgstr "Zinn® বিলিং ব্যবধান"
 
-#: includes/class-woocommerce-provisioning.php:666
+#: includes/class-woocommerce-provisioning.php:674
 msgid "How often the client's line appears on your wholesale statement."
 msgstr "আপনার পাইকারি বিবৃতিতে ক্লায়েন্টের লাইনটি কত ঘন ঘন প্রদর্শিত হয়।"
 
-#: includes/class-woocommerce-provisioning.php:669
+#: includes/class-woocommerce-provisioning.php:677
 msgid "Monthly"
 msgstr "মাসিক"
 
-#: includes/class-woocommerce-provisioning.php:670
+#: includes/class-woocommerce-provisioning.php:678
 msgid "Annual"
 msgstr "বার্ষিক"
 
-#: includes/class-woocommerce-provisioning.php:735
+#: includes/class-woocommerce-provisioning.php:746
 msgid "Zinn® hosting"
 msgstr "Zinn® হোস্টিং"
 
-#: includes/class-woocommerce-provisioning.php:759
+#: includes/class-woocommerce-provisioning.php:770
 msgid "Service id"
 msgstr "পরিষেবা আইডি"
 
-#: includes/class-woocommerce-provisioning.php:767
+#: includes/class-woocommerce-provisioning.php:782
 msgid "Nothing provisioned for this order."
 msgstr "এই অর্ডারের জন্য কিছুই সংস্থান করা হয়নি।"
 

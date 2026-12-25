@@ -7,7 +7,7 @@ Tags: hosting, reseller, domains, woocommerce, api
 Requires at least: 6.6
 Tested up to: 7.2
 Requires PHP: 8.2
-Stable tag: 1.7.61
+Stable tag: 1.7.63
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -56,6 +56,8 @@ Sell hosting as an ordinary WooCommerce product, take the money through your own
 * Set the Zinn® product line on the product's **Inventory** tab, or set one default for the whole shop in the plugin settings.
 * On the same tab choose the **package** (one of your plans: it sets the client's allowances and the line on your wholesale statement), the **stack** (WordPress unless you choose otherwise) and the **billing interval**. A product with no package is not provisioned, and the order note says why.
 * **Free domain with annual orders** (same tab, your choice per product): when the product is billed annually, the client's first domain bought through your domain product in the same order costs them nothing, once per client per product. You pay for the name from your Zinn® credit at your wholesale domain price. Leave it off and the domain is sold at its normal price. Guest checkouts get no free domain, as there is no account to record it against.
+* **Region** (same tab): where new sites for the product are placed (a city such as `eu-de`, from the regions that can take a site today; blank = any region; not used on Footprint-Free, which has no region choice). A city with no room is refused at order, naming those that can.
+* **Move a site to another region** from the order screen: the Zinn® hosting panel shows each site's region and a **Move to** choice with the charge stated first. The first move of a site in 12 months is free; after that the region move fee is added to your Zinn® statement (your client is not charged), and a paid move starts only when you tick **Accept the charge** (or the product's **Allow paid region moves** is on). Update the order to start it; the order note says what happened, and a webhook note follows when the move completes.
 * The customer's chosen hostname is read from the order item's `zinn_domain` meta — set it from your own domain field, or from the domain search above.
 * A returning customer's second order lands under the **same** client account, not a second one.
 * Every call is idempotent, so a gateway retry or an order moved from Processing to Completed can never provision twice.
@@ -121,9 +123,14 @@ for the Zinn® reseller API and requires a reseller account.
   name and e-mail go to `/v1/orgs` so their hosting account can be created, the product's
   package goes to `/v1/reseller/clients/<client-id>/plan` (the package list on the product screen
   is read from `/v1/reseller/prices`), and the domain name and stack then
-  go to `/v1/sites` so the site itself can be provisioned. This is a
+  go to `/v1/sites` (with the product's region, when it names one) so the site itself can be
+  provisioned. This is a
   transfer of your customer's personal data to Zinn Digital® as a processor, and you should
   reflect it in your own privacy policy.
+* **Region moves (only when a shop manager chooses one on the order screen).** The order panel
+  reads `/v1/sites/<site-id>/region-move` (the site's region, the cities that can take it and the
+  fee) and the product screen reads `/v1/catalog/app/regions`; a chosen move sends the region
+  code to `/v1/sites/<site-id>/region-move`. Only the site identifier and the region are sent.
 * **Domain registration (only when you mark a product as the domain product, and an order for a
   domain is paid).** The domain name, the registration period and the customer's billing contact
   (name, company, e-mail, phone and postal address, as the registrant the registry requires) go to
@@ -230,6 +237,12 @@ Yes. Settings are per site, and uninstalling clears them on every site in the ne
 3. A WooCommerce order: the Zinn® hosting panel shows what provisioning did, or why it did not.
 
 == Changelog ==
+
+= 1.7.63 =
+* Region: a hosting product can name the region its sites are placed in, and a shop manager can move a site to another region from the order screen, with the charge stated first (the first move in 12 months is free; a paid move needs your tick). A completed move is noted on the order from the webhook.
+
+= 1.7.62 =
+* Free domain with annual orders: only the endings you list on the product are free (empty covers .com, .net and .org), premium names are never free, and the free name is counted when the order is placed, so two unpaid orders cannot each take one. A cancelled order gives it back.
 
 = 1.7.61 =
 * Free domain with annual orders: a per-product switch that gives the client their first domain free on an annual hosting order; you pay for it at your wholesale domain price.

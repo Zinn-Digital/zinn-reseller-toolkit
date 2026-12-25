@@ -8,9 +8,12 @@
  * reseller's client by itself.
  *
  * A hosting product carries the switch "Free domain with annual orders". When it is on and
- * the product is billed annually, the client's first domain bought in the same order is
+ * the product is billed annually, the client's first eligible domain in the same order is
  * priced at 0 in the shop: one name per such product, once per customer per product (the
- * "already used" record is the customer's user meta, written when the order is paid). The
+ * "already used" record is the customer's user meta, written when the order is PLACED, so
+ * two unpaid orders cannot each take one; a cancelled order gives it back). Eligible = not
+ * premium (the API's `is_premium`; unknown counts as premium) and its ending is in the
+ * product's "Free domain endings" (empty = .com, .net, .org), like WHMCS's `freedomaintlds`. The
  * name is still registered from the reseller's Zinn® credit at wholesale on payment
  * (Domain_Product::register_paid), so the reseller pays for it and the client does not.
  * When the switch is off the domain is sold at its normal price.
@@ -43,6 +46,17 @@ class Free_Domain {
 	public const USED_META = '_zinn_reseller_free_domain_used';
 
 	/**
+	 * Product meta: the endings the free domain covers (".com,.net"), like WHMCS's
+	 * `freedomaintlds`. Left empty, the product covers DEFAULT_TLDS.
+	 */
+	public const TLDS_META = '_zinn_reseller_free_domain_tlds';
+
+	/**
+	 * The endings a product covers when its list is empty (and every product from 1.7.61).
+	 */
+	public const DEFAULT_TLDS = '.com,.net,.org';
+
+	/**
 	 * Cart line key: the hosting product id a free domain line is included with.
 	 */
 	public const CART_FLAG = 'zinn_free_domain_for';
@@ -64,8 +78,14 @@ class Free_Domain {
 		add_action( 'woocommerce_before_calculate_totals', array( __CLASS__, 'apply' ), 20 );
 		add_filter( 'woocommerce_get_item_data', array( __CLASS__, 'item_data' ), 20, 2 );
 		add_action( 'woocommerce_checkout_create_order_line_item', array( __CLASS__, 'order_item' ), 20, 3 );
+		// ⛔ Review finding: recorded when the order is PLACED (classic + block checkout), not
+		// when it is paid, so a second unpaid order cannot take a second free name.
+		// Processing/completed stay as a back-stop for orders made by other routes.
+		add_action( 'woocommerce_checkout_order_created', array( __CLASS__, 'record_used' ), 30, 1 );
+		add_action( 'woocommerce_store_api_checkout_order_processed', array( __CLASS__, 'record_used' ), 30, 1 );
 		add_action( 'woocommerce_order_status_processing', array( __CLASS__, 'record_used' ), 30, 1 );
 		add_action( 'woocommerce_order_status_completed', array( __CLASS__, 'record_used' ), 30, 1 );
+		add_action( 'woocommerce_order_status_cancelled', array( __CLASS__, 'release_used' ), 30, 1 );
 	}
 
 	/**
@@ -99,19 +119,86 @@ class Free_Domain {
 		$domains = array();
 		foreach ( $lines as $line ) {
 			if ( 'domain' === $line['kind'] ) {
-				$domains[] = $line['key'];
-			} elseif ( 'hosting' === $line['kind'] && $line['includes'] && ! in_array( $line['product_id'], $used, true ) && ! in_array( $line['product_id'], $grants, true ) ) {
-				$grants[] = $line['product_id'];
+				$domains[] = $line;
+			} elseif ( 'hosting' === $line['kind'] && $line['includes'] && ! in_array( $line['product_id'], $used, true ) && ! isset( $grants[ $line['product_id'] ] ) ) {
+				$grants[ $line['product_id'] ] = isset( $line['tlds'] ) && is_array( $line['tlds'] ) ? $line['tlds'] : array();
 			}
 		}
 		$free = array();
-		foreach ( $grants as $i => $product_id ) {
-			if ( ! isset( $domains[ $i ] ) ) {
-				break;
+		foreach ( $grants as $product_id => $tlds ) {
+			foreach ( $domains as $domain ) {
+				if ( isset( $free[ $domain['key'] ] ) ) {
+					continue;
+				}
+				$premium = array_key_exists( 'premium', $domain ) ? $domain['premium'] : null;
+				// Unknown premium status counts as premium: fail closed, the reseller pays.
+				if ( self::name_eligible( (string) ( $domain['fqdn'] ?? '' ), false !== $premium, $tlds ) ) {
+					$free[ $domain['key'] ] = (int) $product_id;
+					break;
+				}
 			}
-			$free[ $domains[ $i ] ] = $product_id;
 		}
 		return $free;
+	}
+
+	/**
+	 * Whether a name may be the free one: never premium, and its ending is in the list.
+	 *
+	 * ⛔ Review finding (P7-233): with no filter a client could take a premium name, or an
+	 * expensive ending, free while the reseller paid for it. WHMCS frees only the product's
+	 * `freedomaintlds`; this is the same rule. An empty list frees nothing.
+	 *
+	 * @param string            $fqdn    The name (any case).
+	 * @param bool              $premium True when the API quoted it as premium (or did not say).
+	 * @param array<int,string> $tlds    The product's free endings, from parse_tlds().
+	 * @return bool
+	 */
+	public static function name_eligible( string $fqdn, bool $premium, array $tlds ): bool {
+		$fqdn = strtolower( trim( $fqdn ) );
+		if ( $premium || '' === $fqdn ) {
+			return false;
+		}
+		foreach ( $tlds as $tld ) {
+			$label = substr( $fqdn, 0, -strlen( $tld ) );
+			if ( '' !== $tld && str_ends_with( $fqdn, $tld ) && '' !== $label && false === strpos( $label, '.' ) ) {
+				return true;
+			}
+		}
+		return false;
+	}
+
+	/**
+	 * A stored ending list (".com, NET,.co.uk") as lower-case, dotted, unique endings.
+	 *
+	 * @param string $raw As typed by the reseller.
+	 * @return array<int,string>
+	 */
+	public static function parse_tlds( string $raw ): array {
+		$out = array();
+		foreach ( explode( ',', strtolower( $raw ) ) as $tld ) {
+			$tld = trim( $tld );
+			$tld = ltrim( $tld, '.' );
+			if ( '' === $tld || ! preg_match( '/^[a-z0-9-]+(\.[a-z0-9-]+)*$/', $tld ) ) {
+				continue;
+			}
+			$out[ '.' . $tld ] = true;
+		}
+		return array_keys( $out );
+	}
+
+	/**
+	 * The free endings a product carries.
+	 *
+	 * @param int $product_id The product.
+	 * @return array<int,string>
+	 */
+	public static function product_tlds( int $product_id ): array {
+		if ( $product_id <= 0 ) {
+			return array();
+		}
+		$raw = trim( (string) get_post_meta( $product_id, self::TLDS_META, true ) );
+		// A product saved before 1.7.62, or left empty, covers the default endings.
+		return self::parse_tlds( '' === $raw ? self::DEFAULT_TLDS : $raw );
 	}
 
 	/**
@@ -148,13 +235,17 @@ class Free_Domain {
 					'kind'       => 'domain',
 					'product_id' => $product_id,
 					'includes'   => false,
+					'fqdn'       => (string) $line[ Domain_Product::FIELD ],
+					'premium'    => 'no' === ( $line[ Domain_Product::CART_PREMIUM ] ?? '' ) ? false : true,
 				);
 			} else {
-				$lines[] = array(
+				$includes = self::product_includes( $product_id );
+				$lines[]  = array(
 					'key'        => (string) $key,
 					'kind'       => 'hosting',
 					'product_id' => $product_id,
-					'includes'   => self::product_includes( $product_id ),
+					'includes'   => $includes,
+					'tlds'       => $includes ? self::product_tlds( $product_id ) : array(),
 				);
 			}
 		}
@@ -217,19 +308,33 @@ class Free_Domain {
 	}
 
 	/**
-	 * On payment: record each product this order took a free domain on, so it is used once.
+	 * The used list after giving back the products a cancelled order had taken.
 	 *
-	 * @param int $order_id The order.
-	 * @return void
+	 * @param array<int,int> $used     Already used.
+	 * @param array<int,int> $products Taken by the cancelled order.
+	 * @return array<int,int>
 	 */
-	public static function record_used( int $order_id ): void {
-		$order = function_exists( 'wc_get_order' ) ? wc_get_order( $order_id ) : null;
+	public static function without_used( array $used, array $products ): array {
+		$products = array_map( 'intval', $products );
+		return array_values( array_filter( array_map( 'intval', $used ), static fn( $id ) => ! in_array( $id, $products, true ) ) );
+	}
+
+	/**
+	 * The customer and the products an order took a free domain on.
+	 *
+	 * @param int|object $order The order or its id (the block checkout passes the object).
+	 * @return array{0:int,1:array<int,int>}|null
+	 */
+	private static function taken( $order ): ?array {
+		if ( ! is_object( $order ) ) {
+			$order = function_exists( 'wc_get_order' ) ? wc_get_order( (int) $order ) : null;
+		}
 		if ( ! is_object( $order ) || ! method_exists( $order, 'get_items' ) ) {
-			return;
+			return null;
 		}
 		$user = (int) $order->get_customer_id();
 		if ( $user <= 0 ) {
-			return;
+			return null;
 		}
 		$taken = array();
 		foreach ( $order->get_items() as $item ) {
@@ -238,13 +343,43 @@ class Free_Domain {
 				$taken[] = $product_id;
 			}
 		}
-		if ( array() === $taken ) {
+		return array() === $taken ? null : array( $user, $taken );
+	}
+
+	/**
+	 * When the order is placed (and again on payment): record each product it took a free
+	 * domain on, so a second order, paid or not, cannot take another.
+	 *
+	 * @param int|object $order The order or its id.
+	 * @return void
+	 */
+	public static function record_used( $order ): void {
+		$taken = self::taken( $order );
+		if ( null === $taken ) {
 			return;
 		}
-		$used   = self::used( $user );
-		$merged = self::merge_used( $used, $taken );
+		$used   = self::used( $taken[0] );
+		$merged = self::merge_used( $used, $taken[1] );
 		if ( $merged !== $used ) {
-			update_user_meta( $user, self::USED_META, $merged );
+			update_user_meta( $taken[0], self::USED_META, $merged );
+		}
+	}
+
+	/**
+	 * A cancelled order gives its free domain back, so the client can order again.
+	 *
+	 * @param int|object $order The order or its id.
+	 * @return void
+	 */
+	public static function release_used( $order ): void {
+		$taken = self::taken( $order );
+		if ( null === $taken ) {
+			return;
+		}
+		$used = self::used( $taken[0] );
+		$left = self::without_used( $used, $taken[1] );
+		if ( $left !== $used ) {
+			update_user_meta( $taken[0], self::USED_META, $left );
 		}
 	}
 
@@ -264,6 +399,14 @@ class Free_Domain {
 				'description' => __( 'When this product is billed annually, the client\'s first domain in the same order is free to them, once per client. You pay for the name from your Zinn® credit at your wholesale domain price.', 'zinn-reseller' ),
 			)
 		);
+		woocommerce_wp_text_input(
+			array(
+				'id'          => self::TLDS_META,
+				'label'       => __( 'Free domain endings', 'zinn-reseller' ),
+				'desc_tip'    => true,
+				'description' => __( 'The endings the free domain covers, separated by commas (for example .com,.net). Premium names are never free. Left empty, the free domain covers .com, .net and .org.', 'zinn-reseller' ),
+			)
+		);
 	}
 
 	/**
@@ -275,5 +418,8 @@ class Free_Domain {
 	public static function save_product_field( int $product_id ): void {
 		// phpcs:ignore WordPress.Security.NonceVerification.Missing -- WooCommerce verified the product save nonce before this action.
 		update_post_meta( $product_id, self::META, isset( $_POST[ self::META ] ) ? 'yes' : 'no' );
+		// phpcs:ignore WordPress.Security.NonceVerification.Missing -- as above.
+		$raw = isset( $_POST[ self::TLDS_META ] ) ? sanitize_text_field( wp_unslash( (string) $_POST[ self::TLDS_META ] ) ) : '';
+		update_post_meta( $product_id, self::TLDS_META, implode( ',', self::parse_tlds( $raw ) ) );
 	}
 }

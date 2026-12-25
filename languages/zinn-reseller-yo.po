@@ -137,75 +137,75 @@ msgstr "Èyí nílò ètò olùtúntà sísanwó. Àkókò ìdánwò rẹ pẹ̀
 msgid "The hosting platform answered with status %d."
 msgstr "Pẹpẹ ìgbàlejò náà fèsì pẹ̀lú ipò %d."
 
-#: includes/class-domain-product.php:198
+#: includes/class-domain-product.php:204
 msgid "Zinn® domain product"
 msgstr "Ọja ààyè Zinn®"
 
-#: includes/class-domain-product.php:199
+#: includes/class-domain-product.php:205
 msgid "Sell the names visitors find with the [zinn_domain_search] box through this product. Each paid order registers the name from your Zinn® credit at your wholesale price."
 msgstr "Ta àwọn orúkọ tí àwọn àlejò rí pẹ̀lú àpótí [zinn_domain_search] nípasẹ̀ ọja yìí. Ìrànṣẹ́ kọ̀ọ̀kan tí a sanwó fún yóò forúkọsílẹ̀ orúkọ náà láti inú owó-ìfipamọ́ Zinn® rẹ ní iye osunwon rẹ."
 
-#: includes/class-domain-product.php:205
+#: includes/class-domain-product.php:211
 msgid "Domain mark-up (%)"
 msgstr "Àfikún owó ààyè (%)"
 
-#: includes/class-domain-product.php:207
+#: includes/class-domain-product.php:213
 msgid "Leave empty to charge this product's own price for every name. Set a percentage to charge the platform price for each extension plus that mark-up (shop currency must match)."
 msgstr "Fi silẹ ni ofo lati gba iye ti ọja yii fun orukọ kọọkan. Ṣeto ipin ogorun kan lati gba iye pẹpẹ fun afikun kọọkan pẹlu afikun iye yẹn (owo ile-itaja gbọdọ baamu)."
 
-#: includes/class-domain-product.php:292
+#: includes/class-domain-product.php:301
 msgid "Search for a domain name first, then choose \"Register it\"."
 msgstr "Kọ́kọ́ wá orúkọ ààyè kan, lẹ́yìn náà yan \"Forúkọ rẹ̀ sílẹ̀\"."
 
 #. translators: %s: domain name.
-#: includes/class-domain-product.php:298
+#: includes/class-domain-product.php:307
 #, php-format
 msgid "%s cannot be registered here right now. Search again, or contact us."
 msgstr "A ko le forúkọsilẹ %s si ibi ni akoko yii. Wa lẹẹkansi, tabi kan si wa."
 
-#: includes/class-domain-product.php:353
-#: includes/class-domain-product.php:384
+#: includes/class-domain-product.php:364
+#: includes/class-domain-product.php:395
 msgid "Domain name"
 msgstr "Orukọ ààyè"
 
-#: includes/class-domain-product.php:387
+#: includes/class-domain-product.php:398
 msgid "Domain order ID"
 msgstr "ID àṣẹ ààyè"
 
 #. translators: %s: what was on the order line.
-#: includes/class-domain-product.php:430
+#: includes/class-domain-product.php:441
 #, php-format
 msgid "\"%s\" is not a domain name we can register."
 msgstr "\"%s\" kii ṣe orukọ ààyè ti a le forukọsilẹ."
 
 #. translators: 1: amount needed, 2: amount available, 3: currency code.
-#: includes/class-domain-product.php:466
+#: includes/class-domain-product.php:477
 #, php-format
 msgid "Your Zinn® credit is short: this name needs %1$s %3$s and %2$s %3$s is available. Top up your credit, then set this order back to Processing to register it. Nothing was charged and the order was not refunded."
 msgstr "Kirediti Zinn® rẹ ko to: orukọ yii nilo %1$s %3$s ati %2$s %3$s lo wa. Ṣe afikun kirediti rẹ, lẹhinna da aṣẹ yii pada si N ṣiṣẹ lọwọ lati forukọsilẹ rẹ. A ko gba owo kankan ati pe a ko san owo aṣẹ naa pada."
 
 #. translators: %s: the reason the platform gave.
-#: includes/class-domain-product.php:476
+#: includes/class-domain-product.php:487
 #, php-format
 msgid "%s Fix this, then set this order back to Processing to try again. The order was not refunded."
 msgstr "%s Ṣe atunṣe eyi, lẹhinna da aṣẹ yii pada si N ṣe ilọsiwaju lati gbiyanju lẹẹkansi. A ko dapada owo aṣẹ naa."
 
-#: includes/class-domain-product.php:483
+#: includes/class-domain-product.php:494
 msgid "The platform did not confirm the domain order. Set this order back to Processing to try again."
 msgstr "Pẹpẹ naa ko ṣe idaniloju aṣẹ ààyè naa. Tuntun aṣẹ yii pada si N ṣiṣẹ lọwọ lati tun gbiyanju lẹẹkansi."
 
-#: includes/class-domain-product.php:519
+#: includes/class-domain-product.php:530
 msgid "The domain was NOT registered: no Zinn® API key is configured. Add one, then set this order back to Processing."
 msgstr "A kò forúkọ ààyè náà sílẹ̀: kò sí kọ́kọ́rọ́ API Zinn® kankan tí a ṣètò. Ṣe àfikún ọ̀kan, lẹ́yìn náà kí o dá àṣẹ yìí padà sí Processing."
 
 #. translators: 1: domain name, 2: platform order id.
-#: includes/class-domain-product.php:530
+#: includes/class-domain-product.php:541
 #, php-format
 msgid "Domain %1$s registered on Zinn® (order %2$s), paid from your credit at wholesale."
 msgstr "A forúkọ ààyè %1$s sílẹ̀ lórí Zinn® (àṣẹ %2$s), a san án láti inú ìwọ̀ntúnwọ̀nsì rẹ ní iye owó àrànmọ́jú."
 
 #. translators: 1: domain name, 2: the reason.
-#: includes/class-domain-product.php:534
+#: includes/class-domain-product.php:545
 #, php-format
 msgid "Domain %1$s is ON HOLD and was not registered. %2$s"
 msgstr "Ààyè %1$s WA LORI DÍDÚRÓ kò sì forúkọsílẹ̀. %2$s"
@@ -265,21 +265,29 @@ msgstr "Wà — %1$s %2$s fún ọdún àkọ́kọ́"
 msgid "Register it"
 msgstr "Forukọsilẹ rẹ"
 
-#: includes/class-free-domain.php:185
+#: includes/class-free-domain.php:276
 msgid "Price"
 msgstr "Iye"
 
-#: includes/class-free-domain.php:186
+#: includes/class-free-domain.php:277
 msgid "Free with your annual hosting plan"
 msgstr "Ọ̀fẹ́ pẹ̀lú ètò alejo ọdọọdún rẹ"
 
-#: includes/class-free-domain.php:263
+#: includes/class-free-domain.php:398
 msgid "Free domain with annual orders"
 msgstr "Ààyè ọ̀fẹ́ pẹ̀lú àwọn àṣẹ ọdọọdún"
 
-#: includes/class-free-domain.php:264
+#: includes/class-free-domain.php:399
 msgid "When this product is billed annually, the client's first domain in the same order is free to them, once per client. You pay for the name from your Zinn® credit at your wholesale domain price."
 msgstr "Nígbà tí a bá san owó ọja yìí lẹ́ẹ̀kan lọ́dún, ààyè àkọ́kọ́ ti oníbàárà nínú àṣẹ kan náà jẹ́ ọ̀fẹ́ fún wọn, lẹ́ẹ̀kan fún oníbàárà kọ̀ọ̀kan. Ẹ máa san owó orúkọ náà láti inú kírẹ́dìtì Zinn® yín ní iye ààyè ti àrọ̀wọ́bọ̀ yín."
+
+#: includes/class-free-domain.php:405
+msgid "Free domain endings"
+msgstr "Awọn opin ààyè ọfẹ"
+
+#: includes/class-free-domain.php:407
+msgid "The endings the free domain covers, separated by commas (for example .com,.net). Premium names are never free. Left empty, the free domain covers .com, .net and .org."
+msgstr "Àwọn ìparí tí ààyè ọ̀fẹ́ náà kárí, tí a fi àwọn kọ́mà pín sí yọ̀tọ̀ (fún àpẹẹrẹ .com,.net). Àwọn orúkọ olówó-iyebíye kò ní jẹ́ ọ̀fẹ́ láé. Tí a bá fi sílẹ̀ ní òfo, ààyè ọ̀fẹ́ náà yóò kárí .com, .net àti .org."
 
 #: includes/class-my-hosting.php:120
 msgid "My hosting"
@@ -449,6 +457,164 @@ msgstr "Akiifọwọsi yii ko ti sopọ mọ iṣẹ igbalejo kan sibẹsibẹ."
 #: includes/class-panel-link.php:121
 msgid "The hosting platform did not return a sign-in link."
 msgstr "Pẹpẹ ìgbàlejò náà kò da ọ̀nà ìsopọ̀ ìwọlé padà."
+
+#: includes/class-region-move.php:102
+msgid "No region was chosen, so nothing was moved."
+msgstr "A kò yan agbègbè kankan, nítorí náà a kò gbé ohunkóhun kúrò."
+
+#. translators: %s: region code, e.g. eu-de.
+#: includes/class-region-move.php:104
+#, php-format
+msgid "The site already runs in %s."
+msgstr "Ojú-òpó ti ń ṣiṣẹ́ ní %s tẹ́lẹ̀."
+
+#: includes/class-region-move.php:110
+msgid "This kind of site runs where the platform places it and cannot choose a region."
+msgstr "Irú ojú-òpó yìí máa ń ṣiṣẹ́ níbi tí pẹpẹ náà bá gbé e sí, kò sì lè yan agbègbè."
+
+#: includes/class-region-move.php:111
+msgid "A move of this site is already running; wait for it to finish."
+msgstr "Ìṣípò ojú-òpó yìí ti ń lọ lọ́wọ́; ẹ dúró kí ó parí."
+
+#: includes/class-region-move.php:112
+msgid "Region moves are not offered on this account yet."
+msgstr "A kò tíì pèsè ìṣílọ agbègbè lórí àkánsílẹ̀ yìí."
+
+#. translators: %s: the platform's reason code.
+#: includes/class-region-move.php:118
+#, php-format
+msgid "A move cannot start now (%s)."
+msgstr "Ìṣípò kò le bẹ̀rẹ̀ báyìí (%s)."
+
+#. translators: 1: region code asked for, 2: comma-separated region codes that can take the site.
+#: includes/class-region-move.php:128
+#, php-format
+msgid "%1$s cannot take this site now. It can move to: %2$s."
+msgstr "%1$s kò lè gba ojú-òpó yìí ní báyìí. Ó lè kó lọ sí: %2$s."
+
+#: includes/class-region-move.php:130
+msgid "no region at the moment"
+msgstr "kò sí agbègbè kankan ní àkókò yìí"
+
+#. translators: 1: region code the site runs in now, 2: region code it moves to.
+#: includes/class-region-move.php:136
+#, php-format
+msgid "Moving the site from %1$s to %2$s"
+msgstr "Ń gbé ojú-òpó náà kúrò ní %1$s sí %2$s"
+
+#: includes/class-region-move.php:137
+msgid "its current region"
+msgstr "agbègbè rẹ̀ lọ́wọ́lọ́wọ́"
+
+#. translators: %s: "Moving the site from eu-de to us-east"
+#: includes/class-region-move.php:142
+#, php-format
+msgid "%s is free (the first move of this site in 12 months)."
+msgstr "%s jẹ́ ọ̀fẹ́ (ìgbésẹ̀ àkọ́kọ́ ti ojú-òpó yìí láàárín oṣù 12)."
+
+#. translators: 1: "Moving the site from eu-de to us-east", 2: what it costs, e.g. "adds 5.00 USD to your Zinn® statement".
+#: includes/class-region-move.php:150
+#, php-format
+msgid "%1$s %2$s (your client is not charged)."
+msgstr "%1$s %2$s (a kì í gba owó lọ́wọ́ oníbàárà rẹ)."
+
+#. translators: %s: "Moving the site … (your client is not charged)."
+#: includes/class-region-move.php:156
+#, php-format
+msgid "%s Nothing was moved: tick \"Accept the charge\", then save again."
+msgstr "%s Kò sí ohun tí a gbé: yan \"Gba owó náà\", lẹ́yìn náà kí o tún fipamọ́."
+
+#. translators: %s: amount with currency, e.g. "5.00 USD".
+#: includes/class-region-move.php:207
+#, php-format
+msgid "adds %s to your Zinn® statement"
+msgstr "ṣe afikun %s si alaye Zinn® rẹ"
+
+#: includes/class-region-move.php:209
+msgid "adds the region move fee to your Zinn® statement"
+msgstr "Ṣe afikun owo gbigbe agbègbè si alaye iroyin Zinn® rẹ"
+
+#: includes/class-region-move.php:243
+msgid "The hosting platform did not answer."
+msgstr "Pẹpẹ alejo naa ko dahun."
+
+#. translators: 1: the site's domain, 2: region code it now runs in.
+#: includes/class-region-move.php:289
+#, php-format
+msgid "Zinn® reports the hosting site %1$s has moved to %2$s."
+msgstr "Zinn® ròyìn pé ojú-òpó alejo %1$s ti yípadà sí %2$s."
+
+#. translators: 1: the site's domain, 2: region code it now runs in, 3: region code it ran in before.
+#: includes/class-region-move.php:292
+#, php-format
+msgid "Zinn® reports the hosting site %1$s has moved to %2$s (it was in %3$s)."
+msgstr "Zinn® ròyìn pé ojú-òpó alejo %1$s ti lọ sí %2$s (ó ti wà ní %3$s)."
+
+#: includes/class-region-move.php:325
+msgid "Where new sites for this product are placed. Any region when blank. Not used on Footprint-Free, which has no region choice."
+msgstr "Nibi ti a gbe àwọn ojúlé wẹ́ẹ̀bù tuntun fun ọja yii si. Agbègbè eyikeyi nigbati o ba jẹ ofifo. A ko lo lori Footprint-Free, eyiti ko ni aṣayan agbègbè."
+
+#: includes/class-region-move.php:331
+msgid "Zinn® region (code)"
+msgstr "Zinn® agbègbè (kóòdù)"
+
+#: includes/class-region-move.php:340
+msgid "Zinn® region"
+msgstr "Agbègbè Zinn®"
+
+#: includes/class-region-move.php:343
+msgid "Any region"
+msgstr "Agbègbè eyikeyi"
+
+#: includes/class-region-move.php:350
+msgid "Allow paid region moves"
+msgstr "Gba àwọn ìṣípò agbègbè ti a sanwó fún láàyè"
+
+#: includes/class-region-move.php:351
+msgid "The first move of a site in 12 months is free. After that a move adds the region move fee to your Zinn® statement (your client is not charged). Ticked, a paid move from the order screen starts without ticking \"Accept the charge\" each time."
+msgstr "Ìgbérìn àkọ́kọ́ ti ojú-òpó kan láàárín oṣù 12 jẹ́ ọ̀fẹ́. Lẹ́yìn náà, ìgbérìn kan máa fi owó ìgbérìn agbègbè kún àkọsílẹ̀ Zinn® rẹ (a kò ní gba owó lọ́wọ́ oníbàárà rẹ). Tí a bá tì í, ìgbérìn sísanwó láti ojú-ìbòjú àṣẹ yóò bẹ̀rẹ̀ láìtẹ \"Gba owó náà\" ní gbogbo ìgbà."
+
+#: includes/class-region-move.php:385
+msgid "Region"
+msgstr "Agbègbè"
+
+#: includes/class-region-move.php:397
+msgid "Move to"
+msgstr "Gbe lọ si"
+
+#: includes/class-region-move.php:399
+msgid "Keep the current region"
+msgstr "Tọ́jú agbègbè lọ́wọ́lọ́wọ́"
+
+#: includes/class-region-move.php:405
+msgid "The next move of this site is free (the first in 12 months)."
+msgstr "Ìgbérìn tókàn ti ojú-òpó yìí jẹ́ ọ̀fẹ́ (àkọ́kọ́ láàárín oṣù 12)."
+
+#. translators: %s: what it costs, e.g. "adds 5.00 USD to your Zinn® statement".
+#: includes/class-region-move.php:408
+#, php-format
+msgid "A move %s (your client is not charged)."
+msgstr "Gbigbe %s (a kò gba owó lọ́wọ́ oníbàárà rẹ)."
+
+#: includes/class-region-move.php:410
+msgid "Accept the charge"
+msgstr "Gba owó náà"
+
+#: includes/class-region-move.php:412
+msgid "The move starts when you update the order."
+msgstr "Ìgbéraga bẹ̀rẹ̀ nígbà tí ẹ bá ṣe àfikún sí àṣẹ náà."
+
+#. translators: %s: "Moving the site from eu-de to us-east is free …"
+#: includes/class-region-move.php:467
+#, php-format
+msgid "Zinn® region move started. %s"
+msgstr "Ìṣípò agbègbè Zinn® ti bẹ̀rẹ̀. %s"
+
+#. translators: %s: why the move did not start.
+#: includes/class-region-move.php:469
+#, php-format
+msgid "Zinn® region move not started. %s"
+msgstr "Ìṣípò agbègbè Zinn® kò bẹ̀rẹ̀. %s"
 
 #: includes/class-settings.php:187
 #: includes/mcp/class-abilities.php:59
@@ -706,13 +872,13 @@ msgid "Connected. Your reseller programme is %s, and this key has every permissi
 msgstr "Ti sopọ̀. Ètò olùtúntà rẹ ni %s, bẹ́ẹ̀ sì ni kókóró yìí ní gbogbo àwọn àṣẹ tí púlọ́ọ̀gì-inì náà ń lò."
 
 #. translators: 1: the site's domain, 2: its new status, e.g. "Suspended".
-#: includes/class-webhook-endpoint.php:211
+#: includes/class-webhook-endpoint.php:220
 #, php-format
 msgid "Zinn® reports the hosting site %1$s is now: %2$s."
 msgstr "Zinn® ń ròyìn pé ojú-òpó alejo %1$s jẹ́ nísinsìnyí: %2$s."
 
 #. translators: 1: the site's domain, 2: its new status, 3: its status before, e.g. "Active".
-#: includes/class-webhook-endpoint.php:215
+#: includes/class-webhook-endpoint.php:224
 #, php-format
 msgid "Zinn® reports the hosting site %1$s is now: %2$s (it was: %3$s)."
 msgstr "Zinn® ń ròyìn pé ojú-òpó alejo %1$s nísinsinyí ni: %2$s (ó jẹ́ tẹ́lẹ̀: %3$s)."
@@ -781,77 +947,77 @@ msgstr "Pẹpẹ igbalejo ko gbe alabara si ori package \"%s\", nitorinaa ko si 
 msgid "The hosting platform did not return a site."
 msgstr "Pẹpẹ igbalejo ko da aaye pada."
 
-#: includes/class-woocommerce-provisioning.php:440
+#: includes/class-woocommerce-provisioning.php:448
 msgid "This hosting product has no Zinn® package, so nothing was provisioned and no client account was created. Choose a package in the product's Inventory tab, then set the order back to Processing."
 msgstr "Ọja alejo gbigba yii ko ni package Zinn®, nitorinaa ko si ohun ti a pese ati pe ko si akọọlẹ alabara ti a ṣẹda. Yan package kan ninu taabu Oja ti ọja naa, lẹhinna da aṣẹ naa pada si Ṣiṣe lọwọ."
 
-#: includes/class-woocommerce-provisioning.php:492
+#: includes/class-woocommerce-provisioning.php:500
 msgid "The hosting platform did not return a client account."
 msgstr "Pẹpẹ igbalejo ko da akọọlẹ alabara pada."
 
 #. translators: %s: the reason provisioning failed.
-#: includes/class-woocommerce-provisioning.php:601
+#: includes/class-woocommerce-provisioning.php:609
 #, php-format
 msgid "Zinn® hosting was NOT provisioned: %s"
 msgstr "A KO pèsè alejo gbigba Zinn®: %s"
 
-#: includes/class-woocommerce-provisioning.php:617
+#: includes/class-woocommerce-provisioning.php:625
 msgid "Zinn® product line"
 msgstr "Ìlànà ọjà Zinn®"
 
-#: includes/class-woocommerce-provisioning.php:618
+#: includes/class-woocommerce-provisioning.php:626
 msgid "The Zinn® product line to provision when this product is bought. Leave blank to use the default from the plugin settings."
 msgstr "Laini ọja Zinn® lati pese nigbati a ba ra ọja yii. Fi silẹ ni ofifo lati lo aiyipada lati awọn eto itanna."
 
-#: includes/class-woocommerce-provisioning.php:630
+#: includes/class-woocommerce-provisioning.php:638
 msgid "Zinn® stack"
 msgstr "Ìkójọpọ̀ Zinn®"
 
-#: includes/class-woocommerce-provisioning.php:631
+#: includes/class-woocommerce-provisioning.php:639
 msgid "What the site is built on. WordPress unless you choose otherwise."
 msgstr "Ohun ti a kọ aaye ayelujara naa lori. WordPress ayafi ti o ba yan bibẹkọ."
 
-#: includes/class-woocommerce-provisioning.php:638
+#: includes/class-woocommerce-provisioning.php:646
 msgid "Required for hosting: the package your client is put on. It sets their allowances and the line on your wholesale statement. An order for a product with no package is not provisioned."
 msgstr "A nilo fun igbalejo: package ti a fi onibara re si. O n se eto awon ifunni won ati ila lori alaye osunwon re. A ko ni pese aṣẹ fun ọja ti ko ni package."
 
-#: includes/class-woocommerce-provisioning.php:645
+#: includes/class-woocommerce-provisioning.php:653
 msgid "Zinn® package (plan code)"
 msgstr "Pọ́n-ún Zinn® (koodu ètò)"
 
-#: includes/class-woocommerce-provisioning.php:654
+#: includes/class-woocommerce-provisioning.php:662
 msgid "Zinn® package"
 msgstr "Àkójọpọ̀ Zinn®"
 
-#: includes/class-woocommerce-provisioning.php:657
+#: includes/class-woocommerce-provisioning.php:665
 msgid "Choose a package"
 msgstr "Yan àkójọpọ̀"
 
-#: includes/class-woocommerce-provisioning.php:665
+#: includes/class-woocommerce-provisioning.php:673
 msgid "Zinn® billing interval"
 msgstr "Àkókò ìgbà ìsanwó Zinn®"
 
-#: includes/class-woocommerce-provisioning.php:666
+#: includes/class-woocommerce-provisioning.php:674
 msgid "How often the client's line appears on your wholesale statement."
 msgstr "Bí ìlà oníbàárà ṣe ń hàn lórí àkọsílẹ̀ àpapọ̀ rẹ déédéé."
 
-#: includes/class-woocommerce-provisioning.php:669
+#: includes/class-woocommerce-provisioning.php:677
 msgid "Monthly"
 msgstr "Oṣooṣù"
 
-#: includes/class-woocommerce-provisioning.php:670
+#: includes/class-woocommerce-provisioning.php:678
 msgid "Annual"
 msgstr "Ọdọọdún"
 
-#: includes/class-woocommerce-provisioning.php:735
+#: includes/class-woocommerce-provisioning.php:746
 msgid "Zinn® hosting"
 msgstr "Alejo Zinn®"
 
-#: includes/class-woocommerce-provisioning.php:759
+#: includes/class-woocommerce-provisioning.php:770
 msgid "Service id"
 msgstr "ID iṣẹ́"
 
-#: includes/class-woocommerce-provisioning.php:767
+#: includes/class-woocommerce-provisioning.php:782
 msgid "Nothing provisioned for this order."
 msgstr "A kò pèsè ohunkóhun fún àṣẹ yìí."
 

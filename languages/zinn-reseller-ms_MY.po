@@ -137,75 +137,75 @@ msgstr "Ini memerlukan pelan penyemak semula berbayar. Percubaan anda merangkumi
 msgid "The hosting platform answered with status %d."
 msgstr "Platform pengehosan membalas dengan status %d."
 
-#: includes/class-domain-product.php:198
+#: includes/class-domain-product.php:204
 msgid "Zinn® domain product"
 msgstr "Produk domain Zinn®"
 
-#: includes/class-domain-product.php:199
+#: includes/class-domain-product.php:205
 msgid "Sell the names visitors find with the [zinn_domain_search] box through this product. Each paid order registers the name from your Zinn® credit at your wholesale price."
 msgstr "Jual nama yang ditemui pelawat menggunakan kotak [zinn_domain_search] melalui produk ini. Setiap pesanan berbayar mendaftarkan nama daripada kredit Zinn® anda pada harga borong anda."
 
-#: includes/class-domain-product.php:205
+#: includes/class-domain-product.php:211
 msgid "Domain mark-up (%)"
 msgstr "Tokokan domain (%)"
 
-#: includes/class-domain-product.php:207
+#: includes/class-domain-product.php:213
 msgid "Leave empty to charge this product's own price for every name. Set a percentage to charge the platform price for each extension plus that mark-up (shop currency must match)."
 msgstr "Biarkan kosong untuk mengenakan harga produk ini sendiri bagi setiap nama. Tetapkan peratusan untuk mengenakan harga platform bagi setiap lanjutan ditambah tokokan tersebut (mata wang kedai mesti sepadan)."
 
-#: includes/class-domain-product.php:292
+#: includes/class-domain-product.php:301
 msgid "Search for a domain name first, then choose \"Register it\"."
 msgstr "Cari nama domain terlebih dahulu, kemudian pilih \"Daftarkannya\"."
 
 #. translators: %s: domain name.
-#: includes/class-domain-product.php:298
+#: includes/class-domain-product.php:307
 #, php-format
 msgid "%s cannot be registered here right now. Search again, or contact us."
 msgstr "%s tidak boleh didaftarkan di sini sekarang. Cari lagi, atau hubungi kami."
 
-#: includes/class-domain-product.php:353
-#: includes/class-domain-product.php:384
+#: includes/class-domain-product.php:364
+#: includes/class-domain-product.php:395
 msgid "Domain name"
 msgstr "Nama domain"
 
-#: includes/class-domain-product.php:387
+#: includes/class-domain-product.php:398
 msgid "Domain order ID"
 msgstr "ID pesanan domain"
 
 #. translators: %s: what was on the order line.
-#: includes/class-domain-product.php:430
+#: includes/class-domain-product.php:441
 #, php-format
 msgid "\"%s\" is not a domain name we can register."
 msgstr "\"%s\" bukan nama domain yang boleh kami daftarkan."
 
 #. translators: 1: amount needed, 2: amount available, 3: currency code.
-#: includes/class-domain-product.php:466
+#: includes/class-domain-product.php:477
 #, php-format
 msgid "Your Zinn® credit is short: this name needs %1$s %3$s and %2$s %3$s is available. Top up your credit, then set this order back to Processing to register it. Nothing was charged and the order was not refunded."
 msgstr "Baki Zinn® anda tidak mencukupi: nama ini memerlukan %1$s %3$s dan %2$s %3$s tersedia. Tambah nilai baki anda, kemudian tetapkan semula pesanan ini kepada Processing untuk mendaftarkannya. Tiada bayaran dikenakan dan pesanan tidak dibayar balik."
 
 #. translators: %s: the reason the platform gave.
-#: includes/class-domain-product.php:476
+#: includes/class-domain-product.php:487
 #, php-format
 msgid "%s Fix this, then set this order back to Processing to try again. The order was not refunded."
 msgstr "%s Betulkan ini, kemudian tetapkan semula pesanan ini kepada Sedang Diproses untuk mencuba lagi. Pesanan tidak dibayar balik."
 
-#: includes/class-domain-product.php:483
+#: includes/class-domain-product.php:494
 msgid "The platform did not confirm the domain order. Set this order back to Processing to try again."
 msgstr "Platform tidak mengesahkan pesanan domain. Tetapkan pesanan ini kembali kepada Sedang Diproses untuk mencuba lagi."
 
-#: includes/class-domain-product.php:519
+#: includes/class-domain-product.php:530
 msgid "The domain was NOT registered: no Zinn® API key is configured. Add one, then set this order back to Processing."
 msgstr "Domain TIDAK didaftarkan: tiada kunci API Zinn® dikonfigurasikan. Tambah satu, kemudian tetapkan semula pesanan ini kepada Processing."
 
 #. translators: 1: domain name, 2: platform order id.
-#: includes/class-domain-product.php:530
+#: includes/class-domain-product.php:541
 #, php-format
 msgid "Domain %1$s registered on Zinn® (order %2$s), paid from your credit at wholesale."
 msgstr "Domain %1$s didaftarkan di Zinn® (pesanan %2$s), dibayar daripada baki akaun anda pada harga borong."
 
 #. translators: 1: domain name, 2: the reason.
-#: includes/class-domain-product.php:534
+#: includes/class-domain-product.php:545
 #, php-format
 msgid "Domain %1$s is ON HOLD and was not registered. %2$s"
 msgstr "Domain %1$s DITANGGUHKAN dan tidak didaftarkan. %2$s"
@@ -265,21 +265,29 @@ msgstr "Tersedia — %1$s %2$s untuk tahun pertama"
 msgid "Register it"
 msgstr "Daftarkannya"
 
-#: includes/class-free-domain.php:185
+#: includes/class-free-domain.php:276
 msgid "Price"
 msgstr "Harga"
 
-#: includes/class-free-domain.php:186
+#: includes/class-free-domain.php:277
 msgid "Free with your annual hosting plan"
 msgstr "Percuma dengan pelan pengehosan tahunan anda"
 
-#: includes/class-free-domain.php:263
+#: includes/class-free-domain.php:398
 msgid "Free domain with annual orders"
 msgstr "Domain percuma dengan pesanan tahunan"
 
-#: includes/class-free-domain.php:264
+#: includes/class-free-domain.php:399
 msgid "When this product is billed annually, the client's first domain in the same order is free to them, once per client. You pay for the name from your Zinn® credit at your wholesale domain price."
 msgstr "Apabila produk ini dibilkan setiap tahun, domain pertama klien dalam pesanan yang sama adalah percuma untuk mereka, sekali bagi setiap klien. Anda membayar untuk nama tersebut daripada baki Zinn® anda pada harga domain borong anda."
+
+#: includes/class-free-domain.php:405
+msgid "Free domain endings"
+msgstr "Penghujung domain percuma"
+
+#: includes/class-free-domain.php:407
+msgid "The endings the free domain covers, separated by commas (for example .com,.net). Premium names are never free. Left empty, the free domain covers .com, .net and .org."
+msgstr "Penghujung yang diliputi oleh domain percuma, dipisahkan dengan koma (contohnya .com,.net). Nama premium tidak pernah percuma. Jika dibiarkan kosong, domain percuma meliputi .com, .net dan .org."
 
 #: includes/class-my-hosting.php:120
 msgid "My hosting"
@@ -449,6 +457,164 @@ msgstr "Akaun ini belum dipautkan ke perkhidmatan pengehosan lagi."
 #: includes/class-panel-link.php:121
 msgid "The hosting platform did not return a sign-in link."
 msgstr "Platform pengehosan tidak mengembalikan pautan log masuk."
+
+#: includes/class-region-move.php:102
+msgid "No region was chosen, so nothing was moved."
+msgstr "Tiada rantau dipilih, jadi tiada apa-apa yang dialihkan."
+
+#. translators: %s: region code, e.g. eu-de.
+#: includes/class-region-move.php:104
+#, php-format
+msgid "The site already runs in %s."
+msgstr "Tapak ini sudah pun berjalan dalam %s."
+
+#: includes/class-region-move.php:110
+msgid "This kind of site runs where the platform places it and cannot choose a region."
+msgstr "Jenis tapak ini berjalan di tempat platform meletakkannya dan tidak boleh memilih rantau."
+
+#: includes/class-region-move.php:111
+msgid "A move of this site is already running; wait for it to finish."
+msgstr "Pemindahan tapak ini sudah pun berjalan; tunggu sehingga ia selesai."
+
+#: includes/class-region-move.php:112
+msgid "Region moves are not offered on this account yet."
+msgstr "Pemindahan rantau belum lagi ditawarkan untuk akaun ini."
+
+#. translators: %s: the platform's reason code.
+#: includes/class-region-move.php:118
+#, php-format
+msgid "A move cannot start now (%s)."
+msgstr "Pemindahan tidak boleh dimulakan sekarang (%s)."
+
+#. translators: 1: region code asked for, 2: comma-separated region codes that can take the site.
+#: includes/class-region-move.php:128
+#, php-format
+msgid "%1$s cannot take this site now. It can move to: %2$s."
+msgstr "%1$s tidak dapat mengambil tapak ini sekarang. Ia boleh dipindahkan ke: %2$s."
+
+#: includes/class-region-move.php:130
+msgid "no region at the moment"
+msgstr "tiada rantau pada masa ini"
+
+#. translators: 1: region code the site runs in now, 2: region code it moves to.
+#: includes/class-region-move.php:136
+#, php-format
+msgid "Moving the site from %1$s to %2$s"
+msgstr "Memindahkan tapak dari %1$s ke %2$s"
+
+#: includes/class-region-move.php:137
+msgid "its current region"
+msgstr "rantaunya sekarang"
+
+#. translators: %s: "Moving the site from eu-de to us-east"
+#: includes/class-region-move.php:142
+#, php-format
+msgid "%s is free (the first move of this site in 12 months)."
+msgstr "%s adalah percuma (perpindahan pertama tapak ini dalam tempoh 12 bulan)."
+
+#. translators: 1: "Moving the site from eu-de to us-east", 2: what it costs, e.g. "adds 5.00 USD to your Zinn® statement".
+#: includes/class-region-move.php:150
+#, php-format
+msgid "%1$s %2$s (your client is not charged)."
+msgstr "%1$s %2$s (klien anda tidak dikenakan bayaran)."
+
+#. translators: %s: "Moving the site … (your client is not charged)."
+#: includes/class-region-move.php:156
+#, php-format
+msgid "%s Nothing was moved: tick \"Accept the charge\", then save again."
+msgstr "%s Tiada apa-apa yang dipindahkan: tandakan \"Terima caj\", kemudian simpan sekali lagi."
+
+#. translators: %s: amount with currency, e.g. "5.00 USD".
+#: includes/class-region-move.php:207
+#, php-format
+msgid "adds %s to your Zinn® statement"
+msgstr "menambah %s pada penyata Zinn® anda"
+
+#: includes/class-region-move.php:209
+msgid "adds the region move fee to your Zinn® statement"
+msgstr "Menambah yuran pemindahan rantau ke penyata Zinn® anda"
+
+#: includes/class-region-move.php:243
+msgid "The hosting platform did not answer."
+msgstr "Platform pengehosan tidak membalas."
+
+#. translators: 1: the site's domain, 2: region code it now runs in.
+#: includes/class-region-move.php:289
+#, php-format
+msgid "Zinn® reports the hosting site %1$s has moved to %2$s."
+msgstr "Zinn® melaporkan bahawa tapak pengehosan %1$s telah dipindahkan ke %2$s."
+
+#. translators: 1: the site's domain, 2: region code it now runs in, 3: region code it ran in before.
+#: includes/class-region-move.php:292
+#, php-format
+msgid "Zinn® reports the hosting site %1$s has moved to %2$s (it was in %3$s)."
+msgstr "Zinn® melaporkan tapak pengehosan %1$s telah berpindah ke %2$s (ia berada di %3$s)."
+
+#: includes/class-region-move.php:325
+msgid "Where new sites for this product are placed. Any region when blank. Not used on Footprint-Free, which has no region choice."
+msgstr "Tempat tapak baharu bagi produk ini diletakkan. Mana-mana rantau apabila dibiarkan kosong. Tidak digunakan pada Footprint-Free, yang tidak mempunyai pilihan rantau."
+
+#: includes/class-region-move.php:331
+msgid "Zinn® region (code)"
+msgstr "Zinn® rantau (kod)"
+
+#: includes/class-region-move.php:340
+msgid "Zinn® region"
+msgstr "Rantau Zinn®"
+
+#: includes/class-region-move.php:343
+msgid "Any region"
+msgstr "Mana-mana rantau"
+
+#: includes/class-region-move.php:350
+msgid "Allow paid region moves"
+msgstr "Benarkan pemindahan rantau berbayar"
+
+#: includes/class-region-move.php:351
+msgid "The first move of a site in 12 months is free. After that a move adds the region move fee to your Zinn® statement (your client is not charged). Ticked, a paid move from the order screen starts without ticking \"Accept the charge\" each time."
+msgstr "Pemindahan pertama tapak dalam tempoh 12 bulan adalah percuma. Selepas itu, pemindahan akan menambah yuran pemindahan rantau pada penyata Zinn® anda (klien anda tidak dikenakan bayaran). Jika ditandakan, pemindahan berbayar dari skrin pesanan akan bermula tanpa perlu menandakan \"Terima caj\" setiap kali."
+
+#: includes/class-region-move.php:385
+msgid "Region"
+msgstr "Rantau"
+
+#: includes/class-region-move.php:397
+msgid "Move to"
+msgstr "Alih ke"
+
+#: includes/class-region-move.php:399
+msgid "Keep the current region"
+msgstr "Kekalkan rantau semasa"
+
+#: includes/class-region-move.php:405
+msgid "The next move of this site is free (the first in 12 months)."
+msgstr "Pemindahan seterusnya tapak ini adalah percuma (yang pertama dalam 12 bulan)."
+
+#. translators: %s: what it costs, e.g. "adds 5.00 USD to your Zinn® statement".
+#: includes/class-region-move.php:408
+#, php-format
+msgid "A move %s (your client is not charged)."
+msgstr "Pemindahan %s (klien anda tidak dikenakan caj)."
+
+#: includes/class-region-move.php:410
+msgid "Accept the charge"
+msgstr "Terima caj"
+
+#: includes/class-region-move.php:412
+msgid "The move starts when you update the order."
+msgstr "Pemindahan bermula apabila anda mengemas kini pesanan."
+
+#. translators: %s: "Moving the site from eu-de to us-east is free …"
+#: includes/class-region-move.php:467
+#, php-format
+msgid "Zinn® region move started. %s"
+msgstr "Peralihan rantau Zinn® telah bermula. %s"
+
+#. translators: %s: why the move did not start.
+#: includes/class-region-move.php:469
+#, php-format
+msgid "Zinn® region move not started. %s"
+msgstr "Pemindahan rantau Zinn® belum dimulakan. %s"
 
 #: includes/class-settings.php:187
 #: includes/mcp/class-abilities.php:59
@@ -706,13 +872,13 @@ msgid "Connected. Your reseller programme is %s, and this key has every permissi
 msgstr "Disambungkan. Program penyemak semula anda ialah %s, dan kunci ini mempunyai setiap kebenaran yang digunakan oleh pemalam."
 
 #. translators: 1: the site's domain, 2: its new status, e.g. "Suspended".
-#: includes/class-webhook-endpoint.php:211
+#: includes/class-webhook-endpoint.php:220
 #, php-format
 msgid "Zinn® reports the hosting site %1$s is now: %2$s."
 msgstr "Zinn® melaporkan bahawa tapak pengehosan %1$s kini: %2$s."
 
 #. translators: 1: the site's domain, 2: its new status, 3: its status before, e.g. "Active".
-#: includes/class-webhook-endpoint.php:215
+#: includes/class-webhook-endpoint.php:224
 #, php-format
 msgid "Zinn® reports the hosting site %1$s is now: %2$s (it was: %3$s)."
 msgstr "Zinn® melaporkan bahawa tapak pengehosan %1$s kini: %2$s (dahulunya: %3$s)."
@@ -781,77 +947,77 @@ msgstr "Platform pengehosan tidak meletakkan pelanggan pada pakej \"%s\", jadi t
 msgid "The hosting platform did not return a site."
 msgstr "Platform pengehosan tidak mengembalikan tapak."
 
-#: includes/class-woocommerce-provisioning.php:440
+#: includes/class-woocommerce-provisioning.php:448
 msgid "This hosting product has no Zinn® package, so nothing was provisioned and no client account was created. Choose a package in the product's Inventory tab, then set the order back to Processing."
 msgstr "Produk pengehosan ini tidak mempunyai pakej Zinn®, jadi tiada apa-apa yang diperuntukkan dan tiada akaun pelanggan dicipta. Pilih pakej dalam tab Inventori produk, kemudian tetapkan pesanan kembali kepada Sedang diproses."
 
-#: includes/class-woocommerce-provisioning.php:492
+#: includes/class-woocommerce-provisioning.php:500
 msgid "The hosting platform did not return a client account."
 msgstr "Platform pengehosan tidak mengembalikan akaun klien."
 
 #. translators: %s: the reason provisioning failed.
-#: includes/class-woocommerce-provisioning.php:601
+#: includes/class-woocommerce-provisioning.php:609
 #, php-format
 msgid "Zinn® hosting was NOT provisioned: %s"
 msgstr "Pengehosan Zinn® TIDAK diperuntukkan: %s"
 
-#: includes/class-woocommerce-provisioning.php:617
+#: includes/class-woocommerce-provisioning.php:625
 msgid "Zinn® product line"
 msgstr "Barisan produk Zinn®"
 
-#: includes/class-woocommerce-provisioning.php:618
+#: includes/class-woocommerce-provisioning.php:626
 msgid "The Zinn® product line to provision when this product is bought. Leave blank to use the default from the plugin settings."
 msgstr "Talian produk Zinn® yang akan diperuntukkan apabila produk ini dibeli. Biarkan kosong untuk menggunakan lalai daripada tetapan pemalam."
 
-#: includes/class-woocommerce-provisioning.php:630
+#: includes/class-woocommerce-provisioning.php:638
 msgid "Zinn® stack"
 msgstr "Timbunan Zinn®"
 
-#: includes/class-woocommerce-provisioning.php:631
+#: includes/class-woocommerce-provisioning.php:639
 msgid "What the site is built on. WordPress unless you choose otherwise."
 msgstr "Asas pembinaan laman web ini. WordPress melainkan jika anda memilih sebaliknya."
 
-#: includes/class-woocommerce-provisioning.php:638
+#: includes/class-woocommerce-provisioning.php:646
 msgid "Required for hosting: the package your client is put on. It sets their allowances and the line on your wholesale statement. An order for a product with no package is not provisioned."
 msgstr "Diperlukan untuk pengehosan: pakej yang ditetapkan untuk pelanggan anda. Ia menetapkan peruntukan mereka dan baris pada penyata borong anda. Pesanan untuk produk tanpa pakej tidak diperuntukkan."
 
-#: includes/class-woocommerce-provisioning.php:645
+#: includes/class-woocommerce-provisioning.php:653
 msgid "Zinn® package (plan code)"
 msgstr "Pakej Zinn® (kod pelan)"
 
-#: includes/class-woocommerce-provisioning.php:654
+#: includes/class-woocommerce-provisioning.php:662
 msgid "Zinn® package"
 msgstr "Pakej Zinn®"
 
-#: includes/class-woocommerce-provisioning.php:657
+#: includes/class-woocommerce-provisioning.php:665
 msgid "Choose a package"
 msgstr "Pilih pakej"
 
-#: includes/class-woocommerce-provisioning.php:665
+#: includes/class-woocommerce-provisioning.php:673
 msgid "Zinn® billing interval"
 msgstr "Selang pengebilan Zinn®"
 
-#: includes/class-woocommerce-provisioning.php:666
+#: includes/class-woocommerce-provisioning.php:674
 msgid "How often the client's line appears on your wholesale statement."
 msgstr "Berapa kerap baris pelanggan muncul pada penyata borong anda."
 
-#: includes/class-woocommerce-provisioning.php:669
+#: includes/class-woocommerce-provisioning.php:677
 msgid "Monthly"
 msgstr "Bulanan"
 
-#: includes/class-woocommerce-provisioning.php:670
+#: includes/class-woocommerce-provisioning.php:678
 msgid "Annual"
 msgstr "Tahunan"
 
-#: includes/class-woocommerce-provisioning.php:735
+#: includes/class-woocommerce-provisioning.php:746
 msgid "Zinn® hosting"
 msgstr "Pengehosan Zinn®"
 
-#: includes/class-woocommerce-provisioning.php:759
+#: includes/class-woocommerce-provisioning.php:770
 msgid "Service id"
 msgstr "ID Perkhidmatan"
 
-#: includes/class-woocommerce-provisioning.php:767
+#: includes/class-woocommerce-provisioning.php:782
 msgid "Nothing provisioned for this order."
 msgstr "Tiada apa-apa yang diperuntukkan untuk pesanan ini."
 

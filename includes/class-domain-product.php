@@ -57,6 +57,12 @@ class Domain_Product {
 	public const CART_PRICE = 'zinn_domain_price';
 
 	/**
+	 * Cart key: 'no' when the API quoted the name as NOT premium, 'yes' otherwise. A line
+	 * without it (a cart from before 1.7.62) counts as premium for Free_Domain.
+	 */
+	public const CART_PREMIUM = 'zinn_domain_premium';
+
+	/**
 	 * Order item meta: the platform's domain order id once registered.
 	 */
 	public const ITEM_ORDER_META = '_zinn_reseller_domain_order_id';
@@ -240,12 +246,14 @@ class Domain_Product {
 	/**
 	 * Look the name up again and price it. Null with a shop notice when it cannot be sold.
 	 *
-	 * @param int    $product_id The domain product.
-	 * @param string $fqdn       The name.
+	 * @param int       $product_id The domain product.
+	 * @param string    $fqdn       The name.
+	 * @param bool|null $premium    Set to the API's `is_premium` for the name (null when unknown).
 	 * @return string|null The price.
 	 */
-	private static function quote( int $product_id, string $fqdn ): ?string {
-		$parts = self::split( $fqdn );
+	private static function quote( int $product_id, string $fqdn, ?bool &$premium = null ): ?string {
+		$premium = null;
+		$parts   = self::split( $fqdn );
 		if ( null === $parts || ! Client::is_configured() ) {
 			return null;
 		}
@@ -264,6 +272,7 @@ class Domain_Product {
 				if ( 'available' !== Domain_Search::classify( $result ) ) {
 					return null;
 				}
+				$premium = ! empty( $result['is_premium'] );
 				$product = wc_get_product( $product_id );
 				return self::price_for(
 					$result,
@@ -315,8 +324,10 @@ class Domain_Product {
 		if ( self::is_domain_product( (int) $product_id ) ) {
 			$fqdn = self::requested();
 			if ( '' !== $fqdn ) {
-				$data[ self::FIELD ]      = $fqdn;
-				$data[ self::CART_PRICE ] = (string) self::quote( (int) $product_id, $fqdn );
+				$premium                    = null;
+				$data[ self::FIELD ]        = $fqdn;
+				$data[ self::CART_PRICE ]   = (string) self::quote( (int) $product_id, $fqdn, $premium );
+				$data[ self::CART_PREMIUM ] = false === $premium ? 'no' : 'yes';
 			}
 		}
 		return $data;

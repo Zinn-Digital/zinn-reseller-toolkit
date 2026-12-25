@@ -13,6 +13,9 @@
     {"method": "POST", "path": "/v1/reseller/services/{}/package", "needs": ["reseller.provision"]},
     {"method": "DELETE", "path": "/v1/sites/{}", "needs": ["sites.delete", "sites.view"]},
     {"method": "POST", "path": "/v1/reseller/domain-orders", "needs": ["reseller.manage"]},
-    {"method": "GET", "path": "/v1/api-keys/current", "needs": []}
+    {"method": "GET", "path": "/v1/api-keys/current", "needs": []},
+    {"method": "GET", "path": "/v1/sites/{}/region-move", "needs": ["sites.view"]},
+    {"method": "POST", "path": "/v1/sites/{}/region-move", "needs": ["sites.create"]},
+    {"method": "GET", "path": "/v1/catalog/app/regions", "needs": []}
   ]
 }

@@ -133,7 +133,9 @@ class Webhook_Endpoint {
 		$site_id  = is_string( $data['service_id'] ?? null ) ? $data['service_id'] : '';
 		$occurred = is_string( $event['occurred_at'] ?? null ) ? $event['occurred_at'] : '';
 		$status   = is_string( $data['status'] ?? null ) ? $data['status'] : '';
-		if ( '' === $site_id || '' === $status ) {
+		// P7-230: a region move carries no status: it writes a note and leaves the status as is.
+		$moved = 'site.region_moved' === $type && is_string( $data['region'] ?? null ) && '' !== $data['region'];
+		if ( '' === $site_id || ( '' === $status && ! $moved ) ) {
 			return self::answer(
 				200,
 				array(
@@ -164,17 +166,24 @@ class Webhook_Endpoint {
 			);
 		}
 		$lower = array_change_key_case( array_map( 'strval', $headers ), CASE_LOWER );
-		$item->update_meta_data( self::ITEM_STATUS_META, $status );
+		if ( ! $moved ) {
+			$item->update_meta_data( self::ITEM_STATUS_META, $status );
+		}
 		$item->update_meta_data( self::ITEM_EVENT_AT_META, $occurred );
 		$item->update_meta_data( self::ITEM_DELIVERY_META, substr( $lower['x-zinn-delivery'] ?? '', 0, 191 ) );
 		$item->save();
-		$line['order']->add_order_note( self::note( $data ) );
+		$line['order']->add_order_note( $moved ? Region_Move::moved_note( $data ) : self::note( $data ) );
 		return self::answer(
 			200,
-			array(
-				'applied' => true,
-				'status'  => $status,
-			)
+			$moved
+				? array(
+					'applied' => true,
+					'region'  => (string) $data['region'],
+				)
+				: array(
+					'applied' => true,
+					'status'  => $status,
+				)
 		);
 	}
 

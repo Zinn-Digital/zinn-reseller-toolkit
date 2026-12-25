@@ -19,6 +19,7 @@ return array(
 	'Zinn\\Reseller\\Mcp\\Abilities' => 'includes/mcp/class-abilities.php',
 	'Zinn\\Reseller\\My_Hosting' => 'includes/class-my-hosting.php',
 	'Zinn\\Reseller\\Panel_Link' => 'includes/class-panel-link.php',
+	'Zinn\\Reseller\\Region_Move' => 'includes/class-region-move.php',
 	'Zinn\\Reseller\\Settings' => 'includes/class-settings.php',
 	'Zinn\\Reseller\\Webhook_Endpoint' => 'includes/class-webhook-endpoint.php',
 	'Zinn\\Reseller\\Webhook_Receiver' => 'includes/class-webhook-receiver.php',
