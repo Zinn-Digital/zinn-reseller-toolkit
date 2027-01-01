@@ -641,12 +641,11 @@ msgid "AI agents (MCP)"
 msgstr "Sunʼiy intellekt agentlari (MCP)"
 
 #: includes/class-settings.php:224
-#: includes/mcp-kit/class-server.php:371
+#: includes/mcp-kit/class-server.php:375
 msgid "Allow AI agents (MCP)"
 msgstr "AI agentlariga (MCP) ruxsat berish"
 
 #: includes/class-settings.php:225
-#: includes/mcp-kit/class-server.php:373
 msgid "Off: the tools below and their REST routes are not registered at all."
 msgstr "Oʻchiq: quyidagi vositalar va ularning REST marshrutlari umuman roʻyxatdan oʻtmagan."
 
@@ -1369,8 +1368,8 @@ msgid "Zinn® Deploy"
 msgstr "Zinn® Deploy"
 
 #: includes/class-zinn-reseller-promo.php:676
-msgid "Free app hosting: deploy a Git repo or container to a live HTTPS address with your own domain."
-msgstr "Bepul ilova xostingi: oʻz domeningiz bilan faol HTTPS manziliga Git repozitoriysini yoki konteynerini joylashtiring."
+msgid "App hosting: put a Git repo or container online at a live HTTPS address. Your first app is free."
+msgstr "Ilova xostingi: jonli HTTPS manzilida Git repozitoriysi yoki konteynerni onlayn joylashtiring. Sizning birinchi ilovangiz bepul."
 
 #: includes/class-zinn-reseller-promo.php:680
 msgid "Zinn® cloud servers"
@@ -1515,41 +1514,49 @@ msgstr "Sayt soʻrovni rad etdi."
 msgid "Unknown tool."
 msgstr "Nomaʼlum vosita."
 
-#: includes/mcp-kit/class-server.php:363
+#: includes/mcp-kit/class-server.php:364
 msgid "Let AI assistants such as Claude, Cursor or VS Code work on this site for you through MCP (Model Context Protocol). They sign in as a WordPress user (Claude and ChatGPT by approving them here, others with an application password) and can do only what that user is allowed to do."
 msgstr "Claude, Cursor yoki VS Code kabi AI yordamchilariga MCP (Model Context Protocol) orqali ushbu saytda siz uchun ishlashga ruxsat bering. Ular WordPress foydalanuvchisi sifatida tizimga kirishadi (Claude va ChatGPT bu yerda tasdiqlash orqali, boshqalar ilova paroli bilan) va faqat oʻsha foydalanuvchiga ruxsat berilgan amallarni bajara oladilar."
 
-#: includes/mcp-kit/class-server.php:365
+#: includes/mcp-kit/class-server.php:366
+msgid "Let AI assistants such as Claude, Cursor or VS Code work on this site for you through MCP (Model Context Protocol). They sign in as a WordPress user with an application password and can do only what that user is allowed to do."
+msgstr "Claude, Cursor yoki VS Code kabi sunʼiy intellekt yordamchilariga MCP (Model Context Protocol) orqali siz uchun ushbu saytda ishlashga ruxsat bering. Ular ilova paroli orqali WordPress foydalanuvchisi sifatida tizimga kirishadi va faqat ushbu foydalanuvchiga ruxsat berilgan amallarni bajara oladilar."
+
+#: includes/mcp-kit/class-server.php:369
 msgid "AI agents need WordPress 6.9 or later. Update WordPress to use them."
 msgstr "AI agentlari uchun WordPress 6.9 yoki undan keyingi versiyasi talab qilinadi. Ulardan foydalanish uchun WordPress-ni yangilang."
 
-#: includes/mcp-kit/class-server.php:378
+#: includes/mcp-kit/class-server.php:377
+msgid "When this is off, AI agents cannot use any tool of this plugin on this site."
+msgstr "Bu oʻchiq boʻlsa, AI agentlari ushbu saytda ushbu plaginning hech qanday vositasidan foydalana olmaydi."
+
+#: includes/mcp-kit/class-server.php:382
 msgid "Connection address (MCP endpoint)"
 msgstr "Ulanish manzili (MCP oxirgi nuqtasi)"
 
-#: includes/mcp-kit/class-server.php:384
+#: includes/mcp-kit/class-server.php:388
 msgid "Create an application password for your user"
 msgstr "Foydalanuvchingiz uchun ilova parolini yarating"
 
-#: includes/mcp-kit/class-server.php:385
+#: includes/mcp-kit/class-server.php:389
 msgid "Add this to your AI app’s MCP settings, with your username and that password:"
 msgstr "Buni foydalanuvchi nomingiz va oʻsha parol bilan AI ilovangizning MCP sozlamalariga qoʻshing:"
 
-#: includes/mcp-kit/class-server.php:387
+#: includes/mcp-kit/class-server.php:391
 msgid "VS Code: put the same entry under \"servers\" in .vscode/mcp.json, not under \"mcpServers\"."
 msgstr "VS Code: bir xil yozuvni .vscode/mcp.json faylida \"mcpServers\" ostiga emas, \"servers\" ostiga qoʻying."
 
 #. translators: %d: how many tools an AI agent can use.
-#: includes/mcp-kit/class-server.php:391
+#: includes/mcp-kit/class-server.php:395
 #, php-format
 msgid "Tools an AI agent can use here (%d):"
 msgstr "Sunʼiy intellekt agenti bu yerda foydalanishi mumkin boʻlgan vositalar (%d):"
 
-#: includes/mcp-kit/class-server.php:402
+#: includes/mcp-kit/class-server.php:406
 msgid "User guide: AI agents and MCP"
 msgstr "Foydalanuvchi qoʻllanmasi: AI agentlari va MCP"
 
-#: includes/mcp-kit/class-server.php:405
+#: includes/mcp-kit/class-server.php:409
 msgid "Developer docs: abilities, REST and MCP"
 msgstr "Dasturchilar hujjati: qobiliyatlar, REST va MCP"
 

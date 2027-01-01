@@ -40,8 +40,8 @@ defined( 'ABSPATH' ) || exit;
  * ⛔⛔ **THIS IS OUR SURFACE INSIDE THEIR ADMIN, WHICH IS NOT OUR CONTENT ON THEIR SITE.**
  * `docs/203` §8: our brand stops at the publish boundary. A logged-in administrator looking at
  * wp-admin is looking at a plugin they installed from us, so our name belongs here. Anything
- * rendered on the public site would be a **footprint event before it is a branding one**
- * (§2.14) — the signature a footprint audit hunts for across a network. Every entry point
+ * rendered on the public site would put our name on a page that belongs to the customer, and
+ * that choice is theirs, never ours. Every entry point
  * below is therefore an `admin_*` hook: no shortcode, no widget, no filter on `the_content`.
  *
  * ⛔ **No remote call, no tracking pixel, no image loaded from us.** A panel that fetched
@@ -673,7 +673,7 @@ final class Zinn_Reseller_Promo {
 			array(
 				'url'   => 'https://zinndeploy.com',
 				'title' => __( 'Zinn® Deploy', 'zinn-reseller' ),
-				'body'  => __( 'Free app hosting: deploy a Git repo or container to a live HTTPS address with your own domain.', 'zinn-reseller' ),
+				'body'  => __( 'App hosting: put a Git repo or container online at a live HTTPS address. Your first app is free.', 'zinn-reseller' ),
 			),
 			array(
 				'url'   => 'https://zinndigital.com/hosting/cloud',

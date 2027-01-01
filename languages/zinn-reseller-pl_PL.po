@@ -642,12 +642,11 @@ msgid "AI agents (MCP)"
 msgstr "Agenci AI (MCP)"
 
 #: includes/class-settings.php:224
-#: includes/mcp-kit/class-server.php:371
+#: includes/mcp-kit/class-server.php:375
 msgid "Allow AI agents (MCP)"
 msgstr "Zezwól na agentów AI (MCP)"
 
 #: includes/class-settings.php:225
-#: includes/mcp-kit/class-server.php:373
 msgid "Off: the tools below and their REST routes are not registered at all."
 msgstr "Wyłączone: poniższe narzędzia i ich trasy REST w ogóle nie są zarejestrowane."
 
@@ -1373,8 +1372,8 @@ msgid "Zinn® Deploy"
 msgstr "Zinn® Deploy"
 
 #: includes/class-zinn-reseller-promo.php:676
-msgid "Free app hosting: deploy a Git repo or container to a live HTTPS address with your own domain."
-msgstr "Darmowy hosting aplikacji: wdróż repozytorium Git lub kontener na aktywny adres HTTPS z własną domeną."
+msgid "App hosting: put a Git repo or container online at a live HTTPS address. Your first app is free."
+msgstr "Hosting aplikacji: umieść repozytorium Git lub kontener online pod aktywnym adresem HTTPS. Twoja pierwsza aplikacja jest darmowa."
 
 #: includes/class-zinn-reseller-promo.php:680
 msgid "Zinn® cloud servers"
@@ -1519,41 +1518,49 @@ msgstr "Witryna odrzuciła żądanie."
 msgid "Unknown tool."
 msgstr "Nieznane narzędzie."
 
-#: includes/mcp-kit/class-server.php:363
+#: includes/mcp-kit/class-server.php:364
 msgid "Let AI assistants such as Claude, Cursor or VS Code work on this site for you through MCP (Model Context Protocol). They sign in as a WordPress user (Claude and ChatGPT by approving them here, others with an application password) and can do only what that user is allowed to do."
 msgstr "Pozwól asystentom AI, takim jak Claude, Cursor lub VS Code, pracować dla ciebie na tej witrynie za pośrednictwem MCP (Model Context Protocol). Logują się oni jako użytkownik WordPress (Claude i ChatGPT poprzez zatwierdzenie ich tutaj, inni za pomocą hasła aplikacji) i mogą robić tylko to, do czego ten użytkownik ma uprawnienia."
 
-#: includes/mcp-kit/class-server.php:365
+#: includes/mcp-kit/class-server.php:366
+msgid "Let AI assistants such as Claude, Cursor or VS Code work on this site for you through MCP (Model Context Protocol). They sign in as a WordPress user with an application password and can do only what that user is allowed to do."
+msgstr "Pozwól asystentom SI, takim jak Claude, Cursor lub VS Code, pracować dla ciebie na tej witrynie za pośrednictwem MCP (Model Context Protocol). Logują się oni jako użytkownik WordPressa za pomocą hasła aplikacji i mogą robić tylko to, do czego ten użytkownik ma uprawnienia."
+
+#: includes/mcp-kit/class-server.php:369
 msgid "AI agents need WordPress 6.9 or later. Update WordPress to use them."
 msgstr "Agenci AI wymagają WordPressa w wersji 6.9 lub nowszej. Zaktualizuj WordPressa, aby z nich korzystać."
 
-#: includes/mcp-kit/class-server.php:378
+#: includes/mcp-kit/class-server.php:377
+msgid "When this is off, AI agents cannot use any tool of this plugin on this site."
+msgstr "Gdy ta opcja jest wyłączona, agenci AI nie mogą używać żadnego narzędzia tej wtyczki w tej witrynie."
+
+#: includes/mcp-kit/class-server.php:382
 msgid "Connection address (MCP endpoint)"
 msgstr "Adres połączenia (punkt końcowy MCP)"
 
-#: includes/mcp-kit/class-server.php:384
+#: includes/mcp-kit/class-server.php:388
 msgid "Create an application password for your user"
 msgstr "Utwórz hasło aplikacji dla swojego użytkownika"
 
-#: includes/mcp-kit/class-server.php:385
+#: includes/mcp-kit/class-server.php:389
 msgid "Add this to your AI app’s MCP settings, with your username and that password:"
 msgstr "Dodaj to do ustawień MCP swojej aplikacji SI, podając swoją nazwę użytkownika i to hasło:"
 
-#: includes/mcp-kit/class-server.php:387
+#: includes/mcp-kit/class-server.php:391
 msgid "VS Code: put the same entry under \"servers\" in .vscode/mcp.json, not under \"mcpServers\"."
 msgstr "VS Code: umieść ten sam wpis pod „servers” w .vscode/mcp.json, a nie pod „mcpServers”."
 
 #. translators: %d: how many tools an AI agent can use.
-#: includes/mcp-kit/class-server.php:391
+#: includes/mcp-kit/class-server.php:395
 #, php-format
 msgid "Tools an AI agent can use here (%d):"
 msgstr "Narzędzia, których agent SI może tutaj użyć (%d):"
 
-#: includes/mcp-kit/class-server.php:402
+#: includes/mcp-kit/class-server.php:406
 msgid "User guide: AI agents and MCP"
 msgstr "Podręcznik użytkownika: Agenci AI i MCP"
 
-#: includes/mcp-kit/class-server.php:405
+#: includes/mcp-kit/class-server.php:409
 msgid "Developer docs: abilities, REST and MCP"
 msgstr "Dokumentacja dla programistów: możliwości, REST i MCP"
 

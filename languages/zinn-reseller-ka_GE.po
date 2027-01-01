@@ -641,12 +641,11 @@ msgid "AI agents (MCP)"
 msgstr "AI აგენტები (MCP)"
 
 #: includes/class-settings.php:224
-#: includes/mcp-kit/class-server.php:371
+#: includes/mcp-kit/class-server.php:375
 msgid "Allow AI agents (MCP)"
 msgstr "AI აგენტების დაშვება (MCP)"
 
 #: includes/class-settings.php:225
-#: includes/mcp-kit/class-server.php:373
 msgid "Off: the tools below and their REST routes are not registered at all."
 msgstr "გამორთულია: ქვემოთ მოცემული ხელსაწყოები და მათი REST მარშრუტები საერთოდ არ არის რეგისტრირებული."
 
@@ -1369,8 +1368,8 @@ msgid "Zinn® Deploy"
 msgstr "Zinn® Deploy"
 
 #: includes/class-zinn-reseller-promo.php:676
-msgid "Free app hosting: deploy a Git repo or container to a live HTTPS address with your own domain."
-msgstr "აპლიკაციის უფასო ჰოსტინგი: განათავსეთ Git საცავი ან კონტეინერი აქტიურ HTTPS მისამართზე თქვენი საკუთარი დომენით."
+msgid "App hosting: put a Git repo or container online at a live HTTPS address. Your first app is free."
+msgstr "აპლიკაციის ჰოსტინგი: განათავსეთ Git საცავი ან კონტეინერი ონლაინ პირდაპირ HTTPS მისამართზე. თქვენი პირველი აპლიკაცია უფასოა."
 
 #: includes/class-zinn-reseller-promo.php:680
 msgid "Zinn® cloud servers"
@@ -1515,41 +1514,49 @@ msgstr "საიტმა უარყო მოთხოვნა."
 msgid "Unknown tool."
 msgstr "უცნობი ხელსაწყო."
 
-#: includes/mcp-kit/class-server.php:363
+#: includes/mcp-kit/class-server.php:364
 msgid "Let AI assistants such as Claude, Cursor or VS Code work on this site for you through MCP (Model Context Protocol). They sign in as a WordPress user (Claude and ChatGPT by approving them here, others with an application password) and can do only what that user is allowed to do."
 msgstr "მიეცით AI ასისტენტებს, როგორიცაა Claude, Cursor ან VS Code, ამ საიტზე თქვენთვის მუშაობის უფლება MCP-ის (Model Context Protocol) მეშვეობით. ისინი სისტემაში შედიან, როგორც WordPress-ის მომხმარებელი (Claude და ChatGPT აქ დამტკიცებით, სხვები აპლიკაციის პაროლით) და შეუძლიათ გააკეთონ მხოლოდ ის, რაც ამ მომხმარებელს აქვს ნებადართული."
 
-#: includes/mcp-kit/class-server.php:365
+#: includes/mcp-kit/class-server.php:366
+msgid "Let AI assistants such as Claude, Cursor or VS Code work on this site for you through MCP (Model Context Protocol). They sign in as a WordPress user with an application password and can do only what that user is allowed to do."
+msgstr "მიეცით უფლება ხელოვნური ინტელექტის თანაშემწეებს, როგორიცაა Claude, Cursor ან VS Code, იმუშაონ ამ საიტზე თქვენთვის MCP-ის (Model Context Protocol) მეშვეობით. ისინი შედიან როგორც WordPress-ის მომხმარებელი აპლიკაციის პაროლით და შეუძლიათ გააკეთონ მხოლოდ ის, რაც ამ მომხმარებლისთვისაა ნებადართული."
+
+#: includes/mcp-kit/class-server.php:369
 msgid "AI agents need WordPress 6.9 or later. Update WordPress to use them."
 msgstr "AI აგენტებს სჭირდებათ WordPress 6.9 ან უფრო ახალი. მათ გამოსაყენებლად განაახლეთ WordPress."
 
-#: includes/mcp-kit/class-server.php:378
+#: includes/mcp-kit/class-server.php:377
+msgid "When this is off, AI agents cannot use any tool of this plugin on this site."
+msgstr "როდესაც ეს გამორთულია, AI აგენტებს არ შეუძლიათ ამ საიტზე ამ ფლაგინის რომელიმე ხელსაწყოს გამოყენება."
+
+#: includes/mcp-kit/class-server.php:382
 msgid "Connection address (MCP endpoint)"
 msgstr "დაკავშირების მისამართი (MCP-ის ბოლო წერტილი)"
 
-#: includes/mcp-kit/class-server.php:384
+#: includes/mcp-kit/class-server.php:388
 msgid "Create an application password for your user"
 msgstr "შექმენით აპლიკაციის პაროლი თქვენი მომხმარებლისთვის"
 
-#: includes/mcp-kit/class-server.php:385
+#: includes/mcp-kit/class-server.php:389
 msgid "Add this to your AI app’s MCP settings, with your username and that password:"
 msgstr "დაამატეთ ეს თქვენი AI აპლიკაციის MCP პარამეტრებში, თქვენი მომხმარებლის სახელითა და იმ პაროლით:"
 
-#: includes/mcp-kit/class-server.php:387
+#: includes/mcp-kit/class-server.php:391
 msgid "VS Code: put the same entry under \"servers\" in .vscode/mcp.json, not under \"mcpServers\"."
 msgstr "VS Code: მოათავსეთ იგივე ჩანაწერი \"servers\"-ის ქვეშ .vscode/mcp.json-ში, და არა \"mcpServers\"-ის ქვეშ."
 
 #. translators: %d: how many tools an AI agent can use.
-#: includes/mcp-kit/class-server.php:391
+#: includes/mcp-kit/class-server.php:395
 #, php-format
 msgid "Tools an AI agent can use here (%d):"
 msgstr "ხელსაწყოები, რომლებიც AI აგენტს შეუძლია გამოიყენოს აქ (%d):"
 
-#: includes/mcp-kit/class-server.php:402
+#: includes/mcp-kit/class-server.php:406
 msgid "User guide: AI agents and MCP"
 msgstr "მომხმარებლის სახელმძღვანელო: AI აგენტები და MCP"
 
-#: includes/mcp-kit/class-server.php:405
+#: includes/mcp-kit/class-server.php:409
 msgid "Developer docs: abilities, REST and MCP"
 msgstr "დეველოპერის დოკუმენტაცია: შესაძლებლობები, REST და MCP"
 

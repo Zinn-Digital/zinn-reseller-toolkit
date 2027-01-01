@@ -640,12 +640,11 @@ msgid "AI agents (MCP)"
 msgstr "AI エージェント (MCP)"
 
 #: includes/class-settings.php:224
-#: includes/mcp-kit/class-server.php:371
+#: includes/mcp-kit/class-server.php:375
 msgid "Allow AI agents (MCP)"
 msgstr "AI エージェント (MCP) を許可"
 
 #: includes/class-settings.php:225
-#: includes/mcp-kit/class-server.php:373
 msgid "Off: the tools below and their REST routes are not registered at all."
 msgstr "オフ: 以下のツールとその REST ルートはまったく登録されていません。"
 
@@ -1366,8 +1365,8 @@ msgid "Zinn® Deploy"
 msgstr "Zinn® Deploy"
 
 #: includes/class-zinn-reseller-promo.php:676
-msgid "Free app hosting: deploy a Git repo or container to a live HTTPS address with your own domain."
-msgstr "無料のアプリホスティング: 独自のドメインを使用して、Git リポジトリまたはコンテナをライブ HTTPS アドレスにデプロイします。"
+msgid "App hosting: put a Git repo or container online at a live HTTPS address. Your first app is free."
+msgstr "アプリホスティング: Git リポジトリまたはコンテナを稼働中の HTTPS アドレスでオンラインに公開します。最初のアプリは無料です。"
 
 #: includes/class-zinn-reseller-promo.php:680
 msgid "Zinn® cloud servers"
@@ -1512,41 +1511,49 @@ msgstr "サイトへのリクエストが拒否されました。"
 msgid "Unknown tool."
 msgstr "不明なツール。"
 
-#: includes/mcp-kit/class-server.php:363
+#: includes/mcp-kit/class-server.php:364
 msgid "Let AI assistants such as Claude, Cursor or VS Code work on this site for you through MCP (Model Context Protocol). They sign in as a WordPress user (Claude and ChatGPT by approving them here, others with an application password) and can do only what that user is allowed to do."
 msgstr "Claude、Cursor、VS Code などの AI アシスタントが、MCP (Model Context Protocol) を介してこのサイトで作業できるようにします。これらは WordPress ユーザーとしてサインインし (Claude と ChatGPT はここでの承認、その他はアプリケーションパスワードを使用)、そのユーザーに許可されている操作のみを実行できます。"
 
-#: includes/mcp-kit/class-server.php:365
+#: includes/mcp-kit/class-server.php:366
+msgid "Let AI assistants such as Claude, Cursor or VS Code work on this site for you through MCP (Model Context Protocol). They sign in as a WordPress user with an application password and can do only what that user is allowed to do."
+msgstr "Claude、Cursor、または VS Code などの AI アシスタントが、MCP (Model Context Protocol) を通じてあなたに代わってこのサイトで作業できるようにします。これらはアプリケーションパスワードを使用して WordPress ユーザーとしてサインインし、そのユーザーに許可されている操作のみを実行できます。"
+
+#: includes/mcp-kit/class-server.php:369
 msgid "AI agents need WordPress 6.9 or later. Update WordPress to use them."
 msgstr "AI エージェントには WordPress 6.9 以降が必要です。使用するには WordPress を更新してください。"
 
-#: includes/mcp-kit/class-server.php:378
+#: includes/mcp-kit/class-server.php:377
+msgid "When this is off, AI agents cannot use any tool of this plugin on this site."
+msgstr "これがオフの場合、AI エージェントはこのサイトでこのプラグインのどのツールも使用できません。"
+
+#: includes/mcp-kit/class-server.php:382
 msgid "Connection address (MCP endpoint)"
 msgstr "接続アドレス (MCP エンドポイント)"
 
-#: includes/mcp-kit/class-server.php:384
+#: includes/mcp-kit/class-server.php:388
 msgid "Create an application password for your user"
 msgstr "ユーザー用のアプリケーションパスワードを作成"
 
-#: includes/mcp-kit/class-server.php:385
+#: includes/mcp-kit/class-server.php:389
 msgid "Add this to your AI app’s MCP settings, with your username and that password:"
 msgstr "ユーザー名と該当のパスワードを使用して、AI アプリの MCP 設定にこれを追加してください:"
 
-#: includes/mcp-kit/class-server.php:387
+#: includes/mcp-kit/class-server.php:391
 msgid "VS Code: put the same entry under \"servers\" in .vscode/mcp.json, not under \"mcpServers\"."
 msgstr "VS Code: 同じエントリを .vscode/mcp.json 内の \"mcpServers\" ではなく \"servers\" の下に配置してください。"
 
 #. translators: %d: how many tools an AI agent can use.
-#: includes/mcp-kit/class-server.php:391
+#: includes/mcp-kit/class-server.php:395
 #, php-format
 msgid "Tools an AI agent can use here (%d):"
 msgstr "AI エージェントがここで使用できるツール (%d):"
 
-#: includes/mcp-kit/class-server.php:402
+#: includes/mcp-kit/class-server.php:406
 msgid "User guide: AI agents and MCP"
 msgstr "ユーザーガイド: AI エージェントと MCP"
 
-#: includes/mcp-kit/class-server.php:405
+#: includes/mcp-kit/class-server.php:409
 msgid "Developer docs: abilities, REST and MCP"
 msgstr "開発者向けドキュメント: アビリティ、REST、MCP"
 

@@ -640,12 +640,11 @@ msgid "AI agents (MCP)"
 msgstr "AI အေဂျင့်များ (MCP)"
 
 #: includes/class-settings.php:224
-#: includes/mcp-kit/class-server.php:371
+#: includes/mcp-kit/class-server.php:375
 msgid "Allow AI agents (MCP)"
 msgstr "AI အေးဂျင့်များ (MCP) ကို ခွင့်ပြုရန်"
 
 #: includes/class-settings.php:225
-#: includes/mcp-kit/class-server.php:373
 msgid "Off: the tools below and their REST routes are not registered at all."
 msgstr "ပိတ်ထားသည်- အောက်ပါ ကိရိယာများနှင့် ၎င်းတို့၏ REST လမ်းကြောင်းများကို မှတ်ပုံတင်ထားခြင်း လုံးဝ မရှိပါ။"
 
@@ -1365,8 +1364,8 @@ msgid "Zinn® Deploy"
 msgstr "Zinn® Deploy"
 
 #: includes/class-zinn-reseller-promo.php:676
-msgid "Free app hosting: deploy a Git repo or container to a live HTTPS address with your own domain."
-msgstr "အခမဲ့ အက်ပ် ဟို့စ်တင်း- သင့်ကိုယ်ပိုင် ဒိုမိန်း ဖြင့် တိုက်ရိုက် HTTPS လိပ်စာသို့ Git repo သို့မဟုတ် ကွန်တိန်နာကို စတင်အသုံးပြုပါ။"
+msgid "App hosting: put a Git repo or container online at a live HTTPS address. Your first app is free."
+msgstr "အက်ပ် ဟို့စ်တင်း- တိုက်ရိုက် HTTPS လိပ်စာတွင် Git repo သို့မဟုတ် ကွန်တိန်နာကို အွန်လိုင်းတင်ပါ။ သင်၏ ပထမဆုံး အက်ပ် သည် အခမဲ့ဖြစ်သည်။"
 
 #: includes/class-zinn-reseller-promo.php:680
 msgid "Zinn® cloud servers"
@@ -1511,41 +1510,49 @@ msgstr "ဝက်ဘ်ဆိုက်က တောင်းဆိုချက�
 msgid "Unknown tool."
 msgstr "အမည်မသိ ကိရိယာ။"
 
-#: includes/mcp-kit/class-server.php:363
+#: includes/mcp-kit/class-server.php:364
 msgid "Let AI assistants such as Claude, Cursor or VS Code work on this site for you through MCP (Model Context Protocol). They sign in as a WordPress user (Claude and ChatGPT by approving them here, others with an application password) and can do only what that user is allowed to do."
 msgstr "Claude၊ Cursor သို့မဟုတ် VS Code ကဲ့သို့သော AI အကူများကို MCP (Model Context Protocol) မှတစ်ဆင့် ဤဆိုက်တွင် သင့်အတွက် လုပ်ဆောင်ခွင့်ပြုပါ။ ၎င်းတို့သည် WordPress အသုံးပြုသူအဖြစ် လက်မှတ်ထိုးဝင်ရောက်ကြပြီး (Claude နှင့် ChatGPT ကို ဤနေရာတွင် အတည်ပြုပေးခြင်းဖြင့်ဖြစ်စေ၊ အခြားအရာများကို အက်ပ်စကားဝှက်ဖြင့်ဖြစ်စေ) ထိုအသုံးပြုသူ လုပ်ပိုင်ခွင့်ရှိသည့်အရာများကိုသာ လုပ်ဆောင်နိုင်ပါသည်။"
 
-#: includes/mcp-kit/class-server.php:365
+#: includes/mcp-kit/class-server.php:366
+msgid "Let AI assistants such as Claude, Cursor or VS Code work on this site for you through MCP (Model Context Protocol). They sign in as a WordPress user with an application password and can do only what that user is allowed to do."
+msgstr "Claude၊ Cursor သို့မဟုတ် VS Code ကဲ့သို့သော AI လက်ထောက်များကို MCP (Model Context Protocol) မှတစ်ဆင့် သင့်အတွက် ဤဆိုက်တွင် လုပ်ဆောင်ခွင့်ပြုပါ။ ၎င်းတို့သည် အက်ပ်စကားဝှက်ဖြင့် WordPress အသုံးပြုသူအဖြစ် အကောင့်ဝင်ပြီး ထိုအသုံးပြုသူကို ခွင့်ပြုထားသည့်အရာများကိုသာ လုပ်ဆောင်နိုင်ပါသည်။"
+
+#: includes/mcp-kit/class-server.php:369
 msgid "AI agents need WordPress 6.9 or later. Update WordPress to use them."
 msgstr "AI အေးဂျင့်များသည် WordPress 6.9 သို့မဟုတ် နောက်ပိုင်းဗားရှင်း လိုအပ်ပါသည်။ ၎င်းတို့ကို အသုံးပြုရန် WordPress ကို အပ်ဒိတ်လုပ်ပါ။"
 
-#: includes/mcp-kit/class-server.php:378
+#: includes/mcp-kit/class-server.php:377
+msgid "When this is off, AI agents cannot use any tool of this plugin on this site."
+msgstr "၎င်းကို ပိတ်ထားသည့်အခါ AI အေးဂျင့်များသည် ဤဆိုက်တွင် ဤပလပ်အင်၏ မည်သည့်ကိရိယာကိုမျှ အသုံးမပြုနိုင်ပါ။"
+
+#: includes/mcp-kit/class-server.php:382
 msgid "Connection address (MCP endpoint)"
 msgstr "ချိတ်ဆက်မှု လိပ်စာ (MCP အဆုံးသတ်မှတ်)"
 
-#: includes/mcp-kit/class-server.php:384
+#: includes/mcp-kit/class-server.php:388
 msgid "Create an application password for your user"
 msgstr "သင့်အသုံးပြုသူအတွက် အက်ပ်စကားဝှက်တစ်ခု ဖန်တီးပါ"
 
-#: includes/mcp-kit/class-server.php:385
+#: includes/mcp-kit/class-server.php:389
 msgid "Add this to your AI app’s MCP settings, with your username and that password:"
 msgstr "သင့်အသုံးပြုသူအမည်နှင့် ထိုစကားဝှက်ဖြင့် ၎င်းကို သင့် AI အက်ပ်၏ MCP ဆက်တင်များသို့ ထည့်ပါ-"
 
-#: includes/mcp-kit/class-server.php:387
+#: includes/mcp-kit/class-server.php:391
 msgid "VS Code: put the same entry under \"servers\" in .vscode/mcp.json, not under \"mcpServers\"."
 msgstr "VS Code- တူညီသောထည့်သွင်းမှုကို .vscode/mcp.json ရှိ \"mcpServers\" အောက်တွင်မဟုတ်ဘဲ \"servers\" အောက်တွင် ထည့်ပါ။"
 
 #. translators: %d: how many tools an AI agent can use.
-#: includes/mcp-kit/class-server.php:391
+#: includes/mcp-kit/class-server.php:395
 #, php-format
 msgid "Tools an AI agent can use here (%d):"
 msgstr "AI အေးဂျင့် ဤနေရာတွင် အသုံးပြုနိုင်သည့် ကိရိယာများ (%d):"
 
-#: includes/mcp-kit/class-server.php:402
+#: includes/mcp-kit/class-server.php:406
 msgid "User guide: AI agents and MCP"
 msgstr "အသုံးပြုသူလမ်းညွှန်- AI အေးဂျင့်များနှင့် MCP"
 
-#: includes/mcp-kit/class-server.php:405
+#: includes/mcp-kit/class-server.php:409
 msgid "Developer docs: abilities, REST and MCP"
 msgstr "ဆော့ဖ်ဝဲရေးသားသူဆိုင်ရာ စာရွက်စာတမ်းများ- စွမ်းဆောင်ရည်များ၊ REST နှင့် MCP"
 

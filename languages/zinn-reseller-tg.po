@@ -641,12 +641,11 @@ msgid "AI agents (MCP)"
 msgstr "Агентҳои зеҳни сунъӣ (MCP)"
 
 #: includes/class-settings.php:224
-#: includes/mcp-kit/class-server.php:371
+#: includes/mcp-kit/class-server.php:375
 msgid "Allow AI agents (MCP)"
 msgstr "Иҷозат додан ба агентҳои зеҳни сунъӣ (MCP)"
 
 #: includes/class-settings.php:225
-#: includes/mcp-kit/class-server.php:373
 msgid "Off: the tools below and their REST routes are not registered at all."
 msgstr "Хомӯш: абзорҳои дар поён овардашуда ва масирҳои REST-и онҳо умуман сабт нашудаанд."
 
@@ -1369,8 +1368,8 @@ msgid "Zinn® Deploy"
 msgstr "Zinn® Deploy"
 
 #: includes/class-zinn-reseller-promo.php:676
-msgid "Free app hosting: deploy a Git repo or container to a live HTTPS address with your own domain."
-msgstr "Хостинги ройгони барнома: анбори Git ё контейнерро ба суроғаи мустақими HTTPS бо домени худ ҷойгир кунед."
+msgid "App hosting: put a Git repo or container online at a live HTTPS address. Your first app is free."
+msgstr "Хостинги барнома: як репозиторийи Git ё контейнерро дар суроғаи мустақими HTTPS онлайн ҷойгир кунед. Аввалин барномаи шумо ройгон аст."
 
 #: includes/class-zinn-reseller-promo.php:680
 msgid "Zinn® cloud servers"
@@ -1515,41 +1514,49 @@ msgstr "Сомона дархостро рад кард."
 msgid "Unknown tool."
 msgstr "Асбоби номаълум."
 
-#: includes/mcp-kit/class-server.php:363
+#: includes/mcp-kit/class-server.php:364
 msgid "Let AI assistants such as Claude, Cursor or VS Code work on this site for you through MCP (Model Context Protocol). They sign in as a WordPress user (Claude and ChatGPT by approving them here, others with an application password) and can do only what that user is allowed to do."
 msgstr "Ба ёварони AI ба монанди Claude, Cursor ё VS Code иҷозат диҳед, ки тавассути MCP (Model Context Protocol) дар ин сайт барои шумо кор кунанд. Онҳо ҳамчун корбари WordPress ворид мешаванд (Claude ва ChatGPT бо тасдиқи онҳо дар ин ҷо, дигарон бошанд бо пароли барнома) ва танҳо кореро анҷом дода метавонанд, ки ба он корбар иҷозат дода шудааст."
 
-#: includes/mcp-kit/class-server.php:365
+#: includes/mcp-kit/class-server.php:366
+msgid "Let AI assistants such as Claude, Cursor or VS Code work on this site for you through MCP (Model Context Protocol). They sign in as a WordPress user with an application password and can do only what that user is allowed to do."
+msgstr "Иҷозат диҳед, ки ёварони зеҳни сунъӣ ба монанди Claude, Cursor ё VS Code тавассути MCP (Model Context Protocol) барои шумо дар ин сомона кор кунанд. Онҳо ҳамчун корбари WordPress бо гузарвожаи барнома ворид мешаванд ва танҳо корҳоеро иҷро карда метавонанд, ки ба он корбар иҷозат дода шудааст."
+
+#: includes/mcp-kit/class-server.php:369
 msgid "AI agents need WordPress 6.9 or later. Update WordPress to use them."
 msgstr "Барои агентҳои AI нусхаи WordPress 6.9 ё навтар лозим аст. Барои истифодаи онҳо WordPress-ро навсозӣ кунед."
 
-#: includes/mcp-kit/class-server.php:378
+#: includes/mcp-kit/class-server.php:377
+msgid "When this is off, AI agents cannot use any tool of this plugin on this site."
+msgstr "Вақте ки ин хомӯш аст, агентҳои AI наметавонанд ягон абзори ин плагинро дар ин сомона истифода баранд."
+
+#: includes/mcp-kit/class-server.php:382
 msgid "Connection address (MCP endpoint)"
 msgstr "Суроғаи пайвастшавӣ (нуқтаи ниҳоии MCP)"
 
-#: includes/mcp-kit/class-server.php:384
+#: includes/mcp-kit/class-server.php:388
 msgid "Create an application password for your user"
 msgstr "Барои корбари худ пароли барнома эҷод кунед"
 
-#: includes/mcp-kit/class-server.php:385
+#: includes/mcp-kit/class-server.php:389
 msgid "Add this to your AI app’s MCP settings, with your username and that password:"
 msgstr "Инро бо номи корбар ва он пароли худ ба танзимоти MCP-и барномаи AI-и худ илова кунед:"
 
-#: includes/mcp-kit/class-server.php:387
+#: includes/mcp-kit/class-server.php:391
 msgid "VS Code: put the same entry under \"servers\" in .vscode/mcp.json, not under \"mcpServers\"."
 msgstr "VS Code: ҳамон вурудро дар .vscode/mcp.json зери \"servers\" гузоред, на зери \"mcpServers\"."
 
 #. translators: %d: how many tools an AI agent can use.
-#: includes/mcp-kit/class-server.php:391
+#: includes/mcp-kit/class-server.php:395
 #, php-format
 msgid "Tools an AI agent can use here (%d):"
 msgstr "Воситаҳое, ки як агенти зеҳни сунъӣ метавонад дар ин ҷо истифода барад (%d):"
 
-#: includes/mcp-kit/class-server.php:402
+#: includes/mcp-kit/class-server.php:406
 msgid "User guide: AI agents and MCP"
 msgstr "Дастури корбар: Агентҳои AI ва MCP"
 
-#: includes/mcp-kit/class-server.php:405
+#: includes/mcp-kit/class-server.php:409
 msgid "Developer docs: abilities, REST and MCP"
 msgstr "Ҳуҷҷатҳои таҳиягар: қобилиятҳо, REST ва MCP"
 

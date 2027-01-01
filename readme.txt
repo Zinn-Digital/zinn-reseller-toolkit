@@ -7,7 +7,7 @@ Tags: hosting, reseller, domains, woocommerce, api
 Requires at least: 6.6
 Tested up to: 7.2
 Requires PHP: 8.2
-Stable tag: 1.7.63
+Stable tag: 1.7.64
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -237,6 +237,10 @@ Yes. Settings are per site, and uninstalling clears them on every site in the ne
 3. A WooCommerce order: the Zinn® hosting panel shows what provisioning did, or why it did not.
 
 == Changelog ==
+
+= 1.7.64 =
+* The Zinn® Deploy line in our product list says what is free: your first app.
+* The AI agents (MCP) section of the settings says in plain words what its switch does, and how an assistant signs in.
 
 = 1.7.63 =
 * Region: a hosting product can name the region its sites are placed in, and a shop manager can move a site to another region from the order screen, with the charge stated first (the first move in 12 months is free; a paid move needs your tick). A completed move is noted on the order from the webhook.
